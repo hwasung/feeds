@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Sat, 28 Nov 2026 08:31:07 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 06:31:01 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[오늘의 DT인] “금융사, 자산 식별부터 자동화해야 AI 해킹 막는다” | 디지털타임스</title>
+			<link>https://www.dt.co.kr/article/12097835</link>
+			<guid isPermaLink="true">https://www.dt.co.kr/article/12097835</guid>
+			<category>김승주 교수</category>
+			<pubDate>Sun, 29 Nov 2026 20:36:31 +0900</pubDate>
+			<description><![CDATA[정부가 엑셀 파일로 취합하는 식의 일회성 점검 대신 자동화된 자산 식별과 서구식 망분리 개편 등 <b>보안</b>의 기초 체력부터 다져야 합니다.” <b>김승주</b> 고려대 정보&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>과기정통부 주관 보안 대축제 &apos;2026 ACDC&apos; 내달 1~2일 열려 - 지디넷코리아</title>
 			<link>https://zdnet.co.kr/view/?no=20261127102715</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Fri, 06 Nov 2026 02:02:36 +0900</pubDate>
 			<description><![CDATA[... 전용기 탑승자 명단이 유출된 초유의 사태, 원인은 고도의 해킹이 아닌 &#39;나사 풀린&#39; <b>보안</b> 의식 ... <b>김승주</b> 고려대 정보보호대학원 교수는 4&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>AI 시대 보안 전략 공유&quot;...AIS 2026, 보안담당자 700여 명 참석 성황리 개최 - 데일리시큐</title>
-			<link>https://www.dailysecu.com/news/articleView.html?idxno=209313</link>
-			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=209313</guid>
-			<category>김승주 교수</category>
-			<pubDate>Thu, 05 Nov 2026 02:55:09 +0900</pubDate>
-			<description><![CDATA[AIS 2026에서 <b>김승주</b> 고려대 교수 강연중. 700여 명의 <b>보안</b>담당자 참석. 인공지능(AI)이 사이버 공격과 방어 기술&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
