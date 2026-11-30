@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 30 Nov 2026 18:33:08 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 19:30:47 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>개인정보위, 의결서 초안 작성·민원 답변 돕는 AI 개발</title>
+			<link>https://www.etnews.com/20261130000494</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000494</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 18:45:11 +0900</pubDate>
+			<description><![CDATA[개인정보보호위원회가 심의·의결서 초안 작성과 민원 답변을 돕는 인공지능(AI) 에이전트를 개발했다. 해외 개인정보 보호 동향과 법제를 살피는 도구와 소송 현황·쟁점 분석을 지원하는 도구는 이미 실무에 활용하고 있다. 개인정보위는 30일 정부서울청사에서 '개인정보위 업무혁신 바이브코딩 챌린지' 시상식을 열고 직원들이 개발한 AI 시제품 6개를 시상했다. 일상 언어로 AI에 지시해 프로그램을 만드는 이번 대회에는 15개 팀이 참가했다. 대상은 심사...]]></description>
+		</item>
 		<item>
 			<title>[디지털문서 AX 콘퍼런스 2026] 유니닥스AI, 계약서 검토부터 민원 분류까지 &apos;노코드&apos;로 제작 지원</title>
 			<link>https://www.etnews.com/20261130000028</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[인공지능(AI)이 수백 페이지에 달하는 사내 문서를 분석해 업무에 필요한 정보를 찾아낸다. 팩스로 들어온 주문서를 읽고 문서의 맥락까지 파악하는가 하면, 개발 지식이 없는 직원도 자신에게 필요한 AI 업무 도구를 직접 만들 수 있다. 전자문서가 단순 열람·보관 대상에서 AI가 활용하는 지식자산으로 진화하고 있다. 30일 서울 양재동 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026'. 행사장 외부에 마련된 전시 부스에는 각 기업의 전자문서 기...]]></description>
-		</item>
-		<item>
-			<title>[글로벌 피우다프로젝트] 딥랩스, 고령자 추억을 AI 그림책으로…맞춤형 회고 서비스 선보여</title>
-			<link>https://www.etnews.com/20261130000083</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000083</guid>
-			<author>조호현</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 기술기업 딥랩스(대표 김경환)가 고령자의 추억과 이야기를 개인 맞춤형 그림책으로 제작하는 AI 서비스 '스토리테일러(StoryTailor)'를 통해 시니어 정서 돌봄과 인지활동 지원에 나선다. 스토리테일러는 고령자가 직접 그린 그림이나 사진을 소재로 AI와 대화하면 개인의 삶과 기억을 담은 이야기책을 자동 생성하는 서비스다. 어린 시절과 가족 이야기, 일상의 경험 등을 디지털 콘텐츠로 제작해 소중한 기억을 기록하고 공유할 수 있...]]></description>
 		</item>
 	</channel>
 </rss>
