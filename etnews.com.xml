@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 30 Nov 2026 12:30:48 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 13:31:10 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>인천시, &apos;창의X디자인 위크&apos; 마무리…시민 정책제안서 4건 공식 접수</title>
+			<link>https://www.etnews.com/20261130000243</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000243</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 12:09:25 +0900</pubDate>
+			<description><![CDATA[인천광역시가 시민이 제안한 생활공간 개선안 4건의 정책 반영을 검토한다. 30일 인천시에 따르면 지난 26~27일 시청 중앙홀에서 열린 '2026 인천 창의X디자인 위크'에서 인천시민디자인단이 정책제안서 4건을 시에 전달했다. 지난 2월 출범한 시민디자인단은 통학로와 마을, 지하상가 등을 직접 살피며 발견한 문제와 디자인을 활용한 해결 방안을 제안서에 담았다. 행사 첫날 시의 도시디자인 정책·전략 발표에 이어 디자인단 대표 4명이 제안 내용을...]]></description>
+		</item>
 		<item>
 			<title>월드버텍 OFF2ON xPrivacy, 제7회 아시아 에듀테크 서밋 글로벌 어워드 &apos;동상&apos; 수상</title>
 			<link>https://www.etnews.com/20261130000229</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 30 Nov 2026 10:36:50 +0900</pubDate>
 			<description><![CDATA[코스닥 상장사 타임X AI(종목코드 304840)가 최대주주 변경을 계기로 도심형 인공지능(AI) 데이터센터 사업을 확대하고 바이오 진단과 반도체 사업을 연계한 성장 전략을 추진한다. 타임X AI는 27일 공시를 통해 최대주주가 유한회사 휴먼데이타 외 2인으로 변경됐다고 밝혔다. 휴먼데이타는 기존 주주인 관계사 리얼리티젠 등과 합산해 총 571만주를 확보했으며 지분율은 35.05%다. 새 최대주주인 휴먼데이타는 AI 산업 성장 가능성과 상장사...]]></description>
-		</item>
-		<item>
-			<title>성균관대 국제 공동연구팀, 사람 피부처럼 촉각과 온도 구별하는 &apos;인공감각 센서&apos; 개발</title>
-			<link>https://www.etnews.com/20261130000158</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000158</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 10:30:02 +0900</pubDate>
-			<description><![CDATA[성균관대학교(총장 유지범)는 전자전기공학부 원상민 교수와 화학공학부 김종욱 교수가 참여한 국제 공동연구팀이 잡아당김(인장), 굽힘, 온도 등 여러 물리적 자극을 스스로 구별해 측정하는 차세대 유연 인공감각 센서를 개발했다고 30일 밝혔다. 사람의 피부는 물체를 만질 때 생기는 물리적 변형과 온도 변화를 서로 다른 감각 세포로 나누어 인식한다. 반면 기존 유연 센서는 여러 자극이 동시에 가해지면 전기신호가 하나로 뒤섞여 어떤 자극인지 정확히 판단...]]></description>
 		</item>
 	</channel>
 </rss>
