@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 30 Nov 2026 14:30:51 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 15:30:52 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[단독]이나인페이 25억 탈취...“금결원 FDS 탐지 못했다”</title>
+			<link>https://www.etnews.com/20261130000370</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000370</guid>
+			<author>박두호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 14:47:41 +0900</pubDate>
+			<description><![CDATA[금융결제원의 오픈뱅킹 이상거래탐지시스템(FDS)이 소액해외송금업체 이나인페이 해킹에 따른 이상이체를 포착하지 못했다. 역대 최대 규모인 약 25억원이 탈취된 가운데 자체 FDS를 갖추기 어려운 중소 핀테크사의 이상거래 탐지 공백이 드러났다. 금융업계에 따르면 공격자는 인공지능(AI)을 활용해 이나인페이 지급결제 응용프로그램 인터페이스(API)를 통해 전달되는 이체 요청을 변조한 것으로 파악됐다. 가맹점에 지급할 자금의 수취계좌를 해커 계좌로 바...]]></description>
+		</item>
+		<item>
+			<title>웅진씽크빅 &apos;스마트올 중학&apos;, 이투스와 중·고등 연계 결합상품 출시</title>
+			<link>https://www.etnews.com/20261130000356</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000356</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 14:30:58 +0900</pubDate>
+			<description><![CDATA[웅진씽크빅 중등 학습 플랫폼 '스마트올 중학'이 입시 전문기업 이투스와 중·고등 학습을 연계한 결합상품을 확대했다. 스마트올 중학에서 이투스 강의까지 수강할 수 있다. 고등 학습 수요에 대응하고 중등부터 고등까지 학습 콘텐츠를 연계해 제공하기 위한 차원이다. 중등 내신 학습에 집중하는 회원은 물론, 고등 과정을 미리 준비하려는 회원까지 학습 수준과 목적에 맞춰 다양한 강의를 선택할 수 있게 했다. 결합 상품에 가입한 회원은 스마트올 중학에서 최...]]></description>
+		</item>
+		<item>
+			<title>“GPU 1008장 45평에”…네이버클라우드, &apos;베라 루빈&apos;에 맞춰 서버실 다시 짠다</title>
+			<link>https://www.etnews.com/20261130000347</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000347</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 14:23:56 +0900</pubDate>
+			<description><![CDATA[네이버클라우드가 엔비디아의 차세대 인공지능(AI) 가속기 플랫폼 '베라 루빈' 도입에 맞춰 냉각 방식부터 서버실 설계를 다시 짜고 있다. 네이버클라우드는 최근 'AI 팩토리 기술 라운드테이블'을 열고 데이터센터 '각 세종'에서 진행 중인 베라 루빈 인프라 구축 현황을 공개했다. 2027년부터 새로 조성하는 서버실에는 직접액체냉각(DLC)을 기본으로 적용할 방침이다. 서버실 설계를 바꾼 건 랙 한 대가 쓰는 전력이다. 서버 여러 대를 꽂는 일반...]]></description>
+		</item>
 		<item>
 			<title>롯데이노베이트, 롯데월드몰서 피지컬 AI 현장 실증…산업 RX 속도</title>
 			<link>https://www.etnews.com/20261130000315</link>
@@ -68,33 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 30 Nov 2026 13:33:28 +0900</pubDate>
 			<description><![CDATA[인공지능(AI) 솔루션 전문기업 지미션(대표 한준섭)은 지난 25일부터 27일까지 서울 양재 aT센터에서 열린 '코리아 핀테크 위크 2026'에 참가해 금융권 협업 기업 발굴·관리 AI 에이전트 플랫폼 'THE AND'를 선보였다고 30일 밝혔다. 코리아 핀테크 위크는 금융위원회가 주최하는 국내 최대 규모의 핀테크 박람회다. 올해는 '다음 금융은 이미 시작됐다(Beyond Finance, Into the Future)'를 주제로 140개 기업·...]]></description>
-		</item>
-		<item>
-			<title>CJ올리브네트웍스 CRM 솔루션 &apos;브레이즈&apos;, 네이버 주요 서비스 확대 적용</title>
-			<link>https://www.etnews.com/20261130000291</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000291</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 13:23:35 +0900</pubDate>
-			<description><![CDATA[CJ올리브네트웍스는 마케팅 자동화 고객관계관리(CRM) 솔루션 '브레이즈'를 네이버 주요 서비스에 확대 적용한다고 30일 밝혔다. 브레이즈는 고객 행동 데이터를 기반으로 초개인화 마케팅을 진행하는 대표적인 글로벌 마테크(MarTech) 솔루션이다. 마테크는 마케팅(Marketing)과 기술(Technology)의 합성어로, 데이터와 AI를 활용해 인앱 메시지, 푸시 알림, SMS 등 다양한 채널에서 실시간 개인 맞춤형 메시지를 자동 발송할 수...]]></description>
-		</item>
-		<item>
-			<title>인천시, 국정원과 &apos;보안 협력&apos; 확대…2027년 업무협약 추진 계획</title>
-			<link>https://www.etnews.com/20261130000285</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000285</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 13:14:03 +0900</pubDate>
-			<description><![CDATA[인천광역시가 37개 기관과 인공지능(AI)을 악용한 해킹에 공동 대응한다. 30일 인천시에 따르면 시는 지난 27일 국가정보원 지부와 송도 미추홀타워에서 '2026년 인천지역 사이버보안 협의회'를 열고 기관 간 보안정보 공유와 협력 확대 방안을 논의했다. 이번 협의회에는 인천시와 군·구, 시 산하 공사·공단 및 출자·출연기관, 해양경찰청, 재외동포청, 인천시교육청, 인천국제공항공사, 인천항만공사 등 37개 기관의 사이버보안·AI 업무 담당자와...]]></description>
-		</item>
-		<item>
-			<title>인천시, &apos;창의X디자인 위크&apos; 마무리…시민 정책제안서 4건 공식 접수</title>
-			<link>https://www.etnews.com/20261130000243</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000243</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 12:09:25 +0900</pubDate>
-			<description><![CDATA[인천광역시가 시민이 제안한 생활공간 개선안 4건의 정책 반영을 검토한다. 30일 인천시에 따르면 지난 26~27일 시청 중앙홀에서 열린 '2026 인천 창의X디자인 위크'에서 인천시민디자인단이 정책제안서 4건을 시에 전달했다. 지난 2월 출범한 시민디자인단은 통학로와 마을, 지하상가 등을 직접 살피며 발견한 문제와 디자인을 활용한 해결 방안을 제안서에 담았다. 행사 첫날 시의 도시디자인 정책·전략 발표에 이어 디자인단 대표 4명이 제안 내용을...]]></description>
 		</item>
 	</channel>
 </rss>
