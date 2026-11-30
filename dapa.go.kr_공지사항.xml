@@ -4,8 +4,44 @@
 		<title>방위사업청 공지사항</title>
 		<link>https://www.dapa.go.kr/dapa/doc/selectDocList.do?menuSeq=3031&amp;bbsSeq=443</link>
 		<description>방위사업청 공지사항</description>
-		<lastBuildDate>Fri, 27 Nov 2026 11:30:15 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 09:30:16 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>「다족보행로봇 예비사업설명회」 사전 신원조사 안내</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59545&amp;menuSeq=3031&amp;bbsSeq=443</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59545&amp;menuSeq=3031&amp;bbsSeq=443</guid>
+			<author>관리자</author>
+			<category>일반공지</category>
+			<category>공지사항</category>
+			<pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>(예비)사업설명회 사전 신원조사 및 보안측정 안내 [다족보행로봇 사업]</p>
+<p>방위사업청 첨단기술사업단 인공지능로봇사업팀에서는 ’26년말까지 “다족보행로봇” 국내구매 사업</p>
+<p>(’27년 1월초 입찰 공고 예정)의 예비사업설명회를 개최할 예정이며,</p>
+<p>설명회 시 사업 관련 비밀 제공/설명을 위해 사전 신원조사를 진행합니다.</p>
+<p>신원조사는 방위사업청 보안업무규정에 의거 업체 신청서류 및 전산신청(국방부 홈페이지)을 근거로 진행할 예정이니,</p>
+<p>사업 참여 희망업체는 ①별지1과 별지2의 자료를 작성하여 담당자 E-mail로 제출하고, ②국방부 홈페이지에서 신원조사(별지3 참고) 및 보안측정을 의뢰해 주시기 바랍니다.</p>
+<p><strong>※ ① 담당자 E-mail 제출 및 ② 국방부 홈페이지 신청/의뢰 모두 조치해야 함</strong></p>
+<p>○ 제출/신청기간 : ’26.11.30.(월) ~ ’26.12.2.(수) 15:00 까지</p>
+<p>○ 신청양식 : 별지1(신원조사 대상자 명부), 별지2(보안측정 신청목록), 별지5(보유 4족 보행로봇 소개자료 또는 협업 추진 계획)</p>
+<p>  - 신원조사 적격자의 경우, 신원조사 현황(신원조사 연번, 또는 회보 번호 등) 제출</p>
+<p>○ 전산신청 방법 : 국방부 홈페이지에서 신청</p>
+<p>○ 담당자 연락처/E-mail - <strong>인공지능로봇사업팀</strong> <strong>: 02-2079-5156 </strong>/ oceanpow@dapa.go.kr</p>
+<p>○ 국방부(국방보안지원단 신원조사과) 문의 연락처 : 02-6424-8524</p>
+<p><strong>* 자세한 내용은 첨부파일을 확인하시기 바랍니다.</strong></p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59545&amp;fileNum=1">(붙임1) (예비)사업설명회 사전 신원조사 안내(공고문).hwpx (0.12 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59545&amp;fileNum=2">(붙임2) 별지1 신원조사 대상자 명부(양식).hwpx (0.02 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59545&amp;fileNum=3">(붙임3) 별지2 보안측정 신청서(양식).hwpx (0.02 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59545&amp;fileNum=4">(붙임4) 별지3 신원조사 전산신청 경로(국방부 홈페이지).pdf (0.19 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59545&amp;fileNum=5">(붙임5) 별지4 사업개요.hwpx (0.19 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59545&amp;fileNum=6">(붙임6) 별지5 보유 4족 보행로봇 소개자료 또는 협업 추진 계획.hwpx (0.03 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>서비스 일시 중단 안내(26. 11. 27.[금] 18:00 ~ 23:00)</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59525&amp;menuSeq=3031&amp;bbsSeq=443</link>
@@ -163,22 +199,6 @@
 <hr/><div class="feed-attachments"><strong>첨부파일</strong><ul>
 <li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59471&amp;fileNum=1">2026 국방첨단인증 시범사업 성과공유회 안내 (배포용).hwpx (0.35 MB)</a></li>
 <li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59471&amp;fileNum=2">2026 국방첨단인증 시범사업 성과공유회 안내.jpg (0.2 MB)</a></li>
-</ul></div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>(합격자 발표) 제7차 임기제공무원(디지털홍보, 일반임기제 6급) 서류전형 합격자, 자료 제출 및 면접시험 일정 공고</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59441&amp;menuSeq=3031&amp;bbsSeq=443</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59441&amp;menuSeq=3031&amp;bbsSeq=443</guid>
-			<author>엄경익</author>
-			<category>인사</category>
-			<category>채용</category>
-			<category>공지사항</category>
-			<pubDate>Tue, 10 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p><p>(공고 제2026-110호)와 관련하여 실시한 경력경쟁채용시험 서류전형 합격자, 자료 제출 및 면접시험 일정 등을 붙임과 같이 알려드립니다.</p><br/></p>
-<hr/><div class="feed-attachments"><strong>첨부파일</strong><ul>
-<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59441&amp;fileNum=1">[제2026-139호] 임기제공무원(디지털홍보, 일반임기제 6급) 서류전형 합격자 및 면접시험 일정 공고.pdf (0.19 MB)</a></li>
-<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59441&amp;fileNum=2">[제2026-139호] 임기제공무원(디지털홍보, 일반임기제 6급) 서류전형 합격자 및 면접시험 일정 공고.hwpx (0.07 MB)</a></li>
 </ul></div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
