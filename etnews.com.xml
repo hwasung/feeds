@@ -4,97 +4,93 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 30 Nov 2026 15:30:52 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 16:31:03 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>[단독]이나인페이 25억 탈취...“금결원 FDS 탐지 못했다”</title>
-			<link>https://www.etnews.com/20261130000370</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000370</guid>
-			<author>박두호</author>
+			<title>[ET시론] AI 도입, 깊이 고민하고 과감하게 실행하라</title>
+			<link>https://www.etnews.com/20261130000064</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000064</guid>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 14:47:41 +0900</pubDate>
-			<description><![CDATA[금융결제원의 오픈뱅킹 이상거래탐지시스템(FDS)이 소액해외송금업체 이나인페이 해킹에 따른 이상이체를 포착하지 못했다. 역대 최대 규모인 약 25억원이 탈취된 가운데 자체 FDS를 갖추기 어려운 중소 핀테크사의 이상거래 탐지 공백이 드러났다. 금융업계에 따르면 공격자는 인공지능(AI)을 활용해 이나인페이 지급결제 응용프로그램 인터페이스(API)를 통해 전달되는 이체 요청을 변조한 것으로 파악됐다. 가맹점에 지급할 자금의 수취계좌를 해커 계좌로 바...]]></description>
+			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[2026년 인공지능(AI) 산업을 이야기하는 언어는 여전히 숫자에 쏠려 있다. 하루 처리 토큰이 수천억개에 이르고, 학습과 추론에 투입한 그래픽처리장치(GPU)가 몇만장이며, 서비스 호출이 얼마나 늘었는지가 경쟁력의 척도처럼 회자된다. 모델 성능은 필요조건일 뿐 충분조건이 아니다. 현장 경영진이 던지는 질문은 결국 하나다. “그래서 이 기술로 우리 사업의 어떤 고질적 문제를 풀었고, 어떤 가치를 만들었는가.” ◇토큰맥싱에서 밸류맥싱으로 지난 1...]]></description>
 		</item>
 		<item>
-			<title>웅진씽크빅 &apos;스마트올 중학&apos;, 이투스와 중·고등 연계 결합상품 출시</title>
-			<link>https://www.etnews.com/20261130000356</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000356</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 14:30:58 +0900</pubDate>
-			<description><![CDATA[웅진씽크빅 중등 학습 플랫폼 '스마트올 중학'이 입시 전문기업 이투스와 중·고등 학습을 연계한 결합상품을 확대했다. 스마트올 중학에서 이투스 강의까지 수강할 수 있다. 고등 학습 수요에 대응하고 중등부터 고등까지 학습 콘텐츠를 연계해 제공하기 위한 차원이다. 중등 내신 학습에 집중하는 회원은 물론, 고등 과정을 미리 준비하려는 회원까지 학습 수준과 목적에 맞춰 다양한 강의를 선택할 수 있게 했다. 결합 상품에 가입한 회원은 스마트올 중학에서 최...]]></description>
-		</item>
-		<item>
-			<title>“GPU 1008장 45평에”…네이버클라우드, &apos;베라 루빈&apos;에 맞춰 서버실 다시 짠다</title>
-			<link>https://www.etnews.com/20261130000347</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000347</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 14:23:56 +0900</pubDate>
-			<description><![CDATA[네이버클라우드가 엔비디아의 차세대 인공지능(AI) 가속기 플랫폼 '베라 루빈' 도입에 맞춰 냉각 방식부터 서버실 설계를 다시 짜고 있다. 네이버클라우드는 최근 'AI 팩토리 기술 라운드테이블'을 열고 데이터센터 '각 세종'에서 진행 중인 베라 루빈 인프라 구축 현황을 공개했다. 2027년부터 새로 조성하는 서버실에는 직접액체냉각(DLC)을 기본으로 적용할 방침이다. 서버실 설계를 바꾼 건 랙 한 대가 쓰는 전력이다. 서버 여러 대를 꽂는 일반...]]></description>
-		</item>
-		<item>
-			<title>롯데이노베이트, 롯데월드몰서 피지컬 AI 현장 실증…산업 RX 속도</title>
-			<link>https://www.etnews.com/20261130000315</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000315</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 13:47:35 +0900</pubDate>
-			<description><![CDATA[롯데이노베이트가 피지컬 인공지능(AI) 기술의 현장 실증을 확대하며 산업 현장의 로봇 전환(RX)에 속도를 낸다. 로봇의 인식·학습·제어 기술과 통합관제 플랫폼을 기반으로 서비스형 로봇(RaaS) 사업을 확대한다는 전략이다. 롯데이노베이트는 롯데물산과 함께 11월 30일부터 12월 18일까지 롯데월드타워·몰 지하주차장에서 휴머노이드를 활용한 주차 안내 실증(PoC)을 진행한다고 30일 밝혔다. 이번 실증에는 롯데이노베이트의 영상 인식 AI 기술...]]></description>
-		</item>
-		<item>
-			<title>[ET톡]약 원료 자립 외치며, 계열사 공장은 정책에서 &apos;제외&apos;</title>
-			<link>https://www.etnews.com/20261130000313</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000313</guid>
-			<author>임중권</author>
+			<title>[ET단상]투자 절벽과 수도권 편중 넘어…지역 게임개발사의 생존 해법</title>
+			<link>https://www.etnews.com/20261130000085</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000085</guid>
 			<category>오피니언</category>
-			<pubDate>Mon, 30 Nov 2026 13:46:56 +0900</pubDate>
-			<description><![CDATA['약가 우대 10년 이상 확대' '계열사 생산 원료는 제외' 원료직접생산의약품 약가 우대 제도의 두 얼굴이다. 제약사가 약효를 내는 핵심 성분인 원료를 국내에서 직접 만들면 정부가 해당 건강보험 약값을 1.5배 수준으로 높여 준다. 올해 8월 제도개편으로 우대 기간도 1년에서 10년 이상으로 늘었다. 국내 생산기반을 키우겠다는 목적이다. 그러나 어느 제약사가 우대받을지 가리는 기준은 2017년 그대로이고, 산업 현실과도 어긋난다. 현행 기준은...]]></description>
+			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[한국 게임 산업은 세계적인 경쟁력을 자랑하지만, 이면에는 수도권 편중과 자본 양극화의 그림자가 짙다. 특히 지역에 뿌리를 둔 인디·소형 개발사의 현실은 녹록지 않다. 대형 게임사와의 네트워크와 시장 정보 접근성이 부족한 여건 속에서 '잘 만드는 것'만으로는 생존을 담보하기 어렵다. 공들여 완성된 게임을 개발해도 막대한 마케팅 비용과 불균형한 유통 구조라는 벽에 부딪힌다. 협상력이 약한 소형 개발사가 국내 대형 퍼블리셔에 의존하다 보면 불리한 수...]]></description>
 		</item>
 		<item>
-			<title>SK쉴더스-법무법인 동인, 정보 유출 공동 대응…포렌식부터 소송까지</title>
-			<link>https://www.etnews.com/20261130000312</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000312</guid>
-			<author>박진형</author>
+			<title>[송민택 교수의 D-엣지] 디지털자산법 정부안, 기대와 남은 과제</title>
+			<link>https://www.etnews.com/20261130000256</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000256</guid>
+			<category>오피니언</category>
+			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[반갑다고 해야 할까. 아쉽다고 해야 할까. 금융위원회가 공개한 '디지털자산업의 혁신과 이용자 보호에 관한 법률' 제정안을 보면서 든 생각이다. 디지털자산이 하나의 산업으로 인정받고 제도적 기반을 마련한다는 점은 의미 있는 진전이다. 다만 글로벌 시장의 변화와 그동안의 논의 과정을 감안할 때 아쉬운 대목도 있다. 우선 디지털자산업을 매매·중개·보관·운용업으로 세분화한 것은 긍정적이다. 그동안 국내 시장은 거래소 중심으로 성장하면서 다양한 사업모델...]]></description>
+		</item>
+		<item>
+			<title>[人사이트] 정관선 더해피 대표 “AX로 특허업무 혁신 이끌 것”</title>
+			<link>https://www.etnews.com/20261130000164</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000164</guid>
+			<author>김한식</author>
+			<category>오피니언</category>
+			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[“기업들이 인공지능(AI)을 업무에 제대로 활용하지 못한다면 미래 경쟁력을 확보하기 어렵습니다. 특허사무소 역시 마찬가지입니다.” AI 전문 솔루션 기업 더해피 정관선 대표는 특허업무 분야의 AI 전환(AX)은 더 이상 선택의 영역이 아니라고 강조했다. 특허 명세서 작성부터 특허 도면 제작까지 AI가 수행하는 시대가 도래한 만큼, 특허사무소의 업무 방식 역시 근본적인 변화가 필요하다는 입장이다. 더해피가 최근 선보인 '키파이스(KIPAIS)'는...]]></description>
+		</item>
+		<item>
+			<title>[이상직 변호사의 생성과 소멸] 〈33〉AI시대 보안(중):&apos;점검표 보안&apos;의 악순환, 어떻게 끊을 것인가</title>
+			<link>https://www.etnews.com/20261130000054</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000054</guid>
+			<category>오피니언</category>
+			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[지난 글에서 살펴봤던 진관체제의 세 가지 실패는 과거의 일로 끝나지 않았다. 같은 구조가 인공지능(AI) 시대 사이버보안에도 고스란히 남아 우리를 괴롭힌다. 첫째는 방어체계의 '동질성'이다. 과거의 침해사고 사례만을 근거로 기술적·물리적·관리적 보호 조치를 획일적으로 법제화하면, 기업들은 실질적 위험 관리보다 규제 준수 자체에 몰두하고 시장 전체가 대동소이한 방어선과 점검표를 공유하게 된다. 이는 공격자에게 단일화된 거대 공격표면을 먹잇감으로...]]></description>
+		</item>
+		<item>
+			<title>[단독] 내년 공공 AI 사업 수요 미리 본다…&apos;SW 수요예보&apos;서 첫 별도 공개</title>
+			<link>https://www.etnews.com/20261130000215</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000215</guid>
+			<author>강성전</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 13:46:41 +0900</pubDate>
-			<description><![CDATA[SK쉴더스가 법무법인 동인과 기업의 개인정보·영업비밀·핵심기술 유출 사고에 공동 대응한다. SK쉴더스는 사고 원인과 피해 범위를 분석하고, 동인은 규제기관 조사와 민·형사소송 대응을 맡는다. SK쉴더스는 동인과 사이버 침해사고 공동 대응 체계를 구축하기 위한 업무협약을 체결했다고 30일 밝혔다. 사고가 발생하면 SK쉴더스가 디지털 포렌식을 통해 침투 경로와 유출 범위를 파악한다. 동인은 개인정보보호·기술유출 대응센터(ITP센터)를 중심으로 개인...]]></description>
+			<pubDate>Mon, 30 Nov 2026 15:56:30 +0900</pubDate>
+			<description><![CDATA[정부가 내년 공공부문 인공지능(AI) 사업 수요를 별도로 집계해 공개한다. AI 제품 구매부터 데이터·인프라, 서비스 구축까지 분야별 수요를 파악해 기업들의 공공시장 사업 준비를 도울 전망이다. 30일 업계에 따르면 과학기술정보통신부와 정보통신산업진흥원(NIPA)은 조만간 발표 예정인 '2027년 공공부문 소프트웨어(SW) 수요예보'에 AI 사업 수요를 별도 반영할 계획이다. 기존 수요예보에서 AI 관련 사업을 구분해 발표하는 것은 처음이다....]]></description>
 		</item>
 		<item>
-			<title>보이스아이, &apos;SGA브이이&apos;로 사명 변경…음성 안내 사업 확대</title>
-			<link>https://www.etnews.com/20261130000309</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000309</guid>
-			<author>박진형</author>
+			<title>[디지털문서 AX 콘퍼런스 2026] 한준섭 지미션 대표 “AI 시대 전자문서 산업, 기술·제품·신뢰 묶는 연합이 경쟁력”</title>
+			<link>https://www.etnews.com/20261130000012</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000012</guid>
+			<author>최호</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 13:42:18 +0900</pubDate>
-			<description><![CDATA[SGA솔루션즈는 자회사 보이스아이가 'SGA브이이(SGAVE)'로 사명을 변경한다고 30일 밝혔다. SGA브이이는 새 사명에 그룹 브랜드를 반영하고, 자체 정보접근성 기술과 계열사의 사업 역량을 결합해 공공·민간 분야 협력 사업을 발굴할 계획이다. SGA브이이는 시각장애인과 저시력자를 위한 정보접근성 기술 기업이다. 시각장애인용 2차원 바코드 표준을 기반으로 개발한 '보이스코드'를 스마트폰으로 스캔하면 인쇄물 내용을 음성으로 들을 수 있다. 보...]]></description>
+			<pubDate>Mon, 30 Nov 2026 15:52:55 +0900</pubDate>
+			<description><![CDATA[국내 전자문서 산업이 가격 경쟁에서 벗어나 인공지능(AI) 에이전트 기반 업무 자동화와 기업 간 연합으로 경쟁력을 높여야 한다는 지적이 나왔다. 시장 성장세가 둔화하는 가운데 글로벌 빅테크까지 지능형 문서 처리(IDP) 시장에 진입하면서 산업 구조를 바꿔야 한다는 주장이다. 한준섭 지미션 대표는 30일 서울 양재 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026' 기조강연에서 국내 전자문서 산업을 진단하고 성장 전략을 제시했다. 한 대표는 한...]]></description>
 		</item>
 		<item>
-			<title>구글 딥마인드 수장 “제미나이4 개발에 AI 참여”…재귀적 자기개선 확인</title>
-			<link>https://www.etnews.com/20261130000308</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000308</guid>
+			<title>셀렉트스타, 한국 특화 성능·안전 벤치마크 &apos;AI 리더보드&apos; 공개</title>
+			<link>https://www.etnews.com/20261130000424</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000424</guid>
 			<author>박종진</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 13:40:57 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 AI 개발에 직접 참여해 기술 발전 속도를 높이는 재귀적 자기개선(RSI)이 현실화되고 있다. 구글 딥마인드는 최근 AI 모델 성능 향상과 개발 주기 단축 배경으로 자기개선 기술 발전을 지목했다. AI가 AI를 개발하는 선순환 구조가 강화되면서 글로벌 빅테크 간 기술 경쟁도 한층 치열해질 것으로 전망된다. 코레이 카바쿨루 구글 딥마인드 수석부사장(SVP)은 29일(현지시간) 영국 파이낸셜타임스(FT)와 인터뷰에서 “제미나이4...]]></description>
+			<pubDate>Mon, 30 Nov 2026 15:48:24 +0900</pubDate>
+			<description><![CDATA[셀렉트스타 인공지능(AI) 리더보드가 30일 공개됐다. 셀렉트스타가 자체 개발한 4개의 벤치마크를 바탕으로 기업과 연구자가 한국어 거대언어모델(LLM) 성능과 안전성을 비교할 수 있는 플랫폼이다. 기업은 평가 결과를 바탕으로 업무에 적합한 모델을 선정하거나 AI 서비스 개선 방향을 정하는 데 활용할 수 있다. 예를 들어 기업이 고객 상담용 AI를 도입하면 AI 모델이 위험한 요청을 차단하는 능력뿐만 아니라 답변해도 되는 문의에 응답하는 능력도...]]></description>
 		</item>
 		<item>
-			<title>KISA, 불법스팸 차단 기준 구체화…앱 광고는 로그인 없이 거부</title>
-			<link>https://www.etnews.com/20261130000306</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000306</guid>
+			<title>[단독] 생성형 AI &apos;뤼튼&apos; 내년 1월 1일 서비스 종료</title>
+			<link>https://www.etnews.com/20261130000398</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000398</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 15:18:40 +0900</pubDate>
+			<description><![CDATA[뤼튼테크놀로지스가 내년 1월 1일 자사 범용 생성형 AI 서비스 '뤼튼(Wrtn)'을 종료한다. 무료 AI 서비스를 앞세워 이용자 기반을 확보하고 대규모 투자를 유치하며 국내 대표 AI 스타트업으로 성장한 뤼튼테크놀로지스의 성장 기반이 된 서비스를 접는 것이다. 사업 무게중심이 AI 캐릭터 채팅 '크랙'을 중심으로 한 AI 엔터테인먼트로 옮겨가면서 창업 초기 내세웠던 생성형 AI 대중화 비전에도 변화가 불가피할 전망이다. 30일 업계에 따르면...]]></description>
+		</item>
+		<item>
+			<title>엔트리연구원, 의료기기 AI 성능·사이버보안 시험 지원</title>
+			<link>https://www.etnews.com/20261130000391</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000391</guid>
 			<author>박진형</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 13:38:57 +0900</pubDate>
-			<description><![CDATA[한국인터넷진흥원(KISA)과 방송미디어통신위원회가 정보통신서비스 사업자의 불법스팸 차단 기준을 구체화했다. 이용자가 앱에 로그인하지 않은 상태에서도 광고 알림을 거부할 수 있도록 처리 예시도 제시했다. KISA는 이 같은 내용을 담은 '불법스팸 방지를 위한 정보통신망법 안내서' 제8차 개정본을 발간했다고 30일 밝혔다. 지난 10월 1일 시행된 개정 정보통신망법에 따라 불법스팸 전송자와 스팸 방지 의무를 위반한 정보통신서비스 제공자에게는 관련...]]></description>
-		</item>
-		<item>
-			<title>지미션, &apos;코리아 핀테크 위크 2026&apos; 참가… AI 에이전트 &apos;THE AND&apos;로 금융권 협업 기업 지원</title>
-			<link>https://www.etnews.com/20261130000301</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000301</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 13:33:28 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 솔루션 전문기업 지미션(대표 한준섭)은 지난 25일부터 27일까지 서울 양재 aT센터에서 열린 '코리아 핀테크 위크 2026'에 참가해 금융권 협업 기업 발굴·관리 AI 에이전트 플랫폼 'THE AND'를 선보였다고 30일 밝혔다. 코리아 핀테크 위크는 금융위원회가 주최하는 국내 최대 규모의 핀테크 박람회다. 올해는 '다음 금융은 이미 시작됐다(Beyond Finance, Into the Future)'를 주제로 140개 기업·...]]></description>
+			<pubDate>Mon, 30 Nov 2026 15:06:42 +0900</pubDate>
+			<description><![CDATA[엔트리연구원은 한국의료기기산업협회(KMDIA)와 의료기기 업체의 인공지능(AI) 성능과 소프트웨어 품질, 사이버보안 시험평가를 지원하는 데 협력한다고 30일 밝혔다. 주요 협력 분야는 의료기기와 의료용 소프트웨어의 AI 품질·성능·신뢰성 시험평가, 소프트웨어 품질검증, 사이버보안 시험평가다. 양 기관은 국내외 기술기준과 규제 대응에 필요한 시험평가 정보를 제공하고 기술세미나, 교육, 정보교류도 추진한다. 협회는 회원사에 엔트리연구원의 시험평가...]]></description>
 		</item>
 	</channel>
 </rss>
