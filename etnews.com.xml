@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 30 Nov 2026 08:30:50 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 09:31:05 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>반도체 개발 변수 폭증…다쏘시스템 “랩에서 팹까지 시뮬레이션으로 잇는다”</title>
+			<link>https://www.etnews.com/20261130000030</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000030</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 09:02:03 +0900</pubDate>
+			<description><![CDATA[다쏘시스템이 가상 시뮬레이션 솔루션을 앞세워 반도체 기업의 개발 효율화 시장을 공략한다. 실제 시제품 제작에 앞서 칩 설계와 소재·공정의 물리적 특성을 분석하고, 양산시설인 팹의 설비 배치와 운영까지 가상 환경에서 검증할 수 있도록 지원한다. 반도체 미세화와 첨단 패키징 확산으로 개발 변수가 늘면서 시뮬레이션을 통한 사전 검증 수요가 커지고 있다는 판단이다. 반도체 개발 환경은 갈수록 복잡해지고 있다. 게이트올어라운드(GAA)와 고대역폭메모리(...]]></description>
+		</item>
+		<item>
+			<title>디지캡, AI 연계 설계 업무 자동화 교육 개설</title>
+			<link>https://www.etnews.com/20261127000024</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261127000024</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+			<description><![CDATA[디지캡(대표 범진규)은 인공지능(AI)을 활용한 제조·설계 자동화 교육인 'AI Skill Set 파일럿 교육'을 성공적으로 진행했다고 30일 밝혔다. 회사는 이에 12월까지 진행되는 파일럿 교육을 2027년부터 정규 교육 과정으로 확대, 운영할 계획이라고 설명했다. 교육은 생성형 AI '클로드 코드(Claude Code)'와 '오토데스크의 인벤터(Inventor)'를 활용해 반복적인 설계 업무를 실무자가 직접 AI 자동화 할 수 있도록 실습...]]></description>
+		</item>
+		<item>
+			<title>앤트로픽發 AI 연결 표준 &apos;MCP&apos; 확산에 국산 프레임워크 &apos;에어&apos; 주목</title>
+			<link>https://www.etnews.com/20261130000024</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000024</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 08:51:31 +0900</pubDate>
+			<description><![CDATA[앤트로픽 상장을 계기로 인공지능(AI) 기술 생태계에 대한 관심이 높아지는 가운데 국내 기업이 개발한 '모델 컨텍스트 프로토콜(MCP)' 기반 AI 오픈소스 프레임워크가 주목받고 있다. 깃허브·npm 등에 따르면 리원에이스가 주요 채널에 공개한 오픈소스 프레임워크 '에어(Air)'의 누적 다운로드 건수는 최근 1만900여건으로 집계됐다. 지난 4월 공개 당시 3000여건에서 7개월 만에 약 3배 늘어난 수치다. 앤트로픽이 2024년 공개한 MC...]]></description>
+		</item>
 		<item>
 			<title>유밥, 창업자 임준철 대표 취임… “스마트러닝에 AI를 더한다”</title>
 			<link>https://www.etnews.com/20261126000348</link>
@@ -67,31 +94,6 @@
 			<category>오피니언</category>
 			<pubDate>Sun, 29 Nov 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[창업 2년 차에 첫 투자를 한 로봇 스타트업이 4년 차에 공장 실증을 마치고 첫 납품을 앞뒀다고 하자. 처음부터 팀을 지켜본 액셀러레이터(AC)가 양산 자금을 한 번 더 댈 때다. 그동안 이 투자를 할 수는 있었지만, 본계정과 조합에 따라 초기기업 투자의무 실적으로 인정받는 기준이 달랐다. 현장에서 투자할 적기라고 판단해도 제도가 그 판단을 뒷받침하지 못한 것이다. 협회장으로서 이 간극을 줄이는 일을 중요한 제도 개선 과제로 삼아 왔다. AC가...]]></description>
-		</item>
-		<item>
-			<title>챗GPT 등장 4년…AI 개발기간 단축·직접 행동 모델로 진화</title>
-			<link>https://www.etnews.com/20261127000229</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261127000229</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 29 Nov 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[2022년 11월 30일, 챗GPT가 등장한 이후 4년 만에 인공지능(AI) 기술은 질문에 답하는 생성형 AI 중심에서 스스로 판단하고 업무를 수행하는 에이전틱 AI로 진화했다. 특히 차세대 AI 연구개발(R&D)에 기여할 정도로 발전했다. 물리세계와 접점을 토대로 한 피지컬 AI의 현장 적용도 시작됐으며, 오픈AI·앤트로픽 등 주요 AI 기업의 신규 모델 출시 간격이 짧아지고 성능 향상과 비용 절감이 동시에 이뤄지고 있다. 산업과 일상생활 변...]]></description>
-		</item>
-		<item>
-			<title>[ET단상] AI 시대, 데이터 활용 전략과 거버넌스</title>
-			<link>https://www.etnews.com/20261127000068</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261127000068</guid>
-			<category>오피니언</category>
-			<pubDate>Sun, 29 Nov 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[2016년 알파고가 이세돌 9단을 꺾었을 때, 많은 사람은 그것을 바둑의 사건으로 기억했다. 그러나 돌이켜보면 그 순간은 인공지능(AI)이 인간의 사고와 판단, 의사결정 구조안으로 들어오기 시작한 전환점이었다. 그리고 생성형 AI의 등장은 그 흐름을 기업의 일상업무 한 가운데로 끌어왔다. 이제 기업이 던져야 할 질문은 “AI를 쓸것인가”가 아니다. “AI를 어떻게 의미있게 활용할 것인가” 그리고 “그 AI가 믿을 수 있는 데이터 위에서 작동하고...]]></description>
-		</item>
-		<item>
-			<title>[정유신의 핀테크스토리]음악이 금융자산이 된다</title>
-			<link>https://www.etnews.com/20261129000074</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261129000074</guid>
-			<category>오피니언</category>
-			<pubDate>Sun, 29 Nov 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[매년 크리스마스가 되면 어김없이 들려오는 머라이어 캐리의 노래는 수십 년이 지나도 저작권료 수입을 창출한다. 노래 한 곡이 오랜 기간 경제적 가치를 만들어내는 셈이다. 글로벌 자산운용사와 사모펀드들이 유명 가수와 작곡가의 음악 저작권을 대규모로 매입하는 것도 이 때문이다. 음악이 감상의 대상을 넘어 새로운 투자 자산군으로 발전하고 있다. 국제음반산업협회(IFPI)에 따르면 2025년 글로벌 음반산업 매출은 317억 달러로 전년 대비 6.4% 증...]]></description>
 		</item>
 	</channel>
 </rss>
