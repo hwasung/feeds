@@ -4,93 +4,97 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 30 Nov 2026 16:31:03 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 17:30:50 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>[ET시론] AI 도입, 깊이 고민하고 과감하게 실행하라</title>
-			<link>https://www.etnews.com/20261130000064</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000064</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[2026년 인공지능(AI) 산업을 이야기하는 언어는 여전히 숫자에 쏠려 있다. 하루 처리 토큰이 수천억개에 이르고, 학습과 추론에 투입한 그래픽처리장치(GPU)가 몇만장이며, 서비스 호출이 얼마나 늘었는지가 경쟁력의 척도처럼 회자된다. 모델 성능은 필요조건일 뿐 충분조건이 아니다. 현장 경영진이 던지는 질문은 결국 하나다. “그래서 이 기술로 우리 사업의 어떤 고질적 문제를 풀었고, 어떤 가치를 만들었는가.” ◇토큰맥싱에서 밸류맥싱으로 지난 1...]]></description>
-		</item>
-		<item>
-			<title>[ET단상]투자 절벽과 수도권 편중 넘어…지역 게임개발사의 생존 해법</title>
-			<link>https://www.etnews.com/20261130000085</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000085</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[한국 게임 산업은 세계적인 경쟁력을 자랑하지만, 이면에는 수도권 편중과 자본 양극화의 그림자가 짙다. 특히 지역에 뿌리를 둔 인디·소형 개발사의 현실은 녹록지 않다. 대형 게임사와의 네트워크와 시장 정보 접근성이 부족한 여건 속에서 '잘 만드는 것'만으로는 생존을 담보하기 어렵다. 공들여 완성된 게임을 개발해도 막대한 마케팅 비용과 불균형한 유통 구조라는 벽에 부딪힌다. 협상력이 약한 소형 개발사가 국내 대형 퍼블리셔에 의존하다 보면 불리한 수...]]></description>
-		</item>
-		<item>
-			<title>[송민택 교수의 D-엣지] 디지털자산법 정부안, 기대와 남은 과제</title>
-			<link>https://www.etnews.com/20261130000256</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000256</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[반갑다고 해야 할까. 아쉽다고 해야 할까. 금융위원회가 공개한 '디지털자산업의 혁신과 이용자 보호에 관한 법률' 제정안을 보면서 든 생각이다. 디지털자산이 하나의 산업으로 인정받고 제도적 기반을 마련한다는 점은 의미 있는 진전이다. 다만 글로벌 시장의 변화와 그동안의 논의 과정을 감안할 때 아쉬운 대목도 있다. 우선 디지털자산업을 매매·중개·보관·운용업으로 세분화한 것은 긍정적이다. 그동안 국내 시장은 거래소 중심으로 성장하면서 다양한 사업모델...]]></description>
-		</item>
-		<item>
-			<title>[人사이트] 정관선 더해피 대표 “AX로 특허업무 혁신 이끌 것”</title>
-			<link>https://www.etnews.com/20261130000164</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000164</guid>
-			<author>김한식</author>
-			<category>오피니언</category>
-			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[“기업들이 인공지능(AI)을 업무에 제대로 활용하지 못한다면 미래 경쟁력을 확보하기 어렵습니다. 특허사무소 역시 마찬가지입니다.” AI 전문 솔루션 기업 더해피 정관선 대표는 특허업무 분야의 AI 전환(AX)은 더 이상 선택의 영역이 아니라고 강조했다. 특허 명세서 작성부터 특허 도면 제작까지 AI가 수행하는 시대가 도래한 만큼, 특허사무소의 업무 방식 역시 근본적인 변화가 필요하다는 입장이다. 더해피가 최근 선보인 '키파이스(KIPAIS)'는...]]></description>
-		</item>
-		<item>
-			<title>[이상직 변호사의 생성과 소멸] 〈33〉AI시대 보안(중):&apos;점검표 보안&apos;의 악순환, 어떻게 끊을 것인가</title>
-			<link>https://www.etnews.com/20261130000054</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000054</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 30 Nov 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[지난 글에서 살펴봤던 진관체제의 세 가지 실패는 과거의 일로 끝나지 않았다. 같은 구조가 인공지능(AI) 시대 사이버보안에도 고스란히 남아 우리를 괴롭힌다. 첫째는 방어체계의 '동질성'이다. 과거의 침해사고 사례만을 근거로 기술적·물리적·관리적 보호 조치를 획일적으로 법제화하면, 기업들은 실질적 위험 관리보다 규제 준수 자체에 몰두하고 시장 전체가 대동소이한 방어선과 점검표를 공유하게 된다. 이는 공격자에게 단일화된 거대 공격표면을 먹잇감으로...]]></description>
-		</item>
-		<item>
-			<title>[단독] 내년 공공 AI 사업 수요 미리 본다…&apos;SW 수요예보&apos;서 첫 별도 공개</title>
-			<link>https://www.etnews.com/20261130000215</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000215</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 15:56:30 +0900</pubDate>
-			<description><![CDATA[정부가 내년 공공부문 인공지능(AI) 사업 수요를 별도로 집계해 공개한다. AI 제품 구매부터 데이터·인프라, 서비스 구축까지 분야별 수요를 파악해 기업들의 공공시장 사업 준비를 도울 전망이다. 30일 업계에 따르면 과학기술정보통신부와 정보통신산업진흥원(NIPA)은 조만간 발표 예정인 '2027년 공공부문 소프트웨어(SW) 수요예보'에 AI 사업 수요를 별도 반영할 계획이다. 기존 수요예보에서 AI 관련 사업을 구분해 발표하는 것은 처음이다....]]></description>
-		</item>
-		<item>
-			<title>[디지털문서 AX 콘퍼런스 2026] 한준섭 지미션 대표 “AI 시대 전자문서 산업, 기술·제품·신뢰 묶는 연합이 경쟁력”</title>
-			<link>https://www.etnews.com/20261130000012</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000012</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 15:52:55 +0900</pubDate>
-			<description><![CDATA[국내 전자문서 산업이 가격 경쟁에서 벗어나 인공지능(AI) 에이전트 기반 업무 자동화와 기업 간 연합으로 경쟁력을 높여야 한다는 지적이 나왔다. 시장 성장세가 둔화하는 가운데 글로벌 빅테크까지 지능형 문서 처리(IDP) 시장에 진입하면서 산업 구조를 바꿔야 한다는 주장이다. 한준섭 지미션 대표는 30일 서울 양재 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026' 기조강연에서 국내 전자문서 산업을 진단하고 성장 전략을 제시했다. 한 대표는 한...]]></description>
-		</item>
-		<item>
-			<title>셀렉트스타, 한국 특화 성능·안전 벤치마크 &apos;AI 리더보드&apos; 공개</title>
-			<link>https://www.etnews.com/20261130000424</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000424</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 15:48:24 +0900</pubDate>
-			<description><![CDATA[셀렉트스타 인공지능(AI) 리더보드가 30일 공개됐다. 셀렉트스타가 자체 개발한 4개의 벤치마크를 바탕으로 기업과 연구자가 한국어 거대언어모델(LLM) 성능과 안전성을 비교할 수 있는 플랫폼이다. 기업은 평가 결과를 바탕으로 업무에 적합한 모델을 선정하거나 AI 서비스 개선 방향을 정하는 데 활용할 수 있다. 예를 들어 기업이 고객 상담용 AI를 도입하면 AI 모델이 위험한 요청을 차단하는 능력뿐만 아니라 답변해도 되는 문의에 응답하는 능력도...]]></description>
-		</item>
-		<item>
-			<title>[단독] 생성형 AI &apos;뤼튼&apos; 내년 1월 1일 서비스 종료</title>
-			<link>https://www.etnews.com/20261130000398</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000398</guid>
+			<title>이성배 서울시의회 부의장 “청년 AI 지원 늦어지면 &apos;AI 약자&apos; 생겨”…신속 추진 촉구</title>
+			<link>https://www.etnews.com/20261130000463</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000463</guid>
 			<author>정현정</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 15:18:40 +0900</pubDate>
-			<description><![CDATA[뤼튼테크놀로지스가 내년 1월 1일 자사 범용 생성형 AI 서비스 '뤼튼(Wrtn)'을 종료한다. 무료 AI 서비스를 앞세워 이용자 기반을 확보하고 대규모 투자를 유치하며 국내 대표 AI 스타트업으로 성장한 뤼튼테크놀로지스의 성장 기반이 된 서비스를 접는 것이다. 사업 무게중심이 AI 캐릭터 채팅 '크랙'을 중심으로 한 AI 엔터테인먼트로 옮겨가면서 창업 초기 내세웠던 생성형 AI 대중화 비전에도 변화가 불가피할 전망이다. 30일 업계에 따르면...]]></description>
+			<pubDate>Mon, 30 Nov 2026 17:00:24 +0900</pubDate>
+			<description><![CDATA[이성배 서울시의회 부의장이 서울시가 추진하는 '청년 인공지능(AI) 성장권' 사업과 관련해 “사업 추진이 지연될수록 AI 이용 비용이 상승하고 청년층의 AI 격차가 심화될 수 있다”며 신속한 사업 추진을 촉구했다. 30일 서울시의회에 따르면 이 부의장은 지난 27일 열린 미래청년기획관 소관 2027년도 예산안 심사에서 “시행이 늦어질수록 구독료는 계속 오르고 무료 혜택은 점점 줄어들어 가성비가 떨어지고 요금이 비싸 쓰지 못하는 'AI 약자'와...]]></description>
 		</item>
 		<item>
-			<title>엔트리연구원, 의료기기 AI 성능·사이버보안 시험 지원</title>
-			<link>https://www.etnews.com/20261130000391</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000391</guid>
+			<title>[사설]의료데이터 입법 충돌, 행정조율로 풀어야</title>
+			<link>https://www.etnews.com/20261130000432</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000432</guid>
+			<author>논설위원실</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[국회 보건복지위원회와 과학기술정보방송통신위원회가 1일 각각 '디지털 헬스케어 및 보건의료정보 활용 지원에 관한 법률안'과 '바이오데이터 활용 및 인공지능바이오 연구개발 촉진에 관한 법률안'을 법안 심사에 올린다고 한다. 보건·의료 정책 선진화를 꾀하는 보건복지부와 인공지능(AI) 연구진흥으로 의료기술 혁신을 노리는 과학기술정보통신부의 노력을 모르지 않는다. 두 부처가 각자의 고유 역할에 따라 마땅히 해야 할 일이기도 하다. 그러나 같은 날 서로...]]></description>
+		</item>
+		<item>
+			<title>위즈진, 로봇 액추에이터에 &apos;팹리스&apos; 모델 도입…보안 기술도 차별화</title>
+			<link>https://www.etnews.com/20261127000178</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261127000178</guid>
+			<author>김명희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[로봇 구동부품 산업에 반도체 팹리스(설계 전문기업) 사업모델이 도입된다. 핵심 기술을 확보한 기업이 연구개발과 설계를 담당하고 고객사가 양산을 맡는 방식으로, 제조 중심의 로봇 부품 사업모델을 다변화하려는 시도다. 29일 로봇 구동부품 전문기업 위즈진에 따르면 액추에이터 설계와 생산공정 기술을 고객사에 라이선싱하고 기술 사용료와 영구자석, 연자성 복합소재(SMC) 등 핵심 소재 공급을 통해 수익을 확보하는 사업모델을 추진한다. 윤동국 위즈진 대...]]></description>
+		</item>
+		<item>
+			<title>&apos;제27회 소프트웨어 산업인의 날&apos;…제이엘케이·인이지, 은탑산업훈장 수상</title>
+			<link>https://www.etnews.com/20261130000300</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000300</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[엔키화이트햇의 'OFFen v2.0'이 올해 최고의 소프트웨어(SW)에 주어지는 대한민국 SW대상 대통령상을 수상했다. 김동민 제이엘케이 대표와 최재식 인이지 대표는 SW 산업 발전 유공으로 은탑산업훈장을 받았다. 과학기술정보통신부는 30일 서울 양재동 엘타워에서 SW 산업 발전에 기여한 유공자들을 포상하고 SW 산업인의 위상과 사기를 고취하기 위한 'SW 산업인의 날' 기념행사를 개최했다. 올해로 27회째를 맞은 'SW 산업인의 날'은 인공지...]]></description>
+		</item>
+		<item>
+			<title>[디지털문서 AX 콘퍼런스 2026] “디지털문서가 AX 핵심 인프라”…AI 기반 업무 혁신 가속</title>
+			<link>https://www.etnews.com/20261130000264</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000264</guid>
 			<author>박진형</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 15:06:42 +0900</pubDate>
-			<description><![CDATA[엔트리연구원은 한국의료기기산업협회(KMDIA)와 의료기기 업체의 인공지능(AI) 성능과 소프트웨어 품질, 사이버보안 시험평가를 지원하는 데 협력한다고 30일 밝혔다. 주요 협력 분야는 의료기기와 의료용 소프트웨어의 AI 품질·성능·신뢰성 시험평가, 소프트웨어 품질검증, 사이버보안 시험평가다. 양 기관은 국내외 기술기준과 규제 대응에 필요한 시험평가 정보를 제공하고 기술세미나, 교육, 정보교류도 추진한다. 협회는 회원사에 엔트리연구원의 시험평가...]]></description>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)이 스스로 판단하고 업무를 수행하는 에이전트 시대를 맞아 디지털문서의 중요성이 커지고 있다. 기업과 공공기관이 축적한 문서가 AI의 판단과 업무 수행을 뒷받침하는 핵심 자산으로 부상하면서 디지털문서 산업도 문서 생성·관리를 넘어 인공지능 전환(AX)을 구현하는 영역으로 확장하고 있다. 전경헌 한국디지털문서플랫폼협회장은 30일 서울 양재동 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026' 개회를 통해 “디지털문서 플랫폼은 AX와...]]></description>
+		</item>
+		<item>
+			<title>[디지털문서 AX 콘퍼런스 2026] 문서 읽고 업무까지…AI 신기술 한자리에</title>
+			<link>https://www.etnews.com/20261130000262</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000262</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)이 수백 페이지에 달하는 사내 문서를 분석해 업무에 필요한 정보를 찾아낸다. 팩스로 들어온 주문서를 읽고 문서의 맥락까지 파악하는가 하면, 개발 지식이 없는 직원도 자신에게 필요한 AI 업무 도구를 직접 만들 수 있다. 전자문서가 단순 열람·보관 대상에서 AI가 활용하는 지식자산으로 진화하고 있다. 30일 서울 양재동 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026'. 행사장 외부에 마련된 전시 부스에는 각 기업의 전자문서 기...]]></description>
+		</item>
+		<item>
+			<title>[글로벌 피우다프로젝트] 딥랩스, 고령자 추억을 AI 그림책으로…맞춤형 회고 서비스 선보여</title>
+			<link>https://www.etnews.com/20261130000083</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000083</guid>
+			<author>조호현</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 기술기업 딥랩스(대표 김경환)가 고령자의 추억과 이야기를 개인 맞춤형 그림책으로 제작하는 AI 서비스 '스토리테일러(StoryTailor)'를 통해 시니어 정서 돌봄과 인지활동 지원에 나선다. 스토리테일러는 고령자가 직접 그린 그림이나 사진을 소재로 AI와 대화하면 개인의 삶과 기억을 담은 이야기책을 자동 생성하는 서비스다. 어린 시절과 가족 이야기, 일상의 경험 등을 디지털 콘텐츠로 제작해 소중한 기억을 기록하고 공유할 수 있...]]></description>
+		</item>
+		<item>
+			<title>[글로벌 피우다프로젝트] 이너루프, AI 가족 기록 서비스 &apos;이어&apos;로 고령자와 가족 간 소통 지원</title>
+			<link>https://www.etnews.com/20261130000081</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000081</guid>
+			<author>조호현</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[이너루프(대표 전용구)가 고령자 목소리와 삶의 경험을 가족 공동기억으로 연결하는 인공지능(AI) 기반 가족 기록 플랫폼 '이어'를 선보이며 시니어 디지털 소통 서비스 확대에 나선다. 이어는 고령자가 일상에서 느낀 생각과 추억을 음성으로 남기면 AI가 내용을 정리해 가족과 공유할 수 있도록 지원하는 서비스다. 이용자가 자신의 이야기를 직접 확인하고 공유 범위를 선택할 수 있어 기록에 대한 부담을 줄이고 가족 간 자연스러운 소통을 유도한다. 서비스...]]></description>
+		</item>
+		<item>
+			<title>[글로벌 피우다프로젝트] 이지댄스, AI 동작 인식 기반 시니어 운동 서비스로 고령자 건강관리 지원</title>
+			<link>https://www.etnews.com/20261130000080</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000080</guid>
+			<author>조호현</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[고령자 신체활동을 돕는 온라인 댄스 '이지댄스(EasyDance)'가 인공지능(AI) 동작인식과 실시간 소통 기술을 결합해 시니어 맞춤형 운동 서비스를 소개했다. 이지댄스는 고령자가 스마트폰이나 태블릿 등 일상적으로 사용하는 기기를 통해 전문 강사 안내를 받으며 춤과 운동에 참여할 수 있는 온라인 서비스다. 별도 애플리케이션 설치나 복잡한 회원가입 없이 웹브라우저에서 링크로 접속할 수 있도록 설계해 디지털 기기 활용에 익숙하지 않은 고령자의 접...]]></description>
+		</item>
+		<item>
+			<title>[글로벌 피우다프로젝트] 올핏, AI 로봇 헬스바이크 &apos;라이클&apos;로 고령자 맞춤형 운동시장 공략</title>
+			<link>https://www.etnews.com/20261130000078</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000078</guid>
+			<author>조호현</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[헬스케어 기술기업 올핏(대표 김남중)이 인공지능(AI) 기반 로봇 헬스바이크 '라이클(Lycle)'을 앞세워 고령자와 건강 취약계층을 위한 맞춤형 운동 서비스 시장 공략에 나선다. 라이클은 AI 자세 분석과 로봇 제어 기술을 결합해 이용자 신체 상태에 맞는 운동을 지원하는 스마트 헬스바이크다. 근력 강화와 관절 가동범위 개선, 좌우 신체 기능 불균형 완화를 목표로 개발됐다. 기존 실내 자전거와 달리 등받이가 뒤로 기울어지는 구조를 적용해 운동...]]></description>
 		</item>
 	</channel>
 </rss>
