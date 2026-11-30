@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 30 Nov 2026 20:30:41 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 21:30:41 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>인터넷우체국 해킹…73만여명 이름·주소·전화번호 유출</title>
+			<link>https://www.etnews.com/20261130000502</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000502</guid>
+			<author>박준호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 20:16:42 +0900</pubDate>
+			<description><![CDATA[인터넷우체국 해킹으로 우편물 발송인과 수취인 73만여명의 개인정보가 유출됐다. 유출 항목은 이름과 주소, 전화번호다. 다만 해커가 조회한 정보에 금융정보는 포함되지 않았다고 전해졌다. 과학기술정보통신부 우정사업본부는 지난 17일부터 24일까지 8일간 인터넷우체국의 '수취인 배달장소 변경서비스'를 통해 유출된 개인정보가 이같이 집계됐다고 30일 밝혔다. 앞서 28일 발표한 11만3000여명은 하루치 피해 규모로 이보다 큰 폭으로 증가했다. 수취인...]]></description>
+		</item>
 		<item>
 			<title>AI 추론 비용 40% 절감 &apos;에이아이브&apos;, &apos;올해의 K-스타트업 2026&apos; 왕중왕전 진출</title>
 			<link>https://www.etnews.com/20261130000017</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[엔키화이트햇의 'OFFen v2.0'이 올해 최고의 소프트웨어(SW)에 주어지는 대한민국 SW대상 대통령상을 수상했다. 김동민 제이엘케이 대표와 최재식 인이지 대표는 SW 산업 발전 유공으로 은탑산업훈장을 받았다. 과학기술정보통신부는 30일 서울 양재동 엘타워에서 SW 산업 발전에 기여한 유공자들을 포상하고 SW 산업인의 위상과 사기를 고취하기 위한 'SW 산업인의 날' 기념행사를 개최했다. 올해로 27회째를 맞은 'SW 산업인의 날'은 인공지...]]></description>
-		</item>
-		<item>
-			<title>[디지털문서 AX 콘퍼런스 2026] “디지털문서가 AX 핵심 인프라”…AI 기반 업무 혁신 가속</title>
-			<link>https://www.etnews.com/20261130000264</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000264</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 스스로 판단하고 업무를 수행하는 에이전트 시대를 맞아 디지털문서의 중요성이 커지고 있다. 기업과 공공기관이 축적한 문서가 AI의 판단과 업무 수행을 뒷받침하는 핵심 자산으로 부상하면서 디지털문서 산업도 문서 생성·관리를 넘어 인공지능 전환(AX)을 구현하는 영역으로 확장하고 있다. 전경헌 한국디지털문서플랫폼협회장은 30일 서울 양재동 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026' 개회를 통해 “디지털문서 플랫폼은 AX와...]]></description>
 		</item>
 	</channel>
 </rss>
