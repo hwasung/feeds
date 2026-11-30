@@ -4,8 +4,22 @@
 		<title>나라장터</title>
 		<link>https://www.g2b.go.kr/</link>
 		<description>나라장터</description>
-		<lastBuildDate>Sat, 28 Nov 2026 08:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 10:31:10 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[취소공고][물품&#40;내자&#41;] 모델 학습용 연구장비</title>
+			<link>https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857937&amp;bidPbancOrd=001</link>
+			<guid isPermaLink="true">https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857937&amp;bidPbancOrd=001</guid>
+			<author>국방과학연구소</author>
+			<category>입찰공고</category>
+			<pubDate>Mon, 30 Nov 2026 09:48:16 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고/수요기관: 국방과학연구소</li>
+	<li>공고번호: R26BK01857937</li>
+	<li>마감일시: 2026-12-03 10:00</li>
+	<li>개찰일시: 2026-12-03 11:00</li>
+</ul>]]></description>
+		</item>
 		<item>
 			<title>[등록공고][기술용역] 시험통제센터 증축 설계용역</title>
 			<link>https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863245&amp;bidPbancOrd=000</link>
@@ -396,18 +410,6 @@
 			<description><![CDATA[<ul>
 	<li>공고/수요기관: 국방과학연구소</li>
 	<li>참고번호: R26BD00305640</li>
-</ul>]]></description>
-		</item>
-		<item>
-			<title>[사전규격][일반용역] 총포정비 및 총포검사/관리 용역</title>
-			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00305484</link>
-			<guid isPermaLink="true">https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00305484</guid>
-			<author>국방과학연구소</author>
-			<category>사전규격</category>
-			<pubDate>Tue, 24 Nov 2026 11:26:30 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고/수요기관: 국방과학연구소</li>
-	<li>참고번호: R26BD00305484</li>
 </ul>]]></description>
 		</item>
 	</channel>
