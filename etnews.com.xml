@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 30 Nov 2026 19:30:47 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 20:30:41 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>AI 추론 비용 40% 절감 &apos;에이아이브&apos;, &apos;올해의 K-스타트업 2026&apos; 왕중왕전 진출</title>
+			<link>https://www.etnews.com/20261130000017</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000017</guid>
+			<author>정재훈</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 30 Nov 2026 20:00:00 +0900</pubDate>
+			<description><![CDATA[대구창조경제혁신센터(대표 한인국)는 에이아이브(대표 박세진)가 국내 유망 창업기업의 혁신성과 성장 가능성을 겨루는 창업경진대회인 '올해의 K-스타트업 2026' 왕중왕전에 진출했다고 30일 밝혔다. '올해의 K-스타트업 2026'은 혁신적인 기술과 사업모델을 보유한 유망 창업기업을 발굴하고 육성하기 위한 전국 최대규 규모의 창업경진대회다. 에이아이브는 혁신창업리그 및 통합본선을 거쳐 왕중왕전에 진출하며 기술 경쟁력과 사업 성장 가능성을 인정받았...]]></description>
+		</item>
 		<item>
 			<title>개인정보위, 의결서 초안 작성·민원 답변 돕는 AI 개발</title>
 			<link>https://www.etnews.com/20261130000494</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[인공지능(AI)이 스스로 판단하고 업무를 수행하는 에이전트 시대를 맞아 디지털문서의 중요성이 커지고 있다. 기업과 공공기관이 축적한 문서가 AI의 판단과 업무 수행을 뒷받침하는 핵심 자산으로 부상하면서 디지털문서 산업도 문서 생성·관리를 넘어 인공지능 전환(AX)을 구현하는 영역으로 확장하고 있다. 전경헌 한국디지털문서플랫폼협회장은 30일 서울 양재동 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026' 개회를 통해 “디지털문서 플랫폼은 AX와...]]></description>
-		</item>
-		<item>
-			<title>[디지털문서 AX 콘퍼런스 2026] 문서 읽고 업무까지…AI 신기술 한자리에</title>
-			<link>https://www.etnews.com/20261130000262</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000262</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 수백 페이지에 달하는 사내 문서를 분석해 업무에 필요한 정보를 찾아낸다. 팩스로 들어온 주문서를 읽고 문서의 맥락까지 파악하는가 하면, 개발 지식이 없는 직원도 자신에게 필요한 AI 업무 도구를 직접 만들 수 있다. 전자문서가 단순 열람·보관 대상에서 AI가 활용하는 지식자산으로 진화하고 있다. 30일 서울 양재동 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026'. 행사장 외부에 마련된 전시 부스에는 각 기업의 전자문서 기...]]></description>
 		</item>
 	</channel>
 </rss>
