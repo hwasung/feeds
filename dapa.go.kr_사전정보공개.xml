@@ -4,7 +4,7 @@
 		<title>방위사업청 사전정보공개</title>
 		<link>https://www.dapa.go.kr/dapa/na/co/priorInfo.do?bbsSeq=243&amp;menuSeq=3049</link>
 		<description>방위사업청 사전정보공개</description>
-		<lastBuildDate>Mon, 30 Nov 2026 14:30:34 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 18:31:42 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>방위사업청 주관 위원회 운영현황 공개(26년 11월)</title>
@@ -83,6 +83,15 @@
 </table>]]></description>
 		</item>
 		<item>
+			<title>2026년 첨단기술사업단 계약현황(11월)</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59555&amp;menuSeq=3829&amp;bbsSeq=244</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59555&amp;menuSeq=3829&amp;bbsSeq=244</guid>
+			<author>박규현</author>
+			<category>계약정보</category>
+			<pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>2026년 첨단기술사업단 계약현황(11월)</p>]]></description>
+		</item>
+		<item>
 			<title>2026년 국외 부품류 입찰결과(최종)(EHG-0003-3)</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59551&amp;menuSeq=3829&amp;bbsSeq=244</link>
 			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59551&amp;menuSeq=3829&amp;bbsSeq=244</guid>
@@ -128,15 +137,6 @@
 			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<div>『전자식기술교범 소프트웨어(KASIS) 』 개선사항입니다.</div>
 <div>- 기간 : '26. 10월</div>]]></description>
-		</item>
-		<item>
-			<title>방위산업 특수분류 제정 고시문</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59534&amp;menuSeq=3847&amp;bbsSeq=246</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59534&amp;menuSeq=3847&amp;bbsSeq=246</guid>
-			<author>신정민</author>
-			<category>기타 공개정보</category>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>방위산업 특수분류 제정 고시문</p>]]></description>
 		</item>
 	</channel>
 </rss>
