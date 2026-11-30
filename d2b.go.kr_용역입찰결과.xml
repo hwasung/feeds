@@ -4,7 +4,7 @@
 		<title>국방전자조달시스템 용역 입찰결과</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰결과</description>
-		<lastBuildDate>Mon, 30 Nov 2026 10:30:04 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 13:30:25 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>[순위확정] 국방보안체계 정립을 위한 법령정비 방안 연구</title>
@@ -23,6 +23,45 @@
 			<li>명지대학교 산학협력단: 2순위</li>
 			<li>사단법인 한국국가전략연구원: 탈락</li>
 			<li>프런티어랩 주식회사: 탈락</li>
+			<li>사단법인 안보경영연구원: 탈락</li>
+		</ul>
+</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>[순위확정] 양자컴퓨팅기반 전장상황예측 및 자산운용 연구</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39431&amp;csrt_numb=39431&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39431&amp;csrt_numb=39431&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</guid>
+			<author>방위사업청(운영지원과)</author>
+			<category>순위확정</category>
+			<pubDate>Tue, 17 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 정상공고 MHD0077</li>
+	<li>발주기관: 방위사업청(운영지원과)</li>
+	<li>개찰/협상일시: 2026-11-17 15:00</li>
+	<li>입찰결과
+		<ul>
+			<li>서강대학교산학협력단: 1순위</li>
+			<li>에스디티 주식회사: 탈락</li>
+			<li>(사)한국전략문제연구소: 탈락</li>
+		</ul>
+</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>[순위확정] 정찰공격 연계임무를 위한 UAV-UGV 자산구성 및 운용</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39430&amp;csrt_numb=39430&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39430&amp;csrt_numb=39430&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</guid>
+			<author>방위사업청(운영지원과)</author>
+			<category>순위확정</category>
+			<pubDate>Tue, 17 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 정상공고 MHD0076</li>
+	<li>발주기관: 방위사업청(운영지원과)</li>
+	<li>개찰/협상일시: 2026-11-17 15:00</li>
+	<li>입찰결과
+		<ul>
+			<li>국립한밭대학교 산학협력단: 1순위</li>
 			<li>사단법인 안보경영연구원: 탈락</li>
 		</ul>
 </ul>]]></description>
@@ -155,25 +194,6 @@
 			<li>중원대학교 산학협력단: 탈락</li>
 			<li>사단법인 안보경영연구원: 탈락</li>
 			<li>제이에스융합교육 주식회사: 탈락</li>
-		</ul>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[낙찰] 26년 8차 방위사업 원가계산 외부용역</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=40619&amp;csrt_numb=40619&amp;dmst_itnb=***&amp;bidx_date=20261023&amp;benf_pldt=20261023&amp;anmt_numb=MHD0081&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=40619&amp;csrt_numb=40619&amp;dmst_itnb=***&amp;bidx_date=20261023&amp;benf_pldt=20261023&amp;anmt_numb=MHD0081&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1</guid>
-			<author>방위사업청(운영지원과)</author>
-			<category>낙찰</category>
-			<pubDate>Fri, 23 Oct 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MHD0081</li>
-	<li>발주기관: 방위사업청(운영지원과)</li>
-	<li>개찰/협상일시: 2026-10-23 15:00</li>
-	<li>입찰결과
-		<ul>
-			<li>(재)동양경제연구원: 낙찰</li>
-			<li>사단법인 한국기업연구원: 탈락</li>
 		</ul>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
