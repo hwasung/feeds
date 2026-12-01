@@ -4,8 +4,116 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Tue, 01 Dec 2026 07:02:23 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 02 Dec 2026 07:02:48 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>일본 반도체제조용장비 시장동향</title>
+			<link>https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=170&amp;CONTENTS_NO=1&amp;bbsGbn=01&amp;bbsSn=243,254,403,257&amp;pNttSn=244767&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pHsCode=&amp;pHsCodeNm=&amp;pHsCdType=&amp;sSearchVal=</link>
+			<guid isPermaLink="true">https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=170&amp;CONTENTS_NO=1&amp;bbsGbn=01&amp;bbsSn=243,254,403,257&amp;pNttSn=244767&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pHsCode=&amp;pHsCodeNm=&amp;pHsCdType=&amp;sSearchVal=</guid>
+			<author>대한무역투자진흥공사</author>
+			<category>IT동향정보</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[반도체 제조용 장비는 웨이퍼 위에 미세한 회로와 소자 구조를 형성하는 데 사용하는 기계와 기기이다. 주요 장비에는 회로 패턴을 형성하는 노광장비, 박막을 형성하는 증착장비, 불필요한 물질을 제거하는 식각장비, 표면의 오염물을 제거하는 세정장비 등이 있다. 각 장비는 반도체의 성능과 수율, 생산성에 영향을 미치므로 적용 공정에 맞는 정밀도와 반복 재현성이 중요하다. HS 8486.20에 해당하는 반도체 소자·전자집적회로 제조용 장비를 중심으로 일본 시장을 살펴보겠지만 다만 해당 코드는 반도체 산업에서 사용하는 모든 장비를 포괄하지 않는다. 반도체 보울·웨이퍼 제조용 기계는 HS 8486.10, 평판디스플레이 제조용 기계는 HS 8486.30, 해당 호의 부분품과 부속품은 HS 8486.90으로 구분된다. 조립·반송 관련 장비와 검사·측정장비도 실제 기능에 따라 다른 세번이 적용될 수 있으므로, 수출 대상 장비의 공정과 기능을 기준으로 분류를 확인해야 한다.]]></description>
+		</item>
+		<item>
+			<title>사이버공격 피해가 급증하는 일본… 기업 보안체계 다시 짠다</title>
+			<link>https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=170&amp;CONTENTS_NO=1&amp;bbsGbn=01&amp;bbsSn=243%2C254%2C403%2C257&amp;pNttSn=245104&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pHsCode=&amp;pHsCodeNm=&amp;pHsCdType=&amp;sSearchVal=</link>
+			<guid isPermaLink="true">https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=170&amp;CONTENTS_NO=1&amp;bbsGbn=01&amp;bbsSn=243%2C254%2C403%2C257&amp;pNttSn=245104&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pHsCode=&amp;pHsCodeNm=&amp;pHsCdType=&amp;sSearchVal=</guid>
+			<author>대한무역투자진흥공사</author>
+			<category>IT동향정보</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[일본에서 사이버공격에 따른 대규모 정보유출 사고가 잇따르면서 기업들의 보안 대응에도 변화가 나타나고 있다. 최근에는 웹사이트나 앱의 취약점뿐 아니라 API, 정상 계정 탈취, 클라우드 서비스와 업무 위탁사를 경유한 공격 등 침입 경로가 다양해지고 있으며, 한 곳의 침해가 여러 기업·기관으로 확산되거나 실제 금전 피해와 협박으로 이어지는 사례도 발생하고 있다. 일본 정부 역시 잇따른 사고에 기업·기관의 긴급 점검을 요청하는 한편 사이버 대처 능력 강화 관련 제도를 시행하며 민관의 방어체계 강화에 나서고 있다.]]></description>
+		</item>
+		<item>
+			<title>[LA] 오픈 AI, GPT-6.2 아스트라·솔 출시 外 [위클리글로벌 509호]</title>
+			<link>https://www.kocca.kr/shortUrl/E7Cq</link>
+			<guid isPermaLink="true">https://www.kocca.kr/shortUrl/E7Cq</guid>
+			<author>한국콘텐츠진흥원</author>
+			<category>IT동향정보</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅁ [LA] 오픈 AI, GPT-6.2 아스트라·솔 출시 <br/><br/>o 전문 업무·코딩·컴퓨터 활용 성능 개선…미국 AI 콘텐츠 제작 경쟁 확대<br/><br/>- 미국 오픈 AI(OpenAI)는 11 월 17 일 신규 AI 모델 GPT-6.2 아스트라(Astra)와 솔(Sol)을 공개하며 전문 업무·코딩·컴퓨터 활용 성능을 강화했다고 발표함<br/>- 아스트라는 높은 난도의 추론과 복합 작업에, 솔은 빠른 응답과 비용 효율적인 코딩·에이전트 작업에 초점을 맞춘 모델로 소개됨<br/>- 두 모델은 ChatGPT Work, Codex 와 API 등을 통해 제공되며, 개발자는 gpt-6.2-astra와 gpt-6.2-sol 을 선택해 이용할 수 있음]]></description>
+		</item>
+		<item>
+			<title>독일 AI 피부분석 시장 진출 정보 [전문가 컨설팅]</title>
+			<link>https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146028</link>
+			<guid isPermaLink="true">https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146028</guid>
+			<author>정보통신산업진흥원</author>
+			<category>IT동향정보</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[글로벌ICT포털(GIP) 현지 전문가 비대면 상담 컨설팅 보고서<br/> - 컨설팅 일시 : 2026.11.20 (서면 리포트 상담)<br/> - 대상 국가 : 독일 (유럽·튀르키예 확장 검토)<br/> - 현지 전문가 : 글로벌 경영컨설팅사 공동창업자 · 독일 등 11개국 진출 자문(경력 15년)<br/> - 컨설팅 주제 : 독일·유럽 B2B 시장 진입 전략 (현지 실증·파트너 발굴)<br/> - 대상 품목 : AI 피부 분석 솔루션 (3D·2D 피부 분석 기기, 리테일 키오스크, SDK)<br/><br/>핵심 진출 정보<br/> 1. 독일 AI 피부 분석 시장 및 경쟁 환경<br/> 2. 현지 실증(파일럿) 설계 및 EU 규제·데이터 대응<br/> 3. 현지 네트워크 및 유럽·튀르키예 확장 경로]]></description>
+		</item>
+		<item>
+			<title>K-자본시장 정책시리즈 4: 생산적 금융을 위한 증권업 건전성 제도 개선 방향</title>
+			<link>https://www.kcmi.re.kr/report/report_view?report_no=2366&amp;s_report_subject=&amp;s_report_type=&amp;thispage=1&amp;tabIdx=4</link>
+			<guid isPermaLink="true">https://www.kcmi.re.kr/report/report_view?report_no=2366&amp;s_report_subject=&amp;s_report_type=&amp;thispage=1&amp;tabIdx=4</guid>
+			<author>자본시장연구원</author>
+			<category>IT동향정보</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[금융당국은 2013년 종투사 제도 도입과 2016년 (신)NCR 전환을 통해 증권업의 자본 활용도를 제고하고자 하였으나, 확대된 자본 여력이 생산적 분야로 충분히 배분되었는지에 대해서는 이견이 존재한다. 이에 본 연구에서는 제도 개편 전후 증권업의 수익성 및 건전성 변화를 진단하고, 이를 토대로 건전성 제도의 개선 방향을 제시하고자 한다.<br/><br/>(신)NCR 개편 이후 증권업 자기자본은 2.9배 증가하였고 ROE는 10% 수준에 근접하였으며, IB 수익의 비중과 규모도 크게 늘었다. 이와 같은 성과를 볼 때 개편의 목적인 기업금융 증가 및 자본 활용도 제고가 상당 부분 달성된 것으로 평가한다. 한편 증권업 성장이 전업계 종투사에 집중되어 RWA 규제를 중복 적용받는 은행지주계열 종투사는 상대적으로 부진한 한계 또한 존재한다. 대형사의 (신)NCR과 (구)NCR이 상반된 흐름을 보이고 규모별 위험 구성도 이질화되는 등 건전성 괴리도 나타났다. 실증분석 결과 위험자본 확대와 IB 수익 비중의 연관성은 규제 개편 이후 약화되었고 오히려 위탁ㆍ자기매매 부문에서 의미 있는 변화가 나타나, 자본 여력 확대가 제도 취지대로 모험자본 공급으로 이어지는 데 한계가 있었다.]]></description>
+		</item>
+		<item>
+			<title>[중국] [판례분석] AI 생성 숏폼 드라마의 저작물성과 법정손해배상 판단</title>
+			<link>https://www.copyright.or.kr/information-materials/trend/International-copyright-center/view.do?brdctsno=56243&amp;pageIndex=1&amp;brdclasscodeList=&amp;etc2=&amp;etc1=&amp;searchText=&amp;searchkeyword=&amp;brdclasscode=&amp;nationcodeList=&amp;searchTarget=ALL&amp;nationcode=</link>
+			<guid isPermaLink="true">https://www.copyright.or.kr/information-materials/trend/International-copyright-center/view.do?brdctsno=56243&amp;pageIndex=1&amp;brdclasscodeList=&amp;etc2=&amp;etc1=&amp;searchText=&amp;searchkeyword=&amp;brdclasscode=&amp;nationcodeList=&amp;searchTarget=ALL&amp;nationcode=</guid>
+			<author>한국저작권위원회</author>
+			<category>IT동향정보</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[생성형 AI를 이용하여 드라마를 제작하였다고 하더라도 그 창작인력이 전체 제작 과정에서<br/>지속적인 지적 활동을 수행하고 최종 결과물에 대한 개성적인 선택과 실질적인 통제력을 행사한 경우 저작권법상 저작물로 인정될 수 있음. 또한, 해당 드라마의 저작권 침해에 따른 손해배상액을 결정할 때 AI 사용 창작의 특성에 따른 제작비용이 함께 고려될 수 있음.]]></description>
+		</item>
+		<item>
+			<title>한국 증권시장안정펀드(증안펀드)의 바람직한 역할</title>
+			<link>https://www.kcmi.re.kr/publications/pub_detail_view?syear=OPIN&amp;zcd=002001016&amp;zno=1949&amp;cno=6891</link>
+			<guid isPermaLink="true">https://www.kcmi.re.kr/publications/pub_detail_view?syear=OPIN&amp;zcd=002001016&amp;zno=1949&amp;cno=6891</guid>
+			<author>자본시장연구원</author>
+			<category>IT동향정보</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[2026년 11월 초 대만과 한국 증시가 큰 폭으로 하락하면서 국내 증권시장안정펀드(이하 증안펀드)의 조기 집행 필요성이 제기되고 있다. 대만은 11월 6일 국가금융안정기금(이하 국안기금) 가동을 승인하고 11월 9일부터 안정화 조치를 시행했다. 가권지수는 가동 직후 반등했으나 이후 상승폭이 대부분 축소되었고, 11월 20일 종가는 가동 결정일 대비 9.2% 낮다. 국내에서는 1990년 이후 다섯 차례 증안펀드 조성 또는 재가동이 추진되었지만, 주가 반등 효과는 실증적으로 명확하게 확인되지 않았다. 반등은 대체로 근원적 불안 요인이 해소된 이후에 나타났다]]></description>
+		</item>
+		<item>
+			<title>2026 중국 콘텐츠산업 정책동향 보고서 [북경 특화 26-02호]</title>
+			<link>https://www.kocca.kr/shortUrl/F7Cq</link>
+			<guid isPermaLink="true">https://www.kocca.kr/shortUrl/F7Cq</guid>
+			<author>한국콘텐츠진흥원</author>
+			<category>분석리포트</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[현행 중국의 법률체계는 사회주의 법계통에 속한다. 최상위 규범인 중화인민공화국 헌법을 기초로 7개의 법률 분야와 3단계 위계질서로 체계화되어 있다. 7개 법률 부문은 헌법 및 헌법 관련법, 민법·상법, 행정법, 경제법, 사회법, 형법, 소송 및 비소송 절차법이고, 헌법 아래 법률 > 행정법규 > 지방성 법규·규장·자치조례 및 단행조례의 3단계 위계가 형성되어 있다.]]></description>
+		</item>
+		<item>
+			<title>안전한 시대를 설계하는 기술 - 보안 기술 [ETRI Webzine Vol.270]</title>
+			<link>https://www.etri.re.kr/webzine/202612/index.html</link>
+			<guid isPermaLink="true">https://www.etri.re.kr/webzine/202612/index.html</guid>
+			<author>한국전자통신연구원</author>
+			<category>정기간행물</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[보이지 않는 위협에 맞서, 디지털 세상의 신뢰를 지키다<br/><br/>ICT가 발전하면서 금융과 통신은 물론 산업 현장과 도시 인프라까지 네트워크로 연결되고 있다. 일상은 편리해졌지만, 해킹과 개인정보 유출, 시스템 침해 등 디지털 위협도 정교해지고 있다. 특히 AI 기반 공격과 하드웨어 공급망 위협, 양자컴퓨터로 인한 암호체계의 안전성 문제까지 새로운 보안 과제가 등장했다. ETRI는 1984년 통신보안 연구를 시작으로 암호·인증, 네트워크, 시스템 보안 기술을 개발해 왔다. 이제는 위협을 탐지하고 차단하는 것을 넘어, 공격을 예방하는 지능형 사이버보안 기술로 연구 영역을 넓혀가고 있다.]]></description>
+		</item>
+		<item>
+			<title>연합학습 및 샤딩 블록체인 IoT 인증 外 [글로벌 블록체인 기술·정책·산업 동향분석(2026년 8월 4주차)]</title>
+			<link>https://www.kisa.or.kr/20202/form?postSeq=496&amp;page=2</link>
+			<guid isPermaLink="true">https://www.kisa.or.kr/20202/form?postSeq=496&amp;page=2</guid>
+			<author>한국인터넷진흥원</author>
+			<category>정기간행물</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅇ 연합학습 및 샤딩 블록체인 loT 인증<br/>- loT 교육 환경에서 연합학습과 샤딩 블록체인을 결합하여 확장성 높은 분산 인증 프레임워크를 분석함<br/>- 실험 결과 94.03%의 인증 정확도와 높은 처리량으로 중앙집중형 한계를 극복하고 프라이버시를 보호함<br/><br/>ㅇ 블록체인 크로스체인 상호운용 기술<br/>- VeriMesh는 블록체인 간 통신을 위해 신뢰 적응형 라우팅과 다중 경로 검증 및 ZKP를 결합한 구조임<br/>- 실험에서 악성 노드 40% 조건에서도 전달 성공률 85.3%와 평균 지연시간 33.7ms를 확인함<br/><br/>ㅇ 월스트리트의 토큰화와 금융시장 재편<br/>- 토큰화가 블록체인 기반으로 전환하며 월스트리트의 금융시장 인프라 변화로 확대되고 있음<br/>- 유동성·법적 권리·시장 분절 문제는 여전히 토큰화 사업의 해결 과제로 남아 있음<br/><br/>ㅇ 아시아 블록체인 결제 기술 확산<br/>- 홍콩의 블록체인 관련 보도 비중은 70%로 CBDC·스테이블코인·토큰화 중심의 논의가 활발함<br/>- 아시아에서는 CBDC와 스테이블코인이 국경 간 결제 기술로 주목받고 있으나 확산 속도는 상이함<br/><br/>ㅇ 베트남 블록체인 산업의 국내 정착 과제<br/>- 베트남의 블록체인 산업 기반에도 불구하고 법인과 매출이 해외에 남는 현상이 지속되고 있음<br/>- 불명확한 규제와 지식재산권 활용 제약으로 기업의 투자·인재·기술이 해외로 이동할 위험이 커지고 있음]]></description>
+		</item>
+		<item>
+			<title>양자내성 블록체인 기반 의료 신원 관리 및 예측 분석 外 [글로벌 블록체인 기술·정책·산업 동향분석(2026년 8월 3주차)]</title>
+			<link>https://www.kisa.or.kr/20202/form?postSeq=495&amp;page=2</link>
+			<guid isPermaLink="true">https://www.kisa.or.kr/20202/form?postSeq=495&amp;page=2</guid>
+			<author>한국인터넷진흥원</author>
+			<category>정기간행물</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅇ 양자내성 블록체인 기반 의료 신원 관리 및 예측 분석<br/>- Kyber-512와 LR-Dilithium을 결합해 헬스케어의 분산 신원과 오프체인 저장 및 질병 예측을 통합함<br/>- 모듈 격자 암호와 엣지 컴퓨팅을 연동해 양자 위협 환경에서 의료 데이터 보안과 처리 효율성을 높임<br/><br/>ㅇ 공급망 블록체인 기반 신뢰 평가 프레임워크<br/>- 블록체인을 신뢰의 출처가 아닌 증적 관리 레이어로 활용하여 공급망 참여자의 평판을 정밀하게 산출함<br/>- 반복 거래 할인과 거래량 인지형 감쇄 메커니즘을 적용하여 평판 부풀리기와 불공정 평가를 방지함<br/><br/>ㅇ 아르헨티나 장기이식 분산 ID 도입<br/>- 아르헨티나 INCUCAI가 IOTA 메인넷 기반의 분산 식별자와 블록체인 문서 검증 시스템을 도입함<br/>- 의료 이식 네트워크 전반의 데이터 무결성과 투명성을 제고하고 환자 민감 정보 보호를 동시에 달성함<br/><br/>ㅇ UNDP의 블록체인 DPI 실증 및 전환<br/>- 유엔개발계획이 블록체인 기술을 실제 운용 가능한 디지털 공공 인프라로 전환하기 위한 실행에 착수함<br/>- 파리에서 열린 회의를 계기로 거버넌스 및 신뢰 구축을 위한 자문그룹과 정부 대상 아카데미를 출범함<br/><br/>ㅇ 블록체인 분산 원장 시장 전망<br/>- 글로벌 블록체인 및 분산 원장 시장이 각국 정부의 디지털 인프라 도입에 힘입어 가파른 성장세를 보임<br/>- 시장 규모는 2025년 250억 달러에서 연평균 30% 성장하여 2034년 2,651억 달러 규모에 도달할 것으로 전망됨]]></description>
+		</item>
+		<item>
+			<title>경량화 블록체인 백신 인증 프레임워크 外 [글로벌 블록체인 기술·정책·산업 동향분석(2026년 8월 2주차)]</title>
+			<link>https://www.kisa.or.kr/20202/form?postSeq=494&amp;page=2</link>
+			<guid isPermaLink="true">https://www.kisa.or.kr/20202/form?postSeq=494&amp;page=2</guid>
+			<author>한국인터넷진흥원</author>
+			<category>정기간행물</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅇ 경량화 블록체인 백신 인증 프레임워크<br/>- 제한된 환경에서도 동작 가능한 QR 코드 및 경량 스마트 계약 기반 블록체인 백신 인증 프레임워크를 설계함<br/>- 검증 효율성을 높이고 개인정보의 노출을 줄이면서 온/오프라인 환경에서의 위변조 탐지 성능을 검증함<br/><br/>ㅇ 블록체인 샤딩 기반의 인증서 없는 신원 인증<br/>- 대규모 loT 환경의 저효율과 개인정보 유출을 해결하기 위해 블록체인 샤딩 기반의 프레임워크를 제안함<br/>- 암호화(RBE)와 영지식 증명(zk-SNARK)을 결합하여 샤드 간 상호 운용성을 확보하고 선택적 정보 공개를 구현함<br/><br/>ㅇ 케냐 국세청 블록체인 기반 화물 통관 시스템 도입<br/>- 케냐 국세청이 몸바사 항구와 국경 지대의 화물 정체를 해소하고자 블록체인 물류 플랫폼 도입을 추진함<br/>- 세관 데이터 위변조를 막고 관계 기관 간 실시간 공유를 가능하게 하여 무역 효율을 극대화함<br/><br/>ㅇ 블록체인의 금융 인프라 전환 3대 신호<br/>- 블록체인 기술이 3가지 핵심 변화를 바탕으로 기존 금융의 주류 인프라로 빠르게 안착하는 추세임<br/>- 글로벌 금융기관의 적극적인 참여와 기술의 보급이 맞물려 전통 금융 시스템과의 통합이 가속화되고 있음<br/><br/>ㅇ zk-Rollup 및 연합학습 기반 의료 데이터 관리 프레임워크<br/>- 연합학습과 IPFS 오프체인 및 zk-Rollup 기술을 통합 결합한 블록체인 프레임워크가 제안됨<br/>- 메인 네트워크 직접 기록 대비 99.999% 이상의 트랜잭션 비용 절감 효과가 입증됨]]></description>
+		</item>
 		<item>
 			<title>2026년 스페인 콘텐츠산업의 변화와 한국 기업의 진출 전략 [스페인 26-07호]</title>
 			<link>https://www.kocca.kr/shortUrl/x6Cq</link>
@@ -277,15 +385,6 @@
 			<description><![CDATA[o 美 무역대표부(USTR), 과잉생산 301조 조사 결과 14개 경제권에 관세안 발표(현지시각 11.25), 실제 시행은 ’27.1월말 이후 전망 <br/> * (~’27.1.5) 서면 의견 제출→ (’27.1.25~) 공청회 개최→ (’27.1월말 이후) 최종 결정 예정 <br/><br/>o 한국에는 기본세율을 15%*로 제안, 향후 협의 결과나 약속이 만족스럽지 않을 경우 최대 25%로 관세율 상향 가능성도 명시 <br/> * 최혜국 관세(MFN, 미국이 WTO 회원국 등 정상적인 교역국 대상 차별 없이 동일하게 적용하는 기본 표준 관세율) 및 기존 301조 관세 합산하여 총 15% <br/><br/>o 기존 한미 합의 수준(15%)이 반영돼 관세 불확실성은 다소 완화됐으나, 베트남·인도 등제3국 생산기지에는 더 높은 세율이 제안돼 수출 경쟁력 변화에 유의할 필요]]></description>
 		</item>
 		<item>
-			<title>다낭, 드론 시험비행 구역 4곳 지정··· 베트남 드론 산업 본격 시동</title>
-			<link>https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=170&amp;CONTENTS_NO=1&amp;bbsGbn=01&amp;bbsSn=243,254,403,257&amp;pNttSn=245415&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pHsCode=&amp;pHsCodeNm=&amp;pHsCdType=&amp;sSearchVal=</link>
-			<guid isPermaLink="true">https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=170&amp;CONTENTS_NO=1&amp;bbsGbn=01&amp;bbsSn=243,254,403,257&amp;pNttSn=245415&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pHsCode=&amp;pHsCodeNm=&amp;pHsCdType=&amp;sSearchVal=</guid>
-			<author>대한무역투자진흥공사</author>
-			<category>IT동향정보</category>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[ㅁ 베트남 드론 산업, 아직 초기 단계지만 정책 지원 본격화<br/><br/>o 최근 베트남에서는 드론 등이 다니는 고도 1,000m 이하(일부 국가는 3,000m까지)의 낮은 하늘을 경제적으로 활용하려는 움직임이 활발하다. 흔히 '저공경제(Low-Altitude Economy)'라 부르는 이 분야는 무인기(UAV)를 중심으로 인공지능(AI), 빅데이터, 통신망이 결합해 배송, 항공 택시, 농업·시설 점검, 재난 대응, 관광 등 다양한 서비스로 이어진다.<br/><br/>o 베트남의 드론 산업은 아직 초기 단계다. 정부는 제도와 표준, 인력, 규제 샌드박스를 정비하며 물류, 관광, 측량, 재난 대응 분야의 실제 활용을 준비하고 있다. 현지 업계에서는 베트남 드론 관련 시장 규모가 2030년 20억~30억 달러, 2035년 약 100억 달러에 이를 것으로 내다본다. 제도의 기본 틀은 무인기 관리에 관한 시행령 288/2025/ND-CP(Decree No. 288/2025/ND-CP)로, 2025년 11월 5일 시행됐으며 운항 조건에 관한 일부 조항은 2026년 7월 1일부터 적용되고 있다.]]></description>
-		</item>
-		<item>
 			<title>디지털자산의 새로운 규칙: 디지털자산법안 분석과 기업 대응 방향</title>
 			<link>https://kpmg.com/kr/ko/insights/eri/2026/samjongfocus-1126.html</link>
 			<guid isPermaLink="true">https://kpmg.com/kr/ko/insights/eri/2026/samjongfocus-1126.html</guid>
@@ -302,6 +401,15 @@
 			<category>정기간행물</category>
 			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[Ⅰ  주요 이슈<br/><br/> 	1. AI 반도체 경쟁, 다양한 칩을 결합하는 첨단 패키징으로 확대<br/><br/>Ⅱ	주요국 동향<br/> <br/> 	1. EU, AI 주권 확보를 위한 첫 AI 정상회의 개최 <br/> 	2. 중국, 8개 지역 6G 시범사업 승인으로 상용화 기반 구축 추진 <br/><br/>Ⅲ	ICT 부문별 모니터링<br/> <br/>Ⅳ	주요 ICT 행사 일정]]></description>
+		</item>
+		<item>
+			<title>다낭, 드론 시험비행 구역 4곳 지정··· 베트남 드론 산업 본격 시동</title>
+			<link>https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=170&amp;CONTENTS_NO=1&amp;bbsGbn=01&amp;bbsSn=243,254,403,257&amp;pNttSn=245415&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pHsCode=&amp;pHsCodeNm=&amp;pHsCdType=&amp;sSearchVal=</link>
+			<guid isPermaLink="true">https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=170&amp;CONTENTS_NO=1&amp;bbsGbn=01&amp;bbsSn=243,254,403,257&amp;pNttSn=245415&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pHsCode=&amp;pHsCodeNm=&amp;pHsCdType=&amp;sSearchVal=</guid>
+			<author>대한무역투자진흥공사</author>
+			<category>IT동향정보</category>
+			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅁ 베트남 드론 산업, 아직 초기 단계지만 정책 지원 본격화<br/><br/>o 최근 베트남에서는 드론 등이 다니는 고도 1,000m 이하(일부 국가는 3,000m까지)의 낮은 하늘을 경제적으로 활용하려는 움직임이 활발하다. 흔히 '저공경제(Low-Altitude Economy)'라 부르는 이 분야는 무인기(UAV)를 중심으로 인공지능(AI), 빅데이터, 통신망이 결합해 배송, 항공 택시, 농업·시설 점검, 재난 대응, 관광 등 다양한 서비스로 이어진다.<br/><br/>o 베트남의 드론 산업은 아직 초기 단계다. 정부는 제도와 표준, 인력, 규제 샌드박스를 정비하며 물류, 관광, 측량, 재난 대응 분야의 실제 활용을 준비하고 있다. 현지 업계에서는 베트남 드론 관련 시장 규모가 2030년 20억~30억 달러, 2035년 약 100억 달러에 이를 것으로 내다본다. 제도의 기본 틀은 무인기 관리에 관한 시행령 288/2025/ND-CP(Decree No. 288/2025/ND-CP)로, 2025년 11월 5일 시행됐으며 운항 조건에 관한 일부 조항은 2026년 7월 1일부터 적용되고 있다.]]></description>
 		</item>
 		<item>
 			<title>EU 핀테크 시장 진출 정보 [전문가 컨설팅]</title>
@@ -347,114 +455,6 @@
 			<category>IT동향정보</category>
 			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[1. 산업 개요<br/><br/>우크라이나 IT 산업은 소프트웨어 개발, IT 아웃소싱, 디지털 엔지니어링 및 자체 IT 제품 개발 등을 포괄하는 주요 서비스 산업으로, 농업과 함께 국가 경제의 주요 수출산업 중 하나로 자리 잡고 있다. IT 산업의 GDP 기여도는 2023년 4.43%, 2024년 3.92%, 2025년 3.2%로 집계됐다.<br/><br/>산업의 주요 경쟁력은 고숙련 IT 전문인력, 상대적으로 경쟁력 있는 인건비, 해외 고객과의 협업 경험에 있다. 특히 물리적 생산시설에 대한 의존도가 낮고 원격으로 서비스 제공이 가능해 러-우 상황에서도 사업 운영과 해외 고객 대상 서비스 공급을 이어갈 수 있다는 특징이 있다.<br/><br/>최근에는 기존 소프트웨어 개발 및 아웃소싱을 기반으로 자체 IT 제품과 디지털 솔루션을 개발하는 기업도 활동하고 있으며, 서비스 제공 중심에서 자체 기술·제품 개발까지 사업 영역이 확대되고 있다.]]></description>
-		</item>
-		<item>
-			<title>K-자본시장 정책시리즈 3: ETF 시대 자산운용시장의 과제</title>
-			<link>https://www.kcmi.re.kr/report/report_view?report_no=2356&amp;s_report_subject=&amp;s_report_type=&amp;thispage=1&amp;tabIdx=2</link>
-			<guid isPermaLink="true">https://www.kcmi.re.kr/report/report_view?report_no=2356&amp;s_report_subject=&amp;s_report_type=&amp;thispage=1&amp;tabIdx=2</guid>
-			<author>자본시장연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[ETF는 글로벌 자산운용시장의 성장을 견인하는 핵심 축으로 도약했다. 특히, 국내 ETF시장의 성장 속도는 경이로울 정도다. 국내 ETF 순자산총액은 2015년말 이후 23배 증가해 2026년 6월말 512조원에 이르렀다. 이 보고서는 ETF 확산에 따른 자산운용시장의 구조적 변화와 문제점을 살펴보고, 자산운용시장의 건전한 성장을 모색하기 위한 과제를 제시한다.<br/><br/>ETF의 급성장은 침체된 공모펀드시장의 재도약을 이끌었다. 자산운용시장 내 공모펀드의 비중은 2019년 19.8%에서 2026년 6월말 32.3%로 높아졌다. 다만 성장의 대부분은 패시브 주식형 ETF에 집중되었다. 그 결과 공모 주식형펀드 시장에서 액티브 운용의 비중은 2007년 97.3%에서 18.5%로 급감했다. ETF 상품도 전통적인 시장대표지수형에서 테마형, 레버리지/인버스형, 커버드콜 등으로 빠르게 다변화되었다.]]></description>
-		</item>
-		<item>
-			<title>2026년 미국 중간선거 결과와 통상정책 전망</title>
-			<link>https://www.kita.net/researchTrade/report/tradeBrief/tradeBriefDetail.do;JSESSIONID_KITA=32B3785AF73E89EB40DAFB5A2A8EA501.Hyper?no=2998</link>
-			<guid isPermaLink="true">https://www.kita.net/researchTrade/report/tradeBrief/tradeBriefDetail.do;JSESSIONID_KITA=32B3785AF73E89EB40DAFB5A2A8EA501.Hyper?no=2998</guid>
-			<author>한국무역협회</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[11월 3일 치러진 미국 중간선거에서 민주당은 연방의회 상·하원 모두 다수당 지위를 탈환했다. 민주당은 주지사와 주의회 선거에서도 선전하며 ‘블루 웨이브’를 주 단위로 확산시켰다.<br/><br/>120대 의회의 주도권을 확보한 민주당은 청문회와 조사권을 통해 트럼프 행정부에 대한 감독을 강화할 전망이다. 다만 무역확장법 232조와 무역법 301조는 관세 부과 권한을 행정부에 위임하고 있어, 의회가 트럼프 행정부의 관세정책 기조를 근본적으로 바꾸기는 어려울 것으로 보인다. 과거 의회 다수당이 바뀐 사례에서도 행정부의 통상정책은 대체로 유지됐으며, 의회는 무역협정에 담긴 노동·환경 의무의 이행과 집행을 강화하는 데 그친 바 있다.<br/><br/>우리 기업은 의회의 감독 강화로 초당적 지지를 받는 대중국 견제와 우회수출 단속 강화에 대비해야 한다. 아울러 중간선거 결과를 반영해 투자 지역의 연방의원과 통상 관련 상임위원회 소속 의원을 중심으로 아웃리치 전략을 재정비해야 한다.]]></description>
-		</item>
-		<item>
-			<title>인도네시아 AI 시나리오 작성 툴 시장 진출 정보 [전문가 컨설팅]</title>
-			<link>https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146023</link>
-			<guid isPermaLink="true">https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146023</guid>
-			<author>정보통신산업진흥원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[글로벌ICT포털(GIP) 현지 전문가 비대면 상담 컨설팅 보고서<br/> - 컨설팅 일시 : 2026.11.18 (서면 리포트 상담)<br/> - 대상 국가 : 인도네시아<br/> - 현지 전문가 : 인도네시아 현지 · 대학 연구원 겸 디지털 거버넌스·기술정책 전문가<br/> - 컨설팅 주제 : 인도네시아 영화교육 시장 진출 (대학 협력·가격·언어 전략)<br/> - 대상 품목 : AI 시나리오 작성 지원 툴 (장편 각본 단계별 작성 보조, 구독형)<br/><br/># 핵심 진출 정보<br/> 1. 인도네시아 대학·영화학교 협력 구조<br/> 2. 단계별 협력 모델(1월 방문 제안안)<br/> 3. 현지 수요 및 경쟁 환경<br/> 4. 가격·결제 및 언어 현지화<br/> 5. 규제 대응 및 시범사업 요건]]></description>
-		</item>
-		<item>
-			<title>SBI 기반 망 지능화 서비스를 위한 입력 데이터 수집 서비스 연계 및 관리 기술</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=3240-2026-01686&amp;nowPage=1&amp;now</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=3240-2026-01686&amp;nowPage=1&amp;now</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[o 기술개요<br/>- 3GPP 코어 내 망 지능화 NF의 SBI 기반 Pub/Sub API 구현을 위한 핵심 요소 기술<br/>- 망 지능화 NF(예: NWDAF)가 게시자(producer)로써 제공하는 구독형 망 지능화 (예: NWDAF analytics) 서비스와 소비자(consumer)로써 제공받는 구독형 이벤트 게시 (event exposure) 서비스를 연계(binding)하여 관리(management)하는 기술<br/>- 이벤트 게시 서비스를 통한 입력 데이터 수집이 AI/ML 기반 추론을 거쳐 망 지능화 서비스를 통한 출력으로 이어지는 자동화된 흐름으로 관리하는 기술<br/><br/>o 기술이전 목적 및 필요성 <br/>- NWDAF: 3GPP Rel-15 이후부터 현재(Rel-20)까지 AI/ML 기반 망 지능화 핵심 NF로 연구되고 있음<br/>- 현재 3GPP에서는 망 지능화 NF (NWDAF & Beyond) 표준 개발을 지속적으로 추진하고 있음<br/>- 망 지능화 NF의 구현을 위해서는 해당 NF 내 데이터 입력 → AI/ML 모델 추론 → 지능화 출력으로 이어지는 자동화된 흐름을 위한 연계 및 관리 기술 필요<br/>- 현행 3GPP 코어 규격에 부합하는 입력 → 추론 → 출력의 연계 및 관리 기술 필요<br/>- 상기 배경 및 필요성에 부합하는 기술이전을 통해 양수기관의 망 지능화 NF 관련 기술력 증진에 기여할 수 있음]]></description>
-		</item>
-		<item>
-			<title>ETRISAT 위성 IoT 송수신 기술</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=3410-2026-03930&amp;nowPage=1&amp;now</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=3410-2026-03930&amp;nowPage=1&amp;now</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[o 기술개요<br/>저궤도 위성용 CSS 기반 송수신 모뎀 기술<br/>- ETRISAT IoT 통신 탑재체에 적용한 물리계층 기술<br/>- 낮은 SNR과 도플러 환경에서 소량 센서 데이터 수집<br/>- 송신 패킷 규격, 수신 알고리즘 및 검증 모델 제공<br/><br/>o  기술이전 목적 및 필요성<br/>- 저궤도 위성기반 IoT 송수신 기술의 송신 설계 규격, 수신 알고리즘, 기준 모델 및 시험결과를 이전하여 큐브위성 기반 위성 IoT 모뎀을 구현하고 활용할 수 있도록 함<br/>- 위성 링크는 지상 IoT와 달리 낮은 수신 SNR, 도플러 주파수 및 드리프트, 비동기 간헐 전송 특성을 가지므로 이에 적합한 송신 규격 및 수신 신호처리 기술이 필요함<br/>- 큐브위성 SDR 탑제체의 제한된 연산 자원(FFT, 곱셈기, 버퍼 메모리 등) 내에서 구현 가능한 구조의 기술이 필요함<br/>- 지상망 없이 위성과 직접 연결하여 데이터를 수집하기 위한 해양기후 감시 및 군 자원배치 모니터링을 위한 위성 IoT 수요가 증대되고 있음<br/>- 국내 위성 IoT 통신 기술개발 기업의 모뎀 개발 역량 강화 및 공공·상용 위성 IoT 통신 시장 진출 기반 마련]]></description>
-		</item>
-		<item>
-			<title>위성 AIS탑재체 설계 기술</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=3410-2026-03545&amp;nowPage=1&amp;now</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=3410-2026-03545&amp;nowPage=1&amp;now</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[o 기술 개요<br/>본 이전 기술은 선박에서 송출하는 선박위치식별장치(AIS) 신호를 저궤도 위성에 탑재된 AIS 수신기에서 수신하여 선박 모니터링 및 광역해양정보 상황인식체계 서비스를 제공하기 위한 위성 AIS탑재체 설계 기술임<br/><br/>o 기술이전 목적 및 필요성 <br/>- 기존 선박식별 기술의 한계를 극복하고 효과적인 구조·해양주권수호 활동을 위해서는 위성 AIS 통신 기술이 필요<br/>- 중국, 일본 등의 해역을 포함하여 광역 감시 및 정찰 전력 효과를 극대화하기 위해 위성을 통한 독자적인 선박 감시 및 식별 기술 확보 필요<br/>- 국내 위성 AIS 통신 기술이 전무한 상황에서 관련 생태계가 성장할 수 있도록 우주헤리티지 확보 및 적극적인 위성 AIS 통신 시스템 개발 기술 이전 및 차세대 핵심기술 개발·이전 추진 필요<br/>- 최근 들어 저궤도 (초)소형위성망을 이용한 신규 서비스 발굴 등 새로운 패러다임으로 진입함에 따라 위성통신 산업규모가 급증할 것으로 예상되므로 선제적 신기술 개발 추진 필요]]></description>
-		</item>
-		<item>
-			<title>로봇 손끝 전면·측면·상면 일체 감지 다채널 촉각센서 어레이 및 초소형 측정모듈 기술</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2440-2026-00896&amp;nowPage=1&amp;now</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2440-2026-00896&amp;nowPage=1&amp;now</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[사람 손가락 끝마디 크기(폭 약 15 mm)의 로봇 손끝에서 전면·측면·상면을 하나의 감지 매트릭스로 덮는 다채널 촉각센서 어레이와, 이를 손끝 안에 내장하는 초소형 측정모듈(약 8 × 18 mm) 기술이다. 손끝 형상에 맞춘 일체형 연성회로기판(FPCB) 한 장으로 감지 셀을 손끝 둘레 전체에 배치하고, 측정모듈을 손끝 안에 넣어 손가락 밖으로는 디지털(I2C) 신호선만 나온다. 바깥은 손끝 외형과 같은 실리콘 스킨으로 마감하여 물체를 잡는 작업에 적합하다.]]></description>
-		</item>
-		<item>
-			<title>반도체 결함 이미지 생성 기술</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2220-2026-01208&amp;nowPage=1&amp;now</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2220-2026-01208&amp;nowPage=1&amp;now</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[ㅁ 기술 개요<br/>o본 기술은 정상 영상과 소량의 실제 결함 영상(결함 마스크 포함)을 입력으로 하여 합성 결함 영상과 정확한 결함 마스크를 필요한 만큼 생성함으로써 반도체 결함 검출·분류 모델의 성능 향상을 지원하는 소프트웨어 기술임<br/><br/>ㅁ 기술이전 목적 및 필요성 <br/>o 결함 영상 확보의 한계 극복: 반도체 생산 라인의 불량 발생률은 매우 낮아 결함 종류별 로 학습용 결함 영상을 충분히 모으기 어렵고, 수집한 영상에도 화소 단위 결함 마스크를 사람이 달아야 함. 소량의 실제 결함 영상으로 결함 영상과 마스크를 필요한 만큼 만들어 주는 기술이 필요함.<br/>o 소량 데이터 환경에서의 활용: 결함 영상과 마스크가 소량인 환경에서도 결함 검출·분류 모델 학습용 데이터를 확보할 수 있음.<br/>o 초미세 결함 대응: 기존 결함 생성 방식은 결함 위치를 사용자가 지정해야 하거나 수 화 소 크기의 초미세 결함을 만들기 어려운 한계가 있으며, 본 기술은 이러한 초미세 결함에 도 적용할 수 있음.<br/>o 기술 내재화와 데이터 보안: 결함 합성과 품질 판정을 해외 클라우드 서비스에 의존하지 않고(결함 외형 생성만 GPU 사용), 검사기 납품 업체와 AI 검사 소프트웨어 업체가 자사 서버(온프레미스)에서 직접 실행할 수 있게 하여 고객 검사 영상을 외부로 반출하지 않고 합성 데이터를 확보하게 함.<br/>o 정책·산업 동향과의 부합: 제조 AI 데이터의 생성·활용을 확대하는 정책(산업통상자원부 M.AX 얼라이언스, 2026년 제조데이터 분과 출범)과 AI 외관검사 도입 확대 추세에 부합 하며, 결함 데이터 부족 문제를 해결하는 공통 기반 기술로 활용될 수 있음.]]></description>
-		</item>
-		<item>
-			<title>암호트래픽 분류 기술 v2.0</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtg44RtVwVy6bPXgmN83NidhBp4k4xOMJa6cNwTl2BNTqDkFZhbQ%2BMYeDbT8TlaDX%2FriwwckDoNIx2IXGh0yHHuYogOK9aQ28klijTZyglBDljENaI4tWmGN5kORehdVfzJ8pt62LkPYOZ%2FTwqLzWdpJJXwNK%2FTV9fAiY4vE61c3TZvSWkavJQAm%2FBTSFutM0YCjYKgO40CZqWtuCmX3yLSMNg%2BBwyvOnUYe2znRmc5X27lVj8pgkcK9vT10zi1FzZTYN%2BxmTFeqVE%2FkWOZTkoGHCZQJbsa2llBim2v4wI%2FIvVtlN41CEzWigIhovQY%2F2YEJukkIaVQXssUaxKBhEl3SnPyzK8mjqUsa7eWgXSij0bj3tKUzEfEibtG4G49JOxyRyvl68QVn%2Ba61qcItHiNae4RpjDKFHtkWK4GEVSP%2FnDmThmFJBEIUPhxHjBLAHgujWVFWsUltrQKhIHknEfdy90XcpHmaxYl3w4RJmgNIOgj5FjKy9nckClSkGrvMthAhH7Y2m4CiYGo1p6orP6qw%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=1420-2026-01584&amp;nowPage=2&amp;nowBlock=0&amp;admi</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtg44RtVwVy6bPXgmN83NidhBp4k4xOMJa6cNwTl2BNTqDkFZhbQ%2BMYeDbT8TlaDX%2FriwwckDoNIx2IXGh0yHHuYogOK9aQ28klijTZyglBDljENaI4tWmGN5kORehdVfzJ8pt62LkPYOZ%2FTwqLzWdpJJXwNK%2FTV9fAiY4vE61c3TZvSWkavJQAm%2FBTSFutM0YCjYKgO40CZqWtuCmX3yLSMNg%2BBwyvOnUYe2znRmc5X27lVj8pgkcK9vT10zi1FzZTYN%2BxmTFeqVE%2FkWOZTkoGHCZQJbsa2llBim2v4wI%2FIvVtlN41CEzWigIhovQY%2F2YEJukkIaVQXssUaxKBhEl3SnPyzK8mjqUsa7eWgXSij0bj3tKUzEfEibtG4G49JOxyRyvl68QVn%2Ba61qcItHiNae4RpjDKFHtkWK4GEVSP%2FnDmThmFJBEIUPhxHjBLAHgujWVFWsUltrQKhIHknEfdy90XcpHmaxYl3w4RJmgNIOgj5FjKy9nckClSkGrvMthAhH7Y2m4CiYGo1p6orP6qw%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=1420-2026-01584&amp;nowPage=2&amp;nowBlock=0&amp;admi</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[o 기술 개요<br/>본 기술은 네트워크 트래픽이 암호화되더라도 해당 네트워크 트래픽을 어떤 응용프로그램 혹은 서비스가 생성하였는지 또는 어떤 악성 트래픽인지를 판단하는 기술에 관한 것으로, 기존의 방식과는 다르게 payload 영역의 데이터를 시그니처로 활용하지 않고, 네트워크 트래픽의 특징만을 이용하여 분류를 수행하는 기술임. 기존 암호트래픽 분류 기술 v1.0에 비해, 모델의 고도화 및 실시간 네트워크 트래픽 모니터링을 통한 트래픽 분류 기술이 추가되었음<br/><br/>o 기술이전 목적 및 필요성<br/>네트워크 트래픽의 페이로드 영역 데이터를 제외한다양한 네트워크 트래픽 특징 표현 정보를 생성하고 추출하여, 이를 기반으로 네트워크 트래픽을 분류를 그 목적으로 함]]></description>
-		</item>
-		<item>
-			<title>오토코딩 소스코드 지식 검색 데이터베이스 기술</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2110-2026-01986&amp;nowPage=1&amp;now</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2110-2026-01986&amp;nowPage=1&amp;now</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[o 기술개요<br/>- 소스코드 및 관련 문서를 수집·분석하여 벡터 데이터베이스로 구축하고, 의미 기반 검색을 통해 코드 생성에 필요한 지식을 제공하는 기술. 검색증강생성(RAG) 기반의 지식 검색 및 컨텍스트 제공을 통해 인공지능 코드 생성의 정확성과 신뢰성을 향상시키는 기술<br/><br/>o 기술이전 목적 및 필요성<br/>- 소프트웨어 개발 및 유지보수 과정에서 다양한 프로젝트의 소스코드가 지속적으로 축적됨에 따라, 조직 내 기존 소스코드를 효율적으로 검색하고 활용할 수 있는 기술의 필요성이 증가하고 있음<br/>- 기존 소스코드 저장소 및 형상관리 시스템은 코드의 저장과 변경 이력 관리 등에 활용되며, 자연어로 설명한 기능과 의미적으로 관련된 소스코드를 탐색하기 위해서는 추가적인 검색 기능이 유용할 수 있음<br/>- 소스코드는 함수, 변수 및 주석 등 구조적 특성을 가지므로, 단순 문자열 검색을 보완하기 위해 코드의 구성 요소와 의미적 유사성을 고려한 검색 기술의 활용이 필요함<br/>- 본 기술은 조직 내 소스코드 데이터를 파싱·벡터화하고 관련 정보를 검색할 수 있는 기반을 제공함으로써, 기존 소스코드 자산의 활용과 소프트웨어 개발 지식 검색을 지원하는 것을 목적으로 함]]></description>
-		</item>
-		<item>
-			<title>실환경 기반 시뮬레이션 연계 사족보행 로봇 보행가능영역 지도 생성 및 경로 생성·추종 시스템</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2220-2026-01073&amp;nowPage=1&amp;now</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2220-2026-01073&amp;nowPage=1&amp;now</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[본 기술은 사족보행 로봇의 보행가능영역 지도를 생성하고, 사용자가 지정한 목표점까지의 경로 생성과 추종을 실환경 기반 시뮬레이션에서 확인하는 소프트웨어 기술이다. LiDAR·깊이 점군으로 생성한 기하 지도와 RGB 영상에서 추론한 보행가능 점수를 격자 단위로 융합하여 지도를 갱신한다. 이 지도와 목표점, 로봇 상태를 이용해 경로 및 속도명령을 생성하며, Isaac Sim의 사족보행 로봇 모델이 해당 명령에 따라 이동한다.<br/>실환경 기반 시뮬레이션 환경 구성, 보행가능영역 지도 생성, 목표점 기반 경로 생성 및 추종의 3개 서브시스템으로 구성된다. 환경 준비 가이드와 예시 자료, GS 데이터 변환·정합 검증·시뮬레이션 실행 코드, 지도 및 경로 코드, 사용자 라벨 데이터셋 기반 모델 학습·평가 코드와 실행 구성을 제공한다. 제공·검증 범위는 시뮬레이션 로봇의 이동까지이며, 학습된 모델 가중치와 실로봇의 목적지 도달·보행제어 성능은 이전범위에 포함하지 않는다.]]></description>
-		</item>
-		<item>
-			<title>이동형 로봇 플랫폼의 계단 인식 및 보행 전환을 위한 온디바이스 시각지능 기술</title>
-			<link>https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2120-2026-02866&amp;nowPage=1&amp;now</link>
-			<guid isPermaLink="true">https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?ptSignature=z3rRkOUeo%2FAOo8iTvajQsCbNBQVA9oqd%2B4Nkb7QoA0Bzhopra8RUdbFXG2RdVgHCJ%2BmMvpSk69Q7aUM60SlnJVt6LKI1PeHstue8wO0%2FKdh%2B7zlJVN%2FNlcSFyRhqOoDRO5IlfM%2BqD%2FUFVNojD5giwTRUVHIu3JGN8AnknUW207jY%2FKPzx6gGAH%2Bg9owTtvDA4v1ES16wXZBNoU0jboI%2B%2FD1KomWKep2N3ukSdg0SpYoMDBx3PGqcgXEClbSPhOHtGKXYPRXyFTaDoi30bX6ymNycs7nNka9nJEsH3FgJCdNEANsrv82eqFP1F%2FsV8H%2BDkBVGjrWjTx%2FA6Gdknrbe5rY2NYds68gf53wN61Z8s6WG6x82hi3YmC5iJ3CB%2FOFC9IV1zrznWyQe42B4qFMLlm51v%2FFRsUdh0I9kP9k1MgHZ9RxiHbKohpAoiDlv2OXlp0srNCLWQ%2BSQR2lLeAw%2Bz6jTEI5hfqJP22Rebs0AJzHCPwgEwS1k1gpsv4hp0xhGNxooCgHiFXxLfyegQ4d6MLxEMX2wKg%2F46IKAZnVKzsQ9q5UuTMGnUHFV2D%2FRIYXyDrv0zbgpcsQ1JEoB0dAAsAn8s1aRTn1i75%2Fi34K1sxMCHLPaSKEIn3f7zmYRlG2TB3sJKuR0JqmeAh%2BuSVNcpo%2FujaIp0NWE%2FCS3dLvAg0p4s%2BscofAy0CyQABlxc0rXeivqLgxO2XTK%2FWgeKGVrxdYnUpeR97jpmYOyrA0YCfqC%2BMHJW4qcaHYltNiyUIuAcEvX42%2BAYJRPLJZv%2FHmsGQ%3D%3D&amp;csSignature=dnnjzP2gMhUYAJZktY%2B5vw%3D%3D&amp;t_id=2120-2026-02866&amp;nowPage=1&amp;now</guid>
-			<author>한국전자통신연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[이 기술은 로봇 이동 시 근접한 계단을 인식하여 계단 보행 모드로의 자동 변환 또는 사용자 알림 기능을 제공하여 이동형 로봇 사용성의 유익을 제공하고자 함.<br/><br/>- 본 기술은 이동형 로봇이 외부 서버 없이 탑재 컴퓨터(온디바이스 AI)만으로 전방 계 단을 실시간 인식하고, 보행 모드를 평지-계단간 자동 전환하여 조작자 개입이나 정 차를 최소화하여 계단을 포함한 다층 환경을 연속 자율주행하게 함<br/>- 이를 통해 로봇-환경간 충돌을 최소화하고 사용자 조작 편의성을 증대시킴]]></description>
 		</item>
 	</channel>
 </rss>
