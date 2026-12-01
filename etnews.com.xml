@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 01 Dec 2026 08:30:52 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 09:31:09 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>위드네트웍스, AI 공격 대응 전략 제시…숨은 API·자산 연결 관계 통합 관리</title>
+			<link>https://www.etnews.com/20261130000206</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000206</guid>
+			<author>권상희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)을 활용한 사이버 공격이 고도화되면서 기업이 파악하지 못한 정보기술(IT) 자산과 방치된 취약점을 체계적으로 관리해야 한다는 지적이 나오고 있다. 특히 개별 취약점 탐지를 넘어 자산 간 연결 관계와 공격에 따른 영향 범위를 파악하는 상시 보안 관리체계가 중요해지고 있다. AI 기반 정보통신기술(ICT)·사이버보안 전문기업 위드네트웍스는 AI 공격 시대에 대응하기 위한 자산·취약점 관리 전략을 담은 전자책 'AI는 우리가 모르는 자...]]></description>
+		</item>
 		<item>
 			<title>직스테크놀로지, 부산과학기술대와 “미래 산업 인재 양성 ”</title>
 			<link>https://www.etnews.com/20261130000454</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 30 Nov 2026 18:45:11 +0900</pubDate>
 			<description><![CDATA[개인정보보호위원회가 심의·의결서 초안 작성과 민원 답변을 돕는 인공지능(AI) 에이전트를 개발했다. 해외 개인정보 보호 동향과 법제를 살피는 도구와 소송 현황·쟁점 분석을 지원하는 도구는 이미 실무에 활용하고 있다. 개인정보위는 30일 정부서울청사에서 '개인정보위 업무혁신 바이브코딩 챌린지' 시상식을 열고 직원들이 개발한 AI 시제품 6개를 시상했다. 일상 언어로 AI에 지시해 프로그램을 만드는 이번 대회에는 15개 팀이 참가했다. 대상은 심사...]]></description>
-		</item>
-		<item>
-			<title>[디지털문서 AX 콘퍼런스 2026] 유니닥스AI, 계약서 검토부터 민원 분류까지 &apos;노코드&apos;로 제작 지원</title>
-			<link>https://www.etnews.com/20261130000028</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000028</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 30 Nov 2026 17:18:37 +0900</pubDate>
-			<description><![CDATA[“계약서를 올리면 핵심 조항을 요약하고 위험 조항을 빨간색으로 표시해 주는 애플리케이션(앱)을 만들어줘” 유니닥스AI의 인공지능 전환(AX) 플랫폼 'ezAX'에 만들고 싶은 업무도구를 문장으로 입력하면 인공지능(AI)이 계약서를 읽고 핵심 조항을 요약한 뒤 위험 조항을 표시하도록 앱을 구성한다. 담당자는 계약서를 넣어 앱이 제대로 작동하는지 확인한 뒤 팀원과 공유할 수 있다. 유석 유니닥스AI AI융합본부장은 30일 서울 양재동 엘타워에서 열...]]></description>
 		</item>
 	</channel>
 </rss>
