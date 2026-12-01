@@ -4,14 +4,14 @@
 		<title>방위사업청 공지사항</title>
 		<link>https://www.dapa.go.kr/dapa/doc/selectDocList.do?menuSeq=3031&amp;bbsSeq=443</link>
 		<description>방위사업청 공지사항</description>
-		<lastBuildDate>Mon, 30 Nov 2026 09:30:16 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 09:30:29 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>「다족보행로봇 예비사업설명회」 사전 신원조사 안내</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59545&amp;menuSeq=3031&amp;bbsSeq=443</link>
 			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59545&amp;menuSeq=3031&amp;bbsSeq=443</guid>
 			<author>관리자</author>
-			<category>일반공지</category>
+			<category>사업설명회</category>
 			<category>공지사항</category>
 			<pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<p>(예비)사업설명회 사전 신원조사 및 보안측정 안내 [다족보행로봇 사업]</p>
@@ -54,6 +54,45 @@
 <p>서비스가 아래와 같이 중단될 예정입니다.</p>
 <p>* 작업 일시 : '26. 11. 27.[금] 18:00 ~ 23:00</p>
 <p>* 작업 사유 : 유휴자원 확보 등의 자원 최적화를 위한 서버 재기동</p>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>2027년 보훈/복지단체 신규 수의계약 요청서 접수 안내서</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59509&amp;menuSeq=3031&amp;bbsSeq=443</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59509&amp;menuSeq=3031&amp;bbsSeq=443</guid>
+			<author>관리자</author>
+			<category>일반공지</category>
+			<category>공지사항</category>
+			<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p><strong>2027년 보훈/복지단체 신규 수의계약 요청서 접수 안내서</strong></p>
+<p>방위사업청 「보훈/복지단체 수의계약업무 처리지침」 제6조에 따라 보훈/복지단체를 대상으로 한 신규 수의계약 요청서 접수 안내입니다.</p>
+<p>1. 대상단체: 국가계약법 시행령 제26조제1항제4호 각 목의 규정에 의하여 수의계약 자격요건을 갖추고 대상물품을 직접 생산하는</p>
+<p>  보훈단체와 복지단체</p>
+<p>2. 수의계약 물량배정 검토 대상물품: 1개 물품 요청가능(별지1 참조)</p>
+<p>3. 제출서류: 수의계약 요청서 등 서류 12종(별지2 참조)</p>
+<p>4. 접수기간: 2026.12.1.(화) ~ 2027.2. 1.(월)</p>
+<p>5. 제출방법:【문서24】를 통한 전자문서(공문)로 제출</p>
+<p>  가. 전자문서(공문) 수신처</p>
+<p>  ☞ 방위사업청 기반전력사업본부 기반전력사업지원부 해상공중전력운영계약팀</p>
+<p>  나. 제출 시 유의사항</p>
+<p>  1) (등기)우편/이메일/팩스/방문: 접수불가</p>
+<p>  2) 제출서류는 “사실과 상이 없음” 날인 후 스캔하여 PDF파일로 첨부</p>
+<p>  3) 공문 하나당 첨부파일 전체용량은 4MB 미만으로 첨부</p>
+<p>  * 첨부파일이 수개인 경우 공문 하나당 첨부파일 용량 합계가 4MB 미만이 되도록 첨부하여 수개의 공문으로 나누어 제출.</p>
+<p>  다. 접수기간 이후 수신문서: 불인정</p>
+<p>  * 전자문서(공문) 제출 후 해당 물품 담당자에게 정상수신 여부 유선확인 필수.</p>
+<p>  * 마감일 2027.2.1.(월) 18시까지 담당 계약팀 수신문서에 한하여 인정.</p>
+<p>6. 기타사항</p>
+<p>  가. 방위사업청 예규 제820호(2022.12.12.개정)「보훈/복지단체 수의계약업무 처리지침」을 반드시 확인·검토 후 제출하시기 바랍니다.</p>
+<p>  나. 모든 심사는【문서24】로 접수된 공문 및 필요시 현장 확인을 통해 심사하며, 접수기간 마감 후 추가 서류는 받지 않습니다.</p>
+<u>※ 자세한 사항은 첨부문서를 참고하시기 바랍니다.</u>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59509&amp;fileNum=1">[붙임] 2027년 보훈복지단체 신규 수의계약 요청서 접수 안내서.hwpx (0.1 MB)</a></li>
+	</ul>
+</div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
@@ -184,21 +223,6 @@
 <hr/><div class="feed-attachments"><strong>첨부파일</strong><ul>
 <li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59476&amp;fileNum=1">붙임 2. 방위사업청 방위사업교육원장 직위 안내자료.hwp (0.05 MB)</a></li>
 <li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59476&amp;fileNum=2">붙임 1. 방위사업청 방위사업교육원장(일반직 고위공무원) 경력경쟁채용시험 공고문.hwp (0.2 MB)</a></li>
-</ul></div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>2026 국방첨단인증 시범사업 성과 공유회 안내</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59471&amp;menuSeq=3031&amp;bbsSeq=443</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59471&amp;menuSeq=3031&amp;bbsSeq=443</guid>
-			<author>관리자</author>
-			<category>일반공지</category>
-			<category>공지사항</category>
-			<pubDate>Mon, 16 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p><img src="https://www.dapa.go.kr/xfree/attachImage.do?downloadId=23kduvs3wT7QSmWJE9h2"/><br/></p>
-<hr/><div class="feed-attachments"><strong>첨부파일</strong><ul>
-<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59471&amp;fileNum=1">2026 국방첨단인증 시범사업 성과공유회 안내 (배포용).hwpx (0.35 MB)</a></li>
-<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59471&amp;fileNum=2">2026 국방첨단인증 시범사업 성과공유회 안내.jpg (0.2 MB)</a></li>
 </ul></div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
