@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 01 Dec 2026 18:33:31 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 02 Dec 2026 08:30:53 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>링크브릭스 호라이즌 에이아이, 신보 &apos;퍼스트펭귄&apos; 선정</title>
+			<link>https://www.etnews.com/20261202000006</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000006</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 07:56:00 +0900</pubDate>
+			<description><![CDATA[링크브릭스 호라이즌 에이아이는 신용보증기금의 '퍼스트펭귄' 딥테크 트랙에 선정됐다고 1일 밝혔다. 이번 보증 규모는 30억 원이다. 퍼스트펭귄은 신용보증기금이 기술력과 사업 경쟁력을 갖춘 창업기업을 발굴해 지원하는 제도다. 딥테크 트랙에서는 기업별로 3년간 보증 한도를 정하고 경영 목표 달성 여부에 따라 연차별로 지원한다. 링크브릭스 호라이즌 에이아이는 오피스 소프트웨어 전문가 지윤성 대표, 싸이월드 창업자 형용준 박사, 디지털 마케팅 전문가...]]></description>
+		</item>
 		<item>
 			<title>[도산아카데미] 윤종록 전 차관, 4일 &apos;데이터 시대 소프트파워&apos; 강연</title>
 			<link>https://www.etnews.com/20261201000445</link>
@@ -16,7 +25,7 @@
 			<description><![CDATA[도산아카데미는 전자신문과 공동으로 오는 4일 오후 6시30분 서울 시스원 마곡 사옥 세미나실에서 제348회 스마트포럼을 개최한다고 1일 밝혔다. 이번 포럼은 '데이터 대항해 시대, 소프트파워를 기르자'를 주제로 열린다. 시스원이 공식 후원사로 참여한다. 발표는 윤종록 전 미래창조과학부 제2차관(현 KAIST 과학기술정책대학원 초빙교수)이 맡는다. 윤 전 차관은 KT 부회장과 정보통신산업진흥원(NIPA) 원장 등을 역임한 정보통신 분야 전문가다....]]></description>
 		</item>
 		<item>
-			<title>데이원컴퍼니 “기업교육 패러다임, AI 업무 혁신 중심으로 전환”</title>
+			<title>데이원컴퍼니 “기업교육 패러다임, AI 업무 혁신으로 전환”</title>
 			<link>https://www.etnews.com/20261201000444</link>
 			<guid isPermaLink="true">https://www.etnews.com/20261201000444</guid>
 			<author>박종진</author>
@@ -86,15 +95,6 @@
 			<category>오피니언</category>
 			<pubDate>Tue, 01 Dec 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[글로벌 인공지능(AI) 반도체 수요 불확실성이라는 암초를 만난 우리 반도체 산업이 내부적으로도 핵심광물 공급망 위기라는 심각한 도전에 시달리는 것으로 드러났다. 2023년 8월 갈륨·게르마늄 수출 허가제로 시작된 중국의 자원 무기화가 올해 초 대일(對日) 이중용도 물자 수출 금지로 격화되면서, '원재료(중국)→소재·부품(일본)→장비·생산(한국)'으로 이어지는 동북아 반도체 생태계의 연결고리가 위협받고 있다. 본지 취재에 따르면 현장 상황은 심각...]]></description>
-		</item>
-		<item>
-			<title>지상파 3사-네이버 AI 무단 학습 소송 최후 변론…내년 2월 선고</title>
-			<link>https://www.etnews.com/20261201000417</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000417</guid>
-			<author>최다현</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 16:39:41 +0900</pubDate>
-			<description><![CDATA[지상파 3사가 생성형 인공지능(AI)이 뉴스 콘텐츠를 무단으로 학습했다며 네이버를 상대로 낸 손해배상 청구 소송 변론이 마무리됐다. 선고기일은 내년 2월 4일로 지정됐다. 서울중앙지법 제63민사 합의부는 1일 지상파 3사가 네이버에 대해 제기한 저작권 침해 및 부정경쟁방지법 위반에 따른 손해배상 소송 최후 변론을 진행했다. 이날 최후 변론에서는 약관의 적용범위, 손해액의 타당성, 뉴스 콘텐츠의 저작물성, 부정경쟁방지법 위반 여부 등이 다뤄졌다....]]></description>
 		</item>
 	</channel>
 </rss>
