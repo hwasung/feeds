@@ -4,8 +4,16 @@
 		<title>삼성테크블로그</title>
 		<link>https://techblog.samsung.com/</link>
 		<description>삼성테크블로그</description>
-		<lastBuildDate>Mon, 30 Nov 2026 18:37:44 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 18:38:41 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>개발 대가의 원칙을 설계와 코드 리뷰에 적용한 AI 스킬: Software Council로 설계 결정을 구현과 검증으로 연결한 과정</title>
+			<link>https://techblog.samsung.com/blog/article/113</link>
+			<guid isPermaLink="true">https://techblog.samsung.com/blog/article/113</guid>
+			<author>박승균</author>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://techblog.samsung.com/blogThumbnail/113" alt="">]]></description>
+		</item>
 		<item>
 			<title>SOTC 7기의 AX 스토리: AI가 정리한 회의록, 어디까지 믿을 수 있을까?</title>
 			<link>https://techblog.samsung.com/blog/article/112</link>
@@ -77,14 +85,6 @@
 			<author>백승규</author>
 			<pubDate>Thu, 05 Nov 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<img src="https://techblog.samsung.com/blogThumbnail/103" alt="">]]></description>
-		</item>
-		<item>
-			<title>“Epoch을 2배로 늘려줘” — 메신저와 LLM Agent로 MLOps Workflow 이어가기</title>
-			<link>https://techblog.samsung.com/blog/article/102</link>
-			<guid isPermaLink="true">https://techblog.samsung.com/blog/article/102</guid>
-			<author>김현지</author>
-			<pubDate>Tue, 03 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<img src="https://techblog.samsung.com/blogThumbnail/102" alt="">]]></description>
 		</item>
 	</channel>
 </rss>
