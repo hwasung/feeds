@@ -4,97 +4,97 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 01 Dec 2026 11:30:48 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 12:30:54 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>서울경제진흥원, AI로 지원사업 맞춤 기업 찾는다</title>
-			<link>https://www.etnews.com/20261201000150</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000150</guid>
+			<title>[AIx소프트웨이브 2026] 글로벌 유니콘 ERP 오두(Odoo), 솔바인드9과 소프트웨이브 참가…AI 기반 다중 법인 통합관리 공개</title>
+			<link>https://www.etnews.com/20261201000204</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000204</guid>
+			<author>정동수</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 12:01:21 +0900</pubDate>
+			<description><![CDATA[글로벌 AI ERP 기업 오두(Odoo)가 국내 공식 파트너사 솔바인드9(Soulbind9)과 함께 오는 12월 2일부터 4일까지 서울 코엑스에서 열리는 '소프트웨이브 2026'에 참가해 AI 기반 ERP 혁신 전략과 다중 법인 통합관리 방안을 선보인다고 밝혔다. 기업가치 112억달러(약 15조원)를 기록한 글로벌 유니콘 기업인 오두는 세계 2800만명 이상의 사용자를 확보하고 있다. 올해 상반기 아시아태평양(APAC) 시장에서 지난해 같은 기...]]></description>
+		</item>
+		<item>
+			<title>[AIx소프트웨이브 2026] KTR, GS·AI 인증으로 소프트웨어·인공지능 품질 신뢰성 강화 지원</title>
+			<link>https://www.etnews.com/20261201000202</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000202</guid>
+			<author>정동수</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 12:01:07 +0900</pubDate>
+			<description><![CDATA[한국화학융합시험연구원(KTR)은 오는 12월 2일부터 4일까지 서울 강남구 삼성동 코엑스 A홀에서 개최되는 'AI x SOFTWAVE 2026(제11회 대한민국 소프트웨어대전)'에 참가한다. KTR은 소프트웨어와 인공지능(AI) 제품의 품질 및 신뢰성 확보를 위한 인증 서비스를 선보이며 디지털 산업 경쟁력 강화에 나선다. KTR은 과학기술정보통신부 지정 GS(Good Software) 인증기관으로서 소프트웨어의 품질을 객관적으로 검증하는 시험·...]]></description>
+		</item>
+		<item>
+			<title>[데이터센터 서밋 in 충청] 아이에이클라우드, 모듈형 데이터센터로 지역 AX 수요 대응</title>
+			<link>https://www.etnews.com/20261201000183</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000183</guid>
 			<author>정현정</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 10:40:11 +0900</pubDate>
-			<description><![CDATA[서울경제진흥원(SBA)은 사업별 모집 조건에 맞는 기업을 자동으로 찾아주는 'AI 기업매칭 시스템'을 구축하고 내부 시험 운영에 나섰다고 1일 밝혔다. AI 기업매칭 시스템은 서울경제진흥원이 보유한 지원사업 정보와 기업정보, 사업신청 이력을 활용해 사업별 모집 조건에 맞는 서울기업을 찾는 시스템이다. 사업 담당자가 사업명이나 모집 조건을 입력하면 지원 요건에 맞을 것으로 보이는 후보 기업을 적합도순으로 제시하고 기업별 추천 이유를 함께 보여 준...]]></description>
+			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+			<description><![CDATA[아이에이클라우드가 지역 기업과 공공기관의 인공지능(AI) 연산 인프라 확보를 위한 해법으로 소형 AI 데이터센터(AIDC)를 제시했다. 신윤수 아이에이클라우드 대표는 지난달 30일 열린 '2026 데이터센터 서밋 in 충청'에서 “모듈형 데이터센터(MDC)를 활용하면 지역 공공기관과 산업 현장 가까이에 필요한 규모로 AI 인프라를 구축하고 수요에 맞춰 단계적으로 확장할 수 있다”고 말했다. 최근 AI 활용이 모델 학습에서 추론과 산업 현장 서비...]]></description>
 		</item>
 		<item>
-			<title>쿠도커뮤니케이션, 폐쇄형 보호시설 CCTV의 AI 기반 위험상황 인식 실증 과제 수주</title>
-			<link>https://www.etnews.com/20261201000139</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000139</guid>
-			<author>윤건일</author>
+			<title>[데이터센터 서밋 in 충청] AICA, 국산 NPU 기반 대규모 컴퓨팅센터 구축한다</title>
+			<link>https://www.etnews.com/20261201000181</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000181</guid>
+			<author>조벼리</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 10:32:49 +0900</pubDate>
-			<description><![CDATA[쿠도커뮤니케이션(대표 김용식)은 과학기술정보통신부가 추진한 '첨단기술을 활용한 사회문제해결 실증확산지원' 사업에서 '폐쇄형 보호시설 CCTV의 AI 기반 위험상황 신속대응 기술 개발 및 실증' 과제를 수주했다고 1일 밝혔다. 과제는 총 18억7000만원 규모로, 2026년 8월부터 2028년 7월까지 2년간 추진된다. 쿠도커뮤니케이션이 주관기관을 맡고, 차세대융합기술연구원과 한남대학교가 공동연구기관으로 참여한다. 교정시설과 요양시설 같은 폐쇄형...]]></description>
+			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능산업융합사업단(AICA)이 전남광주통합특별시에 국산 신경망처리장치(NPU) 기반 대규모 컴퓨팅센터 구축을 추진한다. 국가 인공지능(AI) 데이터센터 운영 경험을 토대로 AI 기술 개발부터 실증·사업화까지 연계하는 지역 AI 전환(AX) 생태계를 조성한다는 구상이다. 오병두 AICA 인공지능데이터센터장은 지난달 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청'에서 “글로벌 AI 산업 경쟁의 중심축이 모델 학습에서 실...]]></description>
 		</item>
 		<item>
-			<title>강원대, 비전공 학생 대상 파이썬 프로젝트 교육 운영</title>
-			<link>https://www.etnews.com/20261201000123</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000123</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 10:20:28 +0900</pubDate>
-			<description><![CDATA[강원대학교가 인공지능(AI)·소프트웨어(SW) 비전공 학생들의 디지털 기초역량을 높이고 전공 분야에 프로그래밍 기술을 접목할 수 있도록 실습 중심 교육을 강화하고 있다. 강원대(총장 정재연) 춘천캠퍼스 소프트웨어중심대학사업단은 재학생 32명을 대상으로 '2026년 전교생 파이썬 프로젝트'를 운영했다고 1일 밝혔다. 교육은 전공에 관계없이 학생들에게 파이썬 기초 이론과 실습 기회를 제공하고 AI·SW 분야 진입장벽을 낮추기 위해 마련됐다. 특히...]]></description>
-		</item>
-		<item>
-			<title>고양시, &apos;글로벌 AI 허브&apos; 유치위 추진…5개 분과별로 역량 결집</title>
-			<link>https://www.etnews.com/20261201000098</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000098</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 10:00:39 +0900</pubDate>
-			<description><![CDATA[경기 고양특례시가 5개 분과를 갖춘 민관 유치위원회를 꾸려 '글로벌 AI 허브' 유치에 나선다. 고양시는 시민사회와 기업·대학·의료기관 등이 참여하는 '글로벌 AI 허브 유치위원회'를 발족할 계획이라고 1일 밝혔다. 글로벌 AI 허브는 정부와 국제기구, 개발은행, 대학·기업·연구기관이 인공지능(AI) 분야에서 협력하는 국제 거점이다. 국제기구 파견 인력이 상주하며 정책·표준 개발과 기술 협력, 교육·훈련 등을 수행하는 형태로, 정부는 2027년...]]></description>
-		</item>
-		<item>
-			<title>엑스게이트, 앤트로픽 &apos;CVP 레드팀&apos; 참여… AI로 신규 보안 취약점 발굴 및 CVE 등재</title>
-			<link>https://www.etnews.com/20261201000096</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000096</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 09:59:37 +0900</pubDate>
-			<description><![CDATA[엑스게이트(대표 주갑수)는 앤트로픽(Anthropic) 사이버 검증 프로그램(CVP)을 활용해 신규 보안 취약점을 발굴하고, 국제 보안 취약점 목록(CVE)에 공식 등록했다고 1일 밝혔다. CVP(Cyber Verification Program)는 앤트로픽이 자사 생성형 AI '클로드(Claude)'를 보안 전문가들이 취약점 분석과 사이버 위협 대응 연구에 활용할 수 있도록 지원하는 프로그램이다. 엑스게이트는 앤트로픽 CVP에 레드팀(Red T...]]></description>
-		</item>
-		<item>
-			<title>포시에스, 디지털문서 AX 콘퍼런스서 AI 에이전트 플랫폼 공개</title>
-			<link>https://www.etnews.com/20261201000090</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000090</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 09:52:19 +0900</pubDate>
-			<description><![CDATA[전자문서·전자계약 전문기업 포시에스가 30년간 축적한 전자문서 기술력에 인공지능(AI) 에이전트를 결합한 기업 맞춤형 AI 플랫폼을 선보이며 AI 기업으로 전환을 본격화하고 있다. 포시에스는 서울 양재동 엘타워에서 열린 '디지털문서 AX 콘퍼런스 2026'에 참가해 기업 맞춤형 AI 에이전트 플랫폼 '아이오즈 에카(AIOZ EKA)'를 공개했다고 1일 밝혔다. 전자신문과 한국디지털문서플랫폼협회가 주최한 이번 행사는 '디지털 문서, AX를 위한...]]></description>
-		</item>
-		<item>
-			<title>스카이오토넷, 차세대 AI 디지털 조준경 &apos;AIRYS&apos; 개발… K-DEX 2026서 선보인다</title>
-			<link>https://www.etnews.com/20261201000079</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000079</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 09:41:34 +0900</pubDate>
-			<description><![CDATA[기존 광학 조준경에 인공지능(AI) 영상인식 및 디지털 기술을 접목한 스마트 조준경에 대한 관심이 높아지면서 관련 기술의 국산화와 기술 경쟁력 확보의 중요성이 커지고 있다. AI 및 자율주행 기술 전문기업 스카이오토넷(대표 김태근)은 이러한 국방 환경의 변화에 대응해 차세대 AI 스마트 디지털 조준경 'AIRYS(아이리스)'를 개발, 오는 8일부터 11일까지 경기도 고양시 킨텍스에서 개최되는 '2026 대한민국 국제지상군방위산업전(K-DEX 2...]]></description>
-		</item>
-		<item>
-			<title>가온아이, 그룹웨어 부가서비스 &apos;세이프아이서트&apos; 도입 문의 급증…법인 인증서 관리 수요 늘어</title>
-			<link>https://www.etnews.com/20261201000070</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000070</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 09:35:21 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 에이전트 플랫폼 전문기업 가온아이(대표 조창제)는 자사 그룹웨어 'ezFlow'와 'kt cloud 비즈오피스'의 부가서비스로 제공 중인 아이서트(대표 현수환)의 인증서 관리 솔루션 '세이프아이서트(SafeiCert)'에 대한 도입 문의가 최근 늘고 있다고 1일 밝혔다. 해킹과 개인정보 유출사고가 잇따르면서 이에 대한 대응과 보완책이 필요했기 때문으로 분석된다. 과학기술정보통신부와 한국인터넷진흥원(KISA)에 따르면 지난해 접수...]]></description>
-		</item>
-		<item>
-			<title>SK쉴더스, IDC 아태 보안관제 평가서 국내 유일 &apos;리더&apos; 선정</title>
-			<link>https://www.etnews.com/20261201000069</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000069</guid>
+			<title>[데이터센터 서밋 in 충청] 세종시, 원전 1기급 AI 데이터센터 유치</title>
+			<link>https://www.etnews.com/20261201000180</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000180</guid>
 			<author>박진형</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 09:34:49 +0900</pubDate>
-			<description><![CDATA[SK쉴더스는 글로벌 시장조사기관 IDC의 '마켓스케이프 아시아태평양(일본·중국 제외) 2026 보안관제서비스(MSS) 평가'에서 국내 기업 중 유일하게 '리더'로 선정됐다고 1일 밝혔다. 지난해 아시아태평양(일본 제외) 관리형 탐지·대응(MDR) 평가에서 '주요 기업(Major Players)'으로 선정된 데 이어 통합 보안 서비스 분야에서 입지를 확대했다. IDC 마켓스케이프는 기업의 현재 사업 역량과 미래 성장 전략을 종합 평가해 리더·주요...]]></description>
+			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+			<description><![CDATA[세종특별자치시가 원자력발전소 1기 발전용량에 맞먹는 인공지능(AI) 데이터센터 투자 수요를 확보했다. 중앙행정기관 추가 이전에 따른 공공 AI·클라우드 수요 확대에 발맞춰 민간 데이터센터 투자를 유치하고 국가 AI정부 실증 거점으로 도약한다는 구상이다. 김산옥 세종시 인공지능디지털담당관은 지난달 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청'에서 “중앙행정기관과 공무원이 집적되면 정책·행정 데이터 생산과 축적이 늘고 클...]]></description>
 		</item>
 		<item>
-			<title>안랩, AI 보안 플랫폼 2종 출시…보안 분석 시간 90% 단축</title>
-			<link>https://www.etnews.com/20261201000063</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000063</guid>
-			<author>박진형</author>
+			<title>[데이터센터 서밋 in 충청] 나연묵 교수 “GPU 확보 집중 사이 AI 데이터센터 핵심 SW는 공백”</title>
+			<link>https://www.etnews.com/20261201000179</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000179</guid>
+			<author>최호</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 09:31:17 +0900</pubDate>
-			<description><![CDATA[안랩이 인공지능(AI) 에이전트 기반 보안 솔루션을 확대하며 AI 중심의 사업구조 전환을 본격화한다. 보안 전문인력이 수행하던 위협 분석·조사·대응 업무를 자동화하고, 서비스형 소프트웨어(SaaS) 기반 보안 플랫폼 사업을 확대한다. 안랩은 AI 기반 보안 운영 플랫폼 '안랩 AI 플러스 섹옵스'와 AI 기반 통합 엔드포인트 보안 플랫폼 '안랩 AI 플러스 엔드포인트'를 출시했다고 1일 밝혔다. 이는 지난 9월 선포한 AI 비전을 실제 제품으로...]]></description>
+			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 데이터센터 경쟁력을 확보하려면 그래픽처리장치(GPU) 구매와 AI 모델 개발을 넘어 이를 효율적으로 운영하는 소프트웨어(SW) 기술에 투자해야 한다는 지적이 나왔다. 여러 GPU를 하나의 컴퓨팅 자원으로 묶고 작업에 따라 자원을 배분하는 클러스터 관리 기술이 대표적이다. 국내 AI 인프라 투자가 하드웨어 확보에 집중되면서 핵심 운영 기술 개발은 상대적으로 뒤처졌다는 진단이다. 나연묵 단국대 AI융합대학 컴퓨터공학과 교수는 지난달...]]></description>
+		</item>
+		<item>
+			<title>[데이터센터 서밋 in 충청] 네이버클라우드, &apos;각 세종&apos; 글로벌 AI 팩토리로 진화</title>
+			<link>https://www.etnews.com/20261201000167</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000167</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+			<description><![CDATA[네이버클라우드 하이퍼스케일 데이터센터 '각 세종'이 인공지능(AI) 팩토리 핵심 거점으로 자리매김 한다. 직접액체냉각(DLC) 기반 고밀도 AI 인프라를 단계적으로 확충하고 전력 공급부터 공간 설계, 운영체계까지 데이터센터 전반 기술 전환을 통해서다. 김동훈 네이버클라우드 각 세종 리더는 지난달 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청' 행사에서 “2028년 각 세종 2차 개소에 맞춰 신규 상면에 DLC를 기본 적...]]></description>
+		</item>
+		<item>
+			<title>[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”</title>
+			<link>https://www.etnews.com/20261201000164</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000164</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 데이터센터(AIDC) 구축의 가장 시급한 과제로 전력 확보가 꼽혔다. 기업이 입지를 검토할 때 참고할 수 있도록 전력 공급 여력이 있는 지역을 공개하자는 제언이 나왔다. 액체냉각과 직류 배전에 적용할 공통 기준을 마련하고, 데이터센터 운영 인력을 키워야 한다는 의견도 제시됐다. 지난달 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청' 패널토론에서 김동훈 네이버클라우드 각 세종 리더는 전력 인프라 구축 속도...]]></description>
+		</item>
+		<item>
+			<title>[데이터센터 서밋 in 충청] AI 데이터센터 지역 분산…“지역별 강점 살려야”</title>
+			<link>https://www.etnews.com/20261201000168</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000168</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+			<description><![CDATA[“지역별 강점을 바탕으로 차별화된 데이터센터 육성이 필요합니다.” 배일권 세종특별자치시 행정부시장은 11월 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청' 패널 토론에서 수도권 중심으로 발전해 온 데이터센터 지역 분산의 중요성을 이같이 설명했다. 이번 행사는 지역 거점 데이터센터 발전 전략을 모색하기 위해 전자신문과 한국데이터센터연합회가 공동 개최했다. 배 부시장은 공공 분야에서 세종을 AI 실증 거점으로 키우는 방안을...]]></description>
+		</item>
+		<item>
+			<title>클라우데라, 데이터 옮기지 않고 AI 에이전트 활용하는 &apos;마우이&apos; 출시</title>
+			<link>https://www.etnews.com/20261201000196</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000196</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 11:54:42 +0900</pubDate>
+			<description><![CDATA[클라우데라가 기업 데이터를 외부 클라우드로 옮기지 않고도 인공지능(AI) 에이전트를 활용할 수 있는 서비스를 내놨다. 데이터가 저장된 기존 시스템에서 자연어로 업무를 요청하면 여러 AI 에이전트가 역할을 나눠 작업을 수행한다. 기업은 데이터 이전에 따른 비용과 보안 부담을 줄이면서 데이터 분석과 관리 업무에 AI를 적용할 수 있다. 클라우데라는 1일 대화형 AI 인터페이스 '클라우데라 마우이'를 출시했다고 밝혔다. 마우이는 클라우데라의 하이브리...]]></description>
 		</item>
 	</channel>
 </rss>
