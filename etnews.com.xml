@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 01 Dec 2026 13:30:50 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 14:30:58 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>GS네오텍, LG전자와 손잡고 AIDC 액체냉각 솔루션 시장 본격 공략</title>
+			<link>https://www.etnews.com/20261201000256</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000256</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 14:00:29 +0900</pubDate>
+			<description><![CDATA[GS네오텍은 LG전자와 손잡고 인공지능 데이터센터(AIDC) 핵심 인프라인 액체냉각 솔루션 시장 진출을 본격화한다. GS네오텍은 LG전자와 서울 LG사이언스파크에서 '데이터센터 협업 체계 구축을 위한 업무협약(MOU)'을 체결했다고 1일 밝혔다. 이번 협약을 계기로 설계부터 시공·통합 운영까지 아우르는 협력 모델을 구축하기로 했다. GS네오텍은 그동안 LG유플러스 평촌메가센터, 평촌 제2 NC센터, 카카오 안산, 엠피리온 AI캠퍼스, 코람코 안...]]></description>
+		</item>
+		<item>
+			<title>[ET톡] K뷰티에도 &apos;초격차&apos;가 필요하다</title>
+			<link>https://www.etnews.com/20261201000253</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000253</guid>
+			<author>정다은</author>
+			<category>오피니언</category>
+			<pubDate>Tue, 01 Dec 2026 13:58:26 +0900</pubDate>
+			<description><![CDATA[중국의 추격은 더 이상 자동차와 반도체 산업만의 문제가 아니다. K뷰티(한국 화장품)가 세계 시장에서 쌓아 올린 입지도 C뷰티(중국 화장품)의 거센 공세 앞에 불안함을 내비치고 있다. 어쩌면 자동차와 반도체보다 더 빠르게 시장 주도권을 내줄 수 있다는 우려도 나온다. 화장품은 소비자 취향과 유행에 민감한 산업이다. 자동차처럼 한번 구매하면 수년간 사용하는 제품도, 반도체처럼 산업 전반의 공급망에 깊숙이 자리 잡은 부품도 아니다. 새로운 브랜드와...]]></description>
+		</item>
 		<item>
 			<title>티쓰리큐, AX 플랫폼 &apos;EDPP&apos; 대한민국 SW기술 대상 수상</title>
 			<link>https://www.etnews.com/20261201000213</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
 			<description><![CDATA[네이버클라우드 하이퍼스케일 데이터센터 '각 세종'이 인공지능(AI) 팩토리 핵심 거점으로 자리매김 한다. 직접액체냉각(DLC) 기반 고밀도 AI 인프라를 단계적으로 확충하고 전력 공급부터 공간 설계, 운영체계까지 데이터센터 전반 기술 전환을 통해서다. 김동훈 네이버클라우드 각 세종 리더는 지난달 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청' 행사에서 “2028년 각 세종 2차 개소에 맞춰 신규 상면에 DLC를 기본 적...]]></description>
-		</item>
-		<item>
-			<title>[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”</title>
-			<link>https://www.etnews.com/20261201000164</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000164</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 데이터센터(AIDC) 구축의 가장 시급한 과제로 전력 확보가 꼽혔다. 기업이 입지를 검토할 때 참고할 수 있도록 전력 공급 여력이 있는 지역을 공개하자는 제언이 나왔다. 액체냉각과 직류 배전에 적용할 공통 기준을 마련하고, 데이터센터 운영 인력을 키워야 한다는 의견도 제시됐다. 지난달 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청' 패널토론에서 김동훈 네이버클라우드 각 세종 리더는 전력 인프라 구축 속도...]]></description>
-		</item>
-		<item>
-			<title>[데이터센터 서밋 in 충청] AI 데이터센터 지역 분산…“지역별 강점 살려야”</title>
-			<link>https://www.etnews.com/20261201000168</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000168</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-			<description><![CDATA[“지역별 강점을 바탕으로 차별화된 데이터센터 육성이 필요합니다.” 배일권 세종특별자치시 행정부시장은 11월 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청' 패널 토론에서 수도권 중심으로 발전해 온 데이터센터 지역 분산의 중요성을 이같이 설명했다. 이번 행사는 지역 거점 데이터센터 발전 전략을 모색하기 위해 전자신문과 한국데이터센터연합회가 공동 개최했다. 배 부시장은 공공 분야에서 세종을 AI 실증 거점으로 키우는 방안을...]]></description>
 		</item>
 	</channel>
 </rss>
