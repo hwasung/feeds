@@ -4,8 +4,31 @@
 		<title>파이낸셜뉴스</title>
 		<link>http://www.fnnews.com/</link>
 		<description>파이낸셜뉴스</description>
-		<lastBuildDate>Mon, 30 Nov 2026 10:31:02 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 09:31:17 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>한화시스템, 軍지휘체계 업그레이드한다..국방 초거대 AI 사업 수주</title>
+			<link>https://www.fnnews.com/news/202612010913331327</link>
+			<guid isPermaLink="true">https://www.fnnews.com/news/202612010913331327</guid>
+			<author>정원일</author>
+			<category>산업|대기업</category>
+			<category>산업</category>
+			<pubDate>Tue, 01 Dec 2026 09:25:54 +0900</pubDate>
+			<description><![CDATA[<h2>  2030년 5월까지 국방 특화 거대언어모델·AI 플랫폼 개발</h2>
+<figure>
+	<picture>     <img src="https://image.fnnews.com/resource/media/image/2026/12/01/202612010910303329_l.jpg" alt="한화시스템 지능형 지휘결심지원체계 데이터센터 통합관제실 예상 이미지. 뉴스1"/> </picture>
+	<figcaption>  한화시스템 지능형 지휘결심지원체계 데이터센터 통합관제실 예상 이미지. 뉴스1</figcaption>
+</figure>
+<p>[파이낸셜뉴스]한화시스템이 차세대 한국군 지휘통제체계(KCCS)에 적용할 국방 특화 인공지능(AI) 개발에 나선다. 감시정찰 영상과 무전 음성 등 여러 경로에서 들어오는 전장 정보를 실시간으로 종합 분석해 지휘관이 상황을 파악하고 작전 방안을 검토하도록 돕는 기술이다.</p>
+<p>한화시스템은 국방기술진흥연구소가 발주한 '초거대 인공지능 기반 지휘통제체계 기술 개발 사업'의 본계약을 체결했다고 1일 밝혔다. 사업 기간은 오는 2030년 5월까지로, 네이버클라우드·NHN클라우드·아이티센엔텍 등과 함께 연구개발을 진행한다.</p>
+<p>이번 사업은 국방 특화 거대언어모델(LLM)과 AI 플랫폼을 개발하는 과제, 전장 데이터를 표준화하고 서로 연결하는 과제로 나뉜다. 한화시스템이 두 과제의 개발을 모두 주도한다. LLM은 방대한 데이터를 학습해 사람의 언어를 이해하고 문장을 생성하는 AI 모델이다. 한화시스템은 군의 지휘 절차와 작전 환경을 반영한 모델을 개발해 차세대 KCCS에 적용할 계획이다.</p>
+<p>AI 분석에 필요한 전장 데이터 기반도 함께 구축한다. 감시정찰 영상과 드론·위성 이미지, 무전 음성, 레이더·센서 신호 등 형식이 다른 데이터를 표준화하고 관련 정보를 서로 연결해 종합적으로 분석할 수 있도록 할 예정이다. 국방 전용 AI 플랫폼의 경우 외부망과 분리된 군 폐쇄망에서도 안정적으로 운용할 수 있도록 개발한다.</p>
+<p>한화시스템은 이를 바탕으로 AI가 아군 전력과 작전 상황을 종합적으로 파악하고, 위협을 평가하거나 군의 지휘 절차에 맞는 대응 방안을 제시하도록 할 계획이다. 지휘관이 여러 출처에서 들어온 정보를 종합해 판단해야 하는 상황에서 AI의 분석 결과를 활용해 의사결정의 속도와 정확도를 높인다는 구상이다.</p>
+<p>한화시스템은 50여년간 쌓아온 지휘통제·감시정찰체계 개발 경험을 이번 사업에 활용한다는 구상이다. 지난해에는 한미 연합작전에 쓰이는 연합지휘통제체계(AKJCCS)의 성능개량 체계개발 사업을 수주했다. 이번 수주로 기존 지휘통제체계의 성능개량에 이어 차세대 체계에 적용할 AI 기술까지 개발 범위를 넓히게 됐다.</p>
+<p>홍석준 한화시스템 DE사업부장은 "국방AI는 군의 작전과 지휘통제체계를 정확히 이해하고 실제 전장에서 작동하도록 구현하는 기술이 무엇보다 중요하다"며 "과제관리기관인 국방기술진흥연구소와의 유기적인 협력과 당사의 C4I·국방AI 기술 역량을 결집해 대한민국 군의 미래 지휘결심체계 발전을 선도하겠다"고 밝혔다.<a href="https://www.fnnews.com/cdn-cgi/l/email-protection">[email protected]</a> 정원일 기자</p><br/>
+<div>※ 저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>&quot;1㎛ 오차가 수율 가른다&quot;… 테일러홉슨, 반도체·방산 겨냥 초정밀 정렬 솔루션 공급</title>
 			<link>https://www.fnnews.com/news/202611270859306284</link>
@@ -221,29 +244,6 @@
 <p>이런 작전 구조는 구상에 그치지 않는다. 2023년 인공지능(AI) 파일럿 기술 중 난이도가 높은 항공기 제어기술 연구에 착수했고, 2024년에는 비행과 장애물을 회피하는 비행 AI를 상용 드론으로 실증했다. 올해부터는 AAP로 비행 실증을 진행하고 있다. 지난달에는 FA-50과 AAP가 9~30m 간격을 유지하며 20분 간 공중 편대비행에 성공했다. 사실상 무인기와 전투기 연동 실전 배치가 임박한 것이다.</p>
 <p>우크라이나 전쟁에서 도드라진 저비용 소모성 드론 전략도 준비하고 있다. 기존처럼 단순히 무인기에 폭약을 탑재하는 것을 넘어, AI 기술을 결합해 자율비행과 전장 상황 인식, 표적 탐지·식별, 임무 수행 능력을 갖췄다. AI 적용은 재밍(전파방해)를 당하더라도 독립적으로 타격할 수 있다는 점에서 의미가 크다. 우리 군이 2030년 이전 조기 전력화를 추진 중인 한국형 장거리 자폭무인기 대량 확보에 적합하다. <a href="https://www.fnnews.com/cdn-cgi/l/email-protection">[email protected]</a> 김윤호 기자</p><br/>
 <div>  <a href="https://www.fnnews.com/search?search_txt=fa-50">#fa-50</a> <a href="https://www.fnnews.com/search?search_txt=%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%ED%94%8C%EB%9E%AB%ED%8F%BC">#무인기 플랫폼</a> <a href="https://www.fnnews.com/search?search_txt=%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EC%97%B0%EB%8F%99">#무인기 연동</a> <a href="https://www.fnnews.com/search?search_txt=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85">#한국항공우주산업</a> <a href="https://www.fnnews.com/search?search_txt=KF-21">#KF-21</a></div>
-<div>※ 저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>LIG D&amp;A, 독보적인 군집 무인수상정</title>
-			<link>https://www.fnnews.com/news/202611242353145676</link>
-			<guid isPermaLink="true">https://www.fnnews.com/news/202611242353145676</guid>
-			<author>김윤호</author>
-			<category>산업|대기업</category>
-			<category>산업</category>
-			<pubDate>Wed, 25 Nov 2026 18:06:15 +0900</pubDate>
-			<description><![CDATA[<figure>
-	<picture>     <img src="https://image.fnnews.com/resource/media/image/2026/08/02/202608021823011627_l.jpg" alt="LIG 디펜스&amp;에어로스페이스(LIG D&amp;A)의 무인수상정 '해검-III'. 사진=LIG D&amp;A 제공"/> </picture>
-	<figcaption>  LIG 디펜스&amp;에어로스페이스(LIG D&amp;A)의 무인수상정 '해검-III'. 사진=LIG D&amp;A 제공</figcaption>
-</figure>
-<p>[파이낸셜뉴스]LIG디펜스앤에어로스페이스(LIG D&amp;A)는 2015년부터 11년째 독보적인 무인수상정 기술을 쌓아올리고 있다. 특히나 인공지능(AI) 기반 소형 군집 무인수상정은 방위사첩청의 신속시범사업 과제로 선정됐다.</p>
-<p>LIG D&amp;A는 2015년부터 무인수상정 해검 시리즈를 자체 개발하며 경험과 기술을 축적해왔다. 이를 바탕으로 2024년 방사청과 정찰용 무인수상정 체계개발사업 계약을 체결했다. 해군 전진기지와 주요 항만 감시정찰과 현장대응을 보강키 위한 12m급 무인수상정 두 척을 내년까지 개발하는 사업이다.</p>
-<p>최근 눈에 띄는 것은 무인수상정에 AI를 더한 것이다. LIG D&amp;A는 AI 기반 소형 군집 자폭용 무인수상정의 군사적 활용 가능성과 작전적 필요성을 구체화해 방사청에 신속시범사업을 제안했고 실제 과제로 선정됐다. 사업 수행기관은 아직 선정되지 않은 상태지만, 애초 사업을 발굴한 주체인 만큼 경쟁우위를 점할 것으로 보인다.</p>
-<p>AI 기반 군집 무인체계 기술력은 이미 현장에서 입증한 바 있다. 지난 5월 부산 한국해양대학교와 인근 해역에서 가진 무인수상정 지능형 지휘통제 실증 시연회에서다. 서로 다른 종류의 무인체계를 하나의 시스템으로 묶어 제어하는 다기종 무인체계 군집 연결에 성공했다.</p>
-<p>군집 연결에 쓰인 AI 솔루션은 미국 팔란티어 테크놀로지스와 협업해 구현했다. 해상·항공·위성 등 다영역에서 수집된 데이터를 실시간으로 융합해 하나의 고정밀 작전 지도를 생성하고, 실시간 전술 계획 추천으로 신속한 결심을 돕는다. 향후 고도화해 24시간 주 7일 공백 없는 무인 작전 지원 체계를 구축한다는 계획이다.</p>
-<p>LIG D&amp;A는 유도로켓 비궁 등 발사체계가 주력인 만큼, 이를 무인수상정에 결합하고 있다. 소형 무인수상정에 탑재 가능한 2.75인치 유도로켓 비궁용 발사대를 자체 개발했다. 환태평양연합군사훈련(RIMPAC, 림팩) 중 하와이 해역에서 해외비교시험(FCT) 최종 시험발사에서 6발 모두 표적을 명중시켜 성능을 입증했다. 이는 업계에서 무인 표적부터 공중 무인기 탐지, 위성 통신, 무인수상정 탑재 유도로켓 발사까지 전 과정을 무인화한 최초의 사례로 꼽고 있다.</p>
-<p><a href="https://www.fnnews.com/cdn-cgi/l/email-protection">[email protected]</a> 김윤호 기자</p><br/>
-<div>  <a href="https://www.fnnews.com/search?search_txt=LIG%20D&amp;A">#LIG D&amp;A</a> <a href="https://www.fnnews.com/search?search_txt=%EC%9C%A0%EB%8F%84%EB%A1%9C%EC%BC%93%20%EB%B9%84%EA%B6%81">#유도로켓 비궁</a> <a href="https://www.fnnews.com/search?search_txt=%EB%B0%9C%EC%82%AC%EB%8C%80%20%EA%B0%9C%EB%B0%9C">#발사대 개발</a> <a href="https://www.fnnews.com/search?search_txt=%EA%B5%B0%EC%A7%91%20%EB%AC%B4%EC%9D%B8%EC%A0%95">#군집 무인정</a> <a href="https://www.fnnews.com/search?search_txt=%EB%AC%B4%EC%9D%B8%EC%88%98%EC%83%81%EC%A0%95">#무인수상정</a></div>
 <div>※ 저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지</div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
