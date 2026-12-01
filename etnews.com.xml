@@ -4,97 +4,93 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 01 Dec 2026 15:31:07 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 16:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>&apos;AI x 소프트웨이브 2026&apos; 2일 개막…AI·SW 산업 혁신 한눈에</title>
-			<link>https://www.etnews.com/20261201000346</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000346</guid>
-			<author>최호</author>
+			<title>[보안칼럼] 복제와 사칭의 REA 시대, 신뢰를 검증하라</title>
+			<link>https://www.etnews.com/20261201000038</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000038</guid>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 15:01:45 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)을 중심으로 소프트웨어(SW) 산업의 기술과 사업 영역이 빠르게 확장되는 가운데 국내외 기업의 최신 기술과 비즈니스 기회를 한자리에서 살펴볼 수 있는 전시회가 열린다. 제11회 대한민국 소프트웨어대전 'AI x 소프트웨이브 2026'이 2일 서울 삼성동 코엑스에서 개막한다. 소프트웨이브 조직위원회가 주최하는 이번 행사는 국내 대표 AI·SW 전문 비즈니스 전시회다. 과학기술정보통신부, 교육부, 행정안전부, 산업통상부, 중소벤처기업...]]></description>
+			<pubDate>Tue, 01 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[어느 날 내 서비스와 똑같이 생긴 애플리케이션(앱)을 발견한다고 상상해 보자. 로고부터 메뉴, 버튼의 위치는 물론이고 쓰는 느낌까지 닮았다. 이용자는 이 앱의 진위를 가려내기 어렵다. 속는 것은 사람만이 아니다. 기업의 시스템도 위조 앱을 정상 앱으로 오인할 수 있다. 타인이 만든 프로그램의 구조와 작동 원리를 거꾸로 추적하는 기술을 '리버스 엔지니어링(Reverse Engineering·역공학)'이라 한다. 본래 소프트웨어(SW)의 오류를 찾...]]></description>
 		</item>
 		<item>
-			<title>오픈AI·앤트로픽, AI 안전·속도조절 재차 촉구…&apos;인류 통제 상실&apos; 경고</title>
-			<link>https://www.etnews.com/20261201000345</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000345</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 15:01:21 +0900</pubDate>
-			<description><![CDATA[오픈AI와 앤트로픽이 차세대 인공지능(AI)에 대한 인류의 통제 상실을 경고하며 초지능(ASI) 안전기준 확립과 차세대 AI 모델 활용에 대한 속도조절을 촉구하고 나섰다. 양사 최고경영자(CEO)는 30일(현지시간) 각각 공식 홈페이지에서 '인류는 미래에 대한 통제권을 유지해야 한다' '우리는 프런티어 속도를 조절해야 한다, 2부' 글을 통해 프런티어 AI의 급속한 개발 속도에 대한 우려를 표하며 이 같이 밝혔다. 샘 올트먼 오픈AI CEO는...]]></description>
+			<title>[김경진의 AI전략노트]〈42〉대학 구성원 전체에 대한 인공지능 에이전트 교육이 시급하다</title>
+			<link>https://www.etnews.com/20261201000162</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000162</guid>
+			<category>오피니언</category>
+			<pubDate>Tue, 01 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)은 이제 질문에 답하는 도구를 넘어 스스로 업무를 수행하는 단계로 넘어가고 있다. 사용자가 목표를 제시하면 자료를 검색하고, 문서를 작성하고, 프로그램을 실행하며, 결과를 점검해 보고하는 AI 에이전트가 그 중심에 있다. 챗봇이 대답하는 AI라면 에이전트는 실제로 일하는 AI다. 이미 에이전트의 시대가 시작되었으며, 내년은 가속페달을 밟는 해다. 그러나 현실의 수치는 큰 격차를 보여 준다. 세계 인구 80억명 가운데 생성형 AI를...]]></description>
 		</item>
 		<item>
-			<title>과기정통부, 정보보호 인재혁신협의체 출범…보안 인재 양성 지원</title>
-			<link>https://www.etnews.com/20261201000337</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000337</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 14:56:16 +0900</pubDate>
-			<description><![CDATA[정부가 산업계·학계와 손잡고 인공지능(AI) 시대에 필요한 정보보호 전문인력 양성에 나선다. 산업 현장 수요를 반영한 실무교육을 확대하고 보안 인재의 경력관리와 산업계 정착을 지원한다. 과학기술정보통신부는 1일 1일 서울 그랜드 인터콘티넨탈 서울 파르나스에서 한국인터넷진흥원(KISA)과 '정보보호 인재혁신협의체'를 발족하고 기념 세미나를 개최했다. 최근 AI 기반 사이버 공격이 고도화하는 동시에 기업의 보안 업무에도 AI 활용이 확대되면서 정보...]]></description>
+			<title>[소부장 인사이트] 미래 전투기의 눈, OLED 기술에 정부 역할이 필요한 이유</title>
+			<link>https://www.etnews.com/20261201000099</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000099</guid>
+			<category>오피니언</category>
+			<pubDate>Tue, 01 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[우리나라는 세계 최고 수준 유기발광다이오드(OLED) 기술을 보유하고 있다. 스마트폰과 TV를 넘어 자동차와 정보기술(IT) 기기 등으로 적용 영역을 넓혀온 OLED를 미래 전투기의 콕핏 디스플레이(Large Area Display:LAD)에도 활용할 수 있지 않을까? 오랫동안 디스플레이 기술을 연구해 온 입장에서 충분히 도전할 가치가 있는 분야라고 생각한다. 최근 전투기 콕핏은 여러 계기판을 하나의 대형 디스플레이로 통합하는 방향으로 발전하고...]]></description>
 		</item>
 		<item>
-			<title>[AIx소프트웨이브 2026] 인투소프트, 전자문서 혁신 솔루션 4종 공개</title>
-			<link>https://www.etnews.com/20261201000333</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000333</guid>
-			<author>정동수</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 14:54:39 +0900</pubDate>
-			<description><![CDATA[공공기관 전자문서 솔루션 전문기업 인투소프트가 오는 2일부터 4일까지 서울 코엑스 A홀에서 개최되는 'AI x SOFTWAVE 2026(제11회 대한민국 소프트웨어대전)'에 참가해 전자서명, 전자인장, 전자평가 등 디지털 문서 혁신 솔루션을 선보인다. 인투소프트는 이번 전시에서 전자서명 솔루션 '심플사인(simpleSign)', 전자인장 솔루션 '인투씰 AI(intoSeal AI)', 통합문서뷰어 '바오뷰(baoView)', 전자평가 솔루션 '...]]></description>
+			<title>[김경환 변호사의 IT법] 〈19〉코인 리딩방과 레퍼럴은 디지털자산조언업 신고의무가 있는가</title>
+			<link>https://www.etnews.com/20261201000075</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000075</guid>
+			<category>오피니언</category>
+			<pubDate>Tue, 01 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[금융위원회는 2026년 11월 24일 '디지털자산업의 혁신과 이용자 보호에 관한 법률' 제정안을 공개했고, 같은 달 26일 유동수 국회 정무위원장이 이를 대표발의했다. 그 가운데 주목할 부분이 '디지털자산조언업'의 신설이다. 법안이 시행되면 코인 리딩방과 거래소 레퍼럴 영업에도 신고의무가 부과되는가? 대가를 받고 영업으로 이뤄지는 경우라면 대부분 신고 대상에 해당할 것으로 판단된다. 법안은 두 가지 유형을 디지털자산조언업으로 규정한다. 첫째는...]]></description>
 		</item>
 		<item>
-			<title>[AIx소프트웨이브 2026] 인투소프트, 전자문서 혁신 솔루션 4종 공개</title>
-			<link>https://www.etnews.com/20261201000325</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000325</guid>
-			<author>정동수</author>
+			<title>씽크포비엘, 베트남 AI 경영자 포럼서 제조혁신 방안 제시</title>
+			<link>https://www.etnews.com/20261201000399</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000399</guid>
+			<author>조벼리</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 14:46:51 +0900</pubDate>
-			<description><![CDATA[공공기관 전자문서 솔루션 전문기업 인투소프트가 2일부터 4일까지 서울 코엑스 A홀에서 개최되는 'AI x SOFTWAVE 2026(제11회 대한민국 소프트웨어대전)'에 참가해 전자서명, 전자인장, 전자평가 등 디지털 문서 혁신 솔루션을 선보인다. 인투소프트는 이번 전시에서 전자서명 솔루션 '심플사인(simpleSign)', 전자인장 솔루션 '인투씰 AI(intoSeal AI)', 통합문서뷰어 '바오뷰(baoView)', 전자평가 솔루션 '인투이...]]></description>
+			<pubDate>Tue, 01 Dec 2026 15:59:26 +0900</pubDate>
+			<description><![CDATA[씽크포비엘은 베트남 'AI 경영자 포럼'에서 현지에 진출한 한국 제조기업을 대상으로 인공지능(AI) 기반 제조혁신 방안을 제시했다고 1일 밝혔다. 행사는 베트남 헤드헌팅 기업 베스트 HR 솔루션이 개최하고 베트남 한인상공인연합회가 후원했다. 지난달 27일 베트남 호찌민시 롯데호텔 사이공에서 열린 행사에는 엠아이큐브솔루션·디지엔터테인먼트 등 기업 경영자 100여명이 참여했다. 박지환 씽크포비엘 대표는 '관리비용 절감과 스마트 제조'를 주제로 강연...]]></description>
 		</item>
 		<item>
-			<title>“악성 봇은 차단, AI 쇼핑은 허용”…온라인몰 보안 전략 변화 필요</title>
-			<link>https://www.etnews.com/20261201000324</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000324</guid>
-			<author>박진형</author>
+			<title>한국딥러닝, 블록형 AI 에이전트 플랫폼 &apos;딥 허브&apos; 출시</title>
+			<link>https://www.etnews.com/20261201000395</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000395</guid>
+			<author>조벼리</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 14:45:26 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 소비자를 대신해 상품 검색부터 구매까지 수행하는 에이전틱 커머스 시대가 열리면서 온라인 쇼핑몰의 보안 정책에도 변화가 요구된다. 악성 봇을 차단하면서도 정상적인 AI 쇼핑 에이전트의 접근은 허용해야 한다는 것이다. 1일 업계에 따르면 클라우드플레어는 최근 온라인 쇼핑몰 운영자를 위한 AI 쇼핑 에이전트 대응 가이드를 공개했다. 기존 보안 정책과 웹사이트 운영 방식을 점검하고 AI 에이전트가 원활하게 상품을 검색하고 구매할 수...]]></description>
+			<pubDate>Tue, 01 Dec 2026 15:58:10 +0900</pubDate>
+			<description><![CDATA[한국딥러닝이 기업 업무에 필요한 인공지능(AI) 기능을 블록처럼 조합해 개별 업무 자동화부터 전사 AI 전환(AX)까지 지원하는 AI 에이전트 플랫폼 '딥 허브(DEEP Hub)'를 출시했다고 1일 밝혔다. 딥 허브는 문서 인식, 데이터 추출, 지식 검색·검증, 업무 판단 등을 연결하는 AI 플랫폼이다. 기존 솔루션의 AI 기능을 업무 목적에 맞게 조합하고 자동화 범위를 확장할 수 있게 설계했다. 시각언어모델(VLM) 기반 광학문자인식(OCR)...]]></description>
 		</item>
 		<item>
-			<title>삼성SDS, 고용노동부 &apos;근로자 건강증진활동 우수사업장&apos; 선정</title>
-			<link>https://www.etnews.com/20261201000316</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000316</guid>
+			<title>롯데이노베이트 EVSIS, 현대차그룹과 충전 기술 협력…글로벌 시장 공략 속도</title>
+			<link>https://www.etnews.com/20261201000394</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000394</guid>
 			<author>강성전</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 14:37:41 +0900</pubDate>
-			<description><![CDATA[삼성SDS가 고용노동부와 보건복지부가 운영하는 국내 양대 건강 분야 정부 인증을 모두 확보하게 됐다. 삼성SDS는 고용노동부와 한국산업안전보건공단이 주관하는 '근로자 건강증진활동 우수사업장'에 선정됐다고 30일 밝혔다. 앞서 2024년 보건복지부 '건강친화기업' 인증 획득 및 건강경영 우수기업 장관상 수상한 바 있다. 근로자 건강증진활동 우수사업장은 '산업안전보건법'과 고용노동부 고시 '근로자 건강증진활동 지침'에 따라 사업장의 건강증진 활동을...]]></description>
+			<pubDate>Tue, 01 Dec 2026 15:57:57 +0900</pubDate>
+			<description><![CDATA[롯데이노베이트의 전기차 충전 전문 자회사 이브이시스(EVSIS)는 현대자동차그룹(이하 현대차그룹)과의 기술 협력을 통해 충전기 성능과 고객 편의성을 높이고 국내외 시장 공략에 속도를 낸다. 롯데이노베이트 EVSIS는 지난 11월 30일 서울 양재 현대차그룹 본사에서 'EV 충전 시작 속도 개선 기술 확대 적용을 위한 업무협약(MOU)'을 체결했다고 1일 밝혔다. 이번 협약에는 현대차그룹과 국내 주요 충전기 제조사인 EVSIS, 채비, SK시그넷...]]></description>
 		</item>
 		<item>
-			<title>지란지교소프트, AI 공격·보안 규제 강화 대응 전략 공유</title>
-			<link>https://www.etnews.com/20261201000311</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000311</guid>
-			<author>박진형</author>
+			<title>이춘식 씨에스리 대표, &apos;소프트웨어 산업인의 날&apos; 부총리 표창</title>
+			<link>https://www.etnews.com/20261201000381</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000381</guid>
+			<author>윤건일</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 14:35:59 +0900</pubDate>
-			<description><![CDATA[지란지교소프트가 자율형 인공지능(AI) 사이버 공격과 정보보호 규제 강화에 대응하기 위한 기업 보안 전략을 공유했다. 생성형 AI 이용에 따른 데이터 유출 방지와 전사적 보안 관리체계 구축 방안도 제시했다. 지란지교소프트는 지난달 27일 서울 포스코타워 역삼에서 'Ready for 2027: 변화하는 보안, 준비하는 조직'을 주제로 제24회 오피스키퍼 보안세미나를 개최했다고 1일 밝혔다. KT와 토스페이먼츠 보안 책임자, 한국인터넷진흥원(KIS...]]></description>
+			<pubDate>Tue, 01 Dec 2026 15:43:02 +0900</pubDate>
+			<description><![CDATA[씨에스리는 이춘식 대표가 '제27회 소프트웨어 산업인의 날' 기념식에서 부총리 표창을 받았다고 1일 밝혔다. 과학기술정보통신부가 주최하는 소프트웨어 산업인의 날은 국내 소프트웨어 산업 발전에 기여한 유공자를 포상하고, 산업 종사자들의 성과를 격려하는 행사다. 씨에스리는 소프트웨어 기술과 데이터 분석 역량을 바탕으로 기업과 공공기관의 디지털 전환을 지원한 전문 기업이다. 데이터 수집·관리·분석부터 업무 자동화와 인공지능(AI)까지 다양한 분야 기...]]></description>
 		</item>
 		<item>
-			<title>더존비즈온·택스워치, &apos;택스 인 윈터&apos; 발간…두 번째 시즌 매거진</title>
-			<link>https://www.etnews.com/20261201000308</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000308</guid>
+			<title>메가존클라우드, AWS &apos;올해의 AI 컨설팅 파트너&apos; 글로벌 부문 수상…韓 기업 최초</title>
+			<link>https://www.etnews.com/20261201000379</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000379</guid>
 			<author>강성전</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 14:31:52 +0900</pubDate>
-			<description><![CDATA[더존비즈온은 세무 전문 계열 미디어 택스워치와 함께 시즌 웹 매거진 '택스 인 윈터(TAX in Winter)' 2026년 겨울호를 발간했다고 1일 밝혔다. 이번 겨울호는 지난 9월 가을호에 이은 두 번째 시즌 매거진이다. 36페이지 분량의 웹 매거진으로 제작됐다. 더존 고객 기업과 전국 세무회계사무소에 무료 배포되며 연말 결산과 새해 세무 일정을 앞둔 실무자와 세무회계에 관심 있는 직장인이 바로 참고할 수 있는 콘텐츠를 담았다. 겨울호는 총...]]></description>
+			<pubDate>Tue, 01 Dec 2026 15:42:43 +0900</pubDate>
+			<description><![CDATA[메가존클라우드가 아마존웹서비스(AWS) 파트너 어워드에서 글로벌 '올해의 인공지능(AI) 컨설팅 파트너'로 선정됐다. 한국 기업이 해당 어워드에서 글로벌 부문을 수상한 것은 처음이다. 메가존클라우드는 미국 라스베이거스에서 지난달 30일(현지시간) 열린 AWS의 연례 콘퍼런스 'AWS 리인벤트 2026' 파트너 어워드 갈라에서 글로벌 부문 '올해의 AI 컨설팅 파트너' 단독 수상자로 선정됐다고 1일 밝혔다. AWS 파트너 어워드 글로벌 부문에서...]]></description>
 		</item>
 		<item>
-			<title>[AIx소프트웨이브 2026] 에버스핀, AI 해킹 대응 &apos;동적 방어&apos; 기술 선보여...</title>
-			<link>https://www.etnews.com/20261201000300</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000300</guid>
-			<author>정동수</author>
+			<title>서울디지털대, 2027학년도 신·편입생 모집</title>
+			<link>https://www.etnews.com/20261201000373</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000373</guid>
+			<author>김현민</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 14:28:18 +0900</pubDate>
-			<description><![CDATA[AI 사이버보안 기업 에버스핀(대표 하영빈)이 오는 2일부터 4일까지 서울 코엑스 A홀에서 열리는 'AI x SOFTWAVE 2026(제11회 대한민국 소프트웨어대전)'에 참가해 생성형 AI를 악용한 웹 해킹과 자동화 공격에 대응하는 웹 보안 솔루션 '에버세이프 웹(Eversafe Web)'을 선보인다. 최근 인공지능(AI) 기술 발전과 함께 사이버 공격의 진입장벽은 낮아지고 공격 속도와 규모는 확대되는 추세다. 특히 국내 금융권 침해사고 과정...]]></description>
+			<pubDate>Tue, 01 Dec 2026 15:35:12 +0900</pubDate>
+			<description><![CDATA[서울디지털대학교가 2027학년도 1학기 신·편입생을 모집한다. 모집 학과는 신설되는 주식학과와 건축공간디자인학과를 포함한 14개 학부·38개 학과다. 국내 최초 사이버대학인 서울디지털대는 온라인 교육 운영 경험을 바탕으로 직장인과 성인 학습자가 일과 학업을 병행할 수 있는 교육환경을 제공하고 있다. 최근에는 AI·디지털 실무교육과 전공 간 융합교육을 확대하고, 산업과 사회 변화에 대응한 교육과정을 운영하고 있다. 대표 신설 학과인 주식학과는 기...]]></description>
 		</item>
 	</channel>
 </rss>
