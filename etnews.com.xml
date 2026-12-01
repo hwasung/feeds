@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 01 Dec 2026 12:30:54 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 13:30:50 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>티쓰리큐, AX 플랫폼 &apos;EDPP&apos; 대한민국 SW기술 대상 수상</title>
+			<link>https://www.etnews.com/20261201000213</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261201000213</guid>
+			<author>윤건일</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 01 Dec 2026 12:35:11 +0900</pubDate>
+			<description><![CDATA[티쓰리큐(대표 박병훈)는 디지털 및 인공지능 전환(DX·AI) 플랫폼인 'EDPP'로 2026 대한민국 SW기술대상에서 최고상인 대상(부총리 겸 과학기술정보통신부 장관상)을 수상했다고 밝혔다. EDPP는 조직 내외부에 분산된 정형·비정형·멀티모달 데이터를 수집·분석하고 지식 자산으로 전환해 실제 업무 혁신과 의사결정을 지원하는 AI 에이전트 플랫폼이다. 데이터 수집부터 지식화, AI 모델 학습 및 활용, AI Agent 개발·배포·운영까지 전주...]]></description>
+		</item>
 		<item>
 			<title>[AIx소프트웨이브 2026] 글로벌 유니콘 ERP 오두(Odoo), 솔바인드9과 소프트웨이브 참가…AI 기반 다중 법인 통합관리 공개</title>
 			<link>https://www.etnews.com/20261201000204</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
 			<description><![CDATA[“지역별 강점을 바탕으로 차별화된 데이터센터 육성이 필요합니다.” 배일권 세종특별자치시 행정부시장은 11월 30일 정부세종컨벤션센터에서 열린 '2026 데이터센터 서밋 in 충청' 패널 토론에서 수도권 중심으로 발전해 온 데이터센터 지역 분산의 중요성을 이같이 설명했다. 이번 행사는 지역 거점 데이터센터 발전 전략을 모색하기 위해 전자신문과 한국데이터센터연합회가 공동 개최했다. 배 부시장은 공공 분야에서 세종을 AI 실증 거점으로 키우는 방안을...]]></description>
-		</item>
-		<item>
-			<title>클라우데라, 데이터 옮기지 않고 AI 에이전트 활용하는 &apos;마우이&apos; 출시</title>
-			<link>https://www.etnews.com/20261201000196</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261201000196</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 01 Dec 2026 11:54:42 +0900</pubDate>
-			<description><![CDATA[클라우데라가 기업 데이터를 외부 클라우드로 옮기지 않고도 인공지능(AI) 에이전트를 활용할 수 있는 서비스를 내놨다. 데이터가 저장된 기존 시스템에서 자연어로 업무를 요청하면 여러 AI 에이전트가 역할을 나눠 작업을 수행한다. 기업은 데이터 이전에 따른 비용과 보안 부담을 줄이면서 데이터 분석과 관리 업무에 AI를 적용할 수 있다. 클라우데라는 1일 대화형 AI 인터페이스 '클라우데라 마우이'를 출시했다고 밝혔다. 마우이는 클라우데라의 하이브리...]]></description>
 		</item>
 	</channel>
 </rss>
