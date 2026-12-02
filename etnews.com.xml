@@ -4,8 +4,71 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 02 Dec 2026 14:31:01 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 02 Dec 2026 15:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>개인정보 분쟁조정위원장에 최경진 가천대 교수…위원 24명으로 확대</title>
+			<link>https://www.etnews.com/20261202000232</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000232</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 15:00:00 +0900</pubDate>
+			<description><![CDATA[개인정보보호위원회가 개인정보 유출·침해 피해자의 권리구제를 담당하는 개인정보 분쟁조정위원회의 새 위원장을 위촉하고 위원 규모를 기존 20명에서 24명으로 확대했다. 개인정보위는 최경진 가천대 법과대학 교수를 신임 개인정보 분쟁조정위원장으로 위촉했다고 2일 밝혔다. 신임 위원 6명도 함께 위촉했다. 임기는 2028년 12월 1일까지 2년이다. 최 신임 위원장은 한국정보법학회장과 인공지능법학회장, 개인정보 미래포럼 위원으로 활동하며 개인정보 보호...]]></description>
+		</item>
+		<item>
+			<title>헥사랩스, 화이트햇 해커 김지환 연구소장 영입… “AI 보안기업 도약”</title>
+			<link>https://www.etnews.com/20261202000349</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000349</guid>
+			<author>윤건일</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 14:45:23 +0900</pubDate>
+			<description><![CDATA[헥사랩스는 사이버 보안 기술 경쟁력 강화를 위해 김지환 연구소장을 영입했다고 2일 밝혔다. 김 신임 연구소장은 사이버 보안 전문가로 세계 최고 권위 해킹방어대회인 데프콘(DEFCON) CTF에서 2024년 3위, 2026년 2위를 기록한 팀의 일원으로 활동한 바 있다. 국제 해킹방어대회에서 다수 우승했으며, 국내에서는 2023년 사이버공격방어대회(CCE) 종합우승과 함께 화이트햇 콘테스트(Whitehat Contest), CCE 등 다수의 문제...]]></description>
+		</item>
+		<item>
+			<title>서울시, 278만개 데이터 항목 분석해 &apos;행정 표준사전&apos; 만들었다</title>
+			<link>https://www.etnews.com/20261202000326</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000326</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 14:25:10 +0900</pubDate>
+			<description><![CDATA[서울시는 데이터 관리 비효율을 개선하기 위해 서울의 핵심 인프라인 344개 정보시스템의 메타데이터를 분석하고 지방자치단체 최초로 거대언어모델(LLM) 기반 '기관 데이터 표준사전'을 제정했다고 2일 밝혔다. 그동안 행정 정보시스템은 개별 사업단위로 구축·운영돼 같은 의미의 데이터라도 부서와 시스템마다 데이터베이스(DB) 컬럼 명칭과 저장형식이 달라 데이터를 연결하고 통합하는데 많은 시간과 비용이 소요됐다. 서울시는 11만 7234개 테이블과 약...]]></description>
+		</item>
+		<item>
+			<title>롯데이노베이트, KISA 얼굴인식 알고리즘 성능 인증 획득…비전 AI 기술력 입증</title>
+			<link>https://www.etnews.com/20261202000318</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000318</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 14:22:22 +0900</pubDate>
+			<description><![CDATA[롯데이노베이트는 얼굴인식 기술 '아이멤버 페이스온'이 한국인터넷진흥원(KISA)의 바이오인식시스템 시험인증을 획득했다고 2일 밝혔다. 아이멤버 페이스온은 바이오인식정보시험센터(K-NBTC)가 실시한 얼굴인식 알고리즘 성능 시험에서 정확도 100%를 기록해 인증 기준을 충족했다. 이 수치는 해당 시험에 사용된 평가 데이터와 시험 조건을 기준으로 측정한 결과다. 롯데이노베이트는 앞서 지능형 CCTV 분야에서도 침입·배회·쓰러짐·방화·마케팅 항목의...]]></description>
+		</item>
+		<item>
+			<title>[ET톡] 대구 청년 정착의 해법 &apos;스케일업&apos;</title>
+			<link>https://www.etnews.com/20261202000317</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000317</guid>
+			<author>정재훈</author>
+			<category>오피니언</category>
+			<pubDate>Wed, 02 Dec 2026 14:21:23 +0900</pubDate>
+			<description><![CDATA[대구시가 청년 소통 릴레이를 확대하고 청년특보를 신설하며 현장 목소리를 듣는 데 공을 들이고 있다. 청년 창업가의 애로사항을 듣고 정책 과제로 삼겠다는 취지는 반갑다. 하지만 해마다 '청년이 머무는 도시'를 외치는데도 청년이 대구를 떠나는 현실은 뼈아프다. 대구 청년(19~39세) 순유출 규모는 2021년 1만2076명에서 2025년 4664명으로 줄었지만 여전히 전체 순유출의 80% 이상이 청년층이다. 대구를 떠난 청년 10명 중 8명은 수도...]]></description>
+		</item>
+		<item>
+			<title>테라텍, &apos;2026 소프트웨이브&apos; 참가… K-AI·HPC 통합 솔루션 선보인다</title>
+			<link>https://www.etnews.com/20261202000294</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000294</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 14:04:27 +0900</pubDate>
+			<description><![CDATA[테라텍(대표 공영삼)은 국내 대표 소프트웨어 전시회인 '2026 소프트웨이브(Softwave 2026)'에 참가해 자사의 K-AI·HPC(고성능 컴퓨팅) 통합 솔루션과 관련 기술 역량을 선보인다고 2일 밝혔다. 테라텍은 이번 전시에서 글로벌 기술과 국내 기술 역량을 최적으로 통합한 K-AI·HPC 솔루션을 소개하고, 고객이 필요에 따라 직접 선택하고 발전시킬 수 있는 유연한 HPC 환경을 제시한다. 테라텍이 지향하는 K-AI·HPC는 단순한 시...]]></description>
+		</item>
+		<item>
+			<title>델-엔비디아, AI 데이터 플랫폼 고도화…처리 속도·보안 강화</title>
+			<link>https://www.etnews.com/20261202000293</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000293</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 14:04:21 +0900</pubDate>
+			<description><![CDATA[델 테크놀로지스가 엔비디아 그래픽처리장치(GPU) 가속 기술을 적용해 인공지능(AI) 에이전트가 활용하는 데이터의 처리 속도를 높인다. AI 에이전트가 권한을 벗어난 데이터에 접근하지 못하도록 보안 기능도 강화한다. 델은 엔비디아와 협력해 기업의 AI 데이터 준비·분석을 지원하는 '델 AI 데이터 플랫폼'을 고도화한다고 2일 밝혔다. 핵심은 AI에 필요한 데이터를 가공하고 분석하는 과정에서 GPU 활용을 확대하는 것이다. 델 자체 테스트에서 G...]]></description>
+		</item>
 		<item>
 			<title>아이티아이즈, 올해 특허 등록 3건·출원 12건 … 의료 AI 사업 기술 경쟁력 강화</title>
 			<link>https://www.etnews.com/20261202000287</link>
@@ -32,69 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 02 Dec 2026 13:28:31 +0900</pubDate>
 			<description><![CDATA[보안상 공개가 제한된 고정밀 지도 데이터를 암호화한 상태로 분석할 수 있는 기술이 개발됐다. 내년 상용화가 목표로 원본 데이터를 노출하지 않고도 국토 관리와 도시계획, 건설 설계 등에 공간정보를 활용할 수 있게 될 전망이다. 크립토랩은 서울대 산학협력단과 동형암호 기반 공간정보 분석 소프트웨어 라이브러리 '히어스(HEarth) v1.0'을 공동 개발했다고 2일 밝혔다. 동형암호는 데이터를 복호화하지 않고도 연산할 수 있는 암호 기술이다. 양 기...]]></description>
-		</item>
-		<item>
-			<title>AI 해킹방어대회 성료…안랩 &apos;드로퍼&apos;팀 종합우승</title>
-			<link>https://www.etnews.com/20261202000241</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000241</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 13:01:59 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 시대 사이버보안을 이끌 인재들이 한자리에 모여 해킹·방어 기술과 AI 활용 역량을 겨뤘다. 올해 AI 해킹방어대회에서는 안랩 소속 '드로퍼(Dropper)'팀이 종합우승을 차지했다. 과학기술정보통신부는 한국인터넷진흥원(KISA), 한국정보보호산업협회(KISIA)와 함께 '2026 AI 해킹방어대회(ACDC)' 시상식을 개최했다고 2일 밝혔다. 올해 대회 예선에는 총 260개팀, 1040명이 참가해 작년(187개팀·748명)보다...]]></description>
-		</item>
-		<item>
-			<title>“기업 AI 성과, 모델 성능·예산보다 보안·데이터 관리가 중요”</title>
-			<link>https://www.etnews.com/20261202000234</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000234</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 12:51:22 +0900</pubDate>
-			<description><![CDATA[기업의 인공지능(AI) 활용 성과를 좌우하는 핵심 요소로 AI 모델 성능이나 예산보다 보안·거버넌스 체계와 데이터 관리가 중요하다는 조사 결과가 나왔다. 그러나 AI 활용을 위해 데이터를 정비한 조직은 10곳 중 2곳에 불과했다. 파수 AI는 국내 주요 기업·기관의 AI·정보기술(IT)·보안 담당자 134명을 대상으로 조사한 '기업의 AI 활용 데이터 준비 실태' 보고서를 2일 공개했다. AI 성과를 결정하는 핵심 요소로 보안·거버넌스 체계(3...]]></description>
-		</item>
-		<item>
-			<title>에듀캔버스, AI 진로탐색을 현실 공간으로 확장…NFC·스마트키오스크 공급 본격화</title>
-			<link>https://www.etnews.com/20261202000231</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000231</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 12:36:31 +0900</pubDate>
-			<description><![CDATA[가상융합산업허브 입주기업인 인공지능(AI) 진로·커리어 에듀테크 기업 에듀캔버스가 자체 개발한 AI 진로탐색 솔루션 '알파지니(AlphaJini)'를 NFC 키링과 스마트키오스크에 탑재하며 진로교육의 접점을 온라인에서 실제 교육현장과 학생의 일상으로 확장하고 있다. 알파지니는 학생의 흥미와 적성, 진로 데이터를 기반으로 직업과 직무를 탐색하고 관련 콘텐츠와 직무체험까지 연결하는 진로·커리어 솔루션이다. 에듀캔버스는 기존 웹 기반 서비스에서 한...]]></description>
-		</item>
-		<item>
-			<title>AI 부정행위 끝까지 잡는다</title>
-			<link>https://www.etnews.com/20261202000022</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000022</guid>
-			<author>김상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 11:00:00 +0900</pubDate>
-			<description><![CDATA[과학기술정보통신부가 수능 등 국가공인시험의 AI 부정행위를 막기 위해 통신비밀보호법을 개정, 인터넷 로그 기록 보관기간을 기존 3개월에서 1년으로 늘리는 방안을 검토 중입니다. 부정행위자가 시험 도중 AI를 활용해 부정행위를 했는지를 시험 당시는 물론 끝나고도 색출하겠다는 것입니다. ▶ 동영상 콘텐츠는 더존비즈온 '원스튜디오'를 활용해 제작되었습니다....]]></description>
-		</item>
-		<item>
-			<title>파수 AI “기업 AI 성과 좌우하는 핵심 요소는 보안·데이터 관리”</title>
-			<link>https://www.etnews.com/20261202000107</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000107</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 10:08:42 +0900</pubDate>
-			<description><![CDATA[기업의 인공지능(AI) 활용 성과를 높이기 위해서는 AI 모델 성능이나 투자 규모보다 체계적인 보안·거버넌스와 데이터 관리가 중요하다는 조사 결과가 나왔다. 파수AI(대표 조규곤)는 국내 주요 기업과 기관의 AI·정보기술(IT)·보안 담당자 134명을 대상으로 실시한 설문조사 결과를 담은 보고서 '기업의 AI 활용 데이터 준비 실태: 최종, 진짜최종 사이, AI는 무엇을 읽고 있나'를 발표했다. 파수AI가 운영하는 연구조직 FDI리서치는 올해...]]></description>
-		</item>
-		<item>
-			<title>위세아이텍, 대구교통공사와 AI 기반 도시철도 운영 최적화 실증 협력</title>
-			<link>https://www.etnews.com/20261202000091</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000091</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 09:53:58 +0900</pubDate>
-			<description><![CDATA[엔드투엔드 인공지능(AI)·데이터 플랫폼 기업 위세아이텍(대표 김다산·이제동)은 대구교통공사와 AI·빅데이터 기반 도시철도 운영 최적화 기술의 현장 적용 및 실증을 위한 업무협약(MOU)을 맺었다고 2일 밝혔다. 협약은 위세아이텍이 주관하는 국가 연구개발사업인 '빅데이터 기반 철도 네트워크 설계 및 운영 최적화기술 개발'의 연구성과를 실제 도시철도 운영환경에서 검증하고, 기술의 실효성을 높이기 위해 추진됐다. 양 측은 대구교통공사의 운행계획과...]]></description>
-		</item>
-		<item>
-			<title>펜타시큐리티, 개발자 콘퍼런스 &apos;펜케이크 2026&apos; 개최</title>
-			<link>https://www.etnews.com/20261202000077</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000077</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 09:43:50 +0900</pubDate>
-			<description><![CDATA[사이버보안 전문기업 펜타시큐리티가 인공지능(AI) 기술의 실무 적용과 최신 사이버보안 기술을 공유하는 개발자 콘퍼런스를 개최한다. 펜타시큐리티는 4일 서울 여의도 FKI타워에서 제4회 개발자 콘퍼런스 '펜케이크(PENCAKE) 2026'을 개최한다고 2일 밝혔다. 올해 4회째를 맞는 펜케이크는 펜타시큐리티 개발 구성원들이 기술과 실무 경험을 공유하고 개발 역량 강화와 개발자 간 교류를 위해 마련한 사내 기술 콘퍼런스다. 올해는 'AI 네이티브(...]]></description>
 		</item>
 	</channel>
 </rss>
