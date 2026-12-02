@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 02 Dec 2026 17:31:00 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 02 Dec 2026 18:33:30 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[영상] AI·SW 기술 한자리에…&apos;AI X 소프트웨이브 2026&apos; 개막</title>
+			<link>https://www.etnews.com/20261202000498</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000498</guid>
+			<author>최순호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 17:19:08 +0900</pubDate>
+			<description><![CDATA[국내 인공지능(AI)과 소프트웨어(SW) 산업의 최신 기술과 동향을 한자리에서 살펴볼 수 있는 제11회 대한민국 소프트웨어 대전 'AI X 소프트웨이브 2026'이 2일 서울 강남구 코엑스 A홀에서 개막했다. 이번 행사에는 300여개 기업이 500여개 부스 규모로 참가해 AI 에이전트와 기업용 소프트웨어를 비롯해 클라우드, 데이터 분석, 정보보호 등 다양한 분야의 기술과 솔루션을 선보였다. 더존비즈온은 옴니이솔(OmniEsol), 아마란스10(...]]></description>
+		</item>
+		<item>
+			<title>[소프트웨이브 2026] “서비스·인프라·보안 SW가 AX 경쟁력 좌우”</title>
+			<link>https://www.etnews.com/20261202000446</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261202000446</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 02 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 경쟁의 무게중심이 기술 확보에서 산업 현장 적용으로 옮겨가면서 AI를 실제 업무와 서비스에 접목하고 안정적으로 운영하기 위한 소프트웨어(SW) 기술의 중요성이 커지고 있다. AI 서비스부터 인프라 운영, 보안까지 기업의 AI 전환(AX)을 뒷받침하는 SW 산업이 새로운 성장 기회를 맞았다. AI 산업의 변화와 국내 SW 기업의 기술 경쟁력을 조망하는 'AI x 소프트웨이브 2026'이 2일 서울 삼성동 코엑스에서 개막했다. 소프...]]></description>
+		</item>
 		<item>
 			<title>[소프트웨이브 2026] 세대·국경 허문 AI…미래 기술 체험의 장</title>
 			<link>https://www.etnews.com/20261202000334</link>
@@ -32,15 +50,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 02 Dec 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[인젠트·솔트룩스·지란지교소프트 등 소프트웨어(SW) 강소기업도 3일 서울 삼성동 코엑스에서 개막한 'AI x 소프트웨이브 2026'에서 주력 솔루션 알리기에 나섰다. 기업 내 축적돼 있는 데이터의 지식자산화부터 자체 AI 인프라 구축, 업무 특화 AI 에이전트 활용까지 기업 AI전환(AX)을 지원하는 AI 시대 맞춤형 SW로 참관객 눈길을 끌었다. 인젠트는 기업 데이터 관리 효율화와 지식자산화를 지원하는 전자문서관리(EDM) 솔루션과 전사 콘텐...]]></description>
-		</item>
-		<item>
-			<title>[소프트웨이브 2026] “서비스·인프라·보안 SW가 AX 경쟁력 좌우”…핵심 기술 총출동</title>
-			<link>https://www.etnews.com/20261202000446</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000446</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 경쟁의 무게중심이 기술 확보에서 산업 현장 적용으로 옮겨가면서 AI를 실제 업무와 서비스에 접목하고 안정적으로 운영하기 위한 소프트웨어(SW) 기술의 중요성이 커지고 있다. AI 서비스부터 인프라 운영, 보안까지 기업의 AI 전환(AX)을 뒷받침하는 SW 산업이 새로운 성장 기회를 맞았다. AI 산업의 변화와 국내 SW 기업의 기술 경쟁력을 조망하는 'AI x 소프트웨이브 2026'이 2일 서울 삼성동 코엑스에서 개막했다. 소프...]]></description>
 		</item>
 		<item>
 			<title>[소프트웨이브 2026] 오픈소스 페스티벌, 개발자 대회 &apos;역대 최다&apos; 출품</title>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 02 Dec 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[“어느 공정에서 불량이 몇 건 났나?” 작업자가 이렇게 물으면 인공지능(AI)이 생산 기록과 작업지시서를 찾아 답한다. 한우 사육 기간을 줄였을 때 온실가스를 얼마나 덜 배출하는지 계산하는 SW와 증시에 떠도는 소문의 근거를 따져보는 금융 AI도 전시장에 나왔다. 과학기술정보통신부와 정보통신산업진흥원(NIPA)은 2일 서울 삼성동 코엑스 A홀에서 개막한 'AI x 소프트웨이브 2026'에 공동관을 마련했다. 공동관에서는 XaaS 선도 프로젝트,...]]></description>
-		</item>
-		<item>
-			<title>[소프트웨이브 2026] 로봇과 오목 두고 AI와 대화…서울AI재단, 동행버스로 디지털 격차 좁힌다</title>
-			<link>https://www.etnews.com/20261202000280</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000280</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[로봇과 오목을 두고 키보드 없이 말로 생성형 인공지능(AI) 서비스를 이용할 수 있도록 돕는다. 서울AI재단은 '소프트웨이브 2026'에서 시민이 AI를 직접 경험하고 활용법을 익히는 '서울AI동행버스'를 선보였다. 서울AI동행버스는 복지관·경로당·공원 인근 등 서울시 내 어르신이 많이 방문하는 공간을 찾아가는 이동형 AI 체험·교육 서비스다. AI 기기를 접할 기회가 적은 시민에게 체험 기회를 제공해 기술 접근성을 높이고 디지털 활용 역량을...]]></description>
 		</item>
 	</channel>
 </rss>
