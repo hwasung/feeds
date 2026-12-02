@@ -4,8 +4,18 @@
 		<title>광평초등학교</title>
 		<link>https://school.gyo6.net/kwangpyunges/</link>
 		<description>광평초등학교</description>
-		<lastBuildDate>Tue, 24 Nov 2026 18:34:59 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 02 Dec 2026 18:37:37 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>교내 외부인 출입 관리 가이드라인</title>
+			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17046266&amp;mi=152224</link>
+			<guid isPermaLink="true">https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17046266&amp;mi=152224</guid>
+			<author>광평초등학교</author>
+			<pubDate>Wed, 02 Dec 2026 16:23:47 +0900</pubDate>
+			<description><![CDATA[<p>광평초등학교 외부인 출입 관리 가이드라인입니다.</p>
+<p>※ 자세한 내용은 아래 첨부파일을 참고하시기 바랍니다.</p>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>[안내] 제1회 양산청소년꿈키움대회(브롤 챔피언십) 참가팀 모집 안내</title>
 			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17035896&amp;mi=152224</link>
@@ -48,15 +58,6 @@
 			<author>광평초등학교</author>
 			<pubDate>Thu, 05 Nov 2026 14:55:59 +0900</pubDate>
 			<description><![CDATA[<p>2026.11.2. 광평초등학교 통학버스(1호차) 운행건에 대한 사과문입니다.</p><p>※ 자세한 내용은 아래 첨부파일을 확인 부탁드립니다.</p>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>2026 경북 온 가족 학교체육 한마당 운영</title>
-			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17011688&amp;mi=152224</link>
-			<guid isPermaLink="true">https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17011688&amp;mi=152224</guid>
-			<author>광평초등학교</author>
-			<pubDate>Fri, 30 Oct 2026 11:32:47 +0900</pubDate>
-			<description><![CDATA[<p><img src="https://school.gyo6.net/upload/editor/xFree/20261030/IMG_113224927.png" alt="IMG_113224927.png"/><br/></p>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
