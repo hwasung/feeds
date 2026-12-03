@@ -4,10 +4,142 @@
 		<title>지디넷코리아</title>
 		<link>http://zdnet.co.kr/</link>
 		<description>지디넷코리아</description>
-		<lastBuildDate>Thu, 03 Dec 2026 12:32:39 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 03 Dec 2026 13:32:37 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>퀄컴, 도쿄서 &apos;AI 이노베이터 프로그램 2026 데모 데이&apos; 개최</title>
+			<title>케이사인 &quot;KMS 솔루션에 한국형 양자내성암호 적용&quot;</title>
+			<link>https://zdnet.co.kr/view/?no=20261203132301</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203132301</guid>
+			<author>박광하 기자</author>
+			<category>케이사인</category>
+			<category>양자내성암호</category>
+			<category>PQC</category>
+			<category>KMS</category>
+			<category>보안/해킹</category>
+			<pubDate>Thu, 03 Dec 2026 13:24:36 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/03/10f162c145774de328a838d56fd5f2fa.jpg" alt=""><p>케이사인이 암호키 관리 솔루션 &apos;케이사인KMS(KSignKMS)&apos;에 양자내성암호(PQC)를 3단계로 적용하는 로드맵을 공개했다. PQC는 양자컴퓨터로도 풀기 어렵게 설계한 차세대 암호다.</p>
+<p>조현삼 케이사인 컨설팅사업부 팀장은 3일 서울 서초구 엘타워에서 열린 &apos;유티마코 트러스트코어 서울 2026&apos;에서 이런 내용의 사업 계획을 발표했다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/03/10f162c145774de328a838d56fd5f2fa.jpg" alt="조현삼 케이사인 컨설팅사업부 팀장이 3일 &apos;유티마코 트러스트코어 서울 2026&apos;에서 발표하고 있다.">
+<p>조 팀장은 &apos;제로트러스트의 마지막 퍼즐, 키&apos;라는 제목의 발표에서 암호키 관리의 중요성을 강조했다. 제로트러스트는 누구도 믿지 않고 항상 검증하는 보안 원칙이다. 인증과 접근통제를 강화해도 암호키가 유출되면 신뢰 체계가 무너질 수 있다는 설명이다. 키 유출 위협으로 ▲데이터베이스 관리자 ▲소스 파일에 키를 저장한 개발자 ▲전송 중 양자컴퓨터를 이용한 공개키 공격 등을 꼽았다.</p>
+<p>조 팀장은 암호화된 데이터를 먼저 수집한 뒤 양자컴퓨터로 해독하는 &apos;선수집후해독(HNDL)&apos; 위협도 짚었다. 공개키 암호인 RSA와 타원곡선암호가 무력화되는 시점(Q-Day)이 2030년대 초중반에 올 수 있다고 경고했다.</p>
+<p>케이사인이 제시한 로드맵은 3단계다. 1단계는 미국 국립표준기술연구소(NIST)가 정한 표준 알고리즘 적용이다. 암호 라이브러리를 업그레이드하고 키 교환 알고리즘 ML-KEM, 전자서명 알고리즘 ML-DSA와 SLH-DSA의 키를 생성부터 폐기까지 관리하는 기능을 더한다. 통신 구간에는 기존 방식과 PQC를 함께 쓰는 하이브리드 키 교환을 도입한다.</p>
+<p>2단계는 한국형 PQC KpqC 적용이다. KpqC는 지난해 1월 최종 선정된 NTRU+, SMAUG-T, HAETAE, AIMer 등 4개 알고리즘이다. 케이사인은 구현체를 확보해 표준 시험값으로 검증하고, 국가정보원 암호모듈 검증제도(KCMVP) 반영 여부를 확인한다. 관리 서버와 업무 서버 에이전트 사이 키 교환과 인증에 KpqC를 적용한다.</p>
+<p>3단계는 KpqC 국제 표준 등록이 끝난 뒤 통신 암호화 프로토콜(TLS) 키 교환과 외부 시스템 연동으로 적용 구간을 넓힌다.</p>
+<p>케이사인은 PQC 도입 배경으로 개정된 개인정보 보호법을 들었다. 개정법은 반복, 중대 위반에 한해 과징금 상한을 전체 매출의 3%에서 10%로 높여 지난 9월 11일 시행에 들어갔다. 사고 전 보안 투자를 입증하면 과징금 기준금액의 최대 40%까지 감경받는데, KMS 솔루션 도입을 그 사례로 제시했다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/03/7effc339bd001d2117532c9a9eef4bf3.jpg" alt="3일 &apos;유티마코 트러스트코어 서울 2026&apos; 현장.">
+<p><span style="letter-spacing: 0.8px;">케이사인은 </span><span style="letter-spacing: 0.8px;">유티마코의 국내 기술 파트너다. 2024년 4월 유티마코와 업무협약(MOU)을 맺고 KMS, 유티마코의 하드웨어 보안 모듈(HSM) 등을 묶은 패키지 플랫폼을 상품화</span><span style="letter-spacing: 0.8px;">했다. HSM은 암호키를 하드웨어로 보호하는 전용 장비다.</span></p>
+<p>올해 정보통신기획평가원(IITP)의 &apos;범국가 PQC 전환 핵심기술개발사업&apos; 주관기관으로 선정되기도 했다. 2029년 12월까지 총 52억 5000만원(정부지원금 45억원)을 들여 암호 전환 자동화 플랫폼을 개발하는 사업이다.</p>
+]]></description>
+		</item>
+		<item>
+			<title>SK하이닉스 2027년 정기 임원인사 명단</title>
+			<link>https://zdnet.co.kr/view/?no=20261203132401</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203132401</guid>
+			<author>이기종 기자</author>
+			<category>SK하이닉스</category>
+			<category>반도체ㆍ디스플레이</category>
+			<pubDate>Thu, 03 Dec 2026 13:24:01 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/11/19/7e5bce2e2f39c2031dfdfa64fb9e3aff.jpg" alt=""><p><span style="letter-spacing: 0.8px;">SK하이닉스가 인공지능(AI) 산업 성장을 주도하고 미래 성장 기반을 구축하기 위해 2027년 조직개편과 임원인사를 단행했다고 3일 밝혔다. 신규 선임 임원은 32명이다. 지난해 37명보다 </span><span style="letter-spacing: 0.8px;">5명 줄었다. </span></p>
+<p><span style="letter-spacing: 0.8px;"><b>□ 신규 선임 (32명)</b></span></p>
+<p><span style="letter-spacing: 0.8px;">강교택</span></p>
+<p>강세훈</p>
+<p>김남구</p>
+<p>김동욱</p>
+<p>김상철</p>
+<p>김혜리</p>
+<p>김호현</p>
+<p>나은성</p>
+<p>문대영</p>
+<p>문인준</p>
+<p>박재한</p>
+<p>박진택</p>
+<p>박창기</p>
+<p>송기희</p>
+<p>송영호</p>
+<p>송해룡</p>
+<p>심석보</p>
+<p>여민국</p>
+<p>유창준</p>
+<p>이동섭</p>
+<p>이소용</p>
+<p>이주희</p>
+<p>이화랑</p>
+<p>임상현</p>
+<p>임일영</p>
+<p>조승덕</p>
+<p>조호성</p>
+<p>최성욱</p>
+<p>한영훈</p>
+<p>허영식</p>
+<p>홍승훈</p>
+<p>황유진</p>
+<img src="https://image.zdnet.co.kr/2026/11/19/7e5bce2e2f39c2031dfdfa64fb9e3aff.jpg" alt="SK하이닉스의 용인 반도체 클러스터 조감도(사진=SK하이닉스)">
+]]></description>
+		</item>
+		<item>
+			<title>DN솔루션즈, 공작기계·적층제조 기술로 정부 포상</title>
+			<link>https://zdnet.co.kr/view/?no=20261203124916</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203124916</guid>
+			<author>진운용 기자</author>
+			<category>DN솔루션즈</category>
+			<category>공작기계</category>
+			<category>적층기술</category>
+			<category>정부 포상</category>
+			<category>2026 기계로봇산업 발전유공 포상식</category>
+			<category>산업통상부</category>
+			<category>IT 일반</category>
+			<pubDate>Thu, 03 Dec 2026 13:09:49 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/03/9069a937efc4e4b61925c51995b202ae.jpg" alt=""><p>DN솔루션즈가 공작기계 개발과 적층제조 사업 담당자가 정부 포상을 받았다고 3일 밝혔다. </p>
+<p>하현표 상무는 지난달 24일 산업통상부 주관 &apos;2026 기계로봇산업 발전유공 포상식&apos;에서 국무총리표창을 받았다. </p>
+<p><span style="letter-spacing: 0.8px;">하 상무는 26년간 공작기계 선행연구와 고부가가치 장비 개발에 매진하며 국내 공작기계 기술 자립을 이끌었다. 국내 최초 리니어 모터 기반 고속 5축 가공기 상용화에 참여했고, 일본산 초정밀 정삭장비를 대체하는 HSP 8000 개발을 주도했다. </span><span style="letter-spacing: 0.8px;">최근에는 2축 포크 타입 헤드 국산화와 핵심 컴포넌트 모듈화 개발을 추진해 원가 절감과 공급망 안정화에 기여했다. </span></p>
+<img src="https://image.zdnet.co.kr/2026/12/03/9069a937efc4e4b61925c51995b202ae.jpg" alt="정부 포상을 받은 DN솔루션즈의 하현표 상무(좌), 권순효 파트장(우). (사진=DN솔루션즈)">
+<p><span style="letter-spacing: 0.8px;">권순효 </span><span style="letter-spacing: 0.8px;">파트장은 지난 2일 &apos;2026 3D융합산업인의 밤&apos;에서 적층제조 산업발전 유공자로 선정돼 과학기술정보통신부 장관표창을 수상했다. 17년 이상 적층제조 분야 전문성을 쌓은 권 파트장은 금속 적층제조(L-PBF) 사업 진출과 국산장비 상용화 기반 구축을 위해 노력</span><span style="letter-spacing: 0.8px;">했다. </span></p>
+<p>또한 적층제조 후가공 한계를 해결하기 위해 적층제조와 절삭가공을 연계한 AM2CNC 통합 제조 솔루션 구축에 참여했다. 권순효 파트장은 금속 적층제조 양산 가능성을 높이고 국내 산업 생태계 확대에 기여했다는 평가를 받았다.</p>
+<p>DN솔루션즈는 "이번 수상은 공작기계와 적층제조 분야에서 기술 역량을 인정받은 결과"라며 "제조업 경쟁력 강화를 위한 기술 개발에 힘쓰겠다"고 말했다. </p>
+]]></description>
+		</item>
+		<item>
+			<title>덕산네오룩스, 성평등가족부 &apos;가족친화인증&apos; 획득</title>
+			<link>https://zdnet.co.kr/view/?no=20261203125103</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203125103</guid>
+			<author>이기종 기자</author>
+			<category>덕산</category>
+			<category>덕산네오룩스</category>
+			<category>OLED</category>
+			<category>반도체ㆍ디스플레이</category>
+			<pubDate>Thu, 03 Dec 2026 13:07:01 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/03/4a571d3a55d99bf3b2e66e85ec985bb5.png" alt=""><p><span style="letter-spacing: 0.8px;">유기발광다이오드(OLED) 재료업체 덕산네오룩스가 성평등가족부로부터 &apos;가족친화인증&apos;을 받았다고 3일 밝혔다. </span></p>
+<p><span style="letter-spacing: 0.8px;">가족친화인증은 자녀출산·양육지원, 유연근무 등 가족친화제도를 모범적으로 운영하는 기업과 기관을 인증하는 제도다. </span><span style="letter-spacing: 0.8px;">덕산네오룩스는 올해 처음 인증을 신청해 제도·문서를 점검하는 서류 심사와, 경영진·직원 인터뷰 등 현장 심사를 통과했다. 인증 기간은 2029년 11월 30일까지 3년이다. </span></p>
+<p><span style="letter-spacing: 0.8px;">덕산네오룩스는 "심사 과정에서 자녀출산·양육지원 제도가 좋은 평가를 받았다"며 "직원 인터뷰에서도 만족도가 전반적으로 높았</span><span style="letter-spacing: 0.8px;">고, 육아휴직과 출산휴가를 편하게 쓸 수 있는 분위기가 긍정적으로 평가됐다"고 설명했다. 이어 "배우자 출산휴가 이용률은 100%, 연차 사용률은 97%"라고 </span><span style="letter-spacing: 0.8px;">덧붙였다. </span></p>
+<img src="https://image.zdnet.co.kr/2026/12/03/4a571d3a55d99bf3b2e66e85ec985bb5.png" alt="(사진=덕산네오룩스)">
+<p><span style="letter-spacing: 0.8px;">직원 만족도가 높은 제도는 장기근속자 휴가(DS 리프레시)와 월세 지원, 유연근무제 등이다. 덕산네오룩스는 출산·육아 지원금, 난임 휴가, 임신기 근로시간 단축, 자기계발 지원, 가족 휴양시설 지원 등 일과 가정 양립을 돕는 제도를 운영 중이다.</span></p>
+<p>가족친화인증 기업은 정부·공공기관 사업 참여 시 가점 등 혜택을 받는다. 덕산네오룩스는 이번 인증을 채용공고와 회사 소개자료 등에 활용해 우수인재를 확보할 계획이다. </p>
+<p>덕산네오룩스는 "임직원이 일과 가정을 함께 지킬 수 있는 환경을 만들기 위해 노력한 결과"라며 "앞으로도 구성원이 만족하며 오래 일할 수 있는 일터를 만들겠다"고 말했다. </p>
+]]></description>
+		</item>
+		<item>
+			<title>美 하원 외교위원장 &quot;엔비디아 우회수출, 상무부 감독 소홀 탓&quot;</title>
+			<link>https://zdnet.co.kr/view/?no=20261203115850</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203115850</guid>
+			<author>권봉석 기자</author>
+			<category>악시오스</category>
+			<category>엔비디아</category>
+			<category>젠슨 황</category>
+			<category>브라이언 마스트</category>
+			<category>IT 일반</category>
+			<pubDate>Thu, 03 Dec 2026 12:40:00 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/11/24/4d987ae26aa104ae9bf9599cb3724928.jpg" alt=""><p>브라이언 마스트 미국 하원 외교위원장이 2일(현지시간) 미국 악시오스와 인터뷰에서 "젠슨 황 최고경영자(CEO)가 중국 공산당 정권과 연계된 컴퓨팅 프로젝트에 수년간 관여해 왔다"며 "이번 논란이 젠슨 황 CEO와 앨리스 황의 관계에 국한되지 않는다"고 강조했다.</p>
+<p>그는 1일 진행된 비공개 브리핑에서 젠슨 황 CEO가 선서 후 증언한 내용에 대해서도 "믿기 어려운(unbelievable)" 수준이라고 평가했다.</p>
+<p>반면 2일 증언한 팀 테터 엔비디아 법무총괄에 대해 "매우 솔직했다"고 평가했다.</p>
+<img src="https://image.zdnet.co.kr/2026/11/24/4d987ae26aa104ae9bf9599cb3724928.jpg" alt="브라이언 마스트 미 하원 외교위원장(공화당). (사진=의원실)">
+<p>그는 미국의 기술적 우위를 유지하려면 최첨단 기술을 중국에 판매해서는 안 된다는 입장을 재확인했다. 또 제프 케슬러 상무부 차관이 엔비디아의 수출통제 회피를 사실상 도왔다고 주장했다.</p>
+<p>그는 "제프 케슬러 차관이 엔비디아가 수출통제를 우회하거나 회피하도록 지원하고, 반도체 밀수 의혹과 규제상 허점을 제대로 조사하지 않았다"고 비판했다.</p>
+<p>미국 상무부는 브라이언 마스트 위원장의 주장을 반박했다. 상무부는 3일 성명을 통해 "케슬러 차관이 수출통제를 역대 어느 때보다 강화했으며, 위반에 대한 제재 규모도 2024년 1600만 달러에서 2025년 3억 2400만 달러로 18배 이상 늘었다"고 밝혔다.</p>
+<p>CNBC에 따르면 젠슨 황 CEO에 이어 하워드 러트닉 미국 상무장관도 오는 17일 상원 은행위원회 비공개 청문회에 출석 예정이다.</p>
+]]></description>
+		</item>
+		<item>
+			<title>퀄컴, 韓·日·싱가포르 스타트업 15곳에 엣지 AI 솔루션 지원</title>
 			<link>https://zdnet.co.kr/view/?no=20261203114333</link>
 			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203114333</guid>
 			<author>권봉석 기자</author>
@@ -711,137 +843,6 @@
 <p>AMD 프리싱크 프리미엄과 베사 어댑티브 싱크를 지원해 화면 잘림이나 끊김 현상을 최소화할 수 있다. 영상 입력 단자는 HDMI 2.1 2개, 디스플레이포트 1.4 등 3개다.</p>
 <p>아이디어패드5 투인원은 우발적 손상 보장(ADP)과 프리미엄 케어 서비스를 각각 1년간 제공한다. 아이디어센터 AIO ARR9 시리즈는 1년간 온사이트 서비스를 지원하며, 로크 25-10은 3년 품질 보증과 픽업 수리 서비스를 제공한다.</p>
 <p>신제품 3종의 가격은 미정.</p>
-]]></description>
-		</item>
-		<item>
-			<title>모빌린트, 자체 NPU 기반 에지·온프레미스 AI 추론시장 공략 가속</title>
-			<link>https://zdnet.co.kr/view/?no=20261203090608</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203090608</guid>
-			<author>전화평 기자</author>
-			<category>모빌린트</category>
-			<category>AI반도체</category>
-			<category>NPU</category>
-			<category>온프레미스</category>
-			<category>반도체</category>
-			<category>서비스</category>
-			<category>서버</category>
-			<category>가속기</category>
-			<category>기반</category>
-			<category>시장</category>
-			<category>반도체ㆍ디스플레이</category>
-			<pubDate>Thu, 03 Dec 2026 09:36:42 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/03/ae163d1965c9f93979021ffba05fa1ce.jpg" alt=""><p>인공지능(AI) 반도체 기업 모빌린트가 자체 개발한 신경망처리장치(NPU)를 기반으로 온디바이스 AI부터 온프레미스 AI 서버까지 제품군을 확장하며 국내외 AI 추론 시장 공략을 본격화하고 있다. </p>
-<p>모빌린트는 자체 설계한 고성능 NPU &apos;에리스(ARIES)&apos;를 바탕으로 산업용 에지 디바이스에서 서버급 AI 연산 인프라까지 아우르는 제품 라인업을 구축했다고 3일 밝혔다.</p>
-<p>최근 AI 산업 무게중심이 모델 학습에서 실제 서비스 구현을 위한 추론으로 이동하면서 연산 성능과 전력 효율, 구축·운영비용 절감 역량이 핵심 경쟁력으로 부상한 데 따른 행보다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/03/ae163d1965c9f93979021ffba05fa1ce.jpg" alt="(사진=모빌린트)">
-<p>대표 AI 가속기 &apos;MLA100&apos;은 25W 전력에서 최대 160 TOPS(초당 1조 회 연산) 연산 성능을 지원한다. 서버용 AI 가속기 &apos;MLA400&apos;은 에리스 NPU 4개를 탑재해 최대 640 TOPS 연산 성능을 낸다. 표준 PCIe 인터페이스를 기반으로 기존 서버 시스템과 연계할 수 있고, 복수 가속기를 조합해 서비스 규모에 맞는 AI 추론 인프라를 구성할 수 있다. </p>
-<p>모빌린트의 서버용 AI 반도체는 실제 공공 인프라 구축 현장에 투입되고 있다. AI 영상분석 기업 인텔리빅스와 한국도로공사의 공공 AI CCTV 전환사업에 참여해 서버용 AI 가속기 MLA400과 AI 추론 서버를 공급 중이다. 해당 사업을 통해 <span style="letter-spacing: 0.8px;">전국 고속도로에 있는 약 4000대의 CCTV를 지능형 관제체계로 전환할 예정이다. </span></p>
-<p><span style="letter-spacing: 0.8px;">공공조달 판로도 넓혔다. 모빌린트는 최근 AI 추론 서버 &apos;MLS-H106&apos;의 조달청 혁신장터 등록을 마쳤다. MLS-H106은 MLA100 6개를 탑재한 2U 랙마운트형 서버다. 총 96GB 가속기 메모리를 기반으로 실시간 영상 분석부터 생성형 AI 서비스까지 추론 환경을 지원한다. 기존 에지 AI 시스템 &apos;MLX-A1&apos;과 가속기 &apos;MLA100&apos;에 이어 서버 제품까지 공공조달 라인업에 추가됐다. </span></p>
-<p><span style="letter-spacing: 0.8px;">모빌린트는 반도체 설계부터 하드웨어 시스템, 소프트웨어 개발도구(SDK) &apos;qb&apos;까지 풀스택 기술력을 바탕으로 초저전력 AI 시스템온칩(SoC) &apos;레귤러스(REGULUS)&apos;를 적용한 로봇·소형 디바이스부터 기업용 온프레미스 AI 서버까지 대응 영역을 넓히고 있다.</span></p>
-<p>윤상현 모빌린트 최고전략책임자(CSO)는 "AI 추론 시장 경쟁력은 단순한 연산 성능을 넘어 고객이 필요한 AI 서비스를 얼마나 효율적으로 구현하고 운영할 수 있느냐에 달려 있다"며 "고속도로 관제, 국방, 컨택센터, 데이터센터 등 현장에 공급한 서버를 바탕으로 온프레미스 AI 서버 시장에서 국산 NPU 도입을 본격 확대하겠다"고 말했다. </p>
-]]></description>
-		</item>
-		<item>
-			<title>삼성전자, CES 2027 개막 전 &apos;더 퍼스트 룩&apos; 개최… DX부문 비전 공개</title>
-			<link>https://zdnet.co.kr/view/?no=20261203085559</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203085559</guid>
-			<author>전화평 기자</author>
-			<category>삼성전자</category>
-			<category>CES</category>
-			<category>미국</category>
-			<category>퍼스트룩</category>
-			<category>가전</category>
-			<category>DX부문</category>
-			<category>홈/모바일</category>
-			<pubDate>Thu, 03 Dec 2026 09:24:23 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/03/dff9ef59ff1647bc18151f2a0258dc69.jpg" alt=""><p>삼성전자가 내년 1월 미국 라스베이거스에서 열리는 &apos;CES 2027&apos; 개막에 앞서 단독 행사 &apos;더 퍼스트 룩(The First Look)&apos;을 열고 디바이스경험(DX) 부문 미래 청사진을 선보인다. </p>
-<p>삼성전자는 CES 2027 개막 이틀 전인 내년 1월 4일 오후 7시(현지시간, 한국시간 1월 5일 낮 12시) 미국 라스베이거스 윈 호텔(Wynn and Encore Las Vegas)에서 프레스 컨퍼런스를 개최하고 &apos;더 퍼스트 룩&apos;의 막을 올린다고 3일 밝혔다. </p>
-<img src="https://image.zdnet.co.kr/2026/12/03/dff9ef59ff1647bc18151f2a0258dc69.jpg" alt="삼성전자, 더 퍼스트룩 2027 개최.(사진=삼성전자)">
-<p>내년으로 2회째인 더 퍼스트 룩은 새해 시작과 함께 TV·가전·모바일을 하나로 연결한 맞춤형 라이프스타일 경험을 가장 먼저 공개하는 자리다. 프레스 컨퍼런스에서는 노태문 삼성전자 대표이사 사장이 대표 연사로 발표한다. 이원진 영상디스플레이사업부장 사장과 김철기 생활가전사업부장 부사장 등이 각 사업 방향을 발표할 예정이다.</p>
-<p>삼성전자는 고객 삶의 동반자로 거듭나기 위한 혁신 기술과 신제품을 공개할 계획이다. 이날 공개한 더 퍼스트 룩 초대장에는 영문 &apos;i&apos;를 중심으로 빛이 확산되는 모습을 형상화해, 인공지능(AI) 혁신으로 사용자 삶의 가능성을 확대한다는 의미를 담았다. 내년에 선보일 AI 기반 TV 신제품의 새로운 경험도 함께 암시했다.</p>
-<p>이번 행사는 삼성전자 뉴스룸과 공식 유튜브 채널, 삼성 TV 플러스에서 생중계<span style="letter-spacing: 0.8px;">한다. 부대행사와 전시는 현지시간 1월 7일까지 </span><span style="letter-spacing: 0.8px;">이어진다. </span></p>
-]]></description>
-		</item>
-		<item>
-			<title>신성이엔지, CDP 기후변화 B등급 2년 연속 획득</title>
-			<link>https://zdnet.co.kr/view/?no=20261203091413</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203091413</guid>
-			<author>장경윤 기자</author>
-			<category>신성이엔지</category>
-			<category>CDP</category>
-			<category>환경정보</category>
-			<category>온실가스</category>
-			<category>스마트팩토리</category>
-			<category>태양광</category>
-			<category>재생에너지</category>
-			<category>클린룸</category>
-			<category>HVAC</category>
-			<category>반도체ㆍ디스플레이</category>
-			<pubDate>Thu, 03 Dec 2026 09:19:15 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/03/fdb72454d109d3d91dd9af71d30da1be.png" alt=""><p>신성이엔지가 글로벌 환경정보 공개 비영리기구 CDP(Carbon Disclosure Project)의 2026년 기후변화 평가에서 2년 연속 &apos;B(관리)&apos; 등급을 받았다고 3일 밝혔다.</p>
-<p>CDP는 2000년 영국에서 설립한 비영리 국제기구로, 기업과 지방정부 환경정보 공개 시스템을 운영한다. </p>
-<p>2025년 기준 2만 2100여 개 기업이 CDP를 통해 환경정보를 공개했다. 이 정보는 투자자와 고객사, 금융기관이 기업의 환경 리스크를 판단하는 자료로 쓰인다. 등급은 리더십(A/A-), 관리(B/B-), 인식(C/C-), 공개(D/D-) 등 4단계 8개로 나뉜다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/03/fdb72454d109d3d91dd9af71d30da1be.png" alt="(사진=CDP)">
-<p><span style="letter-spacing: 0.8px;">신성이엔지는 이번 평가에서 </span><span style="letter-spacing: 0.8px;">종합 등급을 유지하면서 </span><span style="letter-spacing: 0.8px;">16개 세부평가 항목 중 4개 부문에서 등급이 올랐다. 사업전략 부문은 B에서 A로 두 단계 상승했다. 기후위험과 기회요인이 사업전략, 재무계획과 어떻게 연결되는지 구체적으로 제시한 점이 주효했다고 회사 측은 설명했다. </span></p>
-<p><span style="letter-spacing: 0.8px;">목표 부문도 B에서 A-로 올랐다. 이번 응답에서는 기존 장기 온실가스 감축목표에 2030년 중간목표(기준연도 2022년 대비 50% 감축)를 추가하고, 단계별 감축 방향을 제시했다. </span></p>
-<p>스코프(<span style="letter-spacing: 0.8px;">Scope) 1·2 배출량 부문은 B-에서 B로 개선됐다. 추가 배출원을 산정 범위에 포함하고 활동자료, 배출계수, 산정방법, 재산정 등 산정 근거를 보강해 데이터 신뢰도를 높였다. </span><span style="letter-spacing: 0.8px;">검증 부문도 C에서 B로 개선되며 &apos;관리&apos; 수준에 진입했다. </span></p>
-<p><span style="letter-spacing: 0.8px;">현장 감축 활동도 이어가고 있다. 용인 스마트팩토리는 자가 태양광 발전설비로 전체 전력 사용량의 17%를 재생에너지로 충당하고 있다. 조업시간(8시간) 기준으로는 전력 수요 대비 태양광 발전 비율이 48%에 달해 스코프 </span><span style="letter-spacing: 0.8px;">2 배출 감축 효과를 높이고 있다. 여기에 고효율 클린룸·HVAC 솔루션, 에너지 절감형 공조 기술, 고성능 FFU·EFU 등 친환경 제품으로 고객사 탄소 감축을 지원하고 있다.</span></p>
-<p>회사는 스코프 3(공급망 등 간접배출) 관리 범위를 확대하는 등 환경경영을 고도화할 계획이다. 각 부서의 사업활동, 투자계획, 재무영향이 공시에 구체적으로 반영되도록 부서 간 협업체계도 강화한다.</p>
-<p>신성이엔지 관계자는 "이번 평가는 기후 리스크를 사업전략과 연계하고 2030년 중간 감축목표를 세우는 등 환경경영 내실을 다진 결과"라며 "앞으로도 회사의 실제 활동과 성과를 투명하게 공개하고, 감축목표 이행과 기후변화 대응 역량 강화에 힘쓰겠다"고 말했다. </p>
-]]></description>
-		</item>
-		<item>
-			<title>후지필름, 미러리스 카메라 신제품 &apos;X-T6&apos; 공개</title>
-			<link>https://zdnet.co.kr/view/?no=20261203091523</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203091523</guid>
-			<author>권봉석 기자</author>
-			<category>후지필름</category>
-			<category>미러리스 카메라</category>
-			<category>APS-C</category>
-			<category>X-T6</category>
-			<category>홈/모바일</category>
-			<pubDate>Thu, 03 Dec 2026 09:16:20 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/03/6b2870e2b2e991b4670abf3f55a21198.jpg" alt=""><p>후지필름이 2일(현지시간) 글로벌 신제품 발표 행사 &apos;X 서밋 파리 2026&apos;에서 6세대 X시리즈 미러리스 카메라 &apos;X-T6&apos;과 중망원 렌즈 신제품 &apos;후지논 XF50-140mmF2.8 R LM OIS WR Ⅱ&apos;를 공개했다.</p>
-<p>X-T6는 4020만 화소, APS-C(23.5×15.7mm) 이면조사형 &apos;X-트랜스 CMOS 6 HR&apos; 센서와 X-프로세서 6 영상처리엔진을 탑재했다.</p>
-<p>X-트랜스 CMOS 6 HR 센서는 오토포커스(AF)용 위상차 검출용 화소에 적·녹·청색 빛에 모두 민감하게 반응하는 고감도 화이트 화소를 적용했다. X-프로세서 6도 기존 제품 대비 처리 성능을 20% 높였다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/03/6b2870e2b2e991b4670abf3f55a21198.jpg" alt="6세대 X시리즈 미러리스 카메라 &apos;X-T6&apos;. (사진=후지필름)">
-<p>딥러닝 피사체 감지 알고리듬을 재설계하고 검출 빈도를 전세대 제품 대비 최대 2배 높여 빠르게 움직이는 피사체 추적 성능을 높였다.</p>
-<p>고감도 촬영시 선명도를 유지하며 노이즈를 줄이는 &apos;화질 우선&apos; 설정이 추가됐고 &apos;영역별 최적 D 레인지&apos;는 역광이나 밤처럼 명암 차가 큰 환경에서 구역별로 계조를 조절해 최적의 결과물을 보여준다.</p>
-<p>필름 색감/질감을 재현하는 시뮬레이션에는 고채도·톤 그라데이션 강조로 벚꽃·석양·푸른 하늘 등 자연 풍경 촬영에 적합한 &apos;포르테 크롬&apos;이 추가됐다.</p>
-<p>각종 다이얼과 버튼은 조작성을 강화할 수 있도록 재배치했다. 무게는 배터리와 메모리카드 장착 기준 578g이며 색상은 실버/블랙 두 종류다.</p>
-<p>후지논 XF50-140mmF2.8 R LM OIS WR Ⅱ 렌즈는 35mm 환산 76-213mm 초점거리를 커버하는 렌즈로 인물 사진과 공연, 스포츠 등 촬영에 적합하다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/03/90e8505f0c49e4378b1162daf2eb1ca0.jpg" alt="후지논 XF50-140mmF2.8 R LM OIS WR Ⅱ 렌즈(오른쪽)와 전작 비교. (사진=후지필름)">
-<p>모든 초점거리에서 F2.8 조리개를 유지해 어두운 실내 환경이나 야간 촬영시 셔터 속도 확보에 유리하다. 최소 초점거리는 1미터에서 50cm로 더 가까운 거리에서 촬영 가능하다.</p>
-<p>기존 제품 대비 길이는 40mm, 무게는 615g 줄여 삼각대 없는 핸드헬드 촬영 편의성을 높였다. 렌즈 경통이 튀어나오지 않는 이너줌 구조로 무게중심 이동을 최소화했다.</p>
-<p>두 제품의 국내 출시 일정과 가격은 미정.</p>
-]]></description>
-		</item>
-		<item>
-			<title>저작물 무단 학습한 AI 기업 또 패소…美 대법원까지 가나</title>
-			<link>https://zdnet.co.kr/view/?no=20261203091615</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261203091615</guid>
-			<author>안희정 기자</author>
-			<category>AI</category>
-			<category>로스</category>
-			<category>저작물</category>
-			<category>판결문</category>
-			<category>톰슨로이터</category>
-			<category>법률</category>
-			<category>인터넷</category>
-			<pubDate>Thu, 03 Dec 2026 09:16:15 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2025/12/08/a061bc87b85725a5eaafafbada6bf38b.jpg" alt=""><p><span style="letter-spacing: 0.8px;">인공지능(AI) 서비스 개발 과정에서 저작권자의 허락 없이 저작물을 활용한 미국 AI 기업이 법원에 재심을 요청했으나 받아들여지지 않았다. AI 학습을 목적으로 저작물을 이용했더라도 기존 저작물의 시장 가치를 훼손하고 경쟁 서비스를 개발하는 데 활용했다면 저작권 침해에 해당할 수 있다는 판단이다.</span></p>
-<p>2일(현지시간) 로이터에 따르면 미국 제3연방항소법원은 정보서비스 기업 톰슨로이터와 AI 법률 검색 서비스 기업 로스 인텔리전스 간 저작권 분쟁에서 로스 측이 제기한 재심 요청을 기각했다.</p>
-<p>이에 따라 지난 9월 톰슨로이터의 손을 들어준 항소법원의 기존 판결이 유지됐다. 로스 측은 미국 연방대법원에 사건 심리를 요청할 계획이다.</p>
-<img src="https://image.zdnet.co.kr/2025/12/08/a061bc87b85725a5eaafafbada6bf38b.jpg" alt="사진=클립아트코리아">
-<p>이번 소송은 지난 2020년 톰슨로이터가 로스를 상대로 저작권 침해 소송을 제기하면서 시작됐다.</p>
-<p>톰슨로이터는 법률 정보 서비스 &apos;웨스트로(Westlaw)&apos;를 운영하고 있다. 법원 판결문뿐 아니라 전문 편집자들이 판결문의 주요 법적 쟁점과 판단 내용을 정리한 요약문도 제공한다.</p>
-<p>로스는 웨스트로와 경쟁하는 AI 기반 법률 검색 서비스를 개발하는 과정에서 제3의 업체를 통해 이 같은 요약문을 활용한 학습 자료를 확보했다.</p>
-<p>로스 측은 법원 판결문이 저작권 보호 대상이 아닌 데다 해당 자료를 AI 학습에 활용한 것은 저작권법상 &apos;공정이용(Fair Use)&apos;에 해당한다고 주장했다.</p>
-<p>그러나 법원은 판결문 자체와 이를 바탕으로 작성한 요약문은 구분해야 한다고 판단했다. 편집자가 판결문의 핵심 내용을 선별하고 정리하는 과정에서 창작성이 발생하는 만큼 요약문은 저작권 보호 대상이라는 설명이다.</p>
-<p>지난해 2월 미국 델라웨어주 연방지방법원은 웨스트로의 요약문 2243건에 대한 저작권 침해를 인정했다. 지난 9월 항소법원 역시 이 같은 판단을 유지했다.</p>
-<p>특히 법원은 로스가 AI를 학습시키는 과정에서 저작물을 이용했다는 사실만으로 공정이용이 성립하지는 않는다고 봤다. 로스가 해당 자료를 활용해 웨스트로를 대체할 수 있는 상업적 서비스를 개발했다는 점과 기존 저작물 및 잠재적인 이용허락 시장에 미치는 영향을 고려했다.</p>
-<p>톰슨로이터 측은 재심 요청이 기각된 데 환영의 뜻을 밝히며 강력한 저작권 보호가 혁신을 촉진하는 데 필수적이라는 입장을 내놨다.</p>
-<p>반면 로스 측은 이번 판단이 AI 개발 기업에 과도한 법적 책임을 부과하고 새로운 AI 모델 개발을 위축시킬 수 있다며 연방대법원의 판단을 받겠다고 밝혔다.</p>
 ]]></description>
 		</item>
 	</channel>
