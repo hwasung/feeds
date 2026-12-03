@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Thu, 03 Dec 2026 09:31:40 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 04 Dec 2026 06:32:13 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>국가 인프라 &apos;보안 내재화&apos; 이끈다... &apos;AIDC 보안 워킹그룹&apos; 출범, 구성과 계획은? - 보안뉴스</title>
+			<link>https://www.boannews.com/news/articleView.html?idxno=147760</link>
+			<guid isPermaLink="true">https://www.boannews.com/news/articleView.html?idxno=147760</guid>
+			<category>김승주 교수</category>
+			<pubDate>Thu, 03 Dec 2026 23:29:52 +0900</pubDate>
+			<description><![CDATA[공동부위원장은 진승헌 ETRI 책임연구원과 최영철 SGA솔루션즈 대표가, 자문위원회 위원장은 <b>김승주</b> 고려대 교수가 맡는다. 운영간사는 이택규 국가<b>보안</b>기술&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>배 부총리 &quot;정부 차원 자산조사 등 사이버안보 대책 곧 발표&quot; - 지디넷코리아</title>
 			<link>https://zdnet.co.kr/view/?no=20261202144909</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Sun, 08 Nov 2026 05:23:02 +0900</pubDate>
 			<description><![CDATA[엑소스피어 제로트러스트 <b>보안</b> 플랜 ... <b>김승주</b> 교수 “AI 시대 <b>보안</b>, 자산 파악부터 다시”.]]></description>
-		</item>
-		<item>
-			<title>큐냅 NAS 실제 해킹 피해 확인, &apos;Plex2Shell&apos; 취약점 긴급 패치 권고 - 데일리시큐</title>
-			<link>https://www.dailysecu.com/news/articleView.html?idxno=209368</link>
-			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=209368</guid>
-			<category>김승주 교수</category>
-			<pubDate>Sun, 08 Nov 2026 03:32:41 +0900</pubDate>
-			<description><![CDATA[네트워크 스토리지(NAS) 전문기업 큐냅(QNAP)이 자사 NAS에서 실행되는 플렉스 미디어 서버(Plex Media Server)의 <b>보안</b> 취약점을 악용한 실제.]]></description>
 		</item>
 	</channel>
 </rss>
