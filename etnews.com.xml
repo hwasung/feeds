@@ -4,8 +4,80 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 03 Dec 2026 10:31:01 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 03 Dec 2026 11:31:03 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>NIPA, 현대자동차그룹과 맞손…오픈소스 생태계 조성</title>
+			<link>https://www.etnews.com/20261203000172</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000172</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 11:02:54 +0900</pubDate>
+			<description><![CDATA[정보통신산업진흥원과 현대자동차그룹이 기존 자동차 분야의 오픈소스 협력을 로봇과 인공지능(AI) 분야까지 확대한다. 정보통신산업진흥원(NIPA)과 현대차·기아, 현대모비스, 현대오토에버(이하 현대자동차그룹)는 2일 서울 코엑스에서 열린 소프트웨어 주간 오픈소스 페스티벌 행사에서 오픈소스 생태계 조성을 위한 업무협약(MOU)을 체결했다고 3일 밝혔다. 협약에 따라 △인공지능을 포함한 오픈소스 소프트웨어 준법 관리를 위한 검증 협력체계 구축 △자동차...]]></description>
+		</item>
+		<item>
+			<title>아톤, 피싱 문자 사전차단 특허로 산업통상부 장관상</title>
+			<link>https://www.etnews.com/20261203000170</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000170</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 11:02:31 +0900</pubDate>
+			<description><![CDATA[아톤은 피싱 문자를 사전에 차단하는 특허 기술로 '2026 대한민국발명특허대전'에서 산업통상부 장관상을 수상했다고 3일 밝혔다. 수상 특허는 중개 시스템을 거쳐 전달된 메시지가 실제 발송처에서 보낸 것인지 확인하는 '메시지 검증 방법 및 시스템'이다. 아톤은 이를 인공지능(AI) 기반 피싱 방어 솔루션 '디펜더스(DefendUs)'와 악성문자 사전차단 서비스에 적용했다. 디펜더스는 문자메시지와 카카오톡·텔레그램 등 메신저로 들어오는 메시지를 이...]]></description>
+		</item>
+		<item>
+			<title>아이티센엔텍, 국방 &apos;초거대 AI 기반 지휘통제체계 기술&apos; 개발 참여</title>
+			<link>https://www.etnews.com/20261203000162</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000162</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 10:51:41 +0900</pubDate>
+			<description><![CDATA[아이티센엔텍이 해군 지휘통제체계(C4I)와 한국형 전술데이터링크 분야에서 축적한 전문성에 온톨로지와 초거대 인공지능(AI) 기술을 결합하며 차세대 한국군 지휘통제체계(KCCS)의 핵심 기업으로의 도약에 나선다. 아이티센엔텍은 국방기술진흥연구소와 협약을 체결하고 '초거대 인공지능 기반 지휘통제체계 기술' 개발사업에 연구기관으로 참여한다고 3일 밝혔다. 아이티센엔텍은 주관사인 한화시스템과 협력해 '데이터 패브릭 및 지식베이스 구축 기술' 분야에서...]]></description>
+		</item>
+		<item>
+			<title>“대기업 60% XDR·SIEM 도입”…통합 보안 체계 구축 속도</title>
+			<link>https://www.etnews.com/20261203000152</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000152</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 10:44:16 +0900</pubDate>
+			<description><![CDATA[글로벌 기업의 사이버보안 전략이 개별 솔루션 중심에서 통합 플랫폼 중심으로 전환하고 있다. 기업 정보기술(IT) 환경이 복잡해지고 사이버 공격이 여러 시스템을 넘나들면서 위협 탐지·조사·대응을 통합하려는 수요가 커지고 있다. 카스퍼스키는 세계 IT·사이버보안 의사결정권자 약 2000명을 대상으로 조사한 '통합 보안 체계 구축 현황 보고서'를 3일 발표했다. 조사 결과 대기업의 78%가 엔드포인트 탐지 및 대응(EDR) 솔루션을 도입했다. 확장...]]></description>
+		</item>
+		<item>
+			<title>KISIA, 시큐리티아카데미 밋업데이 개최…누적 취업률 83%</title>
+			<link>https://www.etnews.com/20261203000136</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000136</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 10:27:27 +0900</pubDate>
+			<description><![CDATA[한국정보보호산업협회(KISIA)는 지난달 27일 서울 소피텔 앰배서더에서 과학기술정보통신부와 '제3회 시큐리티아카데미 밋업데이'를 개최했다고 3일 밝혔다. 이번 행사는 시큐리티아카데미 교육 성과를 공유하고 수료생 간 인적 네트워크와 산업계 협력을 강화하기 위해 마련됐다. 1~8기 수료생과 참여기업 관계자, 강사진, 멘토 등 102명이 참석했다. 시큐리티아카데미는 기업의 채용 수요를 기반으로 인재 선발부터 교육과정 설계, 실무 프로젝트, 인턴십,...]]></description>
+		</item>
+		<item>
+			<title>미래인테크놀러지, &apos;2026 이노비즈데이&apos; 중기부 장관 표창 수상… 독자 AI 기술로 HR테크 혁신 선도</title>
+			<link>https://www.etnews.com/20261203000122</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000122</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 10:19:52 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 기반 HR테크 전문기업인 미래인테크놀러지(대표 민승정)는 지난 2일 서울 그랜드 워커힐에서 개최된 '2026 이노비즈데이'에서 중소벤처기업부 장관 표창을 수상했다고 밝혔다. 이번 행사는 기술혁신형 중소기업 성장과 혁신을 지원하는 이노비즈협회(중소기업기술혁신협회)가 주관하는 행사로, 이노비즈 확인제도 도입 25주년을 맞아 그 의미를 더했다. 기술혁신과 산업 경쟁력 강화 등 중소기업 혁신성장에 기여한 기업과 유공자의 성과를 조명하고...]]></description>
+		</item>
+		<item>
+			<title>알티베이스, 베트남 진출 노하우 공유…동남아 DBMS 시장 공략 가속</title>
+			<link>https://www.etnews.com/20261203000119</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000119</guid>
+			<author>권상희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 10:18:47 +0900</pubDate>
+			<description><![CDATA[데이터베이스관리시스템(DBMS) 전문기업 알티베이스가 베트남 공공 인프라 사업 성과와 차세대 DBMS 기술력을 기반으로 동남아시아 시장 공략에 속도를 낸다. 알티베이스는 정보통신산업진흥원(NIPA)이 서울 라움아트센터에서 개최한 '2026 AI·ICT 해외진출 전략 설명회'에 베트남 진출 선배기업으로 참여해 현지 사업 경험과 글로벌 시장 진출 전략을 공유했다. 설명회는 국내 인공지능(AI)·정보통신기술(ICT) 기업 해외시장 진출과 사업 기회...]]></description>
+		</item>
+		<item>
+			<title>한성대 이재권 교수 논문, 세계적 권위 AI 학술대회 &apos;뉴립스&apos; 채택</title>
+			<link>https://www.etnews.com/20261203000096</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000096</guid>
+			<author>윤건일</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 10:05:38 +0900</pubDate>
+			<description><![CDATA[한성대학교는 창의융합대학 AI응용학과 이재권 교수 연구 논문이 세계적 AI 학술대회인 '뉴립스 2026'에 채택됐다고 3일 밝혔다. 논문은 '하이래드: 히든 인터랙션 인퍼런스 프롬 프리딕티브 레이더 다이내믹스'다. 국민대학교 이재구 교수와의 공동 연구로, 사람의 움직임 변화를 분석해 레이더로 직접 관측하기 어려운 사람과 사물 간의 상호작용을 추론하는 기술을 제안했다. 또 레이더 신호를 기반으로 사람의 움직임 변화를 분석하고, 이를 대규모 언어모...]]></description>
+		</item>
 		<item>
 			<title>[ET톡] 계엄 2년, 국민의 삶은 달라졌나</title>
 			<link>https://www.etnews.com/20261203000090</link>
@@ -23,78 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 03 Dec 2026 09:56:36 +0900</pubDate>
 			<description><![CDATA[이노그리드가 미소정보기술과 손잡고 인공지능(AI) 인프라와 데이터 플랫폼을 함께 공급하는 모델을 개발한다. 양사는 헬스케어·제조·공공 분야에서 AI 전환 사업을 공동 발굴하고 시스템 구축부터 운영까지 협력할 계획이다. 이노그리드는 멀티모달 데이터플랫폼 전문기업 미소정보기술과 지난 2일 'AI·클라우드 데이터플랫폼 사업 협력을 위한 업무협약(MOU)'을 체결했다고 3일 밝혔다. 이번 협약은 이노그리드의 클라우드 및 그래픽처리장치(GPU)·AI 인...]]></description>
-		</item>
-		<item>
-			<title>한화시스템, 1500억 해남 태양광 발전소 사업 수주…AI 디지털 트윈 구축</title>
-			<link>https://www.etnews.com/20261203000068</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000068</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 09:46:01 +0900</pubDate>
-			<description><![CDATA[한화시스템이 국내 단일 부지 기준 최대 규모인 해남 태양광 발전소에 주요 기자재를 공급한다. 인공지능(AI) 기반 디지털 트윈도 구축해 발전량을 예측하고 설비 이상 징후를 조기에 감지할 계획이다. 한화시스템 ICT부문은 해남 태양광 발전사업 시행사인 해남희망에너지와 1500억원 규모의 '해남 문내면 신재생복합단지 태양광 구축사업' 계약을 체결했다고 3일 밝혔다. 한국남동발전이 주도하는 이번 사업은 전남 해남군 문내면 용암리 일원 약 147만평...]]></description>
-		</item>
-		<item>
-			<title>[AIx소프트웨이브 2026] 베스핀글로벌, &apos;헬프나우 에이전틱 AI 플랫폼&apos; 소개</title>
-			<link>https://www.etnews.com/20261203000051</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000051</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 09:32:50 +0900</pubDate>
-			<description><![CDATA[베스핀글로벌이 기업과 공공기관의 인공지능(AI) 전환(AX)을 지원하는 AI 에이전트 구축·운영 도구를 선보였다. 베스핀글로벌은 4일까지 서울 삼성도 코엑스에서 열린 'AI x 소프트웨이브 2026'에 참가해 '헬프나우 에이전틱 AI 플랫폼 v4.0'을 선보인다고 3일 밝혔다. 헬프나우 에이전틱 AI 플랫폼은 생성형 AI 기반의 엔터프라이즈 AI 에이전트를 구축·배포·운영하는 통합 AX 플랫폼이다. 사용자 요청에 답변하는 데 그치지 않고 업무를...]]></description>
-		</item>
-		<item>
-			<title>델 테크놀로지스, 엔비디아와 AI 데이터 플랫폼 고도화…데이터 처리 최대 5.84배 향상</title>
-			<link>https://www.etnews.com/20261203000040</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000040</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 09:21:38 +0900</pubDate>
-			<description><![CDATA[델 테크놀로지스(Dell Technologies)가 엔비디아와 협력해 인공지능(AI) 데이터 처리 성능과 보안성을 강화한 플랫폼 고도화에 나선다. 델 테크놀로지스는 엔비디아 기반 델 AI 팩토리(Dell AI Factory with NVIDIA) 핵심 구성요소인 '델 AI 데이터 플랫폼(Dell AI Data Platform)'에 새로운 GPU 가속 기술을 적용한다고 밝혔다. 이번 고도화 핵심은 엔비디아 GPU 가속 라이브러리인 cuDF를 활용...]]></description>
-		</item>
-		<item>
-			<title>오픈AI, 챗GPT &apos;닷츠&apos; 무신사·컬리 등 8개사 연결…플러스로 확대</title>
-			<link>https://www.etnews.com/20261203000036</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000036</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 09:19:57 +0900</pubDate>
-			<description><![CDATA[오픈AI가 챗GPT 인공지능(AI) 에이전트 서비스 '닷츠' 이용 대상을 플러스 요금제 가입자로 확대한다. 패션·배달·도서·여행 등 국내 기업과 연계 서비스 제공도 시작했다. 오픈AI는 3일 국내 8개사와 협력해 한국 이용자가 다양한 분야에서 챗GPT 닷츠를 활용할 수 있게 된다고 밝혔다. 그동안 챗GPT 프로 등 일부 요금제에서 이용할 수 있던 닷츠는 플러스 이용자에게도 순차적으로 제공이 확대된다. 올리브영, 무신사, NOL, G마켓, 컬리,...]]></description>
-		</item>
-		<item>
-			<title>[AIx소프트웨이브 2026]AI·SW 혁신 주역 한자리에…혁신기업·미래 인재 시상</title>
-			<link>https://www.etnews.com/20261203000014</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000014</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 08:52:31 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)·소프트웨어(SW) 기술 혁신을 이끌어 온 기술인과 기업, 미래 SW 산업을 책임질 청소년 개발자가 한자리에 모였다. 피지컬 AI와 자율주행, 양자컴퓨팅 등 차세대 기술 개발부터 산업 현장의 인공지능 전환(AX)까지 다양한 분야에서 성과를 낸 주역들이 공로를 인정받았다. 2일 서울 삼성동 코엑스에서 열린 '소프트웨이브 2026'에서는 대한민국 AI·SW 기술인상, 고등학생 AI·SW 개발 공모전, 소프트웨이브 혁신상 시상식이 열렸...]]></description>
-		</item>
-		<item>
-			<title>서강대MOT-LG CNS, AI 시대 미래 인재 양성 협력</title>
-			<link>https://www.etnews.com/20261202000532</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000532</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 22:42:08 +0900</pubDate>
-			<description><![CDATA[서강대와 LG CNS가 인공지능(AI) 시대 산업 현장에서 요구하는 기술과 인재상을 공유하며 미래 인재 양성을 위한 산학협력을 강화한다. 서강대 기술경영전문대학원(MOT)은 LG CNS와 공동으로 'LG CNS 데이'를 개최했다고 2일 밝혔다. 이번 행사는 지난 9월 서강대와 LG CNS가 AI·기술경영 분야 교육 및 공동연구를 위해 체결한 업무협약(MOU)의 후속 조치로, 학생들의 AI 역량 강화와 기업의 미래 인재 확보를 위해 마련됐다. 행...]]></description>
-		</item>
-		<item>
-			<title>알티베이스, 글로벌 공공조달 시장 진출 확대…해외 파트너 발굴 박차</title>
-			<link>https://www.etnews.com/20261202000531</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000531</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 21:12:02 +0900</pubDate>
-			<description><![CDATA[데이터베이스관리시스템(DBMS) 전문기업 알티베이스가 독자적인 데이터 처리 기술을 앞세워 글로벌 공공조달 시장 진출을 확대한다. 알티베이스는 서울 워커힐호텔에서 열린 '2026 글로벌 공공조달 수출상담회(GPPM 2026)'에 참가해 해외 바이어와 현지 시장 진출 및 사업 협력 방안을 논의했다. GPPM은 국내 기업 해외 공공조달 시장 진출을 지원하고 글로벌 비즈니스 네트워크 구축과 신규 사업 기회 발굴을 돕는 수출상담회다. 알티베이스는 해외...]]></description>
-		</item>
-		<item>
-			<title>티니어, &apos;첫화면날씨&apos; 앱에 목적지 날씨·잔여 강수량 확인 기능 추가</title>
-			<link>https://www.etnews.com/20261202000530</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261202000530</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 02 Dec 2026 21:05:12 +0900</pubDate>
-			<description><![CDATA[티니어가 날씨 정보 서비스 편의성을 높여 이용자 일상생활과 이동 계획 수립을 지원한다. 티니어(대표 이진영)는 날씨 앱 '첫화면날씨'에 '목적지 날씨 보기'와 '오늘 남은 비·눈 확인' 기능을 출시했다고 2일 밝혔다. 목적지 날씨 보기 기능은 출근지나 여행지를 등록하면 현재 위치와 목적지 날씨를 한 화면에 보여준다. 기온 차이와 강수확률, 체감온도를 한눈에 비교할 수 있으며 해외 지역은 현지 시각도 함께 제공한다. 오늘 남은 비·눈 확인 기능은...]]></description>
 		</item>
 	</channel>
 </rss>
