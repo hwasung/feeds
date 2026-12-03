@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 03 Dec 2026 12:31:01 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 03 Dec 2026 13:31:01 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>행안부 내년 예산 86.3조 확정...AI 행정 혁신 속도, 통합민원플랫폼 구축</title>
+			<link>https://www.etnews.com/20261203000196</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000196</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 12:12:51 +0900</pubDate>
+			<description><![CDATA[정부가 내년 인공지능(AI)을 활용해 민원 신청부터 처리까지 한 번에 해결하는 통합 행정서비스 구축에 나선다. 정부24와 국민신문고 등으로 분산된 민원 창구를 AI 기반으로 통합하고, 공무원이 업무용 AI 도구를 직접 개발하는 환경을 조성한다. 행정안전부는 3일 국회 본회의에서 내년 예산이 86조2971억원으로 확정됐다고 밝혔다. 이는 올해 본예산보다 9조3916억원(12.2%), 정부안보다 1조5935억원(1.9%) 증가한 수치다. AI를 활...]]></description>
+		</item>
+		<item>
+			<title>국민대, 5·6일 수시 논술…“경쟁률 131.6 대 1”</title>
+			<link>https://www.etnews.com/20261203000193</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261203000193</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 03 Dec 2026 12:07:18 +0900</pubDate>
+			<description><![CDATA[국민대학교(총장 정승렬)가 오는 5일과 6일 2027학년도 수시모집 논술고사를 실시한다. 205명 모집에 2만6984명이 지원해 131.63대 1의 경쟁률을 기록했다. 이는 논술전형을 재도입한 지난해(128.5대 1)보다 높은 수치로, 모집단위별로는 경영학부 경영학전공이 389.09대 1로 가장 높은 경쟁률을 보였다고 국민대는 설명했다. 논술고사는 지난해와 동일하게 국어와 수학으로 구성된 약술형으로 90분간 진행되며, 인문계열은 국어 8문항과...]]></description>
+		</item>
 		<item>
 			<title>KISA, 모의해킹에 AI 에이전트 투입…취약점 2.1배 더 찾았다</title>
 			<link>https://www.etnews.com/20261203000146</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 03 Dec 2026 10:44:16 +0900</pubDate>
 			<description><![CDATA[글로벌 기업의 사이버보안 전략이 개별 솔루션 중심에서 통합 플랫폼 중심으로 전환하고 있다. 기업 정보기술(IT) 환경이 복잡해지고 사이버 공격이 여러 시스템을 넘나들면서 위협 탐지·조사·대응을 통합하려는 수요가 커지고 있다. 카스퍼스키는 세계 IT·사이버보안 의사결정권자 약 2000명을 대상으로 조사한 '통합 보안 체계 구축 현황 보고서'를 3일 발표했다. 조사 결과 대기업의 78%가 엔드포인트 탐지 및 대응(EDR) 솔루션을 도입했다. 확장...]]></description>
-		</item>
-		<item>
-			<title>KISIA, 시큐리티아카데미 밋업데이 개최…누적 취업률 83%</title>
-			<link>https://www.etnews.com/20261203000136</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000136</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 10:27:27 +0900</pubDate>
-			<description><![CDATA[한국정보보호산업협회(KISIA)는 지난달 27일 서울 소피텔 앰배서더에서 과학기술정보통신부와 '제3회 시큐리티아카데미 밋업데이'를 개최했다고 3일 밝혔다. 이번 행사는 시큐리티아카데미 교육 성과를 공유하고 수료생 간 인적 네트워크와 산업계 협력을 강화하기 위해 마련됐다. 1~8기 수료생과 참여기업 관계자, 강사진, 멘토 등 102명이 참석했다. 시큐리티아카데미는 기업의 채용 수요를 기반으로 인재 선발부터 교육과정 설계, 실무 프로젝트, 인턴십,...]]></description>
-		</item>
-		<item>
-			<title>미래인테크놀러지, &apos;2026 이노비즈데이&apos; 중기부 장관 표창 수상… 독자 AI 기술로 HR테크 혁신 선도</title>
-			<link>https://www.etnews.com/20261203000122</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000122</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 10:19:52 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 기반 HR테크 전문기업인 미래인테크놀러지(대표 민승정)는 지난 2일 서울 그랜드 워커힐에서 개최된 '2026 이노비즈데이'에서 중소벤처기업부 장관 표창을 수상했다고 밝혔다. 이번 행사는 기술혁신형 중소기업 성장과 혁신을 지원하는 이노비즈협회(중소기업기술혁신협회)가 주관하는 행사로, 이노비즈 확인제도 도입 25주년을 맞아 그 의미를 더했다. 기술혁신과 산업 경쟁력 강화 등 중소기업 혁신성장에 기여한 기업과 유공자의 성과를 조명하고...]]></description>
 		</item>
 	</channel>
 </rss>
