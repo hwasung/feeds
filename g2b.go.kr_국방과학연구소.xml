@@ -4,8 +4,20 @@
 		<title>나라장터</title>
 		<link>https://www.g2b.go.kr/</link>
 		<description>나라장터</description>
-		<lastBuildDate>Fri, 04 Dec 2026 16:32:04 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 04 Dec 2026 18:34:51 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[사전규격][물품&#40;내자&#41;] 전투기 기체용 복합소재 시편 및 기체구조</title>
+			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00312190</link>
+			<guid isPermaLink="true">https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00312190</guid>
+			<author>국방과학연구소</author>
+			<category>사전규격</category>
+			<pubDate>Fri, 04 Dec 2026 17:42:02 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고/수요기관: 국방과학연구소</li>
+	<li>참고번호: R26BD00312190</li>
+</ul>]]></description>
+		</item>
 		<item>
 			<title>[등록공고][물품&#40;내자&#41;] 회전형 관성항법장치</title>
 			<link>https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880744&amp;bidPbancOrd=000</link>
@@ -400,20 +412,6 @@
 			<description><![CDATA[<ul>
 	<li>공고/수요기관: 국방과학연구소</li>
 	<li>공고번호: R26BK01868959</li>
-	<li>마감일시: 2026-12-09 10:00</li>
-	<li>개찰일시: 2026-12-09 11:00</li>
-</ul>]]></description>
-		</item>
-		<item>
-			<title>[재공고][물품&#40;내자&#41;] Github Enterprise</title>
-			<link>https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868831&amp;bidPbancOrd=000</link>
-			<guid isPermaLink="true">https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868831&amp;bidPbancOrd=000</guid>
-			<author>국방과학연구소</author>
-			<category>입찰공고</category>
-			<pubDate>Tue, 01 Dec 2026 13:19:18 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고/수요기관: 국방과학연구소</li>
-	<li>공고번호: R26BK01868831</li>
 	<li>마감일시: 2026-12-09 10:00</li>
 	<li>개찰일시: 2026-12-09 11:00</li>
 </ul>]]></description>
