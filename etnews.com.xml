@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 04 Dec 2026 19:31:44 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 05 Dec 2026 08:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[ET톡] AI 세대에 필요한 것</title>
+			<link>https://www.etnews.com/20261204000227</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261204000227</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
+			<description><![CDATA[지난 2일부터 4일까지 열린 '소프트웨이브 2026' 현장에서 관람객의 발길을 붙든 곳 중 하나는 소프트웨어(SW)마이스터고 부스였다. 교복을 입은 학생들이 열정적으로 자신들이 만든 서비스를 설명하는 모습만큼이나 주변의 불편을 알아보고 해결책을 직접 만들었다는 점이 인상 깊었다. 대구SW마이스터고 학생들이 만든 '바다'는 전화 통화에 부담을 느끼는 '콜포비아'를 겪는 사람이 인공지능(AI)을 상대로 상황별 통화를 연습할 수 있는 전화 훈련 서비...]]></description>
+		</item>
+		<item>
+			<title>[도산아카데미] 윤종록 전 차관 “데이터 대항해 시대, 소프트파워 키워야”</title>
+			<link>https://www.etnews.com/20261205000035</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261205000035</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 05 Dec 2026 02:29:14 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 시대 한국이 제조업 경쟁력에 안주하지 않고 새로운 기술과 서비스를 창출하는 역량을 키워야 한다는 주장이 나왔다. 이를 위해 기업은 직원의 자유로운 질문과 도전, 실패를 장려하고 국가는 아이디어가 창업으로 이어질 수 있는 환경을 조성해야 한다는 지적이다. 윤종록 KAIST 과학기술정책대학원 초빙교수(전 미래창조과학부 제2차관)는 4일 서울 마곡동 시스원 본사에서 열린 제348회 스마트포럼에서 “소프트파워의 원료는 바로 상상력”이라...]]></description>
+		</item>
 		<item>
 			<title>과기정통부-교육부, AI중심·거점대학 연계 등 인재 정책 협력</title>
 			<link>https://www.etnews.com/20261204000339</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 04 Dec 2026 16:00:00 +0900</pubDate>
 			<description><![CDATA[소프트웨이브조직위원회와 대한에이지테크협회, 전자신문, 디지털융합산업협회가 공동주최한 '2026 에이지테크(AgeTech) 세미나'가 4일 서울 코엑스에서 성황리에 열렸다. 'AI·SoftWave 2026' 부대행사로 마련된 이번 세미나에는 에이지테크 관련 기관과 기업 관계자 등 150여명이 참석했다. 참석자들은 인공지능(AI)과 피지컬 AI를 활용한 고령사회 대응 기술과 재활의료·돌봄 서비스 발전 방향을 논의했다. 에이지테크는 AI와 로봇, 디...]]></description>
-		</item>
-		<item>
-			<title>그레이노이즈, 실시간 센서망으로 세계 22개 조직 체크포인트 서버 표적 공격 규명</title>
-			<link>https://www.etnews.com/20261204000051</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000051</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 04 Dec 2026 15:29:34 +0900</pubDate>
-			<description><![CDATA[전 세계 주요 기업의 네트워크 보안을 총괄하는 '체크포인트 보안 관리 서버'를 겨냥한 대규모 글로벌 사이버 침투 캠페인이 포착됐다. 특히 공격자가 대규모 언어 모델(LLM)과 에이전틱 인공지능(AI) 시스템을 활용해 취약점 스캐닝부터 악성 스크립트 생성, 내부망 확산까지 자동화한 정황이 드러나면서 전통적인 사후 대응 방식의 한계와 선제적 위협 인텔리전스의 중요성이 다시 부각되고 있다. 글로벌 보안 데이터 기업 그레이노이즈는 자사의 글로벌 관측...]]></description>
-		</item>
-		<item>
-			<title>美 베타 출시 앞둔 한컴 노마디안, AI 직원 5명 &apos;선공개&apos;</title>
-			<link>https://www.etnews.com/20261204000284</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000284</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 04 Dec 2026 15:22:20 +0900</pubDate>
-			<description><![CDATA[한컴이 인공지능(AI) 워크포스 플랫폼 '노마디안'의 AI 직원 5명을 선공개한다. 노마디안은 AI 직원을 채용해 회사를 운영하는 플랫폼이다. 사용자는 가입만 하면 직무별 AI 직원을 채용해 팀을 꾸릴 수 있다. 한컴은 15일 미국 베타 출시를 앞두고 10일부터 매일 한 명씩 숏폼 영상으로 선보인다고 4일 밝혔다. 오는 10일부터 14일까지 노마디안 AI 직원 숏폼 5편을 유튜브 채널 등에 하루 한 편씩 공개한다. 공개 순서는 10일 노아(No...]]></description>
 		</item>
 	</channel>
 </rss>
