@@ -4,7 +4,7 @@
 		<title>국방전자조달시스템 용역 입찰결과</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰결과</description>
-		<lastBuildDate>Fri, 04 Dec 2026 13:30:03 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 04 Dec 2026 14:30:04 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>[순위확정] 2026년도 4분기 2차 전산(프린터) 소모품 구매</title>
@@ -30,6 +30,27 @@
 			<li>주식회사 아이파이브: 9순위</li>
 			<li>주식회사 미소홀딩스: 10순위</li>
 		</ul>
+</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>[낙찰] 군사용 World Model 개발 연구</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39729&amp;csrt_numb=39729&amp;dmst_itnb=***&amp;bidx_date=20261124&amp;benf_pldt=20261124&amp;anmt_numb=MHD0080&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=1</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39729&amp;csrt_numb=39729&amp;dmst_itnb=***&amp;bidx_date=20261124&amp;benf_pldt=20261124&amp;anmt_numb=MHD0080&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=1</guid>
+			<author>방위사업청(운영지원과)</author>
+			<category>낙찰</category>
+			<pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 정상공고 MHD0080</li>
+	<li>발주기관: 방위사업청(운영지원과)</li>
+	<li>개찰/협상일시: 2026-11-24 15:00</li>
+	<li>입찰결과
+		<ul>
+			<li>사단법인 안보경영연구원: 낙찰</li>
+			<li>스페이스뱅크(주): 탈락</li>
+			<li>(주)심스리얼리티: 탈락</li>
+		</ul>
+	</li>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
@@ -190,26 +211,6 @@
 		<ul>
 			<li>(주)다하미커뮤니케이션즈: 1순위</li>
 			<li>주식회사 비큐에이아이 (BECU AI Inc.): 2순위</li>
-		</ul>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[순위확정] 첨단전력 전주기 획득 절차 제도화 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=40139&amp;csrt_numb=40139&amp;dmst_itnb=***&amp;bidx_date=20261103&amp;benf_pldt=20261103&amp;anmt_numb=MHD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=40139&amp;csrt_numb=40139&amp;dmst_itnb=***&amp;bidx_date=20261103&amp;benf_pldt=20261103&amp;anmt_numb=MHD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</guid>
-			<author>방위사업청(운영지원과)</author>
-			<category>순위확정</category>
-			<pubDate>Tue, 03 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MHD0078</li>
-	<li>발주기관: 방위사업청(운영지원과)</li>
-	<li>개찰/협상일시: 2026-11-03 15:00</li>
-	<li>입찰결과
-		<ul>
-			<li>법무법인(유한)태평양: 1순위</li>
-			<li>한국법제연구원: 2순위</li>
-			<li>사단법인기술과법연구소: 탈락</li>
 		</ul>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
