@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 04 Dec 2026 10:31:12 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 04 Dec 2026 11:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>서울대 SHAPE, 마트 휴머노이드 경진대회 우승</title>
+			<link>https://www.etnews.com/20261204000094</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261204000094</guid>
+			<author>조호현</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 04 Dec 2026 10:29:07 +0900</pubDate>
+			<description><![CDATA[서울대 학부생 8명으로 구성된 피지컬 인공지능(AI) 동아리 '셰이프(SHAPE)'가 국제로봇콘테스트 휴머노이드 로봇 경진대회에서 종합우승을 차지했다. 셰이프는 지난달 13일부터 14일까지 대구 엑스코에서 열린 '2026 제21회 국제로봇콘테스트'에서 '마트환경 기반 휴머노이드 로봇 경진대회' 종합 1위에 올라 산업통상부 장관상을 받았다. 국제로봇콘테스트는 산업통상부와 대구광역시가 주최하고 한국로봇산업진흥원이 주관하는 로봇 경진대회다. 올해 신...]]></description>
+		</item>
+		<item>
+			<title>이창원 한성대 총장, 한국교육행정학회 &apos;주삼환 교육리더십상&apos; 수상</title>
+			<link>https://www.etnews.com/20261204000087</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261204000087</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 04 Dec 2026 10:24:28 +0900</pubDate>
+			<description><![CDATA[한성대학교는 이창원 총장이 한국교육행정학회 주최 학술대회에서 '주삼환 교육리더십상'을 받는다고 4일 밝혔다. 2017년 한국교육행정학회 제27대 회장인 주삼환 명예교수가 기금을 기탁해 제정한 상이다. 교육적 가치를 실현하고, 탁월한 리더십과 헌신적인 실천으로 교육 발전에 기여한 인물에게 수여한다. 시상식은 5일 부산교육대학교 학생회관에서 진행될 예정이다....]]></description>
+		</item>
+		<item>
+			<title>AI스페라, AI·위협 인텔리전스 결합한 SBOM 개발</title>
+			<link>https://www.etnews.com/20261204000086</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261204000086</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 04 Dec 2026 10:23:04 +0900</pubDate>
+			<description><![CDATA[AI스페라가 인공지능(AI)과 사이버 위협 인텔리전스를 결합한 소프트웨어 자재명세서(SBOM) 기반 취약점 관리 솔루션 '크리미널 IP SBOM'을 개발한다고 4일 밝혔다. 기업의 실제 서비스 운영 환경과 외부 사이버 위협 정보를 종합적으로 분석해 보안 패치 우선순위를 정하는 게 핵심이다. SBOM은 소프트웨어(SW)를 구성하는 오픈소스 등 구성요소와 버전, 라이선스 정보를 파악할 수 있는 명세서다. AI스페라는 사이버 위협 인텔리전스와 공격표...]]></description>
+		</item>
 		<item>
 			<title>스카이오토넷, AI 전술로봇·요격드론 개발 추진…첨단 방산시장 공략</title>
 			<link>https://www.etnews.com/20261204000055</link>
@@ -68,33 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 04 Dec 2026 01:15:12 +0900</pubDate>
 			<description><![CDATA[경기 남양주시가 왕숙 도시첨단산업단지의 주요 행정절차를 마치고 기업유치에 나선다. 4일 남양주시에 따르면 시는 이달 기획조정실장을 단장으로 하는 기업유치총괄 전담조직(TF)을 구성해 입주 대상 기업을 발굴하고, 기업별 수요에 맞춘 행정지원 방안을 마련할 계획이다. 왕숙 도시첨단산업단지는 지역에 기업과 일자리를 늘려 주거와 경제활동이 함께 이뤄지는 자족도시를 조성하기 위한 사업이다. 시는 산업단지 개발에 필요한 주요 절차가 마무리됨에 따라 토지...]]></description>
-		</item>
-		<item>
-			<title>김태형 경기도의원, 스타트업 기술 검증·투자·시장 진출 지원 강조</title>
-			<link>https://www.etnews.com/20261204000001</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000001</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 04 Dec 2026 00:00:56 +0900</pubDate>
-			<description><![CDATA[창업기업의 기술이 사업화와 투자, 시장 진출로 이어지도록 정책 지원을 강화해야 한다는 목소리가 나왔다. 경기도의회 미래과학협력위원회 김태형 위원장(더불어민주당, 화성5)은 3일 판교 스타트업캠퍼스에서 열린 '2026년 스타트업 리더스 밋업'에 참석해 창업기업의 성장과 미래산업 육성을 위한 지원을 이어가겠다고 했다. 경기도가 주최하고 경기도경제과학진흥원이 주관한 이번 행사에서는 우수기업 시상과 투자 유치·해외 진출 관련 강연, 선후배 창업기업 간...]]></description>
-		</item>
-		<item>
-			<title>구글, 응답속도 0.5초 미만 음성 AI &apos;제미나이4 라이브&apos; 공개</title>
-			<link>https://www.etnews.com/20261203000512</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000512</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 22:23:29 +0900</pubDate>
-			<description><![CDATA[구글이 첫 음성 응답 속도를 이전 모델보다 3배 이상 높인 음성 특화 인공지능(AI) 모델 '제미나이4 라이브'를 개발했다. 응답 속도와 추론 성능을 동시에 개선하고 사용자 요청 없이도 주변 상황을 파악해 먼저 말을 건네는 기능을 구현했다. 사람과 AI 간 실시간 상호작용을 강화하며 음성 AI 시장 주도권 확보에 나섰다. 구글은 2일(현지시간) 공식 블로그를 통해 차세대 음성 AI 모델 '제미나이4 라이브'와 실시간 음성 통역 모델 '제미나이4...]]></description>
-		</item>
-		<item>
-			<title>판교에서 세계로…경기도, AI 기업 30곳 해외 5개국 진출 기반 마련</title>
-			<link>https://www.etnews.com/20261203000504</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261203000504</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 03 Dec 2026 20:44:15 +0900</pubDate>
-			<description><![CDATA[경기 인공지능(AI) 클러스터 멤버십 기업 6곳이 올해 총 242억원 이상 투자를 유치했다. 경기도는 지난 2일 판교글로벌비즈센터에서 '경기 AI 클러스터 커넥트 데이'를 열고 이 같은 첫 운영 성과를 공유했다고 3일 밝혔다. 올해 클러스터 지원 프로그램에 참여한 기업 가운데 30개사는 해외 5개국 시장 진출 기반을 마련했다. 인재 양성 분야에서는 청년 88명이 AI 실무교육을 수료했으며, 도는 수료생의 취업과 인턴십 연계를 지원하고 있다. 경...]]></description>
 		</item>
 	</channel>
 </rss>
