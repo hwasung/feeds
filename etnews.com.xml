@@ -4,8 +4,16 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 05 Dec 2026 08:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 05 Dec 2026 11:30:58 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[박세용의 AI 인텐트] 〈5〉 검색어에서 프롬프트로…소비자 언어의 &apos;초상화&apos;를 읽는 법</title>
+			<link>https://www.etnews.com/20261205000038</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261205000038</guid>
+			<category>오피니언</category>
+			<pubDate>Sat, 05 Dec 2026 08:17:36 +0900</pubDate>
+			<description><![CDATA[“단백질 간식 추천.” 검색창에 이 짧은 문구를 입력한 사람은 무엇을 원할까. 운동 후 먹을 제품일 수도 있고, 바쁜 출근길에 아침을 대신할 음식일 수도 있다. 검색어만으로는 알기 어렵다. 그런데 같은 사람이 AI에게 이렇게 묻는다면 이야기가 달라진다. “아침 공복에 먹어도 속이 편하고, 지하철에서 한 손으로 먹을 수 있는 단백질 간식을 추천해 줘. 너무 달지 않고 개당 3000원 이하면 좋겠어.” 앞의 질문에는 제품군만 있고, 뒤의 질문에는...]]></description>
+		</item>
 		<item>
 			<title>[ET톡] AI 세대에 필요한 것</title>
 			<link>https://www.etnews.com/20261204000227</link>
@@ -86,15 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 04 Dec 2026 16:06:27 +0900</pubDate>
 			<description><![CDATA[전자신문과 한국인공지능·소프트웨어협회(KOSA) AI+X 투자사협의회(이하 투자사협의회)와 공동으로 주관한 'AI·소프트웨이브 딥테크 벤처 커넥트 데이'가 개최됐다. 서울 삼성동 코엑스에서 열린 'AIx소프트웨이브 2026' 부대행사로 진행된 이번 행사에 20여개 이상의 국내외 투자사와 글로벌 수준의 수요처가 참여한 가운데, 16개 스타트업 중3개 부문 대상과 5개 부문 혁신상을 선정했다. KOSA AI+X 투자사협의회는 KOSA에 국내 대표적...]]></description>
-		</item>
-		<item>
-			<title>AI로 여는 초고령사회 돌봄의 미래…&apos;2026 에이지테크 세미나&apos; 성황리 개최</title>
-			<link>https://www.etnews.com/20261204000292</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000292</guid>
-			<author>조호현</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 04 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[소프트웨이브조직위원회와 대한에이지테크협회, 전자신문, 디지털융합산업협회가 공동주최한 '2026 에이지테크(AgeTech) 세미나'가 4일 서울 코엑스에서 성황리에 열렸다. 'AI·SoftWave 2026' 부대행사로 마련된 이번 세미나에는 에이지테크 관련 기관과 기업 관계자 등 150여명이 참석했다. 참석자들은 인공지능(AI)과 피지컬 AI를 활용한 고령사회 대응 기술과 재활의료·돌봄 서비스 발전 방향을 논의했다. 에이지테크는 AI와 로봇, 디...]]></description>
 		</item>
 	</channel>
 </rss>
