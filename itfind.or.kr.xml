@@ -4,8 +4,17 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Fri, 04 Dec 2026 18:35:55 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 05 Dec 2026 18:33:11 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>BCI 일상 도구화, 궤도 데이터센터 승인, EU 규제 간소화 [AI·ICT Brief 2026-42호]</title>
+			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261204-000001</link>
+			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261204-000001</guid>
+			<author>정보통신기획평가원</author>
+			<category>정기간행물</category>
+			<pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[Ⅰ  주요 이슈<br/><br/> 	1. BCI, 뇌 신호를 읽는 기술에서 사용자가 스스로 쓰는 도구로<br/><br/>Ⅱ	주요국 동향<br/> <br/> 	1. FCC, 美 첫 궤도 데이터센터 위성군 조건부 승인 <br/> 	2. EU, 데이터·우주 규제의 기업 의무 축소로 '간소화' 기조 본격화 <br/><br/>Ⅲ	ICT 부문별 모니터링<br/> <br/>Ⅳ	주요 ICT 행사 일정]]></description>
+		</item>
 		<item>
 			<title>물의 소리로 누수를 찾는 기술, 말레이시아 수도 시장에 도전하다 [상담 서비스 우수사례]</title>
 			<link>https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146040</link>
@@ -106,15 +115,6 @@
 			<description><![CDATA[中 신원 제도화·英 계좌결제 시험 속 美 플랫폼은 접근 차단 확대<br/><br/>중국은 2026년 11월 27일 11개 부처 공동 규정을 공포하며 AI 에이전트 식별에 분산형 디지털 신원을 활용하도록 명시했고, 같은 날 영국 트루레이어는 금융감독청(FCA) 샌드박스에서 영국 소매업체 대상 첫 AI 에이전트 계좌결제를 공개했다. 미국 블랙프라이데이에서는 AI 경유 방문의 구매 전환율이 비AI 방문을 크게 웃돌았으나, 대형 플랫폼이 외부 에이전트를 차단하며 개방 범위를 둘러싼 긴장이 커지고 있다.]]></description>
 		</item>
 		<item>
-			<title>2027 AI·ICT 10대 이슈</title>
-			<link>https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8</link>
-			<guid isPermaLink="true">https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8</guid>
-			<author>정보통신기획평가원</author>
-			<category>정기간행물</category>
-			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[인사말<br/><br/>PART Ⅰ 2026년 돌아보기<br/><br/>PART Ⅱ 2027 이슈 발굴 절차<br/><br/>2027 AI·ICT 10대 이슈<br/>ISSUE 01 실행을 넘어 자율 완수, 에이전틱 이코노미<br/>ISSUE 02 경험 데이터 축적, 피지컬 AI 범용화 도전<br/>ISSUE 03 AI가 만드는 AI, AGI 경쟁의 분수령<br/>ISSUE 04 추론의 시대, AI 반도체 최적화<br/>ISSUE 05 AI 혁신의 Key, AIDC 속도 · 성능 이중 경쟁<br/>ISSUE 06 Task Cost 절감이 관건, 토큰 효율성 극대화<br/>ISSUE 07 AX의 새로운 인터페이스, 공간컴퓨팅, AX를 여는 窓<br/>ISSUE 08 AI 실행 인프라로 확장, Al Native 6G<br/>ISSUE 09 자율 다층 방어 체계, 사이버쉴드돔<br/>ISSUE 10 AI 주권 경쟁 전선의 확장, 풀스택 소버린 AI<br/><br/>나가며]]></description>
-		</item>
-		<item>
 			<title>통신장비는 핵심자원으로 활용, 이력은 데이터로 통합관리 外 [디지털 인프라 자원순환 매거진 1호]</title>
 			<link>https://www.kca.kr/boardView.do?pageId=www145&amp;boardId=TRENDS&amp;seq=2099635</link>
 			<guid isPermaLink="true">https://www.kca.kr/boardView.do?pageId=www145&amp;boardId=TRENDS&amp;seq=2099635</guid>
@@ -140,6 +140,15 @@
 			<category>정기간행물</category>
 			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[o 블록체인·머신러닝 기반 V2B 수요반응 최적화<br/>- 블록체인 계약과 LSTM 수요예측을 결합해 전기차의 수요반응 참여와 에너지 공급을 자동화하는 시스템을 제안함<br/>- 시뮬레이션에서 수요반응 계약 이행률과 수익 개선을 확인하고 프로토타입으로 4시간·20kW 공급을 검증함<br/><br/>o 블록체인·엣지컴퓨팅 기반 차량 인증 기술<br/>- 컨소시엄 블록체인과 차량 내 엣지컴퓨팅을 결합해 인프라 의존 없는 차량 간 인증 체계를 제안함<br/>- 실제 하드웨어 실험에서 평균 인증 지연 58.46ms와 인증 통신량 64바이트를 확인함<br/><br/>o 블록체인·연합학습 기반 의료기록 보안 체계<br/>- 블록체인과 연합학습을 결합해 의료기록의 무결성과 개인정보 보호를 강화하는 FBEHR 프레임워크를 제안함<br/>- 엣지 기반 인증과 악성 사용자 탐지를 적용해 의료기록 공유의 보안성과 처리 효율을 평가함<br/><br/>o 블록체인 기반 UAV 교차 도메인 인증 기술<br/>- 분산 키 생성과 임계값 서명, 영지식 증명을 결합해 UAV 임무 자격을 보호하는 교차 도메인 인증을 제안함<br/>- 블록체인으로 자격증명 폐기 상태를 관리하고, 티켓 기반 재인증으로 반복 접속 부담을 줄이는 방안을 평가함<br/><br/>o 시티버스 환경의 이동형 기지국 경로 최적화<br/>- 6G 텔레프레즌스 환경에서 통신 품질을 지원하는 FOM-ACO 기반 이동형 기지국 경로 최적화 기법을 제안함<br/>- FCM과 ACO를 결합해 이용자 분포와 통신 품질을 반영한 경로를 구성하고, 기존 방식과 성능을 비교함]]></description>
+		</item>
+		<item>
+			<title>2027 AI·ICT 10대 이슈</title>
+			<link>https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8</link>
+			<guid isPermaLink="true">https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8</guid>
+			<author>정보통신기획평가원</author>
+			<category>정기간행물</category>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[인사말<br/><br/>PART Ⅰ 2026년 돌아보기<br/><br/>PART Ⅱ 2027 이슈 발굴 절차<br/><br/>2027 AI·ICT 10대 이슈<br/>ISSUE 01 실행을 넘어 자율 완수, 에이전틱 이코노미<br/>ISSUE 02 경험 데이터 축적, 피지컬 AI 범용화 도전<br/>ISSUE 03 AI가 만드는 AI, AGI 경쟁의 분수령<br/>ISSUE 04 추론의 시대, AI 반도체 최적화<br/>ISSUE 05 AI 혁신의 Key, AIDC 속도 · 성능 이중 경쟁<br/>ISSUE 06 Task Cost 절감이 관건, 토큰 효율성 극대화<br/>ISSUE 07 AX의 새로운 인터페이스, 공간컴퓨팅, AX를 여는 窓<br/>ISSUE 08 AI 실행 인프라로 확장, Al Native 6G<br/>ISSUE 09 자율 다층 방어 체계, 사이버쉴드돔<br/>ISSUE 10 AI 주권 경쟁 전선의 확장, 풀스택 소버린 AI<br/><br/>나가며]]></description>
 		</item>
 		<item>
 			<title>녹색건축물 블록체인 연구 동향과 도입 과제 外 [글로벌 블록체인 기술·정책·산업 동향분석(2026년 10월 5주차)]</title>
@@ -456,16 +465,6 @@
 			<category>분석리포트</category>
 			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[1. 글로벌 라이선싱 시장의 성장과 사업 영역 확대<br/><br/>o 글로벌 라이선싱 시장은 캐릭터·엔터테인먼트와 스포츠 IP 를 중심으로 성장하고 있으며, 다양한 콘텐츠가 상품화 사업의 기반으로 활용되고 있음<br/><br/>o 라이선싱 인터내셔널(Licensing International)의 2026 년 글로벌 산업조사에 따르면, 2025년 전 세계 라이선스 상품·서비스의 소매매출은 3,898 억 달러로 전년 대비 5.45% 증가함<br/><br/>o 라이선싱은 지식재산(IP, Intellectual Property) 보유자가 다른 사업자에게 IP 사용을 허락하고 그 대가를 받는 사업 방식임]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[특별보고서 I] 글로벌 미래전략산업 현황분석: 반도체</title>
-			<link>https://www.nabo.go.kr/ko/report/analysisView.do?idx=9572&amp;key=2509250001</link>
-			<guid isPermaLink="true">https://www.nabo.go.kr/ko/report/analysisView.do?idx=9572&amp;key=2509250001</guid>
-			<author>국회예산정책처</author>
-			<category>분석리포트</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[Ⅰ. 서론<br/><br/>ㅁ 반도체 경쟁이 국가 간 총력 경쟁이 된 가운데 우리 지원체계도 전환점에 있으며, 지원의 대상과 방식을 어떻게 정하느냐가 중요<br/><br/>o 주요국은 보조금･세제와 수출통제･관세를 중심으로 미래전략기술 확보에 주력<br/>- 미국은 2026년 1월 특정 성능 범위의 첨단 컴퓨팅 칩에 25% 관세를 부과 하였고, 주요국은 직접 보조･지분으로, 우리나라는 세액공제 중심으로 지원<br/><br/>o 첨단 메모리 분야에서 우리나라의 성과는 크나 메모리와 대기업에 집중되고, 중국의 추격과 공급망 의존 위험이 커짐<br/>- 우리 기업의 세계 HBM 매출 비중은 83%(2026년 2분기)이나, 중국 기업의 세계 메모리 점유율은 0.4%(2019년)에서 5.9%(2025년)로 상승하고 장비･<br/>소재와 핵심광물은 소수 국가에 의존<br/><br/>o「반도체특별법」 시행과 지원 예산 확대로 정부 지원체계가 바뀌는 시점임<br/>- 「반도체특별법」 2026년 8월 시행, 2027년도 예산안에 반도체 지원사업 3.4조 원 편성, 국내생산세액공제 신설 ｢조세특례제한법｣ 개정안이 국회에 제출됨]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
