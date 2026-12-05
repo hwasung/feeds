@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Fri, 04 Dec 2026 06:32:13 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 05 Dec 2026 11:31:25 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>가상자산 덮친 &apos;AI 암호 해독&apos; 공포…알고보니 10년 전 경고? - 이데일리</title>
+			<link>https://www.edaily.co.kr/News/Read?newsId=04119686645675240</link>
+			<guid isPermaLink="true">https://www.edaily.co.kr/News/Read?newsId=04119686645675240</guid>
+			<category>김승주 교수</category>
+			<pubDate>Sat, 05 Dec 2026 08:54:24 +0900</pubDate>
+			<description><![CDATA[<b>김승주</b> 교수 &quot;기존 암호 기술 권고를 새 위협으로 오인&quot; &quot;시장 과민반응 ... <b>보안</b> 위협으로 잘못 해석됐다는 분석이다. <b>김승주</b> 고려대 정보보호대학원&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>국가 인프라 &apos;보안 내재화&apos; 이끈다... &apos;AIDC 보안 워킹그룹&apos; 출범, 구성과 계획은? - 보안뉴스</title>
 			<link>https://www.boannews.com/news/articleView.html?idxno=147760</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Sun, 08 Nov 2026 05:28:18 +0900</pubDate>
 			<description><![CDATA[데일리시큐가 주최하고 한국인터넷진흥원(KISA)과 한국정보보호산업협회(KISIA)가 후원한 &#39;2026 인공지능 <b>보안</b> 컨퍼런스(AIS 2026)&#39;가 11월 3일 서.]]></description>
-		</item>
-		<item>
-			<title>엑소스피어랩스, AIS 2026서 백신·DLP 통합 보안 서비스 &apos;엑소스피어&apos; 소개 - 데일리시큐</title>
-			<link>https://www.dailysecu.com/news/articleView.html?idxno=209376</link>
-			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=209376</guid>
-			<category>김승주 교수</category>
-			<pubDate>Sun, 08 Nov 2026 05:23:02 +0900</pubDate>
-			<description><![CDATA[엑소스피어 제로트러스트 <b>보안</b> 플랜 ... <b>김승주</b> 교수 “AI 시대 <b>보안</b>, 자산 파악부터 다시”.]]></description>
 		</item>
 	</channel>
 </rss>
