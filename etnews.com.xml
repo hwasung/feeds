@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 05 Dec 2026 14:30:58 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 05 Dec 2026 17:31:02 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[ET시선] AI 해킹 시대, 거래소 경쟁력은 이용자 보호</title>
+			<link>https://www.etnews.com/20261204000234</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261204000234</guid>
+			<author>송혜영</author>
+			<category>오피니언</category>
+			<pubDate>Sat, 05 Dec 2026 15:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)이 사이버 공격의 진입 장벽을 낮추고 있다. 공격 과정 자동화로 해킹 속도와 규모도 커지고 있다. 은행과 증권사, 가상자산 거래소 등 금융권 전반이 보안 위협에 노출돼 있다. 특히 24시간 거래가 이뤄지고 국경을 넘어 자산을 이전할 수 있는 가상자산 시장에서는 한 번의 보안 사고가 막대한 피해로 이어질 수 있다. 그러나 국내 가상자산 거래소 간 경쟁을 들여다보면 아쉬운 대목이 적지 않다. 수수료 무료화부터 현금성 리워드, 각종 경...]]></description>
+		</item>
 		<item>
 			<title>경기도, 31개 시·군과 &apos;글로벌 AI 허브&apos; 유치 공동대응체계 구축</title>
 			<link>https://www.etnews.com/20261205000054</link>
@@ -85,15 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 04 Dec 2026 17:56:11 +0900</pubDate>
 			<description><![CDATA[코난테크놀로지는 일본 니가타시에서 열린 '한일 교류 포럼'에 인공지능(AI) 동시통역 솔루션 '링고엑스 컨퍼런스'를 지원했다고 4일 밝혔다. 포럼은 주니가타 한국 총영사관과 니가타일보사, 니가타현립대학이 주최했다. 링고엑스 컨퍼런스는 'AI와 지역 활성화'를 주제로 지난달 27일 진행된 발표와 토론에서 한국어·일본어 발언을 통역했다. 컨퍼런스 실시간 통역에 3단계 정밀 음성인식 기술을 적용했다. 스트리밍 음성 인식으로 발언 내용을 화면에 표시한...]]></description>
-		</item>
-		<item>
-			<title>파이오링크, &apos;700만불 수출의 탑&apos; 수상…日 매출 2년 새 50%↑</title>
-			<link>https://www.etnews.com/20261204000322</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000322</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 04 Dec 2026 17:09:47 +0900</pubDate>
-			<description><![CDATA[파이오링크가 일본 시장에서의 성장세를 발판으로 해외 시장 다변화와 수출 비중 확대에 속도를 낸다. 파이오링크는 제63회 무역의 날 기념식에서 '700만불 수출의 탑'을 수상했다고 7일 밝혔다. 지난 2023년 '500만불 수출의 탑'을 수상한 지 3년 만이다. 올해 수출의 탑은 지난해 7월부터 올해 6월까지 수출 실적을 기준으로 수여됐다. 수출 확대를 견인한 건 일본 시장이다. 매출이 최근 2년간 약 50% 증가했다. 일본 내 디지털 전환(DX...]]></description>
 		</item>
 	</channel>
 </rss>
