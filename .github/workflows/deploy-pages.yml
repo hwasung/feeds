@@ -9,7 +9,7 @@ on:
 
   # 2. 배포 실패 상태 자동 복구를 위한 정기 재배포 (2시간마다 실행)
   schedule:
-    - cron: '0 6-22/2 * * *'
+    - cron: '0 7-22/2 * * *'
 
   # 3. GitHub 웹 콘솔 또는 Tasker API 호출로 즉시 실행 지원
   workflow_dispatch:
