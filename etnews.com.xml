@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 07 Dec 2026 06:30:55 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 07:30:53 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>AI 확산에 미국 고용시장 양극화…신입은 줄고 베테랑 몸값은 뛰어</title>
+			<link>https://www.etnews.com/20261207000007</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261207000007</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 07 Dec 2026 06:41:18 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)이 반복·보조 업무를 대체하면서 초급 일자리는 줄어드는 반면, AI 도입을 이끌고 업무 결과를 검증할 수 있는 고경력 인력에 대한 수요는 커진 것으로 나타났다. 6일(현지시간) 월스트리트저널(WSJ)이 미국 구인·구직 사이트 인디드 자료를 인용해 보도한 내용에 따르면 지난 1년간 시니어급 구인 공고는 18% 늘었지만 엔트리급 공고는 소폭 감소했다. 미국 고용시장 전반의 일자리 증가세가 둔화하는 상황에서도 기업들은 고급 인재 확보에...]]></description>
+		</item>
 		<item>
 			<title>오산시, &apos;스마트도시&apos; 인증…105억원 규모 AI 연구사업 3건 참여</title>
 			<link>https://www.etnews.com/20261207000006</link>
@@ -85,15 +94,6 @@
 			<category>오피니언</category>
 			<pubDate>Sun, 06 Dec 2026 16:31:00 +0900</pubDate>
 			<description><![CDATA[본지는 증시 당국이 상장기업 중 매출과 이익이라는 엄격한 잣대로 더 이상 회생 가망이 없는 부실기업을 시장에서 적극 솎아내겠다는 관리 방향에 여러 차례 찬동한 바 있다. 자본시장의 건전성을 높이고 선량한 투자자를 보호하기 위한 퇴출 구조의 정비는 마땅히 해나아가야 책무다. 그러나 최근 한국거래소가 내놓은 상장폐지 보완책의 이면을 들여다보면 기업, 특히 기술기업과의 현장 괴리가 심각하다. 오직 미래 기술력과 성장 가능성만을 보고 상장의 문을 열어...]]></description>
-		</item>
-		<item>
-			<title>컬리, 홈 화면부터 장바구니까지 개인화…AI로 맞춤 큐레이션 강화</title>
-			<link>https://www.etnews.com/20261204000245</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000245</guid>
-			<author>정다은</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 06 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[컬리가 인공지능(AI)을 활용해 고객 맞춤형 추천·큐레이션 서비스를 고도화한다. 홈 화면부터 장바구니까지 고객 쇼핑 이력과 데이터를 반영해 쇼핑 전과정에 걸쳐 개인화 서비스를 강화할 방침이다. 6일 유통업계에 따르면 컬리는 AI 머신러닝 추천 모델 기반 개인화 서비스를 도입할 계획이다. 우선 홈 화면 특가 섹션 상품 노출 순서를 고객별로 차별화한다. 같은 특가 상품 섹션이라도 고객의 관심사와 이용 이력에 따라 먼저 보여주는 상품이 달라지는 방식...]]></description>
 		</item>
 	</channel>
 </rss>
