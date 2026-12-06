@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 07 Dec 2026 07:30:53 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 08:30:59 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>美안보국, 中 탈취 이유로 AI기업에 &apos;암호해독&apos; 연구 중단 요청</title>
+			<link>https://www.etnews.com/20261207000009</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261207000009</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 07 Dec 2026 07:54:53 +0900</pubDate>
+			<description><![CDATA[미국 국가안보국(NSA)이 중국의 기술 탈취 가능성을 우려해 오픈AI와 앤트로픽 등 미국 주요 인공지능(AI) 기업에 암호체계 해독 관련 연구를 일시 중단해달라고 요청한 것으로 알려졌다. 6일(현지시간) 미 온라인매체 악시오스에 따르면 NSA는 최근 오픈AI와 앤트로픽, 구글이 인터넷 암호화 체계의 수학적 기반을 해독하는 연구에서 예상보다 빠른 성과를 거두고 있다는 보고를 받은 뒤 이 같이 요청했다. 이들 기업은 아직 기존 암호체계를 완전히 해...]]></description>
+		</item>
 		<item>
 			<title>AI 확산에 미국 고용시장 양극화…신입은 줄고 베테랑 몸값은 뛰어</title>
 			<link>https://www.etnews.com/20261207000007</link>
@@ -85,15 +94,6 @@
 			<category>오피니언</category>
 			<pubDate>Sun, 06 Dec 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[지난 3일 서울 광진구 파이팩토리에서 열린 창업기획자 제도화 10주년 기념행사는 지난 10년 성과를 돌아보고 다음 10년 과제를 묻는 자리였다. 협회장으로서 기조발제를 준비하며 가장 먼저 떠올린 질문은 '우리가 기업에 처음 투자한 뒤, 그 기업이 다음 단계로 가는 데 얼마나 오래 함께했는가'다. 2016년 창업기획자 제도가 도입되면서 가능성 있는 팀을 발굴해 투자하고 보육하는 일이 하나의 산업으로 자리 잡기 시작했다. 협회의 '액셀러레이터 산업...]]></description>
-		</item>
-		<item>
-			<title>[사설] 기술특례株, 선별 심사하라</title>
-			<link>https://www.etnews.com/20261206000037</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261206000037</guid>
-			<author>이진호</author>
-			<category>오피니언</category>
-			<pubDate>Sun, 06 Dec 2026 16:31:00 +0900</pubDate>
-			<description><![CDATA[본지는 증시 당국이 상장기업 중 매출과 이익이라는 엄격한 잣대로 더 이상 회생 가망이 없는 부실기업을 시장에서 적극 솎아내겠다는 관리 방향에 여러 차례 찬동한 바 있다. 자본시장의 건전성을 높이고 선량한 투자자를 보호하기 위한 퇴출 구조의 정비는 마땅히 해나아가야 책무다. 그러나 최근 한국거래소가 내놓은 상장폐지 보완책의 이면을 들여다보면 기업, 특히 기술기업과의 현장 괴리가 심각하다. 오직 미래 기술력과 성장 가능성만을 보고 상장의 문을 열어...]]></description>
 		</item>
 	</channel>
 </rss>
