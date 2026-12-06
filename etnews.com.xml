@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sun, 06 Dec 2026 17:31:10 +0900</lastBuildDate>
+		<lastBuildDate>Sun, 06 Dec 2026 20:30:54 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>이성원 경기도의원, 바이오·AI 예산 삭감에 중장기 투자 확대 촉구</title>
+			<link>https://www.etnews.com/20261206000107</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261206000107</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sun, 06 Dec 2026 19:43:30 +0900</pubDate>
+			<description><![CDATA[바이오 교육 대기 수요가 약 2700명인데도 관련 예산이 절반 수준으로 편성됐다는 지적이 나왔다. 경기도의회 기획재정위원회 이성원 의원(더불어민주당, 시흥5)은 지난 3일 예산결산특별위원회의 추경·내년도 본예산안 심사에서 바이오·인공지능(AI) 분야의 중장기 투자 확대를 촉구했다고 6일 밝혔다. 이 의원은 글로벌 바이오 인재양성 관련 사업의 교육 대기 수요가 약 2700명으로 제시됐는데도 예산이 절반 수준으로 줄었다며 전문인력 양성에 차질이 생...]]></description>
+		</item>
+		<item>
+			<title>김태형 경기도의원, AI 연구성과 사업화 촉진·도민 생활 활용 강조</title>
+			<link>https://www.etnews.com/20261206000092</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261206000092</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sun, 06 Dec 2026 17:10:28 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 연구성과를 기업 사업화와 도민 생활 개선으로 연결해야 한다는 제언이 나왔다. 경기도의회 미래과학협력위원회 김태형 위원장(더불어민주당, 화성5)은 지난 4일 차세대융합기술연구원에서 열린 '2026년 AI+X 아카데미 및 AI 글로벌 프런티어 네트워크 구축사업 성과공유회'에 참석해 AI 기술의 현장 활용과 지속적인 지원 필요성을 강조했다고 6일 밝혔다. 행사는 두 사업 추진 성과를 공유하고 AI 기술 발전에 따른 산업 변화와 향후...]]></description>
+		</item>
 		<item>
 			<title>씨즈솔루션, &apos;시스마인드&apos; 앞세워 대규모 IT 인프라 운영 자동화 시장 공략</title>
 			<link>https://www.etnews.com/20261204000090</link>
@@ -59,14 +77,6 @@
 			<description><![CDATA[매년 연말과 연초 서점가를 채우는 트렌드 서적들은 우리 사회가 무엇을 기대하고, 무엇을 불안해하는지 보여주는 바로미터다. 올해 출간된 2027년 트렌드 서적들을 살펴보면 흥미로운 변화가 눈에 띈다. '트렌드 코리아 2027'의 10대 키워드에는 '인공지능(AI)'이라는 단어가 직접 등장하지 않는다. AI가 더 이상 특별한 기술이 아니라 일상의 당연한 인프라가 되었기 때문이다. 스마트폰이 처음에는 혁신 기술이었지만 이제 굳이 이름을 붙이지 않는...]]></description>
 		</item>
 		<item>
-			<title>[김태형의 혁신의기술] 〈65〉AI 시대의 사고전환, AI 네이티브 싱킹〈하〉</title>
-			<link>https://www.etnews.com/20261204000189</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000189</guid>
-			<category>오피니언</category>
-			<pubDate>Sun, 06 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[“미래를 예측하는 가장 좋은 방법은 미래를 발명하는 것이다.” 컴퓨터 과학자 앨런 케이(Alan Kay)가 1971년에 남긴 말이다. 인공지능(AI) 시대에 이 말은 더 무겁게 다가온다. 스스로 계획하고 실행하는 AI, 이른바 에이전틱(Agentic) AI에 돈이 몰리고 있다. 지난 11월 가트너는 AI 에이전트와 어시스턴트에 쓰이는 돈이 올해 300억달러에서 내년 670억달러로 두 배 넘게 늘 것으로 내다봤다. 하지만 투자가 늘어난다고 성과가...]]></description>
-		</item>
-		<item>
 			<title>[ET단상] 국내 전기차 정보 유출 막을 제도적 기반 시급하다</title>
 			<link>https://www.etnews.com/20261204000063</link>
 			<guid isPermaLink="true">https://www.etnews.com/20261204000063</guid>
@@ -75,21 +85,12 @@
 			<description><![CDATA[세계 각국이 민감 정보 유출 방지에 총력을 기울이고 있다. 최근 인공지능(AI)이 급격히 발전하면서 이를 악용해 해킹이나 불법 정보 탈취를 시도하는 사례가 전 분야에서 늘고 있다. 무공해차인 전기차 보급이 활성화되면서 합법적으로 수집된 정보가 추후 악용될 가능성도 커지고 있다. 과거 기계 중심의 내연기관차와 달리 전기차는 '움직이는 생활공간'이자 '바퀴 달린 휴대폰'으로 불리며 이동 중 각종 민감 정보를 수집한다. 자율주행을 위해 장착된 수많은...]]></description>
 		</item>
 		<item>
-			<title>[기고] AI 합성 패널, 승부처는 &apos;진짜 사람의 데이터&apos;다</title>
-			<link>https://www.etnews.com/20261204000033</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000033</guid>
+			<title>[김태형의 혁신의기술] 〈65〉AI 시대의 사고전환, AI 네이티브 싱킹〈하〉</title>
+			<link>https://www.etnews.com/20261204000189</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261204000189</guid>
 			<category>오피니언</category>
 			<pubDate>Sun, 06 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[생성형 인공지능(AI)이 시장조사 풍경을 바꾸고 있다. 사람 대신 AI가 만든 '가상 응답자'에게 설문을 돌리면 수 주 걸리던 결과가 몇 분 만에 나오고, 비용도 크게 준다. 마케터라면 끌리지 않을 수 없는 제안이다. 그런데 요즘 리서치 현장에서 가장 많이 받는 질문은 '얼마나 빠른가'가 아니라 '그 답을 믿어도 되는가'다. 퀄트릭스 조사에 따르면 시장조사 실무자의 73%가 이미 합성 응답을 한 번 이상 써봤다. 쓰는 사람이 늘수록 신뢰의 문제...]]></description>
-		</item>
-		<item>
-			<title>김광용 행안부 재난안전관리본부장, 전자기기 활용한 부정행위 방지대책 이행 점검</title>
-			<link>https://www.etnews.com/20261206000077</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261206000077</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 06 Dec 2026 13:28:46 +0900</pubDate>
-			<description><![CDATA[행정안전부는 김광용 재난안전관리본부장이 전날 서울 성동공업고등학교에서 실시된 '제66회 방재전문인력 인증시험' 현장을 찾아 전자기기를 활용한 부정행위 방지대책 이행 상황을 점검했다고 6일 밝혔다. 이번 점검은 국가공인 자격시험에서 AI 스마트 안경, 초소형 카메라 등 첨단 전자기기를 이용한 부정행위 우려가 커짐에 따라, 이를 사전에 차단하기 위해 새롭게 마련한 '부정행위 방지대책'의 현장 작동 여부를 확인하기 위해 추진됐다. 이번에 수립된 방지...]]></description>
+			<description><![CDATA[“미래를 예측하는 가장 좋은 방법은 미래를 발명하는 것이다.” 컴퓨터 과학자 앨런 케이(Alan Kay)가 1971년에 남긴 말이다. 인공지능(AI) 시대에 이 말은 더 무겁게 다가온다. 스스로 계획하고 실행하는 AI, 이른바 에이전틱(Agentic) AI에 돈이 몰리고 있다. 지난 11월 가트너는 AI 에이전트와 어시스턴트에 쓰이는 돈이 올해 300억달러에서 내년 670억달러로 두 배 넘게 늘 것으로 내다봤다. 하지만 투자가 늘어난다고 성과가...]]></description>
 		</item>
 	</channel>
 </rss>
