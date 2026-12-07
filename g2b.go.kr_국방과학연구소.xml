@@ -4,8 +4,20 @@
 		<title>나라장터</title>
 		<link>https://www.g2b.go.kr/</link>
 		<description>나라장터</description>
-		<lastBuildDate>Mon, 07 Dec 2026 17:31:17 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 08:31:12 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[사전규격][물품&#40;내자&#41;] `27년 제록스 토너 단가계약</title>
+			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00313034</link>
+			<guid isPermaLink="true">https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00313034</guid>
+			<author>국방과학연구소</author>
+			<category>사전규격</category>
+			<pubDate>Mon, 07 Dec 2026 19:40:32 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고/수요기관: 국방과학연구소</li>
+	<li>참고번호: R26BD00313034</li>
+</ul>]]></description>
+		</item>
 		<item>
 			<title>[등록공고][기술용역] 27년도 재해예방 시설물보강 설계용역</title>
 			<link>https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885670&amp;bidPbancOrd=000</link>
@@ -400,18 +412,6 @@
 			<description><![CDATA[<ul>
 	<li>공고/수요기관: 국방과학연구소</li>
 	<li>참고번호: R26BD00310500</li>
-</ul>]]></description>
-		</item>
-		<item>
-			<title>[사전규격][일반용역] 2027년 승강기 유지보수용역</title>
-			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00310486</link>
-			<guid isPermaLink="true">https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00310486</guid>
-			<author>국방과학연구소</author>
-			<category>사전규격</category>
-			<pubDate>Wed, 02 Dec 2026 16:33:24 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고/수요기관: 국방과학연구소</li>
-	<li>참고번호: R26BD00310486</li>
 </ul>]]></description>
 		</item>
 	</channel>
