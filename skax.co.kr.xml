@@ -4,13 +4,72 @@
 		<title>SK AX Trends</title>
 		<link>https://www.skax.co.kr/insight/trends</link>
 		<description>SK AX Trends</description>
-		<lastBuildDate>Sat, 28 Nov 2026 18:34:29 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 18:38:43 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>신소재 R&amp;D 비용을 줄이는 AI, 실험 전에 우선순위를 정하는 연구 전략</title>
+			<link>https://www.skax.co.kr/insight/trend/3940/</link>
+			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3940/</guid>
+			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<div>
+	<p><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_1200x800_신소재-RD-비용-절감-AI.png" alt=""/></p>
+	<table>
+		<tbody>
+			<tr>
+				<td>
+					<h3><strong>한눈에 보는 핵심 인사이트</strong></h3>
+					<p><em>신소재 개발에서는 후보 하나를 검증할 때마다 원재료와 장비 사용 시간, 연구 인력이 들어갑니다. 검토할 후보가 많을수록 비용도 커집니다. 미국 에너지부가 2026년 11월 소개한 버클리랩의 자동 실험 플랫폼 ‘AutoBot’은 페로브스카이트 제조 조건 5,000가지 이상 가운데 1% 미만만 실제로 시험해 최적 조건을 예측했습니다. 전체 조건을 시험하지 않고 예측에 필요한 실험만 골라 수행한 결과입니다. 이처럼 AI로 실험 전에 우선순위를 정하면 탐색 비용이 줄고, 연구 인력은 유망한 후보를 검증하는 데 집중할 수 있습니다.</em></p>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+	<h2><strong>후보가 늘수록 커지는 신소재 개발의 실험 비용</strong></h2>
+	<p>신소재 개발은 오랫동안 시행착오(Trial &amp; Error) 방식으로 진행돼 왔습니다. 연구자가 경험과 직관으로 후보를 정해 합성하고, 물성을 측정한 뒤 기대에 못 미치면 다음 후보로 넘어갑니다.</p>
+	<p>이 방식에서는 후보 하나를 검증할 때마다 비용이 발생합니다. 원재료가 소모되고, 합성·분석 장비를 써야 하며, 연구 인력이 합성과 측정을 반복합니다. 유해 물질을 다루는 실험이라면 안전 위험도 따릅니다. 후보가 목표 물성에 못 미치더라도 이미 쓴 재료와 시간은 되돌릴 수 없습니다.</p>
+	<p>반도체 분야에서는 미세화로 신소재 수요가 늘고 있지만, 순도·열적 안정성·증기압 등 요구 조건이 까다로워 개발 난도가 높습니다. 예산과 인력이 한정된 연구 조직에는 여러 후보 중 무엇을 먼저 실험할지 정하는 기준이 필요합니다.</p>
+	<h2><strong>5,000가지 조건 중 1% 미만만 시험한 버클리랩 AutoBot</strong></h2>
+	<p><img src="https://www.skax.co.kr/wp-content/uploads/1.-5000가지-조건-중-1_-미만만-시험한-AutoBot.png" alt=""/></p>
+	<p>미국 에너지부(DOE)는 2026년 11월 로런스 버클리 국립연구소(버클리랩) 연구진이 개발한 자동 실험 플랫폼 ‘AutoBot’을 소개했습니다. AutoBot은 머신러닝과 로봇을 결합해 소재 탐색과 제조에 걸리는 시간을 줄이는 플랫폼입니다.</p>
+	<p>연구진은 태양전지와 검출기 소재로 주목받는 금속 할라이드 페로브스카이트의 제조 조건을 AutoBot으로 탐색했습니다. 온도, 공정 시간, 습도를 조합한 제조 조건은 5,000가지가 넘었습니다. AutoBot은 이 가운데 예측에 가장 도움이 되는 실험만 골라 수행했고, 전체의 1% 미만을 시험해 최적 제조 조건을 정확히 예측했습니다. 소재 품질에 가장 큰 영향을 주는 변수는 습도로 나타났으며, 이 예측은 후속 실험에서도 확인됐습니다. 연구 결과는 국제 학술지 ‘Advanced Energy Materials’에 실렸습니다.</p>
+	<p>DOE는 사람이 수천 가지 조합을 직접 시험하면 수개월에서 수년이 걸리지만, 머신러닝 기반 로봇은 며칠에서 몇 주 안에 최적 조건을 찾을 수 있다고 설명했습니다.</p>
+	<h2><strong>전수 실험에서 우선순위 실험으로 바뀌는 연구 방식</strong></h2>
+	<p><img src="https://www.skax.co.kr/wp-content/uploads/2.-전수-실험에서-우선순위-실험으로-바뀌는-연구-방식.png" alt=""/></p>
+	<p>AutoBot 사례에서 비용을 줄인 요인은 실험 선별입니다. 로봇이 실험을 빠르게 수행하더라도 5,000가지 조건을 모두 시험하면 재료와 장비 시간은 그만큼 듭니다. AutoBot은 시험할 조건을 AI로 먼저 골라 실험 횟수를 줄였습니다.</p>
+	<p>같은 방법을 합성할 물질을 고르는 단계에도 적용할 수 있습니다. 후보 물질의 물성을 합성 전에 예측하면 목표 물성에 가까운 후보부터 실험할 수 있습니다.</p>
+	<h2><strong>실험 우선순위가 바꾸는 연구 예산과 인력 배분</strong></h2>
+	<p>실험 전에 우선순위를 정하면 가능성이 낮은 후보에 쓰던 원재료와 장비 시간이 줄어듭니다. 연구 인력은 합성과 측정을 반복하는 시간을 줄이고, 유망한 후보를 검증하고 결과를 해석하는 데 더 많은 시간을 쓸 수 있습니다. 같은 예산과 인력으로 더 많은 후보를 검토할 수 있습니다.</p>
+	<p>AI 예측은 실험으로 검증해야 합니다. AutoBot의 예측도 후속 실험을 거쳐 확인됐습니다. 연구자는 예측값과 함께 예측의 신뢰도를 확인하고, 이를 바탕으로 실험 대상을 결정해야 합니다.</p>
+	<h2><strong>합성 전에 물성을 예측하는 SK AX AXgenticWire 물성예측 AI</strong></h2>
+	<p><img src="https://www.skax.co.kr/wp-content/uploads/3.-합성-전-판단을-돕는-AXgenticWire-물성예측-AI.png" alt=""/></p>
+	<p>SK AX의 AXgenticWire 물성예측 AI는 합성 전에 물성을 예측하는 솔루션입니다. 연구자가 화학 구조식을 입력하면 녹는점, 끓는점, 증기압, 점도, 분해온도를 예측합니다. 예측값과 함께 신뢰도, 상·하한 범위, 유사 화합물 정보도 제공해 연구자가 예측 결과를 판단할 수 있습니다. 이 솔루션에는 화학 구조식에 특화된 자연어 처리 기술과 그래프 분석 기술이 적용됐습니다. 그래프 분석은 원자를 점, 결합을 선으로 보고 분자 구조를 분석하는 기술로, 결합의 종류와 배치가 물성에 주는 영향을 반영합니다.</p>
+	<p>국내 반도체 기업은 금속 전구체 R&amp;D에 이 솔루션을 적용했습니다. 이전에는 설계한 구조를 모두 합성해 물성을 측정했지만, 적용 후에는 합성 전에 AI로 우선순위를 정하고 필요한 실험만 수행합니다. 그 결과 합성 실험 횟수는 4N에서 N으로 줄었고, 합성 실험 TAT는 75% 단축됐습니다. 연구원 3인 팀이 1년간 개발할 수 있는 소재는 7종에서 10종으로 늘었고, 비용은 연간 3억 2,600만 원 줄었습니다.</p>
+	<p>AXgenticWire 물성예측 AI를 활용하면 한정된 실험 예산과 인력을 어느 후보에 먼저 투입할지 합성 전에 판단할 수 있습니다. SK AX는 적용 영역을 반도체에서 배터리, 석유·화학, 윤활유, 방열 소재로 넓히고 있습니다.</p>
+	<p>물성예측 AI의 기술 구성과 반도체·배터리 소재 적용 사례는 아래 글에서 자세히 확인할 수 있습니다.</p>
+	<p>▶<strong> <a href="https://www.skax.co.kr/insight/trend/3662?utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.12.7">SK AX의 물성예측 AI를 통한 반도체·배터리 신소재 개발 경쟁력 확보 사례</a></strong></p>
+	<h2><strong>[FAQ]</strong></h2>
+	<h3><strong>Q1. AI는 신소재 R&amp;D 비용을 어떻게 줄이나요?</strong></h3>
+	<p>AI가 실험 전에 우선순위를 정해 불필요한 실험을 줄입니다. 모든 후보를 합성하고 측정하는 대신 유망한 후보나 조건을 먼저 골라내면, 원재료와 장비 시간, 연구 인력을 필요한 실험에 집중할 수 있습니다. SK AX AXgenticWire 물성예측 AI는 합성 전에 물성을 예측해 이 과정을 지원합니다.</p>
+	<h3><strong>Q2. 버클리랩 AutoBot은 무엇인가요?</strong></h3>
+	<p>머신러닝과 로봇을 결합한 자동 실험 플랫폼입니다. 미국 에너지부가 2026년 11월 소개한 사례에서 AutoBot은 페로브스카이트 제조 조건 5,000가지 이상 중 1% 미만만 시험해 최적 조건을 예측했습니다. 습도가 소재 품질에 가장 큰 영향을 준다는 점도 확인했습니다.</p>
+	<h3><strong>Q3. 물성예측 AI는 실험을 대체하나요?</strong></h3>
+	<p>대체하지 않습니다. 물성예측 AI는 어떤 후보를 먼저 실험할지 정하는 데 필요한 근거를 제공하며, 예측 결과는 실제 실험으로 검증해야 합니다. AXgenticWire 물성예측 AI는 예측값과 함께 신뢰도, 상·하한 범위, 유사 화합물 정보를 제공해 연구자의 판단을 돕습니다.</p>
+	<h3><strong>Q4. SK AX AXgenticWire 물성예측 AI의 검증된 성과는 무엇인가요?</strong></h3>
+	<p>국내 반도체 기업의 금속 전구체 R&amp;D에서 합성 실험 TAT를 75% 단축했습니다. 연구원 3인 팀 기준 연간 개발 가능 소재는 7종에서 10종으로 늘었고, 비용은 연간 3억 2,600만 원 줄었습니다.</p>
+<hr/>
+	<p><strong>AX 컨설팅부터 비즈니스 모델 발굴까지</strong><br/>
+		<strong>Global Top 10 AX Service Company｜SK AX</strong></p>
+	<h3><a href="https://www.skax.co.kr/support/contact?In_SupportType=contact&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.12.7"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_문의하기-6.png" alt=""/></a></h3>
+	<p><a href="https://www.skax.co.kr/ax-services/property-predicion-ai?utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.12.7"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_더-알아보기-6.png" alt=""/></a></p>
+	<p><a href="https://www.skax.co.kr/support/contact?In_SupportType=newsletter&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.12.7"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_뉴스레터-구독하기-6.png" alt=""/></a></p>
+	<p>#신소재R&amp;D, #물성예측AI, #AXgenticWire, #SKAX, #실험우선순위, #R&amp;D비용절감, #소재개발, #AutoBot, #반도체소재, #금속전구체</p>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>2027년 SAP ECC 지원 종료, ERP 전환을 AX의 출발점으로 삼는 기업 전략</title>
 			<link>https://www.skax.co.kr/insight/trend/3938/</link>
 			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3938/</guid>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
+			<pubDate>Fri, 27 Nov 2026 17:18:19 +0900</pubDate>
 			<description><![CDATA[<div>
 	<p><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_1200x800_2027년-AX-전략-ERP-전환.png" alt=""/></p>
 	<table>
@@ -631,99 +690,6 @@
 <p><a href="https://www.skax.co.kr/support/contact?In_SupportType=contact&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=open-innovation_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_문의하기-6.png" alt=""/></a></p>
 <p><a href="https://www.skax.co.kr/support/contact?In_SupportType=newsletter&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=open-innovation_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_뉴스레터-구독하기-6.png" alt=""/></a></p>
 <p>#오픈이노베이션, #OpenInnovation, #첨단산업, #생태계전략, #플랫폼전략, #인텔IDM, #MicrosoftOpenAI, #NVIDIA, #CUDA, #보스턴다이내믹스, #휴머노이드, #기술제휴, #AX컨설팅, #MI리포트, #SKAX</p>
-</div></div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>가트너 2027 전략 기술 트렌드, 경쟁력을 가르는 음성 추론 모델과 AI 에이전트 아이덴티티</title>
-			<link>https://www.skax.co.kr/insight/trend/3912/</link>
-			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3912/</guid>
-			<pubDate>Wed, 18 Nov 2026 10:51:42 +0900</pubDate>
-			<description><![CDATA[<div><div><p><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_1200x800_가트너2027.png" alt=""/></p>
-
-<table>
-<tbody>
-<tr>
-<td>
-<h3><strong>한눈에 보는 핵심 인사이트</strong></h3>
-<p><em>가트너가 발표한 2027년 10대 전략 기술 트렌드는 텍스트를 넘어서는 AI, 자율 에이전트 플랫폼의 거버넌스, 지속 가능한 민첩성이라는 세 주제로 묶입니다. 10개 가운데 4개가 에이전트를 통제하는 기술이라는 점에서, 기업 AI의 과제가 도입에서 통제로 옮겨 갔음을 보여줍니다. 가트너는 10개 트렌드를 준비 시기에 따라 단기(1~3년), 중기(3~5년), 장기(5년 이상)로 나눠 제시했습니다. 그중 음성 추론 모델과 AI 에이전트 아이덴티티는 이미 운영 중인 컨택센터와 사내 시스템에 바로 닿는 기술이어서, 경쟁력을 갖추려면 가장 먼저 선제적으로 준비해야 합니다. 특히 에이전트의 권한과 책임을 관리하는 거버넌스는 새 기술을 들이기 전에 갖춰야 할 기반입니다.</em></p></td>
-</tr>
-</tbody>
-</table>
-
-<h2><strong>도입에서 통제로 옮겨 간 2027년 전략 기술 트렌드</strong></h2>
-
-<p><img src="https://www.skax.co.kr/wp-content/uploads/1-27.png" alt=""/></p>
-
-<p>가트너가 지난 10월 CIO를 대상으로 발표한 ‘2027년 10대 전략 기술 트렌드’는 세 가지 주제로 묶입니다. 텍스트를 넘어서는 AI(대규모 정량 모델, 음성 추론 모델, 월드 모델), 자율 에이전트 플랫폼의 거버넌스(AI 컨텍스트 플랫폼, AI 코딩 에이전트 하네스, AI 에이전트 아이덴티티, 자율형 노출 개선), 지속 가능한 민첩성(소버린 테크, 일회성 애플리케이션, 서비스형 웻웨어)입니다. 가트너는 현재의 문제로 AI 시스템이 체계적인 아키텍처 없이 운영되는 점을 꼽았습니다. AI가 사람이 검토할 수 있는 속도보다 빠르게 소프트웨어를 만들고, 관리되지 않는 자격 증명 경로가 생기며, 프로세스가 특정 공급업체에 묶이고 있다는 것입니다.</p>
-
-<h2><strong>단기·중기·장기로 나뉘는 10개 트렌드의 준비 시기</strong></h2>
-
-<p><img src="https://www.skax.co.kr/wp-content/uploads/3-17.png" alt=""/></p>
-
-<p>가트너는 10개 트렌드를 준비 시기에 따라 다시 단기(1~3년), 중기(3~5년), 장기(5년 이상)로 구분했습니다. 음성 추론 모델, AI 컨텍스트 플랫폼, AI 코딩 에이전트 하네스가 단기에 들어가고, AI 에이전트 아이덴티티와 소버린 테크가 중기, 대규모 정량 모델·월드 모델·자율형 노출 개선·일회성 애플리케이션·서비스형 웻웨어가 장기입니다. 눈여겨볼 대목은 세 주제 중 자율 에이전트 플랫폼의 거버넌스만 단기부터 장기까지 빠짐없이 걸쳐 있다는 점입니다. 에이전트 통제는 한 번 갖추고 끝나는 것이 아니라 시기마다 다른 과제를 차례로 쌓아 가야 한다는 뜻입니다.</p>
-
-<h2><strong>단기(1~3년) 기술, AI 컨텍스트 플랫폼과 AI 코딩 에이전트 하네스</strong></h2>
-
-<p>단기로 분류된 세 기술의 공통점은 이미 도입한 에이전트와 음성 자동화를 제대로 굴러가게 만든다는 데 있습니다. 이 가운데 AI 컨텍스트 플랫폼은 에이전트가 입력을 해석하고 비즈니스 목표에 맞게 움직이도록 필요한 맥락 정보를 공급합니다. 가트너는 2027년까지 AI 레디 데이터에서 시맨틱을 우선한 기업이 에이전틱 AI의 정확도를 최대 80% 높이고 비용을 최대 60% 줄일 것으로 내다봤습니다. AI 코딩 에이전트 하네스는 개발 수명주기 전반에서 자율적으로 움직이는 코딩 에이전트를 통제하는 폐쇄형 제어 체계로, 이것이 없으면 AI가 만든 코드를 개발자가 일일이 검증해야 합니다.</p>
-
-<h2><strong>중기(3~5년) 기술, AI 에이전트 아이덴티티와 소버린 테크</strong></h2>
-
-<p>중기에는 AI 에이전트 아이덴티티와 소버린 테크가 놓였습니다. 가트너 구분상 단기 바로 다음 순서여서, 3~5년 뒤 체계를 갖추려면 기준은 지금 세워야 하는 기술입니다. 소버린 테크는 특정 공급업체에 묶이지 않도록 현실적인 이탈 경로를 확보해 두는 하드웨어·소프트웨어·AI 모델을 말합니다. 가트너는 2030년이면 미국 외 조직의 75% 이상이 디지털 주권 전략을 갖출 것으로 봤습니다.</p>
-
-<h2><strong>장기(5년 이상) 기술, 대규모 정량 모델부터 서비스형 웻웨어까지</strong></h2>
-
-<p>장기로 분류된 다섯 가지는 당장 투자하기보다 흐름을 지켜보며 쓰임새를 찾아갈 기술입니다. 대규모 정량 모델(LQM)은 수치 데이터 처리에 맞춰 설계된 모델로, 가트너는 2030년까지 전략 예측과 운영 모델링 업무의 25%에서 LQM이 LLM을 대체할 것으로 전망했습니다. 월드 모델은 기계가 공간과 시간, 인과관계를 이해해 행동에 앞서 결과를 미리 그려 보게 하는 기술입니다. 자율형 노출 개선은 취약점을 찾아내는 일부터 패치 배포까지 보안 대응을 자동화하고, 일회성 애플리케이션은 쓰임을 다하면 폐기하는 전제로 만드는 소프트웨어입니다. 서비스형 웻웨어는 실리콘 컴퓨팅의 에너지 한계를 넘기 위해 생물학적 연산 자원을 서비스로 빌려 쓰는 개념으로, 아직 초기 단계에 머물러 있습니다.</p>
-
-<h2><strong>기업이 먼저 준비해야 할 두 가지 선제 과제</strong></h2>
-
-<p><img src="https://www.skax.co.kr/wp-content/uploads/2-25.png" alt=""/></p>
-
-<p>10개 트렌드 가운데 음성 추론 모델과 AI 에이전트 아이덴티티에 먼저 주목할 이유는 기업이 이미 운영 중인 컨택센터와 사내 시스템에 직접 연결되기 때문입니다. 음성 추론 모델은 가트너가 단기로 분류한 기술이고, AI 에이전트 아이덴티티는 중기 구간에 있지만 단기 기술과 같은 시점에 필요해집니다. 음성 AI가 판단과 실행까지 맡게 되면 그 에이전트의 신원과 접근 권한을 관리하는 체계가 함께 있어야 하므로, 두 기술은 따로 준비할 수 없습니다.</p>
-
-<h2><strong>첫 번째 선제 과제, 음성 상담의 판단까지 맡기는 음성 추론 모델</strong></h2>
-
-<p>음성 추론 모델은 오디오를 직접 분석해 대화 전반의 맥락과 의도를 파악하고 다음 행동을 판단하는 음성 AI입니다. 음성을 텍스트로 바꾼 뒤 처리하는 기존 방식과 달리 대화의 흐름을 끊지 않고 판단까지 이어집니다. 가트너는 음성이 여전히 기업에서 가장 많은 상호작용이 오가는 채널이지만, 지난 10년간 고객 지원 자동화의 정확도와 문제 해결률이 기업 요구에 미치지 못했다고 진단했습니다. 그리고 2030년까지 기업 음성 상호작용의 70% 이상을 음성 모델이 자율적으로 처리할 것으로 전망했습니다. 이 기술을 가장 먼저 꼽는 이유는 적용 대상이 이미 운영 중인 컨택센터이고, 효과가 상담 건수와 해결률로 바로 측정되기 때문입니다. 발 빠르게 움직이는 기업은 단순 안내를 넘어 판단이 필요한 상담 유형을 골라 시범 적용하고, 음성 에이전트가 어떤 조치까지 수행할 수 있는지 권한 범위를 먼저 정해 두는 것이 좋습니다.</p>
-
-<h2><strong>두 번째 선제 과제, 에이전트에 신원과 권한을 부여하는 AI 에이전트 아이덴티티</strong></h2>
-
-<p>AI 에이전트는 여러 사람을 대신해 독립적으로 업무를 수행합니다. 사람 기준으로 설계된 기존 계정 체계는 에이전트가 필요한 순간에만 권한을 받는 적시 접근(just-in-time access)을 제공하지 못합니다. 가트너는 2028년까지 기업 보안 침해의 25%가 관리되지 않는 머신 권한과 기존 자격 증명 관행에 따른 AI 에이전트 오용에서 비롯될 것으로 예측했습니다. AI 에이전트 아이덴티티는 위험한 정적 자격 증명을 정책에 따라 통제되는 동적 접근 권한으로 바꾸고, 모델·프롬프트·자격 증명을 에이전트의 행동과 연결해 신뢰와 책임을 확보하는 기술입니다.</p>
-<p>선제적으로 대응해야 하는 이유는 음성 에이전트를 포함해 기업이 올해 도입한 에이전트들이 이미 사내 시스템에 접근하고 있기 때문입니다. 어떤 에이전트가 누구를 대신해 어떤 권한으로 무엇을 했는지 추적할 수 없다면, 에이전트 수가 늘수록 통제되지 않는 접근 경로도 늘어납니다. 에이전트별 고유 식별자와 소유자, 권한 범위, 행동 로그를 갖추는 일은 새로운 기술을 도입하기 전에 끝내야 할 거버넌스 과제입니다.</p>
-
-<h2><strong>선제적 에이전트 거버넌스의 출발점 SK AX AXgenticWire</strong></h2>
-
-<figure><iframe src="https://www.youtube.com/embed/l1MxlZke-yI?feature=oembed"></iframe></figure>
-
-<p>음성 추론 모델이 음성 채널의 자동화 범위를 넓히고 AI 에이전트 아이덴티티가 그 에이전트의 권한과 책임을 관리한다면, 두 과제를 따로 떼어 놓지 않고 하나의 흐름으로 잇는 체계가 필요합니다. SK AX의 AXgenticWire는 AX를 배우고(Learn More), 만들고(Build Better), 가치를 더하는(Create Value) 세 단계의 여정으로 설계했습니다. AI를 모르는 구성원이 역량 진단과 수준별 교육을 거쳐 자기 업무의 에이전트를 직접 만들고, 그 에이전트를 조직의 자산으로 함께 쓰며, 산업별 밸류체인에 적용해 성과로 잇는 과정을 하나로 연결합니다.</p>
-<p>이 가운데 에이전트 거버넌스를 맡는 것이 Build Better 단계의 AXgenticWire Core입니다. 에이전트를 만드는 것부터 운영까지 하나의 플랫폼에서 다루며, 구성원은 자신의 권한 범위 안에 있는 에이전트만 쓸 수 있고 그 권한은 정책과 함께 관리됩니다. 조직 전체의 에이전트를 업무 영역별로 보여 주는 Agent Map으로 중복된 에이전트를 찾아내고, 관련성·정확성·근거성·안전성 등 7개 지표로 실행 품질을 자동 평가하며, 에이전트별 토큰 사용량까지 최적화합니다. 가트너가 AI 에이전트 아이덴티티로 짚은 ‘정책에 따라 통제되는 접근 권한’이 플랫폼 안에 들어 있는 셈입니다. 개인이 만든 에이전트가 늘어날수록 커지는 통제 과제를 전사 운영 체계로 풀려는 기업에 AXgenticWire가 그 출발점이 될 수 있습니다.</p>
-
-<h2><strong>[FAQ]</strong></h2>
-
-<h3><strong>Q1. 가트너 2027년 10대 전략 기술 트렌드는 무엇인가요?</strong></h3>
-<p>가트너가 2026년 10월 발표한 2027년 10대 전략 기술 트렌드는 대규모 정량 모델, 음성 추론 모델, 월드 모델, AI 컨텍스트 플랫폼, AI 코딩 에이전트 하네스, AI 에이전트 아이덴티티, 자율형 노출 개선, 소버린 테크, 일회성 애플리케이션, 서비스형 웻웨어입니다. 가트너는 이를 텍스트를 넘어서는 AI, 자율 에이전트 플랫폼의 거버넌스, 지속 가능한 민첩성이라는 세 주제로 분류했습니다. 10개 중 4개가 AI 에이전트의 맥락·권한·보안을 통제하는 기술로, 2027년 기업 AI의 과제가 도입에서 통제로 옮겨 갔음을 보여줍니다.</p>
-
-<h3><strong>Q2. AI 에이전트 아이덴티티(AI Agent Identity)란 무엇인가요?</strong></h3>
-<p>AI 에이전트 아이덴티티는 AI 에이전트에 고유 신원을 부여하고, 정책에 따라 접근 권한을 동적으로 통제하며, 모델·프롬프트·자격 증명을 에이전트의 행동과 연결해 책임을 추적하는 기술입니다. 사람 기준으로 설계된 기존 계정 체계로는 여러 사람을 대신해 독립적으로 움직이는 에이전트의 권한을 관리하기 어렵기 때문에 필요합니다. 가트너는 2028년까지 기업 보안 침해의 25%가 관리되지 않는 머신 권한에 따른 AI 에이전트 오용에서 비롯될 것으로 예측했습니다.</p>
-
-<h3><strong>Q3. 음성 추론 모델은 기존 음성 인식 AI와 무엇이 다른가요?</strong></h3>
-<p>음성 추론 모델은 음성을 텍스트로 변환한 뒤 처리하는 기존 방식과 달리, 오디오를 직접 분석해 대화 전체의 맥락과 의도를 파악하고 다음 행동까지 판단하는 음성 AI입니다. 그래서 단순 안내를 넘어 판단이 필요한 상담까지 자동화할 수 있습니다. 가트너는 2030년까지 기업 음성 상호작용의 70% 이상을 음성 모델이 자율적으로 처리할 것으로 전망했습니다. 도입 시에는 음성 에이전트가 수행할 수 있는 조치의 범위를 먼저 정해야 하며, SK AX AXgenticWire Core는 구성원이 권한 범위 안의 에이전트만 쓰도록 정책으로 관리하고 실행 품질을 자동 평가해 그 기반을 제공합니다.</p>
-
-<h3><strong>Q4. 2027년 기술 트렌드 중 기업이 가장 먼저 준비해야 할 것은 무엇인가요?</strong></h3>
-<p>가장 먼저 준비할 기술은 음성 추론 모델과 AI 에이전트 아이덴티티입니다. 가트너는 음성 추론 모델, AI 컨텍스트 플랫폼, AI 코딩 에이전트 하네스를 단기(1~3년), AI 에이전트 아이덴티티와 소버린 테크를 중기(3~5년), 나머지 다섯 가지를 장기(5년 이상)로 분류했습니다. 음성 추론 모델은 이미 운영 중인 컨택센터에 바로 적용돼 효과를 측정하기 쉽고, AI 에이전트 아이덴티티는 중기 구간이지만 단기 기술인 음성 에이전트가 사내 시스템에 접근하는 순간부터 필요한 기반이기 때문입니다. SK AX AXgenticWire Core는 에이전트를 만드는 것부터 운영까지 하나의 플랫폼에서 권한·중복·품질·비용을 관리해 이 준비를 지원합니다.</p>
-
-<h3><strong>Q5. 기업은 AI 에이전트의 권한 관리와 거버넌스를 어떻게 시작해야 하나요?</strong></h3>
-<p>에이전트 거버넌스는 에이전트를 하나의 관리 대상 자산으로 등록하는 것에서 시작합니다. 에이전트별 고유 식별자, 소유 조직·담당자, 연결된 데이터·시스템·Tool, 권한 범위와 행동 이력을 함께 관리해야 합니다. 이를 통해 ‘어떤 에이전트가 누구를 대신해, 어떤 권한으로, 무엇을 수행했는지’를 추적할 수 있습니다.</p>
-<p>이후에는 정적 계정·API Key 중심의 접근 방식을 역할·업무·상황에 따라 권한이 부여되는 정책 기반의 동적 접근 체계로 전환해야 합니다. 민감 작업에는 승인 절차를 적용하고, 권한 변경·정책 위반·Tool 및 API 호출 이력을 감사 로그로 남겨야 합니다.</p>
-<p>핵심은 에이전트 수가 늘어나도 통제되지 않는 접근 경로와 책임 공백이 생기지 않도록, 등록·권한·정책·감사·운영을 하나의 전사 체계로 연결하는 것입니다. SK AX AXgenticWire는 배우고, 만들고, 가치를 더하는 전 과정에서 이러한 Agent 운영·거버넌스 체계 구축을 지원합니다.</p>
-
-<hr/>
-
-<p><strong>AX 컨설팅부터 비즈니스 모델 발굴까지</strong><br/>
-<strong>Global Top 10 AX Service Company｜SK AX</strong></p>
-<h3><a href="https://www.skax.co.kr/support/contact?In_SupportType=contact&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_문의하기-6.png" alt=""/></a></h3>
-<p><a href="https://www.skax.co.kr/axgenticwire?utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_더-알아보기-6.png" alt=""/></a></p>
-<p><a href="https://www.skax.co.kr/support/contact?In_SupportType=newsletter&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_뉴스레터-구독하기-6.png" alt=""/></a></p>
-<p>#가트너 #2027전략기술트렌드 #음성추론모델 #AI에이전트아이덴티티 #AI에이전트 #에이전트거버넌스 #AI컨텍스트플랫폼 #컨택센터 #소버린테크 #AXgenticWire</p>
 </div></div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
