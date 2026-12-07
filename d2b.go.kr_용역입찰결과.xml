@@ -4,8 +4,36 @@
 		<title>국방전자조달시스템 용역 입찰결과</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰결과</description>
-		<lastBuildDate>Fri, 04 Dec 2026 14:30:04 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 07:30:04 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[낙찰] 2026년도 4분기 2차 전산(프린터) 소모품 구매</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1</guid>
+			<author>방위사업청(운영지원과)</author>
+			<category>낙찰</category>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 긴급공고 MHD0085</li>
+	<li>발주기관: 방위사업청(운영지원과)</li>
+	<li>개찰/협상일시: 2026-12-03 15:00</li>
+	<li>입찰결과
+		<ul>
+			<li>달란트(talent)상사: 낙찰</li>
+			<li>모든솔루션: 2순위</li>
+			<li>장성: 3순위</li>
+			<li>에스클래스: 4순위</li>
+			<li>골드스노우: 5순위</li>
+			<li>서이과학교육: 6순위</li>
+			<li>정안기업: 7순위</li>
+			<li>원베일리: 8순위</li>
+			<li>주식회사 아이파이브: 9순위</li>
+			<li>주식회사 미소홀딩스: 10순위</li>
+		</ul>
+	</li>
+</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>[순위확정] 2026년도 4분기 2차 전산(프린터) 소모품 구매</title>
 			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</link>
@@ -192,25 +220,6 @@
 		<ul>
 			<li>(주)다하미커뮤니케이션즈: 낙찰</li>
 			<li>주식회사 비큐에이아이 (BECU AI Inc.): 탈락</li>
-		</ul>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[순위확정] 2027년 신문기사 스크랩 솔루션 용역</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=42453&amp;csrt_numb=42453&amp;dmst_itnb=***&amp;bidx_date=20261109&amp;benf_pldt=20261109&amp;anmt_numb=MCD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=42453&amp;csrt_numb=42453&amp;dmst_itnb=***&amp;bidx_date=20261109&amp;benf_pldt=20261109&amp;anmt_numb=MCD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</guid>
-			<author>국방부(운영지원과)</author>
-			<category>순위확정</category>
-			<pubDate>Mon, 09 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MCD0076</li>
-	<li>발주기관: 국방부(운영지원과)</li>
-	<li>개찰/협상일시: 2026-11-09 17:00</li>
-	<li>입찰결과
-		<ul>
-			<li>(주)다하미커뮤니케이션즈: 1순위</li>
-			<li>주식회사 비큐에이아이 (BECU AI Inc.): 2순위</li>
 		</ul>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
