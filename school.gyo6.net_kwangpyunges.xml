@@ -4,8 +4,23 @@
 		<title>광평초등학교</title>
 		<link>https://school.gyo6.net/kwangpyunges/</link>
 		<description>광평초등학교</description>
-		<lastBuildDate>Fri, 04 Dec 2026 18:38:37 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 18:37:59 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>제7회 문경시 초·중·고 학생 배드민턴 대회 개최</title>
+			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17049728&amp;mi=152224</link>
+			<guid isPermaLink="true">https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17049728&amp;mi=152224</guid>
+			<author>광평초등학교</author>
+			<pubDate>Mon, 07 Dec 2026 11:59:20 +0900</pubDate>
+			<description><![CDATA[<p>제7회 문경시 초·중·고 학생 배드민턴 대회 개최를 다음과 같이 알리오니, 학생들의 많은 참여바랍니다.</p>
+<p> 가. 대회명: 제7회 문경시 초·중·고 학생 배드민턴 대회</p>
+<p> 나. 일시: 2026. 12. 20.(일) 09:00~</p>
+<p> 다. 장소: 문경시 배드민턴전용경기장</p>
+<p> 라. 접수기간: 2026. 12. 14.(월)까지, 150팀 선착순 마감</p>
+<p> 마. 주최/주관: 문경시체육회/문경시배드민턴협회</p>
+<p> *문경시배드민턴협회 다음카페: <a href="https://m.cafe.daum.net/kkhpjm/_rec">https://m.cafe.daum.net/kkhpjm/_rec</a></p>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>지방교육재정 제도 개편과 향후 계획 안내</title>
 			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17048568&amp;mi=152224</link>
@@ -50,15 +65,6 @@
 			<author>광평초등학교</author>
 			<pubDate>Thu, 19 Nov 2026 10:47:59 +0900</pubDate>
 			<description><![CDATA[<p>제26회 경상북도교육감기 초등학교 수영대회 개최 장소 변경을 아래과 같이 알려드리오니, 대회에 참가하는 학교 및 학생선수들은 변경된 대회 장소를 확인하시어 착오없으시길 바랍니다.</p><p>가. 대 회 명: 제26회 경상북도교육감기 초등학교 수영대회</p><p>나. 장소</p><table><tbody><tr><td><p>변경 전(경영)</p></td><td><p>변경 후(경영)</p></td><td><p>변경 사유</p></td></tr><tr><td><p>장소</p></td><td><p>포항 다원 복합센터 수영장</p></td><td><p>포항실내수영장</p></td><td><p>수영장 사정</p></td></tr></tbody></table><p>라. 기 간: 2026. 12. 5.(토)~12. 6.(일)</p><p>1) 사전훈련 안내</p><p>- 등록그룹: 2026. 12. 5.(토) 09:00~13:00 까지</p><p>- 비등록그룹: 2026. 12. 6.(일) 07:00 ~ 09:30 까지</p><p>2) 대회 경기시간</p><p>- 대회 1일자(등록그룹): 2026. 12. 5.(토) 15:00 ~ 종료시까지</p><p>- 대회 2일자(비등록그룹): 2026. 12. 6.(일) 10:00 ~ 종료시까지</p><p>3. 기타문의: 경북수영연맹 ☎ 053-813-9773 및 경상북도수영연맹 홈페이지 민원게시판</p>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>2026 광평초등학교 학교규칙</title>
-			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17028467&amp;mi=152224</link>
-			<guid isPermaLink="true">https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17028467&amp;mi=152224</guid>
-			<author>광평초등학교</author>
-			<pubDate>Mon, 16 Nov 2026 15:14:41 +0900</pubDate>
-			<description><![CDATA[<p>2026 광평초등학교 학교규칙 전문과 이 중 통학버스의 이용 부분입니다.</p>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
