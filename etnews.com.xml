@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 07 Dec 2026 11:31:09 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 12:31:03 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[ET톡] DJ의 벙커와 李대통령의 등 뒤 화살</title>
+			<link>https://www.etnews.com/20261207000208</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261207000208</guid>
+			<author>최기창</author>
+			<category>오피니언</category>
+			<pubDate>Mon, 07 Dec 2026 11:57:56 +0900</pubDate>
+			<description><![CDATA[최근 우연한 기회로 김대중 전 대통령(DJ)의 일산 사저를 둘러볼 수 있었다. 1998년 2월 청와대에 들어가기 전까지 약 1년 6개월 동안 머문 곳이다. 그가 살았던 여러 집 가운데 일산 사저가 각별한 것은 제15대 대통령 당선인 시절 바로 이곳에서 IMF 외환위기 극복 방안을 구상하고 훗날 노벨평화상의 배경이 된 햇볕정책 밑그림을 그렸기 때문이다. 다만 가장 오랜 여운을 준 곳은 지하 벙커(Bunker)였다. 허리를 숙여야 겨우 들어갈 수...]]></description>
+		</item>
 		<item>
 			<title>플리토, 미국 현지법인 &apos;보글 AI&apos; 설립…2000만달러 수출 겨냥</title>
 			<link>https://www.etnews.com/20261207000146</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 07 Dec 2026 09:20:10 +0900</pubDate>
 			<description><![CDATA[인공지능 전환(AX) 소프트웨어 기업 어니컴은 퍼즐데이터, 코드블랙과 컨소시엄을 구성해 금융거래 데이터 분석과 이상거래 탐지를 위한 인공지능(AI) 기술 개발 및 실증을 추진한다고 7일 밝혔다. 이번 연구개발(R&D)은 과학기술정보통신부와 정보통신산업진흥원(NIPA)의 지원을 받아 수행되는 사업이다. AI 기반 데이터 분석 기술을 개발하고 국산 AI 반도체와 연계해 금융 분야에서의 기술적 활용 가능성을 검증하는 데 목적이 있다. 디지털 금융서비...]]></description>
-		</item>
-		<item>
-			<title>“피지컬 AI 보안을 전면에” 아우토크립트, CES 2027 참가</title>
-			<link>https://www.etnews.com/20261207000064</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261207000064</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 07 Dec 2026 09:19:22 +0900</pubDate>
-			<description><![CDATA[아우토크립트(대표 이석우·김덕수)는 내년 1월 미국 라스베이거스에서 열리는 CES에 참가해 로봇·방산·산업기계·바이오헬스 등 피지컬 AI 분야 보안 기술과 소프트웨어 중심 자동차(SDV) 관련 솔루션을 선보일 계획이라고 7일 밝혔다. 회사는 자동차 사이버보안 기술을 피지컬 AI 산업으로 확장하는 전략과 SDV 시대에 대응하는 차량 소프트웨어 보안을 집중 소개할 예정이라고 설명했다. 특히 차량의 개발·생산부터 운행·정비까지 보안을 지원하는 오토모...]]></description>
 		</item>
 	</channel>
 </rss>
