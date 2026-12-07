@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Sat, 05 Dec 2026 11:31:25 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 09:32:40 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>은행 앱부터 국가 기밀망까지 전방위인데…암호 전환 첩첩산중 韓 - 이데일리 TV</title>
+			<link>https://tv.edaily.co.kr/News/NewsRead?NewsId=01856486645675896&amp;Kind=257</link>
+			<guid isPermaLink="true">https://tv.edaily.co.kr/News/NewsRead?NewsId=01856486645675896&amp;Kind=257</guid>
+			<category>김승주 교수</category>
+			<pubDate>Sun, 06 Dec 2026 18:44:57 +0900</pubDate>
+			<description><![CDATA[<b>김승주</b> 고려대 정보보호대학원 교수는 “우리나라는 인증서를 대규모로 쓰는 나라”라며 “양자내성암호로 교체한다고 하더라도 그게 순식간에 무력화되면 해외보다&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>가상자산 덮친 &apos;AI 암호 해독&apos; 공포…알고보니 10년 전 경고? - 이데일리</title>
 			<link>https://www.edaily.co.kr/News/Read?newsId=04119686645675240</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Sun, 08 Nov 2026 10:22:53 +0900</pubDate>
 			<description><![CDATA[공격자 여러 명이 달라붙어야 했던 해킹을 이제는 한 사람이 AI 도구와 함께 수행한다. 공격에 드는 비용이 줄어들면, 과거에는 수익성이 낮아 외면했던&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>인성디지털, AIS 2026서 소나타입 공급망 보안 플랫폼 소개…AI 코딩 단계부터 오픈소스 위험 관리</title>
-			<link>https://www.dailysecu.com/news/articleView.html?idxno=209377</link>
-			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=209377</guid>
-			<category>김승주 교수</category>
-			<pubDate>Sun, 08 Nov 2026 05:28:18 +0900</pubDate>
-			<description><![CDATA[데일리시큐가 주최하고 한국인터넷진흥원(KISA)과 한국정보보호산업협회(KISIA)가 후원한 &#39;2026 인공지능 <b>보안</b> 컨퍼런스(AIS 2026)&#39;가 11월 3일 서.]]></description>
 		</item>
 	</channel>
 </rss>
