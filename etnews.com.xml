@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 07 Dec 2026 10:31:00 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 11:31:09 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>플리토, 미국 현지법인 &apos;보글 AI&apos; 설립…2000만달러 수출 겨냥</title>
+			<link>https://www.etnews.com/20261207000146</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261207000146</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 07 Dec 2026 10:32:50 +0900</pubDate>
+			<description><![CDATA[플리토가 미국 현지법인 '보글 AI'를 설립하고 글로벌 사업 확장을 본격화한다. 1000만달러 수출 실적에 따른 '천만불 수출의 탑' 수상을 넘어 해외 시장에서 더 큰 성과를 목표로 한다. 플리토는 7일 보글 AI를 신규 설립하고 총 200만달러(약 26억3500만 원)를 출자한다고 밝혔다. 자사 AI 통번역 솔루션 '보글'과 동일한 브랜드로 입지를 강화하겠다는 전략으로, 회사는 보글 AI 지분 100%를 취득할 계획이며 출자금 납입은 2027...]]></description>
+		</item>
 		<item>
 			<title>[AI x 소프트웨이브 2026] 스카피, 3억원 규모 AI 개발 컨설팅 MOU 체결…차세대 보안 DB 기술 주목</title>
 			<link>https://www.etnews.com/20261207000108</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 07 Dec 2026 09:19:22 +0900</pubDate>
 			<description><![CDATA[아우토크립트(대표 이석우·김덕수)는 내년 1월 미국 라스베이거스에서 열리는 CES에 참가해 로봇·방산·산업기계·바이오헬스 등 피지컬 AI 분야 보안 기술과 소프트웨어 중심 자동차(SDV) 관련 솔루션을 선보일 계획이라고 7일 밝혔다. 회사는 자동차 사이버보안 기술을 피지컬 AI 산업으로 확장하는 전략과 SDV 시대에 대응하는 차량 소프트웨어 보안을 집중 소개할 예정이라고 설명했다. 특히 차량의 개발·생산부터 운행·정비까지 보안을 지원하는 오토모...]]></description>
-		</item>
-		<item>
-			<title>비아이매트릭스, 저축은행중앙회 차세대 시스템에 &apos;AUD플랫폼&apos; 공급</title>
-			<link>https://www.etnews.com/20261207000053</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261207000053</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 07 Dec 2026 09:09:31 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)·데이터 분석 전문기업 비아이매트릭스가 저축은행중앙회 차세대 통합금융정보시스템 구축 사업에 참여해 데이터 분석과 정보계 업무 환경 고도화에 나선다. 비아이매트릭스(대표 배영근)는 저축은행중앙회의 '통합금융정보시스템(IFIS) 차세대 구축 사업'에 자체 개발한 'AUD플랫폼'을 공급하는 계약을 체결했다고 7일 밝혔다. 이번 사업은 국내 79개 저축은행 가운데 자체 전산망이 없는 67개사가 이용하는 통합전산망을 고도화하는 프로젝트다....]]></description>
 		</item>
 	</channel>
 </rss>
