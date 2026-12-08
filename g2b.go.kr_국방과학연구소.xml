@@ -4,8 +4,22 @@
 		<title>나라장터</title>
 		<link>https://www.g2b.go.kr/</link>
 		<description>나라장터</description>
-		<lastBuildDate>Tue, 08 Dec 2026 08:31:12 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 11:31:36 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[재공고][물품&#40;내자&#41;] 절삭장비 제작</title>
+			<link>https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887548&amp;bidPbancOrd=000</link>
+			<guid isPermaLink="true">https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887548&amp;bidPbancOrd=000</guid>
+			<author>국방과학연구소</author>
+			<category>입찰공고</category>
+			<pubDate>Tue, 08 Dec 2026 11:23:25 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고/수요기관: 국방과학연구소</li>
+	<li>공고번호: R26BK01887548</li>
+	<li>마감일시: 2026-12-16 10:00</li>
+	<li>개찰일시: 2026-12-21 11:09</li>
+</ul>]]></description>
+		</item>
 		<item>
 			<title>[사전규격][물품&#40;내자&#41;] `27년 제록스 토너 단가계약</title>
 			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00313034</link>
@@ -400,18 +414,6 @@
 			<description><![CDATA[<ul>
 	<li>공고/수요기관: 국방과학연구소</li>
 	<li>참고번호: R26BD00310510</li>
-</ul>]]></description>
-		</item>
-		<item>
-			<title>[사전규격][일반용역] 기술정보체계 웹호환성 확보 및 개인정보보호 강화</title>
-			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00310500</link>
-			<guid isPermaLink="true">https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00310500</guid>
-			<author>국방과학연구소</author>
-			<category>사전규격</category>
-			<pubDate>Wed, 02 Dec 2026 16:39:41 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고/수요기관: 국방과학연구소</li>
-	<li>참고번호: R26BD00310500</li>
 </ul>]]></description>
 		</item>
 	</channel>
