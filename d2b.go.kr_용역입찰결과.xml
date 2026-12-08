@@ -4,12 +4,12 @@
 		<title>국방전자조달시스템 용역 입찰결과</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰결과</description>
-		<lastBuildDate>Tue, 08 Dec 2026 11:30:04 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 14:43:05 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>[낙찰] 2026년도 4분기 2차 전산(프린터) 소모품 구매</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1</guid>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>방위사업청(운영지원과)</author>
 			<category>낙찰</category>
 			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
@@ -35,36 +35,37 @@
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>[순위확정] 2026년도 4분기 2차 전산(프린터) 소모품 구매</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=51078&amp;csrt_numb=51078&amp;dmst_itnb=***&amp;bidx_date=20261203&amp;benf_pldt=20261203&amp;anmt_numb=MHD0085&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</guid>
+			<title>[순위확정] 기존 무기체계의 대드론 체계 전환을 위한 소요연구</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39725&amp;csrt_numb=39725&amp;dmst_itnb=***&amp;bidx_date=20261201&amp;benf_pldt=20261201&amp;anmt_numb=MHD0079&amp;rqst_degr=2&amp;anmt_degr=2&amp;benf_degr=2&amp;anmt_divs=H&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39725&amp;csrt_numb=39725&amp;dmst_itnb=***&amp;bidx_date=20261201&amp;benf_pldt=20261201&amp;anmt_numb=MHD0079&amp;rqst_degr=2&amp;anmt_degr=2&amp;benf_degr=2&amp;anmt_divs=H&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>방위사업청(운영지원과)</author>
 			<category>순위확정</category>
-			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MHD0085</li>
+	<li>공고번호: 정정공고 MHD0079</li>
 	<li>발주기관: 방위사업청(운영지원과)</li>
-	<li>개찰/협상일시: 2026-12-03 15:00</li>
+	<li>개찰/협상일시: 2026-12-01 15:00</li>
 	<li>입찰결과
 		<ul>
-			<li>달란트(talent)상사: 1순위</li>
-			<li>모든솔루션: 2순위</li>
-			<li>장성: 3순위</li>
-			<li>에스클래스: 4순위</li>
-			<li>골드스노우: 5순위</li>
-			<li>서이과학교육: 6순위</li>
-			<li>정안기업: 7순위</li>
-			<li>원베일리: 8순위</li>
-			<li>주식회사 아이파이브: 9순위</li>
-			<li>주식회사 미소홀딩스: 10순위</li>
+			<li>주식회사 엑스알로보틱스: 1순위</li>
+			<li>주식회사 스카이오토넷: 2순위</li>
+			<li>(주)넥스리얼: 3순위</li>
+			<li>주식회사 제이알케이비젼: 4순위</li>
+			<li>주식회사 동인광학: 5순위</li>
+			<li>주식회사 젠젠에이아이: 탈락</li>
+			<li>주식회사 마키나락스: 탈락</li>
+			<li>퀀텀넥서스 주식회사: 탈락</li>
+			<li>주식회사 서울스탠다드: 탈락</li>
+			<li>큐타나 주식회사: 탈락</li>
 		</ul>
+	</li>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
 			<title>[낙찰] 군사용 World Model 개발 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39729&amp;csrt_numb=39729&amp;dmst_itnb=***&amp;bidx_date=20261124&amp;benf_pldt=20261124&amp;anmt_numb=MHD0080&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=1</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39729&amp;csrt_numb=39729&amp;dmst_itnb=***&amp;bidx_date=20261124&amp;benf_pldt=20261124&amp;anmt_numb=MHD0080&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=1</guid>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39729&amp;csrt_numb=39729&amp;dmst_itnb=***&amp;bidx_date=20261124&amp;benf_pldt=20261124&amp;anmt_numb=MHD0080&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=1&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39729&amp;csrt_numb=39729&amp;dmst_itnb=***&amp;bidx_date=20261124&amp;benf_pldt=20261124&amp;anmt_numb=MHD0080&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=1&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>방위사업청(운영지원과)</author>
 			<category>낙찰</category>
 			<pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
@@ -83,30 +84,9 @@
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>[순위확정] 군사용 World Model 개발 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39729&amp;csrt_numb=39729&amp;dmst_itnb=***&amp;bidx_date=20261124&amp;benf_pldt=20261124&amp;anmt_numb=MHD0080&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39729&amp;csrt_numb=39729&amp;dmst_itnb=***&amp;bidx_date=20261124&amp;benf_pldt=20261124&amp;anmt_numb=MHD0080&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</guid>
-			<author>방위사업청(운영지원과)</author>
-			<category>순위확정</category>
-			<pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 정상공고 MHD0080</li>
-	<li>발주기관: 방위사업청(운영지원과)</li>
-	<li>개찰/협상일시: 2026-11-24 15:00</li>
-	<li>입찰결과
-		<ul>
-			<li>사단법인 안보경영연구원: 1순위</li>
-			<li>스페이스뱅크(주): 탈락</li>
-			<li>(주)심스리얼리티: 탈락</li>
-		</ul>
-	</li>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
 			<title>[순위확정] AI READY 데이터 구축 방안 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=46419&amp;csrt_numb=46419&amp;dmst_itnb=***&amp;bidx_date=20261123&amp;benf_pldt=20261123&amp;anmt_numb=MHD0084&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=46419&amp;csrt_numb=46419&amp;dmst_itnb=***&amp;bidx_date=20261123&amp;benf_pldt=20261123&amp;anmt_numb=MHD0084&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</guid>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=46419&amp;csrt_numb=46419&amp;dmst_itnb=***&amp;bidx_date=20261123&amp;benf_pldt=20261123&amp;anmt_numb=MHD0084&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=46419&amp;csrt_numb=46419&amp;dmst_itnb=***&amp;bidx_date=20261123&amp;benf_pldt=20261123&amp;anmt_numb=MHD0084&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>방위사업청(운영지원과)</author>
 			<category>순위확정</category>
 			<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
@@ -127,8 +107,8 @@
 		</item>
 		<item>
 			<title>[순위확정] 국방보안체계 정립을 위한 법령정비 방안 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=44921&amp;csrt_numb=44921&amp;dmst_itnb=***&amp;bidx_date=20261119&amp;benf_pldt=20261119&amp;anmt_numb=MCD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=44921&amp;csrt_numb=44921&amp;dmst_itnb=***&amp;bidx_date=20261119&amp;benf_pldt=20261119&amp;anmt_numb=MCD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</guid>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=44921&amp;csrt_numb=44921&amp;dmst_itnb=***&amp;bidx_date=20261119&amp;benf_pldt=20261119&amp;anmt_numb=MCD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=44921&amp;csrt_numb=44921&amp;dmst_itnb=***&amp;bidx_date=20261119&amp;benf_pldt=20261119&amp;anmt_numb=MCD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>국방부(운영지원과)</author>
 			<category>순위확정</category>
 			<pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
@@ -144,13 +124,14 @@
 			<li>프런티어랩 주식회사: 탈락</li>
 			<li>사단법인 안보경영연구원: 탈락</li>
 		</ul>
+	</li>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
 			<title>[순위확정] 양자컴퓨팅기반 전장상황예측 및 자산운용 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39431&amp;csrt_numb=39431&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39431&amp;csrt_numb=39431&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</guid>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39431&amp;csrt_numb=39431&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39431&amp;csrt_numb=39431&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>방위사업청(운영지원과)</author>
 			<category>순위확정</category>
 			<pubDate>Tue, 17 Nov 2026 00:00:00 +0900</pubDate>
@@ -164,13 +145,14 @@
 			<li>에스디티 주식회사: 탈락</li>
 			<li>(사)한국전략문제연구소: 탈락</li>
 		</ul>
+	</li>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
 			<title>[순위확정] 정찰공격 연계임무를 위한 UAV-UGV 자산구성 및 운용</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39430&amp;csrt_numb=39430&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39430&amp;csrt_numb=39430&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</guid>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39430&amp;csrt_numb=39430&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=39430&amp;csrt_numb=39430&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MHD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>방위사업청(운영지원과)</author>
 			<category>순위확정</category>
 			<pubDate>Tue, 17 Nov 2026 00:00:00 +0900</pubDate>
@@ -183,13 +165,14 @@
 			<li>국립한밭대학교 산학협력단: 1순위</li>
 			<li>사단법인 안보경영연구원: 탈락</li>
 		</ul>
+	</li>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
 			<title>[순위확정] 군책기관 구조개편 및 성과평가체계 개선 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=43188&amp;csrt_numb=43188&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MCD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=43188&amp;csrt_numb=43188&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MCD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2</guid>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=43188&amp;csrt_numb=43188&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MCD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=43188&amp;csrt_numb=43188&amp;dmst_itnb=***&amp;bidx_date=20261117&amp;benf_pldt=20261117&amp;anmt_numb=MCD0077&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>국방부(운영지원과)</author>
 			<category>순위확정</category>
 			<pubDate>Tue, 17 Nov 2026 00:00:00 +0900</pubDate>
@@ -202,13 +185,14 @@
 			<li>(사)한국능률협회: 1순위</li>
 			<li>사단법인 고등국방정책연구소: 탈락</li>
 		</ul>
+	</li>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
 			<title>[순위확정] 국산화 제고와 중소기업 육성을 위한 국내구매 제도</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=44486&amp;csrt_numb=44486&amp;dmst_itnb=***&amp;bidx_date=20261113&amp;benf_pldt=20261113&amp;anmt_numb=MHD0083&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=44486&amp;csrt_numb=44486&amp;dmst_itnb=***&amp;bidx_date=20261113&amp;benf_pldt=20261113&amp;anmt_numb=MHD0083&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</guid>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=44486&amp;csrt_numb=44486&amp;dmst_itnb=***&amp;bidx_date=20261113&amp;benf_pldt=20261113&amp;anmt_numb=MHD0083&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=44486&amp;csrt_numb=44486&amp;dmst_itnb=***&amp;bidx_date=20261113&amp;benf_pldt=20261113&amp;anmt_numb=MHD0083&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
 			<author>방위사업청(운영지원과)</author>
 			<category>순위확정</category>
 			<pubDate>Fri, 13 Nov 2026 00:00:00 +0900</pubDate>
@@ -224,6 +208,27 @@
 			<li>씨앤에스공공행정연구소: 탈락</li>
 			<li>(사)한국전략문제연구소: 탈락</li>
 		</ul>
+	</li>
+</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>[낙찰] 2027년 신문기사 스크랩 솔루션 용역</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=42453&amp;csrt_numb=42453&amp;dmst_itnb=***&amp;bidx_date=20261109&amp;benf_pldt=20261109&amp;anmt_numb=MCD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=42453&amp;csrt_numb=42453&amp;dmst_itnb=***&amp;bidx_date=20261109&amp;benf_pldt=20261109&amp;anmt_numb=MCD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
+			<author>국방부(운영지원과)</author>
+			<category>낙찰</category>
+			<pubDate>Mon, 09 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 긴급공고 MCD0076</li>
+	<li>발주기관: 국방부(운영지원과)</li>
+	<li>개찰/협상일시: 2026-11-09 17:00</li>
+	<li>입찰결과
+		<ul>
+			<li>(주)다하미커뮤니케이션즈: 낙찰</li>
+			<li>주식회사 비큐에이아이 (BECU AI Inc.): 탈락</li>
+		</ul>
+	</li>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
