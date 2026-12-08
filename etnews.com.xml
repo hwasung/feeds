@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 08 Dec 2026 08:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 09:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>LG에너지솔루션, 글로벌 생산시설 13곳 가동 재개…2곳 남아</title>
+			<link>https://www.etnews.com/20261208000019</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000019</guid>
+			<author>김명희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 08:42:48 +0900</pubDate>
+			<description><![CDATA[LG에너지솔루션은 8일 오전 8시 기준 글로벌 생산시설 13곳의 생산을 재개했다고 밝혔다. 전날 오후 3시 7곳, 오후 10시 10곳에 이어 밤사이 3곳이 추가로 가동에 들어갔다. 전체 생산시설의 약 87%가 생산을 재개한 상태다. 아직 가동하지 못한 생산시설 2곳은 안전성 점검을 거쳐 순차적으로 생산을 재개할 예정이다. LG에너지솔루션은 지난 6일 외부 사이버 공격을 확인하고 피해 확산을 막기 위해 네트워크 시스템을 차단하면서 글로벌 생산시설...]]></description>
+		</item>
+		<item>
+			<title>이성원 경기도의원, 공직자 AI 활용 예산 감액…지원체계 개선 촉구</title>
+			<link>https://www.etnews.com/20261208000015</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000015</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 08:18:52 +0900</pubDate>
+			<description><![CDATA[경기도 일부 공직자가 업무용 인공지능(AI) 서비스 비용을 개인 돈으로 부담하고 있다는 집행부 답변이 나왔다. 경기도의회 기획재정위원회 이성원 의원(더불어민주당, 시흥5)은 최근 제395회 정례회 예산결산특별위원회 추경·내년도 본예산안 심사에서 공직자 AI 활용 지원체계 개선과 관련 예산 확보를 촉구했다고 8일 밝혔다. AI국은 각 부서가 사무관리비 등으로 유료 AI 계정을 이용하고 있으며, 일부 공직자는 개인 비용을 부담해 관련 기술을 활용하...]]></description>
+		</item>
+		<item>
+			<title>코히어, 개방형 음성 AI 2종 공개…한국어 지원·경량화 구현</title>
+			<link>https://www.etnews.com/20261208000012</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000012</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 08:04:12 +0900</pubDate>
+			<description><![CDATA[캐나다 인공지능(AI) 기업 코히어가 음성인식 정확도와 데이터 처리 효율을 높인 개방형 가중치 기반 AI 모델 2종을 공개했다. 다양한 언어와 억양이 혼재하는 환경에서 음성인식 성능을 개선하고 경량 모델을 통해 인터넷 연결 없이도 사용 가능한 '온디바이스 AI' 시장까지 공략한다. 코히어는 7일(현지시간) 공식 블로그를 통해 자동 음성인식(ASR) AI 모델 '트랜스크라이브2'와 '트랜스크라이브2 나노' 출시를 발표했다. 3월 첫 음성인식 AI...]]></description>
+		</item>
 		<item>
 			<title>LG에너지솔루션, 사이버 공격 피해 복구…글로벌 생산시설 10곳 가동 재개</title>
 			<link>https://www.etnews.com/20261208000011</link>
@@ -68,33 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 07 Dec 2026 18:57:41 +0900</pubDate>
 			<description><![CDATA[이상중 한국인터넷진흥원(KISA) 원장이 법원의 해임처분 효력정지 결정으로 해임 40일 만에 원장직에 복귀했다. 이 원장은 7일 페이스북에 올린 글에서 서울행정법원이 해임처분 집행정지 신청을 받아들였다는 소식을 법률대리인으로부터 전해 들었다며 다시 KISA 원장으로 출근하게 됐다고 알렸다. 집행정지는 본안소송 판결 전까지 처분의 효력을 임시로 정지하는 제도다. 이에 따라 지난 10월 28일 내려진 해임처분은 해임 취소소송 판결 선고일로부터 30...]]></description>
-		</item>
-		<item>
-			<title>오픈AI, 성수동에 챗GPT 팝업 연다…AI 에이전트 &apos;닷츠&apos; 접점 확대</title>
-			<link>https://www.etnews.com/20261207000434</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261207000434</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 07 Dec 2026 18:01:41 +0900</pubDate>
-			<description><![CDATA[오픈AI가 국내 첫 챗GPT 팝업스토어를 열고 인공지능(AI) 에이전트 '닷츠' 이용자 접점 확대에 나선다. 오픈AI는 17일부터 20일까지 서울 성수동 쎈느에서 챗GPT 팝업스토어 '닷생본부'를 운영한다고 7일 밝혔다. 닷생본부는 방문객이 닷츠를 활용해 새해 목표를 세우고 운동·취미 계획을 수립하는 등 AI 에이전트 활용을 경험할 수 있도록 마련됐다. 올리브영·무신사·NOL·G마켓·컬리·요기요·교보문고·하나투어 8개 기업과 협력해 쇼핑 서비스...]]></description>
-		</item>
-		<item>
-			<title>[대한민국 AI 혁신 리더] 김미성 한국화학융합시험연구원 에너지본부장, AI 기반 배터리 안전기술 혁신과 국제표준화 선도</title>
-			<link>https://www.etnews.com/20261207000018</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261207000018</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 07 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[김미성 한국화학융합시험연구원(KTR) 에너지본부장이 인공지능(AI) 기반 배터리 에너지저장시스템(BESS) 성능·안전성 평가 기술 연구와 국제표준화에 앞장서고 있다. 김 본부장은 배터리 시험평가 전문성을 바탕으로 AI 기반 잔존수명 예측, 사용 후 배터리 재사용, 에너지저장장치(ESS) 화재위험 조기진단 기술을 연구하고, 이를 국제적으로 통용될 수 있는 평가체계로 발전시키는 데 주력하고 있다. 특히 김 본부장은 국제전기기술위원회(IEC) 전기에...]]></description>
-		</item>
-		<item>
-			<title>[대한민국 AI 혁신 리더] 제3회 대한민국 인공지능 혁신대상 시상식 성료…AI·피지컬 AI 혁신 주역 47곳 수상</title>
-			<link>https://www.etnews.com/20261207000024</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261207000024</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 07 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[대한민국 인공지능(AI) 혁신과 인간 중심 AI 가치 확산을 위한 제정한 '제3회 대한민국 인공지능 혁신대상'에 처음 신설한 국회 상임위원장상은 한국생산기술연구원, 한국방송통신전자진흥원, 경북농업기술원 등 총 12곳에 돌아갔다. 7일 국회박물관 2층 국회체험관에서 열린 시상식에서 국회 상임위원장상을 포함해 AI혁신 그랑프리 대상 13곳, 종합대상 6곳, 부문대상 7곳, 개인대상 9명 등 총 47개 기관 및 기업, 개인이 수상했다. 올해는 인공지...]]></description>
 		</item>
 	</channel>
 </rss>
