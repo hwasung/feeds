@@ -4,8 +4,39 @@
 		<title>KISA 한국인터넷진흥원</title>
 		<link>https://www.kisa.or.kr/</link>
 		<description>KISA 한국인터넷진흥원</description>
-		<lastBuildDate>Mon, 07 Dec 2026 18:35:57 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 18:36:32 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>한국인터넷진흥원, 자체 개발 랜섬웨어 복구 도구 3종으로 올해 약 162.7억 원 피해 예방</title>
+			<link>https://www.kisa.or.kr/402/form?postSeq=2665&amp;page=1</link>
+			<guid isPermaLink="true">https://www.kisa.or.kr/402/form?postSeq=2665&amp;page=1</guid>
+			<category>보도자료</category>
+			<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<div><strong>한국인터넷진흥원, 자체 개발 랜섬웨어 복구 도구 3종으로 올해 약 162.7억 원 피해 예방</strong><br/>
+	– 상반기 제조업 2곳, 하반기 의료기관 1곳까지 전량 복구 성공 –</div>
+<div> 한국인터넷진흥원(KISA)은 최근 국내 의료기관을 대상으로 발생한 연쇄 랜섬웨어 감염 피해에 대응해 복구 도구를 자체 개발하고, 경찰청, 한국사회보장정보원과 협력해 랜섬웨어에 감염된 의료기관의 의료 영상 데이터 약 250만 장을 전량 복구했다고 2026. 12. 8.(화) 밝혔다.<br/>
+	<br/>
+	랜섬웨어는 데이터를 암호화해 사용할 수 없게 만든 뒤 복구 대가로 금전을 요구하는 악성 프로그램이다. 감염된 데이터는 복호화 키 없이는 복구가 어렵고, 공격자에게 금전을 지불하더라도 복구는 보장되지 않는다.<br/>
+	<br/>
+	한국인터넷진흥원은 지난 10월 경찰청과 한국사회보장정보원으로부터 협조 요청을 받아, 모 의료기관의 의료 영상 저장·전송시스템(PACS)*에 저장된 의료 영상 데이터 약 250만 장(1.91테라바이트)이 랜섬웨어에 감염된 사실을 확인하고 분석에 착수했다.<br/>
+	* 의료 영상 저장 전송 시스템(Picture Archiving and Communication System, PACS): 씨티(CT), 자기공명영상(MRI), 엑스레이(X-ray) 등 의료 영상을 디지털 형태로 저장·관리·전송하는 시스템<br/>
+	<br/>
+	한국인터넷진흥원은 해당 랜섬웨어의 암호화 구조를 정밀 분석해 데이터 복구가 가능한 기술적 조건을 규명하고, 이를 토대로 복구 도구를 자체 개발해 암호화된 의료 영상을 전량 복구했다. 의료기관은 이번 복구로 약 56억 원 규모의 경제적 피해를 막은 것으로 추산했다.<br/>
+	<br/>
+	한편, 한국인터넷진흥원은 지난 2월 랜섬웨어대응팀을 신설하고 신규·변종 랜섬웨어의 암호화 구조 분석과 복구 가능성 확인을 통해 총 3종의 랜섬웨어 복구 도구를 개발했다. 또한 랜섬웨어 분석 과정에 인공지능(AI) 기술을 적용하는 등 대응 시간 단축을 위해 지원 체계를 고도화하고 있다.<br/>
+	<br/>
+	지난 4월에는 국내 제조업 기업을 대상으로 확산 중인 변종 랜섬웨어를 상세 분석하고 복구 도구를 자체 개발했다. 이를 활용해 피해기업 ㄱ사의 약 7만 개 파일(118.7기가바이트)과 ㄴ사의 약 45만 개 파일(20.5테라바이트)에 대한 복구 지원으로 두 기업에 대한 기업 추산 총 106.7억 원 규모의 경제적 피해를 예방했다.<br/>
+	<br/>
+	한국인터넷진흥원 박용규 디지털위협대응본부장은 “이번 복구는 의료기관의 경제적 피해를 예방했을 뿐만 아니라, 환자의 의료기록을 지켜 안정적인 진료 환경을 유지하는 데 기여했다는 점에서 의미가 크다”며 “앞으로도 랜섬웨어 피해를 당한 기업은 공격자와 섣불리 협상하지 말고 한국인터넷진흥원으로 신속히 신고해 복구 지원을 받길 바란다”고 당부했다.</div>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2665&amp;attachSeq=1&amp;lang_type=KO">261208-KISA-보도자료.pdf (135KB) (0.13 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>한국인터넷진흥원, 지능형 폐쇄회로 텔레비전(CCTV)으로 건설 현장 안전사고 예방 나선다</title>
 			<link>https://www.kisa.or.kr/402/form?postSeq=2664&amp;page=1</link>
@@ -354,51 +385,6 @@
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=401&amp;postSeq=3791&amp;attachSeq=2&amp;lang_type=KO">[붙임2] 모두의 KISA 국민제안서 양식 모음.hwpx (0.11 MB)</a></li>
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=401&amp;postSeq=3791&amp;attachSeq=3&amp;lang_type=KO">[붙임3] 모두의 KISA 개인정보 수집·이용 동의서.hwpx (0.11 MB)</a></li>
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=401&amp;postSeq=3791&amp;attachSeq=4&amp;lang_type=KO">[붙임4] 모두의 KISA 홍보 포스터.png (1 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[KISA Insight 2026 Vol.01] 리더들이 전망하는 2027년 사이버보안 이슈</title>
-			<link>https://www.kisa.or.kr/20301/form?postSeq=35&amp;page=1</link>
-			<guid isPermaLink="true">https://www.kisa.or.kr/20301/form?postSeq=35&amp;page=1</guid>
-			<category>정기간행물</category>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>안녕하세요.<br/>
-	<br/>
-	"[KISA Insight 2026 Vol.01] 리더들이 전망하는 2027년 사이버보안 이슈" 발간되었습니다.<br/>
-	<br/>
-	이번 KISA Insight 2026 발간에 도움을 주신 <br/>
-	한국정보보호학회 김호원 회장님. 한국정보보호산업협회 김진수 회장님, 인터넷법제도포럼 이상직 회장님,<br/>
-	국가보안기술연구소 오형근 부소장님, 국민대학교 한동국 교수님께 감사의 말씀 드립니다.<br/>
-	<br/>
-	아래의 파일을 다운로드 및 열람하실 수 있습니다.<br/>
-	<br/>
-	감사합니다.</p>
-<div>
-	<ul>
-		<li><a href="#funcClicked">요약</a></li>
-		<li><a href="#funcClicked">목차</a></li>
-	</ul>
-</div>
-<div>
-	<div>
-		<h6>요약</h6>
-	</div>
-	<div>
-		<h6>목차</h6>
-		한국정보보호학회 김호원 회장 ---- 04<br/>
-		한국정보보호산업협회 김진수 회장 ---- 16<br/>
-		인터넷법제도포럼 이상직 회장 ---- 22<br/>
-		국가보안기술연구소 오형근 부소장 ---- 28<br/>
-		국민대학교 한동국 교수 ---- 34
-	</div>
-</div>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=20301&amp;postSeq=35&amp;attachSeq=1&amp;lang_type=KO">[KISA Insight 2026 Vol.01] 리더들이 전망하는 2027년 사이버보안 이슈.pdf (18 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
