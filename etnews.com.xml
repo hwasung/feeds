@@ -4,8 +4,89 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 08 Dec 2026 17:31:04 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 18:33:51 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>노타, 국제 학술대회 &apos;AAAI&apos;에 로봇 AI 등 논문 3편 채택</title>
+			<link>https://www.etnews.com/20261208000470</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000470</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 18:20:38 +0900</pubDate>
+			<description><![CDATA[노타는 국제 인공지능(AI) 학술대회 'AAAI 2027'에 로봇 AI 관련 연구를 비롯해 연구진이 참여한 논문 3편이 채택됐다고 8일 밝혔다. 유럽법인 연구팀의 로봇 AI 연구는 'GSR-VLM' 워크숍에 채택됐다. 이미지 분석 기술과 실시간 영상 이해 연구를 다룬 논문 2편은 학회 메인 트랙에 채택됐다. 연구팀은 로봇의 공간 이해와 행동을 연결하는 AI 모델 '지오포즈액트'를 개발했다. 외부 카메라와 로봇 손목 카메라 영상을 활용해 물체와...]]></description>
+		</item>
+		<item>
+			<title>씽크포비엘, 中 AI 신뢰성 협력 확대…선전 &apos;AiDD&apos; 참가</title>
+			<link>https://www.etnews.com/20261208000469</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000469</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 18:14:57 +0900</pubDate>
+			<description><![CDATA[씽크포비엘은 중국 선전시에서 열린 인공지능(AI) 서밋 'AI+연구개발 디지털 서밋(AiDD)'에 참여하고 현지 기업·기관과 협력하는 등 AI 신뢰성 협력을 확대한다고 8일 밝혔다. 박지환 씽크포비엘 대표는 AiDD에서 '피지컬 AI 시대, 누가 권한을 주었나'를 주제로 강연하며 피지컬 AI 시대에는 AI에 부여하는 행동 권한의 범위를 설정하는 것이 중요하다고 했다. 박 대표는 “행동에는 권한이 필요하고 신뢰에는 근거가 필요하다”며 “피디컬 A...]]></description>
+		</item>
+		<item>
+			<title>인스피언, SAP 데이터 암호화 솔루션에 PQC 적용…내년 1월 상용화</title>
+			<link>https://www.etnews.com/20261208000467</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000467</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 18:12:11 +0900</pubDate>
+			<description><![CDATA[인스피언은 SAP 데이터 암호화 솔루션에 양자내성암호(PQC) 기술 적용을 완료하고 내년 1월부터 상용 제품을 공급한다고 8일 밝혔다. 신규 고객사에 PQC 기술을 적용한 '비즈인사이더 EnDB V5.0'을 공급하고 기존 고객사를 대상으로 유상 업그레이드와 암호체계 전환을 지원할 계획이다. 인스피언의 비즈인사이더 EnDB는 별도의 서버 증설 없이 SAP 업무 시스템 내 개인정보와 기업 중요 정보를 암호화하는 솔루션이다. 사용자별 복호화 권한 설...]]></description>
+		</item>
+		<item>
+			<title>제논, &apos;AI 익스피리언스 데이&apos;서 기업 AX 전략 제시한다</title>
+			<link>https://www.etnews.com/20261208000466</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000466</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 18:10:44 +0900</pubDate>
+			<description><![CDATA[제논은 'AI 익스피리언스 데이'에서 기업 인공지능(AI) 도입을 넘어 현업 정착부터 조직 전반의 확산까지 지원하는 AI 전환(AX) 전략을 제시한다고 8일 밝혔다. AI 익스피리언스 데이는 오는 23일 서울 서초구 양재 엘타워에서 열린다. 'GenAI, All the Way'를 주제로 AI 실행력을 기업 업무 체계에 정착시키고 비즈니스 성과로 연결하는 방안을 제시한다. 생성형 AI 플랫폼 '제노스', AI 에이전트 통합 플랫폼 '제나', 피지...]]></description>
+		</item>
+		<item>
+			<title>KISA, 랜섬웨어 복구 도구 자체 개발…올해 163억원 피해 막아</title>
+			<link>https://www.etnews.com/20261208000465</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000465</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 18:06:05 +0900</pubDate>
+			<description><![CDATA[한국인터넷진흥원(KISA)이 자체 개발한 랜섬웨어 복구 도구로 올해 제조기업 2곳과 의료기관 1곳에서 약 163억원 규모의 경제적 피해를 막았다. KISA는 경찰청·한국사회보장정보원과 협력해 랜섬웨어에 감염된 국내 의료기관의 의료 영상 데이터 약 250만장을 전량 복구했다고 8일 밝혔다. KISA는 지난 10월 경찰청과 한국사회보장정보원의 협조 요청을 받아 해당 의료기관의 의료 영상 저장·전송시스템(PACS)에 저장된 1.91테라바이트(TB)...]]></description>
+		</item>
+		<item>
+			<title>오투원즈, 대기업 4곳에 OT 보안 솔루션 공급</title>
+			<link>https://www.etnews.com/20261208000464</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000464</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 18:01:52 +0900</pubDate>
+			<description><![CDATA[오투원즈는 올해 생산시설을 운영하는 국내 대기업 4곳을 비롯한 다수 기업에 운영기술(OT) 보안 솔루션을 공급했다고 8일 밝혔다. 오투원즈는 2021년 국가보안기술연구소 창업기업으로 출범한 OT 보안 전문기업이다. 2023년 정보보안 전문기업 휴네시온의 자회사로 편입됐다. 주요 공급 제품은 △OT망 원격접속 통제 솔루션 '오투라스(OtoRAS)' △OT 보안 모니터링 솔루션 '오투몬(OtoMon)' △물리적 일방향 망연계 솔루션 '아이원넷 DD...]]></description>
+		</item>
+		<item>
+			<title>빈 공간과 재능의 만남…오투플러스, &apos;위쉐어링&apos; 결제·정산·환불 기능 개발</title>
+			<link>https://www.etnews.com/20261208000463</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000463</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 17:56:23 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 기반 물류 스타트업 오투플러스(대표 김효곤)가 물류 플랫의 거래관리 기술을 도시자산 공유 서비스에 적용했다. 용인시산업진흥원은 오투플러스가 도시자산 공유 플랫폼 '위쉐어링(WeSharing)' 개발에 참여해 결제·정산·환불 기능을 구현했다고 8일 밝혔다. 물류 분야에서 쌓은 플랫폼 개발·운영 경험을 유휴공간과 시민의 재능을 연결하는 서비스로 확장한 것이다. 위쉐어링은 지역의 유휴공간과 시민이 보유한 재능을 필요한 사람에게 이어주...]]></description>
+		</item>
+		<item>
+			<title>어웰, AI 기반 예방의료 플랫폼 공개…“환자 일상과 병원 연결한다”</title>
+			<link>https://www.etnews.com/20261208000457</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000457</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 17:42:59 +0900</pubDate>
+			<description><![CDATA[어웰이 인공지능(AI) 기반 예방의료 플랫폼 'AI 마이 헬스케어 플랫폼'을 선보였다. 8일 어웰은 서울 강남 한 호텔에서 피부과·성형외과·치과·산부인과 등 병의원 원장 대상 설명회를 열고 'AI 마이 헬스케어 플랫폼'을 소개했다. 이날 어웰은 환자의 일상 건강관리와 의료기관을 연결하는 새로운 디지털 헬스케어 사업 비전을 제시했다. 김완 어웰 대표는 “의료서비스의 미래는 환자가 병원을 방문한 이후의 진료에만 머무르지 않고, 일상 속 건강 상태를...]]></description>
+		</item>
+		<item>
+			<title>대한변리사회, 초기 기술기업 투자할 엔젤투자자 육성</title>
+			<link>https://www.etnews.com/20261208000453</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000453</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 17:29:45 +0900</pubDate>
+			<description><![CDATA[대한변리사회가 기술과 지식재산(IP) 법률에 정통한 변리사를 초기 기술기업의 엔젤투자자로 육성한다. 자금 공급은 물론 기술 가치 평가와 권리 보호 등 전문적인 지원을 통해 초기 기술기업의 성장을 돕겠다는 취지다. 대한변리사회는 한국엔젤투자협회와 공동으로 마련한 '제1회 변리사 전용 엔젤투자 교육과정'을 마쳤다고 8일 밝혔다. 이번 교육은 양 기관이 지난 4월 체결한 IP 기반 투자 체계 구축 업무협약의 후속 조치다. 지난 9월 진행한 입문 교육...]]></description>
+		</item>
 		<item>
 			<title>[기획-강원테크노파크, AI로 지역산업 혁신 이끈다]생산 데이터가 제조 경쟁력으로…강원 중소기업 AI 공정 혁신</title>
 			<link>https://www.etnews.com/20261208000005</link>
@@ -14,84 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 08 Dec 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[강원 중소기업이 생산현장에서 축적한 데이터를 인공지능(AI)과 결합해 제조 경쟁력 강화에 나섰다. 작업자 경험과 숙련도에 의존하던 제조공정을 데이터 기반으로 개선하고 품질관리와 생산 자동화에 AI를 접목하고 있다. 강원테크노파크 지역주도형 AI 대전환 사업에 참여한 스몰머신즈와 휠트론은 의료기기 및 바이오·제약 생산시설용 부품 제조공정에 AI를 적용하며 제조 혁신 가능성을 검증하고 있다. ◇스몰머신즈, 혈액검사용 랩온어칩 제조 품질 고도화 스몰...]]></description>
-		</item>
-		<item>
-			<title>[기획-강원테크노파크, AI로 지역산업 혁신 이끈다]의료정보 안내부터 천연물 연구까지…강원 바이오·헬스케어 AI 혁신</title>
-			<link>https://www.etnews.com/20261208000004</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000004</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 08 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 강원 바이오·헬스케어 산업 서비스 혁신과 기업 업무 생산성 향상을 이끌고 있다. 여러 시스템에 흩어진 의료정보를 일상 언어로 검색하고 기업이 축적한 연구자료를 원료 추천과 고객 제안에 활용하는 등 산업현장에 특화한 AI 서비스가 등장하고 있다. 강원테크노파크 지역주도형 AI 대전환 사업에 참여한 코고네트웍스와 래디안은 의료정보 접근성 개선과 천연물 연구·영업 업무 혁신을 위한 AI 실증을 추진했다. ◇코고네트웍스, AI로 강원...]]></description>
-		</item>
-		<item>
-			<title>[기획-강원테크노파크, AI로 지역산업 혁신 이끈다]강원테크노파크, 지역산업 AI 대전환 가속…기업 혁신 생태계 구축</title>
-			<link>https://www.etnews.com/20261208000003</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000003</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 08 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[강원테크노파크가 지역 중소기업 인공지능(AI) 전환을 촉진하고 산업 경쟁력을 높이기 위한 AI 혁신 생태계 구축에 나섰다. 기업이 보유한 생산·연구 데이터를 활용해 제조공정을 개선하고 제품과 서비스를 지능화하는 등 현장 중심 AI 실증을 지원하며 지역산업 혁신을 이끌고 있다. 강원테크노파크(원장 허장현)는 중소벤처기업부, 중소벤처기업진흥공단, 강원특별자치도, 춘천시, 원주시가 함께 추진하는 '지역주도형 AI 대전환 사업'을 통해 올해 AI 솔루...]]></description>
-		</item>
-		<item>
-			<title>사이버 위협 커지는데…정부, 국가안보실 사이버안보 지원조직 기능 축소</title>
-			<link>https://www.etnews.com/20261208000389</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000389</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 08 Dec 2026 16:30:00 +0900</pubDate>
-			<description><![CDATA[금융·제조 등 전방위로 보안 위기감이 높아진 가운데 정부가 국가안보실의 사이버안보 실무 지원조직 기능을 축소한 것으로 확인됐다. 인공지능(AI)발 해킹 위협까지 더해지며 각국이 대응력을 강화하는 상황에서 우리나라는 오히려 대응 역량을 약화한 셈이다. 전문가들은 '사이버보안 차르' 논의에 속도를 내는 동시에 이 과정에서 실무 지원조직을 재구축해야 한다고 지적한다. 8일 업계에 따르면, 국가안보실은 상반기에 국가정보원 산하 '국가사이버위기관리단'을...]]></description>
-		</item>
-		<item>
-			<title>[사설] K-파운드리, 지금은 모험을 걸 때다</title>
-			<link>https://www.etnews.com/20261208000391</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000391</guid>
-			<author>논설위원실</author>
-			<category>오피니언</category>
-			<pubDate>Tue, 08 Dec 2026 16:30:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 시대가 닥치기 전, 한국 반도체산업의 최대 화두는 '메모리 편식' 탈피였다. 메모리 일변도의 수익 구조를 깨고 시스템반도체로 외연을 확장하기 위한 필수 조건으로 파운드리(위탁생산) 역량 강화를 모색했다. 아니, 절박하게 갈구했다는 표현이 더 정확할 것이다. 하지만 정작 정부가 팔을 걷어붙인 지금, 현장 분위기는 사뭇 다르다. 민관 합동으로 4조5000억원을 투입해 12인치 40나노급 공장을 짓는 '국가 1호 상생 파운드리' 사업...]]></description>
-		</item>
-		<item>
-			<title>추미애 경기지사, &apos;노동감독관 9명&apos; 임명…도내 사업장 113곳 직접 점검</title>
-			<link>https://www.etnews.com/20261208000401</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000401</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 08 Dec 2026 16:04:30 +0900</pubDate>
-			<description><![CDATA[경기도가 지방노동감독관 9명을 투입해 소규모 사업장 113곳을 직접 점검한다. 경기도는 '노동감독관 직무집행법' 시행에 따라 고용노동부의 노동감독 권한 일부를 위임받아 사업장 감독에 착수했다고 8일 밝혔다. 우선 감독 대상은 상시근로자 30명 미만 사업장과 공사금액 30억원 미만 건설현장 가운데 선정한 113곳이다. 도는 지역별 임금체불과 산업재해 발생 현황 등을 고려해 대상을 정했다. 지방노동감독관은 현장을 방문해 임금체불, 근로조건, 산업안...]]></description>
-		</item>
-		<item>
-			<title>델 CTO “AI 에이전트 급증…관리 실패 땐 기업 존립 위협”</title>
-			<link>https://www.etnews.com/20261208000384</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000384</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 08 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 에이전트가 기업의 핵심 업무 수행 주체로 부상하면서 IT 인프라와 보안 체계의 재편이 본격화할 전망이다. AI 에이전트의 신원과 권한, 운영 비용을 관리하는 역량이 기업 경쟁력을 좌우할 것이라는 분석이다. 존 로즈 델 테크놀로지스 글로벌 최고기술책임자(CTO) 겸 최고AI책임자(CAIO)는 8일 미디어 브리핑에서 “현재 델에서 하루 약 10만개의 AI 에이전트가 다양한 형태로 작동하고 있다”며 “향후 1년간 이 규모가 5배 늘어...]]></description>
-		</item>
-		<item>
-			<title>[ET시론] 사이버안보 차르의 자격을 묻다</title>
-			<link>https://www.etnews.com/20261208000058</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000058</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 08 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[최근 잇따른 침해사고를 계기로 대통령이 사이버안보 차르의 필요성을 제기하면서 관련 논의가 활발하다. 사이버보안청 신설부터 독립위원회 설치, 기존 조직의 확대 개편까지 다양한 의견이 나오고 있다. 국가 사이버안보 체계를 강화한다는 점에서 시의적절하다. 그러나 논의가 조직의 소속과 책임자의 직급, 권한에 치우치는 것은 경계해야 한다. 환자에게 명의가 필요하다고 해서 어느 의사를 명의로 지정한다고 바로 명의가 되는 것은 아니다. 명의로서 갖춰야 할...]]></description>
-		</item>
-		<item>
-			<title>[AI와 디지털전환] AI 시대, 데이터가 경쟁력을 만들고 신뢰가 선택을 결정한다</title>
-			<link>https://www.etnews.com/20261208000102</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000102</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 08 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)을 이야기할 때 우리는 어떤 모델이 뛰어난지, 얼마나 많은 반도체를 확보했는지 묻는다. 14년간 데이터를 수집하고 정제해 오며 품게 된 질문이 하나 더 있다. 그 AI는 무엇을 배우고 있는가. AI는 사람이 남긴 문장과 목소리, 이미지와 기록을 통해 세상을 배운다. 잘못된 정보나 한쪽으로 치우친 경험을 학습하면 그 흔적은 답변에 고스란히 남는다. AI의 성능을 높이려면 무엇을 가르칠지부터 살펴야 한다. 어떤 데이터가 필요한지는 A...]]></description>
-		</item>
-		<item>
-			<title>[이영의 넥스트 거버넌스] 〈33〉4.1% 성장의 착시와 이분법의 덫</title>
-			<link>https://www.etnews.com/20261208000142</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000142</guid>
-			<category>오피니언</category>
-			<pubDate>Tue, 08 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[한국은행이 기준금리를 3%에서 3.25%로 인상했다. 내년 4.1%의 성장률 전망과 물가 압력 등이 배경이다. 내년 상반기 추가 인상 가능성까지 열어두었다. 여기서 근본적인 질문을 던지게 된다. 고성장의 주역인 '반도체 특수'의 온기가 전국 골목골목까지 퍼지는 데는 얼마나 걸릴까. 아니, 과연 골고루 퍼지기나 할까. 중소벤처기업부 장관으로 현장을 다니며 품었던 의문이 있다. 왜 우리 행정은 지독한 '이분법'에 갇혀 있는가. 정책은 허용 아니면...]]></description>
 		</item>
 	</channel>
 </rss>
