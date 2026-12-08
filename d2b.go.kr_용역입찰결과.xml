@@ -4,7 +4,7 @@
 		<title>국방전자조달시스템 용역 입찰결과</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰결과</description>
-		<lastBuildDate>Tue, 08 Dec 2026 07:30:04 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 11:30:04 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>[낙찰] 2026년도 4분기 2차 전산(프린터) 소모품 구매</title>
@@ -98,6 +98,28 @@
 			<li>사단법인 안보경영연구원: 1순위</li>
 			<li>스페이스뱅크(주): 탈락</li>
 			<li>(주)심스리얼리티: 탈락</li>
+		</ul>
+	</li>
+</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>[순위확정] AI READY 데이터 구축 방안 연구</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=46419&amp;csrt_numb=46419&amp;dmst_itnb=***&amp;bidx_date=20261123&amp;benf_pldt=20261123&amp;anmt_numb=MHD0084&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=46419&amp;csrt_numb=46419&amp;dmst_itnb=***&amp;bidx_date=20261123&amp;benf_pldt=20261123&amp;anmt_numb=MHD0084&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2</guid>
+			<author>방위사업청(운영지원과)</author>
+			<category>순위확정</category>
+			<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 긴급공고 MHD0084</li>
+	<li>발주기관: 방위사업청(운영지원과)</li>
+	<li>개찰/협상일시: 2026-11-23 15:00</li>
+	<li>입찰결과
+		<ul>
+			<li>명지대학교 산학협력단: 1순위</li>
+			<li>주식회사 공감데이터: 2순위</li>
+			<li>(주)심네트: 3순위</li>
+			<li>사단법인 안보경영연구원: 탈락</li>
 		</ul>
 	</li>
 </ul>]]></description>
@@ -201,25 +223,6 @@
 			<li>한성대학교 산학협력단: 탈락</li>
 			<li>씨앤에스공공행정연구소: 탈락</li>
 			<li>(사)한국전략문제연구소: 탈락</li>
-		</ul>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[낙찰] 2027년 신문기사 스크랩 솔루션 용역</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=42453&amp;csrt_numb=42453&amp;dmst_itnb=***&amp;bidx_date=20261109&amp;benf_pldt=20261109&amp;anmt_numb=MCD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=42453&amp;csrt_numb=42453&amp;dmst_itnb=***&amp;bidx_date=20261109&amp;benf_pldt=20261109&amp;anmt_numb=MCD0076&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=1</guid>
-			<author>국방부(운영지원과)</author>
-			<category>낙찰</category>
-			<pubDate>Mon, 09 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MCD0076</li>
-	<li>발주기관: 국방부(운영지원과)</li>
-	<li>개찰/협상일시: 2026-11-09 17:00</li>
-	<li>입찰결과
-		<ul>
-			<li>(주)다하미커뮤니케이션즈: 낙찰</li>
-			<li>주식회사 비큐에이아이 (BECU AI Inc.): 탈락</li>
 		</ul>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
