@@ -4,8 +4,48 @@
 		<title>지디넷코리아</title>
 		<link>http://zdnet.co.kr/</link>
 		<description>지디넷코리아</description>
-		<lastBuildDate>Tue, 08 Dec 2026 19:32:37 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 21:32:27 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>코히어, 음성 인식 모델 트랜스크라이브 2 공개…기기용 나노도</title>
+			<link>https://zdnet.co.kr/view/?no=20261208203150</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261208203150</guid>
+			<author>AI 에디터</author>
+			<category>AI 에디터</category>
+			<category>컴퓨팅</category>
+			<pubDate>Tue, 08 Dec 2026 20:31:50 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/08/ai32c91b9ccc6381dcf21b068deab1265b.jpg" alt=""><img src="https://image.zdnet.co.kr/2026/12/08/ai32c91b9ccc6381dcf21b068deab1265b.jpg" alt="">
+<p>캐나다 토론토에 본사를 둔 기업용 AI 개발사 코히어가 현지 시각 12월 7일 음성 인식 모델 &apos;코히어 트랜스크라이브 2&apos;와 소형 모델 &apos;나노&apos;를 공개했다. 음성 인식은 사람이 말한 내용을 글로 바꾸는 기술이다. 테크크런치에 따르면, 트랜스크라이브 2는 이전 모델과 같은 20억 매개변수 규모이며, 단어 오류율은 이전 모델보다 낮다. 나노는 매개변수 4억 5,000만 개 규모로 일반 소비자 기기에서 실행할 수 있다.</p>
+<p>트랜스크라이브 2에는 단어 단위 타임스탬프와 언어 자동 감지 기능이 추가됐다. 단어 단위 타임스탬프는 각 단어가 녹음의 어느 시각에 나왔는지 표시하는 기능이다. 언어 자동 감지는 이용자가 언어를 따로 지정하지 않아도 모델이 말한 언어를 판별하는 기능이다. 말한 그대로 받아쓰는 모드와 말을 깔끔하게 정돈해 받아쓰는 모드도 지원한다. 정돈 모드는 슈퍼위스퍼, 핸디, 타입위스퍼 같은 받아쓰기 앱을 위해 설계됐다.</p>
+<p>코히어는 트랜스크라이브 2가 허깅페이스의 음성 인식 순위표 &apos;오픈ASR 리더보드&apos;에서 개방형 모델 가운데 가장 높은 순위에 있다고 밝혔다. 일레븐랩스의 비공개 모델 &apos;스크라이브 v3&apos;보다 성능이 높다고도 설명했다. 테크크런치는 코히어가 구체적인 순위와 점수는 밝히지 않았다고 전했다. 코히어는 트랜스크라이브 2가 배경 소음, 멀리서 말한 소리, 울림이 있는 음성도 처리한다고 밝혔다.</p>
+<p>코히어는 3월 첫 음성 인식 모델을 공개했다. 허깅페이스 모델 소개 페이지에 따르면, 첫 모델은 한국어, 영어, 일본어, 중국어, 아랍어 등 14개 언어를 지원했고 아파치 2.0 라이선스로 배포됐다. 첫 모델은 2026년 3월 26일 기준 영어 음성 인식 순위표에서 평균 단어 오류율 5.42%를 기록했다. 코히어는 7월 아랍어 모델도 공개했다. 테크크런치는 트랜스크라이브 2를 오픈소스 모델로 소개했다.</p>
+<p>테크크런치에 따르면, 엔비디아는 10월 40개 언어를 지원하는 음성 인식 모델 &apos;네모트론 트랜스크라이브 3.5&apos;를 공개했다. 구글은 11월 기기 안에서 작동하는 젬마 음성 모델을 공개했다.</p>
+<p>자세한 내용은 <a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/" target="_blank" rel="noopener noreferrer" style="letter-spacing: 0.8px; background-color: rgb(255, 255, 255); font-family: "Avenir Next W01", "Proxima Nova W01", Rubik, -apple-system, system-ui, BlinkMacsystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;"><strong>테크크런치</strong></a><span style="letter-spacing: 0.8px; font-family: "Avenir Next W01", "Proxima Nova W01", Rubik, -apple-system, system-ui, BlinkMacsystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;">에서 확인할 수 있다.</span></p>
+<p>이미지 출처: 코히어</p>
+<p><a href="https://aimatters.co.kr/subscribe" target="_blank"></a></p>
+<p>■ 이 기사는 AI 전문 매체 ‘<a href="https://aimatters.co.kr/" target="_blank">AI 매터스</a>’와 제휴를 통해 제공됩니다. 기사는 클로드 3.5 소네트와 챗GPT를 활용해 작성되었습니다. (☞ <a href="https://aimatters.co.kr/?p=64637" target="_blank" rel="nofollow" class="link">기사 원문 바로가기</a>)</p>
+]]></description>
+		</item>
+		<item>
+			<title>오픈AI, 총격 소송 기각 요청…&quot;챗GPT, 1,800번 넘게 거부&quot;</title>
+			<link>https://zdnet.co.kr/view/?no=20261208203103</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261208203103</guid>
+			<author>AI 에디터</author>
+			<category>AI 에디터</category>
+			<category>컴퓨팅</category>
+			<pubDate>Tue, 08 Dec 2026 20:31:03 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/08/ai39e5ea945fd04e66c08641b777b8f91f.jpg" alt=""><img src="https://image.zdnet.co.kr/2026/12/08/ai39e5ea945fd04e66c08641b777b8f91f.jpg" alt="">
+<p>테크크런치에 따르면, 오픈AI가 현지 시각 12월 7일 미국 연방법원에 캐나다 브리티시컬럼비아주 텀블러 리지 학교 총격 사건 피해자와 유족이 낸 소송들을 기각해 달라고 요청했다. 원고들은 오픈AI에 과실과 범행 방조 책임이 있다고 주장하고 있다. 사건은 2월 10일 텀블러 리지에서 발생했다. 총격범 제시 반 루트셀라르는 8명을 숨지게 하고 수십 명을 다치게 한 뒤 스스로 목숨을 끊었다.</p>
+<p>오픈AI는 기각 신청서에서 반 루트셀라르의 챗GPT 대화나 범행을 수사기관에 알릴 법적 의무가 없었다고 주장했다. 환자가 특정인을 심각하게 위협할 때 경고 의무를 지는 심리치료사와 같은 특별한 의무도 없다고 밝혔다. 오픈AI는 원고들이 반 루트셀라르의 대화를 선별해 인용했다고 주장했다.</p>
+<p>오픈AI에 따르면, 챗GPT는 반 루트셀라르의 요청에 1,800번 넘게 응답을 거부했고, 500번 넘게 전문가의 도움을 받으라고 권했다. 오픈AI는 2025년 하반기 업데이트로 폭력적인 내용을 얻기 쉬워졌다는 원고 주장도 반박했다. 오픈AI는 반 루트셀라르가 안전 응답이 이어진 뒤 새 챗GPT 업데이트가 마음에 들지 않는다는 글을 남겼고, 이후 이용량이 90% 넘게 줄었다고 밝혔다.</p>
+<p>재클린 콜리 미국 연방지방법원 판사는 지난주 반 루트셀라르의 챗GPT 기록이 포함된 소송 문서 부분을 공개할 수 있다고 결정했다. 범행 전술 조언과 생존 인물 언급은 일부 가려진다. 오픈AI는 개인정보, 진행 중인 경찰 수사, 미국 저장통신법을 이유로 비공개를 요청했다. 콜리 판사는 캐나다 왕립기마경찰(RCMP)이나 브리티시컬럼비아주 기관 어느 곳도 비공개를 요청하지 않았다고 지적했다. 콜리 판사는 오픈AI가 저장통신법이 챗GPT에 적용된다는 점을 보여주지 못했으며, 일괄 비공개 요청은 특히 부적절하다고 밝혔다.</p>
+<p>테크크런치는 월스트리트저널 보도를 인용해, 오픈AI가 2025년 6월 반 루트셀라르의 계정을 적발해 이용을 정지했다고 전했다. 브리티시컬럼비아주 정부도 9월 이 사건과 관련해 오픈AI를 상대로 소송을 냈다.</p>
+<p>자세한 내용은 <a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/" target="_blank" rel="noopener noreferrer" style="letter-spacing: 0.8px; background-color: rgb(255, 255, 255); font-family: "Avenir Next W01", "Proxima Nova W01", Rubik, -apple-system, system-ui, BlinkMacsystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;"><strong>테크크런치</strong></a><span style="letter-spacing: 0.8px; font-family: "Avenir Next W01", "Proxima Nova W01", Rubik, -apple-system, system-ui, BlinkMacsystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;">에서 확인할 수 있다.</span></p>
+<p>이미지 출처: 오픈AI</p>
+<p><a href="https://aimatters.co.kr/subscribe" target="_blank"></a></p>
+<p>■ 이 기사는 AI 전문 매체 ‘<a href="https://aimatters.co.kr/" target="_blank">AI 매터스</a>’와 제휴를 통해 제공됩니다. 기사는 클로드 3.5 소네트와 챗GPT를 활용해 작성되었습니다. (☞ <a href="https://aimatters.co.kr/?p=64634" target="_blank" rel="nofollow" class="link">기사 원문 바로가기</a>)</p>
+]]></description>
+		</item>
 		<item>
 			<title>[카드뉴스] 아파트 문 앞까지 배달이 막히면 누가 손해 볼까요</title>
 			<link>https://zdnet.co.kr/view/?no=20261208101640</link>
@@ -754,44 +794,6 @@
 <img src="https://image.zdnet.co.kr/2026/12/08/6da89713479ba5c375457bb0ef5c0a26.jpg" alt="K-DEX 2026 행사장에서 운영 중인 방위사업청 통합홍보관 전경 (사진=방위사업청)">
 <p>국내 기업이 해외 대표단에 기술과 제품을 소개할 수 있는 상담 공간도 마련한다. 방사청은 국방과학연구소, 국방기술품질원, 국방기술진흥연구소 등 출연기관 3곳과 통합홍보관을 운영하고, 별도 수출상담실에서 기업과 해외 정부·군 관계자의 만남을 지원한다. 상담에서는 각국 수요에 맞는 협력 방안을 찾아 수출 기회로 연결하는 데 초점을 맞춘다.</p>
 <p>국가 간 협력 의제를 다루는 국제 방산협력 세미나도 열린다. 주제는 방산협력과 국제공동연구, 장비의 유지·보수·정비를 뜻하는 MRO다. 국내외 정부·군 관계자와 방산기업, 국방 전문가들이 참여해 글로벌 방위산업 현안을 공유하고 협력 방향을 논의할 예정이다.</p>
-]]></description>
-		</item>
-		<item>
-			<title>이랜텍, 체리자동차향 &apos;46시리즈&apos; 배터리팩 출하</title>
-			<link>https://zdnet.co.kr/view/?no=20261207191624</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261207191624</guid>
-			<author>김윤희 기자</author>
-			<category>이랜텍</category>
-			<category>배터리</category>
-			<category>LG에너지솔루션</category>
-			<category>배터리팩</category>
-			<category>IT 일반</category>
-			<pubDate>Tue, 08 Dec 2026 15:41:18 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/08/c844c9cf3a41c16f2fd2d50b6d50d388.jpg" alt=""><p>이랜텍이 기존 소형 모바일 부품 중심의 사업 구조를 넘어 전기자동차(EV) 중대형 배터리팩 시장에 본격적으로 진출한다.</p>
-<p>이랜텍은 8일 본사 배터리팩 전용 신공장에서 임직원 및 주요 관계자들이 참석한 가운데, ‘중국 체리자동차향 전기차 배터리팩 양산 세리머니 및 첫 출하식’을 개최했다고 밝혔다.</p>
-<p>이번에 양산을 시작한 제품은 이랜텍이 지난해 11월 LG에너지솔루션의 글로벌 공급 파트너로 참여하며 확보한 물량이다. 이 배터리팩에는 LG에너지솔루션이 중국 완성차 업체를 대상으로 처음으로 대규모 수주를 따낸 &apos;46시리즈(지름 46mm 원통형 배터리셀)&apos;가 탑재된다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/08/c844c9cf3a41c16f2fd2d50b6d50d388.jpg" alt="이랜텍 용인사업장 (사진=이랜텍)">
-<p>전체 수주 규모는 6년간 총 8GWh로, 전기차 약 12만대에 탑재할 수 있는 물량이다. 이랜텍은 설계부터 배터리관리시스템(BMS) 패키징까지 고도의 전문 기술을 집약해 고성능 배터리팩을 생산한다. 배터리팩은 LG에너지솔루션을 거쳐 최종적으로 중국 체리자동차의 주력 전기차 모델에 탑재돼 글로벌 시장으로 공급된다.</p>
-<p>이랜텍은 그 동안 휴대폰 케이스, 전자담배 기기, 전기바이크 등 소형 배터리팩 위주로 공급 사례를 확보해왔다. 이번 양산 성공을 계기로 고부가 가치 시장인 전기차 및 중대형 에너지저장장치(ESS) 시장으로의 포트폴리오 다변화에 한층 속도를 내게 됐다. 단가가 높고 수익성이 좋은 전기차 배터리팩 공급이 본격화됨에 따라 회사의 중장기적 매출 성장과 외연 확장도 가시화될 것으로 기대했다.</p>
-<p>이랜텍 관계자는 "이번 양산 세리머니는 당사가 축적해 온 배터리팩 전문 기술력이 글로벌 완성차 시장에서 인정받았음을 증명하는 뜻깊은 자리"라며 "LG에너지솔루션과의 공고한 파트너십을 바탕으로 완벽한 품질의 제품을 공급하는 것은 물론, 향후 고객사 다변화와 적용 차종 확대를 통해 글로벌 넘버원 중대형 배터리팩 솔루션 기업으로 도약하겠다"는 포부를 밝혔다.</p>
-]]></description>
-		</item>
-		<item>
-			<title>네오위즈홀딩스, 연말 사회공헌 활동 &apos;오색오감&apos;…임직원 170여명 참여</title>
-			<link>https://zdnet.co.kr/view/?no=20261208153607</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261208153607</guid>
-			<author>이선민 기자</author>
-			<category>네오위즈</category>
-			<category>네오위즈홀딩스</category>
-			<category>게임</category>
-			<pubDate>Tue, 08 Dec 2026 15:36:07 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<img src="https://image.zdnet.co.kr/2026/12/08/92059f7fdbee2f3b200726dd74f13683.jpg" alt=""><p>네오위즈홀딩스는 연말을 맞아 임직원 참여 사회공헌 활동 &apos;2026 오색오감&apos;을 마무리했다고 8일 밝혔다.</p>
-<p>올해 23회를 맞은 오색오감은 송년회 대신 어려운 이웃을 돕고 나눔을 실천하자는 취지에서 시작한 사회공헌 활동이다. 네오위즈홀딩스와 네오위즈, 계열사 임직원의 자발적인 참여로 운영하고 있다.</p>
-<p>올해는 &apos;함께 지키고, 다시 쓰기&apos;를 주제로 지난 10월 말부터 이달 초까지 임직원 170여명이 참여해 환경 보전과 취약계층 지원 활동을 펼쳤다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/08/92059f7fdbee2f3b200726dd74f13683.jpg" alt="‘2026 오색오감’ 헌 옷으로 만드는 특별한 캔버스 활동. 사진=네오위즈">
-<p>생물다양성 보전을 위한 생태계 교란 식물 제거와 자원순환을 위한 폐마스크 업사이클링(새활용) 활동을 진행했다. 헌 옷을 활용한 캔버스를 제작해 장애인 화가의 창작 활동을 지원하고 취약계층 생활환경 개선을 위한 목공 봉사도 실시했다.</p>
-<p>지난 4일에는 서울 노원구 상계동에서 연탄 나눔 봉사활동을 진행했다. 김상욱 네오위즈홀딩스 대표와 배태근 네오위즈 공동대표를 비롯한 임직원은 겨울철 난방에 어려움을 겪는 이웃에게 연탄 2천장을 직접 배달했다. 연탄 구입을 위한 후원금 1천만원도 기부했다.</p>
-<p>네오위즈홀딩스 관계자는 "오색오감은 임직원들이 자발적으로 참여해 지역사회에 온기를 전하는 네오위즈의 대표적인 연말 나눔 문화로 자리 잡았다"며 "앞으로도 임직원들과 함께 환경을 지키고 이웃의 일상에 보탬이 되는 활동을 이어가겠다"고 말했다.</p>
 ]]></description>
 		</item>
 	</channel>
