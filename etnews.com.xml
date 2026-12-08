@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 08 Dec 2026 19:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 20:30:55 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>경기TP·DGIST, &apos;피지컬 AI&apos; 제조 현장 실증·사업화에 맞손</title>
+			<link>https://www.etnews.com/20261208000474</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261208000474</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 08 Dec 2026 19:22:23 +0900</pubDate>
+			<description><![CDATA[경기테크노파크와 대구경북과학기술원이 제조 현장의 인공지능(AI) 도입을 함께 지원한다. 경기테크노파크(경기TP)는 8일 대구경북과학기술원(DGIST)과 DGIST에서 피지컬 AI와 제조 AI 확산을 위한 업무협약을 체결했다. 경기도 제조기업 기술 수요와 DGIST의 연구·실증 역량을 연결해 지역 경계를 넘는 협력 모델을 마련할 계획이다. 피지컬 AI는 로봇이나 기계가 주변 환경을 인식하고 판단해 실제로 움직이도록 하는 인공지능이다. 양 기관은...]]></description>
+		</item>
 		<item>
 			<title>SAS, 데이터·AI 플랫폼 &apos;바이야&apos;로 기업 소버린 AI 도입 지원</title>
 			<link>https://www.etnews.com/20261208000472</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 08 Dec 2026 17:42:59 +0900</pubDate>
 			<description><![CDATA[어웰이 인공지능(AI) 기반 예방의료 플랫폼 'AI 마이 헬스케어 플랫폼'을 선보였다. 8일 어웰은 서울 강남 한 호텔에서 피부과·성형외과·치과·산부인과 등 병의원 원장 대상 설명회를 열고 'AI 마이 헬스케어 플랫폼'을 소개했다. 이날 어웰은 환자의 일상 건강관리와 의료기관을 연결하는 새로운 디지털 헬스케어 사업 비전을 제시했다. 김완 어웰 대표는 “의료서비스의 미래는 환자가 병원을 방문한 이후의 진료에만 머무르지 않고, 일상 속 건강 상태를...]]></description>
-		</item>
-		<item>
-			<title>대한변리사회, 초기 기술기업 투자할 엔젤투자자 육성</title>
-			<link>https://www.etnews.com/20261208000453</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000453</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 08 Dec 2026 17:29:45 +0900</pubDate>
-			<description><![CDATA[대한변리사회가 기술과 지식재산(IP) 법률에 정통한 변리사를 초기 기술기업의 엔젤투자자로 육성한다. 자금 공급은 물론 기술 가치 평가와 권리 보호 등 전문적인 지원을 통해 초기 기술기업의 성장을 돕겠다는 취지다. 대한변리사회는 한국엔젤투자협회와 공동으로 마련한 '제1회 변리사 전용 엔젤투자 교육과정'을 마쳤다고 8일 밝혔다. 이번 교육은 양 기관이 지난 4월 체결한 IP 기반 투자 체계 구축 업무협약의 후속 조치다. 지난 9월 진행한 입문 교육...]]></description>
 		</item>
 	</channel>
 </rss>
