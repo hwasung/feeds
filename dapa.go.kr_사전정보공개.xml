@@ -4,8 +4,25 @@
 		<title>방위사업청 사전정보공개</title>
 		<link>https://www.dapa.go.kr/dapa/na/co/priorInfo.do?bbsSeq=243&amp;menuSeq=3049</link>
 		<description>방위사업청 사전정보공개</description>
-		<lastBuildDate>Mon, 07 Dec 2026 11:30:46 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 14:30:43 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>방위사업청 청사신축 하도급공사 계약자료(&apos;26. 12. 3. 기준)</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59590&amp;menuSeq=3829&amp;bbsSeq=244</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59590&amp;menuSeq=3829&amp;bbsSeq=244</guid>
+			<author>김재상</author>
+			<category>계약정보</category>
+			<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>방위사업청 청사신축 하도급공사 계약자료('26. 12. 3. 기준) 입니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59590&amp;fileNum=1">청사신축 하도급공사 계약자료.xlsx (0.02 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>2027년 방위력개선 사업 예산 현황</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59577&amp;menuSeq=3784&amp;bbsSeq=243</link>
@@ -157,23 +174,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59568&amp;fileNum=1">202612_사전정보공개_항만경비정-Ⅱ 사업 추진현황.hwpx (0.04 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>무기체계 분류체계</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59565&amp;menuSeq=3847&amp;bbsSeq=246</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59565&amp;menuSeq=3847&amp;bbsSeq=246</guid>
-			<author>옥대철</author>
-			<category>기타 공개정보</category>
-			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>업무에 참고하십시오.</p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59565&amp;fileNum=1">무기체계 분류체계.docx (0.05 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
