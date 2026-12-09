@@ -4,7 +4,7 @@
 		<title>국방전자조달시스템 용역 입찰공고</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰공고</description>
-		<lastBuildDate>Tue, 08 Dec 2026 11:30:16 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 11:30:16 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>[정상공고] 2027년 통합 문자발송 서비스 용역</title>
@@ -139,28 +139,6 @@
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>[긴급공고] 군법교육 표준교안 자료 개발</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=B&amp;anmt_numb=MCD0079&amp;rqst_degr=1&amp;dcsn_numb=45737&amp;rqst_year=2026&amp;pageDivs=S1</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=B&amp;anmt_numb=MCD0079&amp;rqst_degr=1&amp;dcsn_numb=45737&amp;rqst_year=2026&amp;pageDivs=S1</guid>
-			<author>국방부(운영지원과)</author>
-			<category>긴급공고</category>
-			<pubDate>Mon, 16 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MCD0079</li>
-	<li>발주기관: 국방부(운영지원과)</li>
-	<li>마감일시: 2026-11-26 10:00</li>
-	<li>개찰일시: 2026-11-26 17:00</li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024610132">제안요청서(군법교육) (1).hwpx</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
 			<title>[정상공고] 국군사관학교 법제 연구</title>
 			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=A&amp;anmt_numb=MCD0080&amp;rqst_degr=1&amp;dcsn_numb=46403&amp;rqst_year=2026&amp;pageDivs=S1</link>
 			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=A&amp;anmt_numb=MCD0080&amp;rqst_degr=1&amp;dcsn_numb=46403&amp;rqst_year=2026&amp;pageDivs=S1</guid>
@@ -178,6 +156,28 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024611169">제안요청서(국군사관학교 법제 연구).hwp</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>[긴급공고] 군법교육 표준교안 자료 개발</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=B&amp;anmt_numb=MCD0079&amp;rqst_degr=1&amp;dcsn_numb=45737&amp;rqst_year=2026&amp;pageDivs=S1</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=B&amp;anmt_numb=MCD0079&amp;rqst_degr=1&amp;dcsn_numb=45737&amp;rqst_year=2026&amp;pageDivs=S1</guid>
+			<author>국방부(운영지원과)</author>
+			<category>긴급공고</category>
+			<pubDate>Mon, 16 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 긴급공고 MCD0079</li>
+	<li>발주기관: 국방부(운영지원과)</li>
+	<li>마감일시: 2026-11-26 10:00</li>
+	<li>개찰일시: 2026-11-26 17:00</li>
+</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024610132">제안요청서(군법교육) (1).hwpx</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
