@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 09 Dec 2026 18:34:51 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 19:31:31 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>전북, AI 데이터센터·로봇 산업 육성 탄력…특별법 개정안 국회 통과</title>
+			<link>https://www.etnews.com/20261209000482</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000482</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 19:00:00 +0900</pubDate>
+			<description><![CDATA[전북특별자치도가 인공지능(AI) 데이터센터와 로봇, 수소·재생에너지 등 미래 성장산업을 육성할 제도적 기반을 확보했다. 새만금에 약 9조원 규모로 추진되는 현대자동차그룹 투자사업을 뒷받침하는 특례도 마련돼 관련 산업 투자와 기업 유치에 탄력이 붙을 것으로 기대된다. 행정안전부는 전북특별자치도의 미래 성장동력 육성과 투자 활성화를 지원하는 '전북특별자치도 설치 및 글로벌생명경제도시 조성을 위한 특별법' 개정안이 9일 국회 본회의를 통과했다고 밝혔...]]></description>
+		</item>
 		<item>
 			<title>[2026 대한민국 모바일서비스 대상]유밥 &apos;유밥 스마트러닝&apos; 대상 수상</title>
 			<link>https://www.etnews.com/20261208000313</link>
@@ -79,14 +88,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
 			<description><![CDATA[수원특례시 모바일 시정참여 플랫폼 '새빛톡톡'이 '2026 대한민국 모바일서비스 대상'에서 공공서비스 분야 모바일 시정참여 플랫폼 부문 대상을 수상했다. 2023년 7월 정식 출시된 새빛톡톡은 시민제안·토론, 설문·투표, 각종 사업 신청·접수와 '수원새빛돌봄' 등 생활밀착형 행정서비스를 하나의 앱에서 지원하는 플랫폼이다. 시민참여 활동에 따라 적립한 마일리지를 지역화폐·온누리상품권으로 전환하거나 기부할 수 있도록 설계해 시민들의 시정참여를 지역...]]></description>
-		</item>
-		<item>
-			<title>[2026 대한민국 모바일서비스 대상] 스테이지파이브 &apos;핀다이렉트&apos;, 알뜰폰 부문 대상</title>
-			<link>https://www.etnews.com/20261208000373</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000373</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 통신 기업 스테이지파이브(대표 서상원)의 알뜰폰 브랜드 '핀다이렉트'가 2026 대한민국 모바일서비스 대상에서 알뜰폰 부문 대상을 수상했다. 핀다이렉트는 가입부터 개통, 요금 관리, 상담까지 전 과정을 100% 온라인으로 구현해 매장 방문 없이도 간편하게 이용할 수 있는 디지털 알뜰폰 서비스다. KT·SK텔레콤·LG유플러스 등 3개 통신망 요금제를 모두 제공해 기존 통신망을 유지한 채 합리적인 요금제로 전환할 수 있고, 인기 브...]]></description>
 		</item>
 	</channel>
 </rss>
