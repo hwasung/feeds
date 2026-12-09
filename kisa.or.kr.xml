@@ -4,8 +4,30 @@
 		<title>KISA 한국인터넷진흥원</title>
 		<link>https://www.kisa.or.kr/</link>
 		<description>KISA 한국인터넷진흥원</description>
-		<lastBuildDate>Wed, 09 Dec 2026 07:03:37 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 18:40:58 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>민간 양자내성암호 전환 가이드</title>
+			<link>https://www.kisa.or.kr/2060305/form?postSeq=15&amp;page=1</link>
+			<guid isPermaLink="true">https://www.kisa.or.kr/2060305/form?postSeq=15&amp;page=1</guid>
+			<category>안내서</category>
+			<pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>과학기술정보통신부와 한국인터넷진흥원(KISA)은 민간이 양자내성암호 전환을 준비하는데 참고할수 있도록 「민간 양자내성암호 전환 가이드」 초안을 마련하였습니다.<br/>
+	내용<br/>
+	- PQC 전환 필요성 이해<br/>
+	- PQC 전환 대상 선정<br/>
+	- PQC 전환 실행계획 수립<br/>
+	- PQC 기술 적용 및 검증<br/>
+	- 부록 등</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=2060305&amp;postSeq=15&amp;attachSeq=1&amp;lang_type=KO">민간 양자내성암호 전환 가이드.pdf (3 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>2027년 사이버보안 특화 AI 모델 연계 사업설명회 개최(&apos;26.12.15. 한국프레스센터)</title>
 			<link>https://www.kisa.or.kr/401/form?postSeq=3815&amp;page=1</link>
@@ -326,36 +348,6 @@
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2662&amp;attachSeq=4&amp;lang_type=KO">261130-KISA-참고자료(수신자가 로그아웃 상태인 경우 앱 알림 광고 수신 거부 방법_즉시 거부 처리).png (924KB) (0.9 MB)</a></li>
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2662&amp;attachSeq=5&amp;lang_type=KO">261130-KISA-참고자료(수신자가 로그아웃 상태인 경우 앱 알림 광고 수신 거부 방법_수신자 연락처 또는 계정 입력).png (1MB) (1 MB)</a></li>
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2662&amp;attachSeq=6&amp;lang_type=KO">261130-KISA-참고자료(080 수신거부 번호를 제공하려는 경우 앱 알림 광고 수신 거부 방법).png (1MB) (1 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>보호나라 홈페이지 점검에 따른 침해사고 신고접수 안내</title>
-			<link>https://www.kisa.or.kr/401/form?postSeq=3793&amp;page=1</link>
-			<guid isPermaLink="true">https://www.kisa.or.kr/401/form?postSeq=3793&amp;page=1</guid>
-			<category>공지사항</category>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>보호나라 홈페이지 점검 등으로<strong> 신고 페이지를 통한 침해사고 신고접수 중단</strong>에 따라,<br/>
-	해당 기간 동안 첨부된 <strong>침해사고 신고서 양식을 다운받아 certgen@krcert.or.kr로 제출</strong> 부탁드립니다.<br/>
-<br/><strong>□ 개요</strong><br/>
-	<br/>
-	- 보호나라 홈페이지 신고접수 중단 일시<br/>
-	<strong>(1차) 2026. 11. 3.(화) 22:00 ~ (익일) 02:00<br/> (2차) 2026. 11. 28.(토) 13:00 ~ 19:00</strong><br/>
-	<strong>(3차) 2026. 12. 03.(목) 22:00 ~ (익일) 04:00</strong><br/>
-	<br/>
-	- 영향 : 위 기간 중 보호나라 홈페이지를 통한 <strong>침해사고 신고 접수 불가</strong><br/>
-<br/><strong>□ 침해사고 신고 안내</strong><br/>
-	<br/>
-	시스템 점검으로 보호나라 홈페이지 이용이 불가한 경우, 침해사고 신고는 아래 경로를 이용해 주시기 바랍니다.<br/>
-	- <strong>침해사고 신고 접수: 첨부 신고서 양식 작성 후 certgen@krcert.or.kr 이메일로 제출 (문의사항 : 02-405-4911~4914)</strong><br/>
-	<br/>
-	※ <strong>정보통신서비스 제공자는 정보통신망법에 따라 침해사고 발생을 알게 된 때로부터 24시간 이내 신고하여야 합니다.</strong></p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=401&amp;postSeq=3793&amp;attachSeq=1&amp;lang_type=KO">KISA_침해사고_신고서.zip (0.2 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
