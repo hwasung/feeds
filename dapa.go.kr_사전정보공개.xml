@@ -4,7 +4,7 @@
 		<title>방위사업청 사전정보공개</title>
 		<link>https://www.dapa.go.kr/dapa/na/co/priorInfo.do?bbsSeq=243&amp;menuSeq=3049</link>
 		<description>방위사업청 사전정보공개</description>
-		<lastBuildDate>Tue, 08 Dec 2026 14:30:43 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 09:30:46 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>방위사업청 청사신축 하도급공사 계약자료(&apos;26. 12. 3. 기준)</title>
@@ -19,6 +19,23 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59590&amp;fileNum=1">청사신축 하도급공사 계약자료.xlsx (0.02 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>방위사업청 부서별 영문명칭</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59592&amp;menuSeq=3847&amp;bbsSeq=246</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59592&amp;menuSeq=3847&amp;bbsSeq=246</guid>
+			<author>김준호</author>
+			<category>기타 공개정보</category>
+			<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>2026.9.1. 기준 방위사업청 부서별 영문명칭입니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59592&amp;fileNum=1">방위사업청 부서별 영문명칭(26.9.1.기준).hwpx (0.07 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
@@ -157,23 +174,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59572&amp;fileNum=1">JTDLS(완성형) 함정 7종 체계개발 사업 개요(2026).hwp (0.11 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>2026년 항만경비정-Ⅱ 사업 추진현황(2026.12.)</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59568&amp;menuSeq=3802&amp;bbsSeq=362</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59568&amp;menuSeq=3802&amp;bbsSeq=362</guid>
-			<author>최지연</author>
-			<category>사업정보</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>2026년 항만경비정-Ⅱ 사업 추진현황(2026.12.)입니다.</p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59568&amp;fileNum=1">202612_사전정보공개_항만경비정-Ⅱ 사업 추진현황.hwpx (0.04 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
