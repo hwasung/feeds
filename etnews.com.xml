@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 09 Dec 2026 20:31:29 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 21:30:53 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>박효대 에스넷 회장 “GPU·AI 인프라 수주 1600억원 돌파...AI 운영·관리로 사업 확장”</title>
+			<link>https://www.etnews.com/20261209000522</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000522</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 20:09:01 +0900</pubDate>
+			<description><![CDATA[박효대 에스넷그룹 회장은 9일 “올해 3분기까지 인공지능(AI) 관련 프로젝트 수주가 1600억원을 넘어섰으며 연말까지 추가 사업도 이어지고 있다”고 말했다. 박 회장은 이날 서울 서초구 JW메리어트 호텔에서 열린 '에스넷 AI 비전 나이트 2026'에서 “델 테크놀로지스, 엔비디아, 시스코 등 AI를 대표하는 글로벌 기업과 함께 공공기관과 기업의 대규모 그래픽처리장치(GPU) 인프라 설계·구축, 자원 최적화와 GPU 클러스터 운영·관리, 데이...]]></description>
+		</item>
 		<item>
 			<title>아크릴 “AI 주권, 운영 역량이 관건”…&apos;GPU 인프라 주권&apos; 전략 공개</title>
 			<link>https://www.etnews.com/20261209000495</link>
@@ -82,14 +91,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
 			<description><![CDATA[스마트안전제어 전문기업 한줌(대표 최경식)의 사물인터넷(IoT) 원터치 제어 앱 '한키(HANKEY)'가 '2026 대한민국 모바일서비스 대상'에서 스마트 도어락·공용함 제어 부문 대상을 받았다. 한키는 IoT 장치와 인증서버를 이동통신망으로 연결해 양방향 일회용 비밀번호(OTP) 인증을 자동 처리하는 스마트안전제어(Keyless) 솔루션이다. 사용자가 별도 OTP 값을 입력하거나 추가 통신망을 연계할 필요 없이 앱 원터치만으로 스마트도어락과...]]></description>
-		</item>
-		<item>
-			<title>[2026 대한민국 모바일서비스 대상] 라이팅 비욘드 스튜디오 &apos;LexOn&apos;, 영단어 학습 플랫폼 대상</title>
-			<link>https://www.etnews.com/20261208000377</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000377</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[라이팅 비욘드 스튜디오(대표 정혜승)가 개발한 영어 어휘 학습 앱 '렉스온(LexOn)'이 '2026 대한민국 모바일서비스 대상'에서 영어 단어 학습 플랫폼 부문 대상을 받았다. LexOn은 영어 학습자가 영영사전 풀이 속 어려운 단어 때문에 다시 검색하거나, 유의어 간 미묘한 어감 차이를 구분하지 못하는 영어 교육 현장의 한계를 해결하기 위해 기획됐다. 가장 큰 특징은 학습 깊이에 따라 세 단계로 나뉜 검색 화면이다. 핵심 뜻을 쉬운 영어와...]]></description>
 		</item>
 	</channel>
 </rss>
