@@ -4,8 +4,17 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Wed, 09 Dec 2026 18:40:03 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 10 Dec 2026 07:03:04 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>한국과학창의재단 과기인재기획실 INSIGHT BRIEF 2026 4분기</title>
+			<link>https://www.kosac.re.kr/menus/249/boards/476/posts/64032?page=1&amp;contentYn=Y</link>
+			<guid isPermaLink="true">https://www.kosac.re.kr/menus/249/boards/476/posts/64032?page=1&amp;contentYn=Y</guid>
+			<author>한국과학창의재단</author>
+			<category>분석리포트</category>
+			<pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[제7호 과학영재교육에서의 학업·진로·진학 정보 격차와 지원 과제<br/><br/>제8호 2026년 미국 과학 및 공학 현황: STEM 인재 양성을 중심으로<br/><br/>제9호 중국의 ‘제15차 교육발전 5개년 계획’: 과학기술인재 양성 분야를 중심으로<br/><br/>제10호 일본의 ‘새로운 시대의 과학기술인재에 관한 기본정책’<br/><br/>제11호 중국의 영재교육: 교육 자본과 학습 자본 분석<br/><br/>제12호 OECD, 생성형 AI(GenAI) 활용이 학습에 미치는 영향과 시사점: 이공계 학부 교육을 중심으로<br/><br/>제13호 차세대 컴퓨터과학 교육 표준과 정보 교육의 방향]]></description>
+		</item>
 		<item>
 			<title>성과 중심으로 재편되는 글로벌 제약·바이오 경쟁구도</title>
 			<link>https://kpmg.com/kr/ko/insights/eri/2026/businessfocus-1208.html</link>
@@ -31,7 +40,6 @@
 			<category>분석리포트</category>
 			<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[전동화, 소프트웨어·AI, 고객과 경쟁자의 변화가 동시에 진행되면서 자동차 산업의 기존 성장 공식이 빠르게 변화하고 있습니다. 제조 경쟁력과 품질을 기반으로 성장해 온 한국 자동차 기업에도 이제 ‘얼마나 더 잘 만들 것인가’를 넘어 ‘얼마나 빠르게 변화하고 재구성할 것인가’가 중요한 과제가 되고 있습니다. 본 보고서는 글로벌 자동차 산업의 구조적 변화를 진단하고, 한국 기업이 기존 강점을 미래 가치 창출 역량으로 확장하기 위한 전략적 방향을 제시합니다.]]></description>
-			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>최근 내수경기 진단과 정책과제 - 반도체 주도 성장과 체감경기 간 괴리를 중심으로 [NABO Focus 제185호]</title>
@@ -76,7 +84,6 @@
 			<category>분석리포트</category>
 			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[세계 최대 기술 전시회 CES 2027이 2027년 1월 6일부터 9일까지 미국 라스베이거스에서 개최됩니다. ‘Next Starts Here’를 슬로건으로 열리는 CES 2027에는 4,100개 이상의 기업이 참가하는 등 미래 산업의 다양한 변화를 보여줄 기술과 제품이 다수 공개될 예정입니다.<br/><br/>CES 2027에서는 AI 활용 확대와 함께 반도체·데이터센터·전력 등 AI 활용을 뒷받침하는 기술 기반이 고도화되고(Foundation), AI가 제품·서비스와 산업 운영에 내재화되며 기존 산업의 재편이 가속(Transformation)되는 한편, 차세대 에너지 시스템·우주·양자·BCI 등에서는 AI가 연구개발과 실증을 가속하며 미래 기술의 현실 진입을 앞당길 것으로 예상됩니다(Exploration).<br/><br/>특히 금번 보고서를 작성하면서 삼일PwC경영연구원에서는 CES 2027의 핵심 관전포인트로 모빌리티의 전면화, AI Agent의 현실화, 휴머노이드의 대중화를 도출하였습니다. 이외에도 CES 2027 Outlook에는 다양한 기술·산업 인사이트를 담았습니다. 이를 통해 CES 2027의 변화를 이해하고 새로운 비즈니스 기회를 모색하시기 바랍니다.]]></description>
-			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>2027년 국내외 경제 전망: 비대칭의 경제</title>
@@ -86,7 +93,6 @@
 			<category>분석리포트</category>
 			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[1. 2027년 국내외 경제 전망<br/><br/>2027년 글로벌 경제는 AI 투자 확대와 에너지 공급여건 개선에 힘입어 금년보다 양호한 성장세를 보일 전망이다. 다만 AI 수혜 정도와 에너지 충격에 대한 노출도에 따라 국가별 성장세는 차별화될 것으로 예상된다. 미국, 유로지역 등 주요 선진국의 물가상승률은 2%대로 둔화될 전망이나, 지정학적 긴장과 AI 인프라 투자에 따른 수요 증가는 잠재적인 물가 상승 위험 요인이다.<br/><br/>한국경제는 반도체 수출 호조와 확장재정 효과에 힘입어 4% 내외의 성장이 예상된다. 물가상승률은 점차 둔화되겠으나 성장세와 물가 부담을 고려할 때 기준금리 추가 인상 가능성이 있으며, 원/달러 환율은 반도체 수출 호조와 경상수지 흑자를 바탕으로 완만한 하락세를 보일 전망이다.]]></description>
-			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>2026년 국가별 ICT 진출환경 보고서_싱가포르</title>
@@ -640,15 +646,6 @@
 			<category>분석리포트</category>
 			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[Ⅰ. 서론<br/><br/>ㅁ 반도체 경쟁이 국가 간 총력 경쟁이 된 가운데 우리 지원체계도 전환점에 있으며, 지원의 대상과 방식을 어떻게 정하느냐가 중요<br/><br/>o 주요국은 보조금･세제와 수출통제･관세를 중심으로 미래전략기술 확보에 주력<br/>- 미국은 2026년 1월 특정 성능 범위의 첨단 컴퓨팅 칩에 25% 관세를 부과 하였고, 주요국은 직접 보조･지분으로, 우리나라는 세액공제 중심으로 지원<br/><br/>o 첨단 메모리 분야에서 우리나라의 성과는 크나 메모리와 대기업에 집중되고, 중국의 추격과 공급망 의존 위험이 커짐<br/>- 우리 기업의 세계 HBM 매출 비중은 83%(2026년 2분기)이나, 중국 기업의 세계 메모리 점유율은 0.4%(2019년)에서 5.9%(2025년)로 상승하고 장비･<br/>소재와 핵심광물은 소수 국가에 의존<br/><br/>o「반도체특별법」 시행과 지원 예산 확대로 정부 지원체계가 바뀌는 시점임<br/>- 「반도체특별법」 2026년 8월 시행, 2027년도 예산안에 반도체 지원사업 3.4조 원 편성, 국내생산세액공제 신설 ｢조세특례제한법｣ 개정안이 국회에 제출됨]]></description>
-		</item>
-		<item>
-			<title>KIET 경제·산업동향 2026년 11월 제2호</title>
-			<link>https://www.kiet.re.kr/trends/ecotrendsList</link>
-			<guid isPermaLink="true">https://www.kiet.re.kr/trends/ecotrendsList</guid>
-			<author>산업연구원</author>
-			<category>분석리포트</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[1. 해외경제<br/>(1) 미국경제 : 10월 실물지표 혼조, 물가지표 상승<br/>○ 산업생산은 제조업(전월비 0.3%)의 증가에도 유틸리티(-4.3%)의 상당폭 감소 여파로 감소(-0.4%)한 반면, 소매판매는 주유소(1.5%) 판매 등 감소 둔화로 소폭 증가(0.2%)에 그치고, 소비자물가(0.4%)와 생산자물가(0.3%)는 4개월 연속 상승 지속<br/><br/>2) 중국경제 : 10월 실물지표 약세, 무역흑자 축소<br/>○ 산업생산(4.8%)과 소매판매(0.4%) 증가세가 전달보다 둔화되고, 고정투자(-8.1%) 역시 감소폭이 확대되는 등 내수 약세가 이어지고 있는 가운데 상품수지는 수출 (35.2%)보다 수입(41.6%) 증가세가 더 확대되면서 흑자 규모가 3개월 만에 축소]]></description>
 		</item>
 	</channel>
 </rss>
