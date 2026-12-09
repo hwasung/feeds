@@ -4,96 +4,92 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 09 Dec 2026 15:31:27 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 16:31:01 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>상명대학교-비웰코리아, 글로벌 인재 교류 협력에 &apos;맞손&apos;</title>
-			<link>https://www.etnews.com/20261209000359</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000359</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:57:29 +0900</pubDate>
-			<description><![CDATA[상명대학교(총장 김종희)는 지난 8일 오후 서울캠퍼스에서 비웰코리아와 업무협약(MOU)을 맺고 해외 인턴십 프로그램 및 외국인 유학생 유치 관련 협력 체계를 구축하기로 했다고 9일 밝혔다. 비웰코리아는 한국 청년의 일본 진출과 일본 기업의 글로벌 인재 채용을 지원하는 취업 전문기업이다. 일본 취업 전문 플랫폼 '코렉(KOREC)'을 운영하며, 일본 기업의 채용 정보를 제공하고 구직자와 기업 간 채용 연계를 지원한다. 이번 협약은 양 기관 간 해...]]></description>
-		</item>
-		<item>
-			<title>지란지교소프트, &apos;나모 크로스뷰어&apos; 문서 열람·보안 기능 강화</title>
-			<link>https://www.etnews.com/20261209000351</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000351</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:47:23 +0900</pubDate>
-			<description><![CDATA[지란지교소프트는 웹 문서 뷰어 '나모 크로스뷰어'의 새 버전을 출시했다고 9일 밝혔다. 나모 크로스뷰어는 별도 프로그램 설치나 파일 다운로드 없이 PC와 모바일 브라우저에서 한글, 마이크로소프트(MS) 오피스, PDF 등 문서를 열람할 수 있는 솔루션이다. 사용자 기기에 원본 파일을 저장하지 않아 정보 유출 위험을 줄인다. 이번 업데이트로 이미지·텍스트 파일 열람과 반복 워터마크 기능을 추가하고 PDF 문서 화질을 개선했다. 사용자는 업무 시스...]]></description>
-		</item>
-		<item>
-			<title>옥타코리아, AI 에이전트 보안 앞세워 금융권 본격 공략</title>
-			<link>https://www.etnews.com/20261209000346</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000346</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:41:11 +0900</pubDate>
-			<description><![CDATA[옥타코리아는 인공지능(AI) 에이전트 보안을 앞세워 내년 금융권 시장을 본격 공략한다고 9일 밝혔다. 회사는 국내 영업인력을 대폭 확충하고 고객과 파트너사에 대한 투자도 확대할 계획이다. 옥타는 기업 임직원과 고객의 신원을 확인하고 정보시스템 접근 권한을 관리하는 아이덴티티 보안 전문기업이다. 기존 사람 중심의 신원·권한 관리에서 AI 에이전트로 사업 영역을 넓히고 있다. AI 에이전트는 사람을 대신해 기업 내부 시스템에 접근하고 데이터를 활용...]]></description>
-		</item>
-		<item>
-			<title>파수AI, 문서 보안 양자내성암호 적용 앞당겨…내년 초부터</title>
-			<link>https://www.etnews.com/20261209000339</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000339</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:36:15 +0900</pubDate>
-			<description><![CDATA[파수AI는 문서 보안 솔루션 '파수 엔터프라이즈 디알엠(FED)'의 양자내성암호(PQC) 적용 시기를 내년 상반기에서 연초로 앞당긴다고 9일 밝혔다. 양자컴퓨터에 이어 인공지능(AI)도 기존 암호체계의 잠재적 위협으로 부상하면서 PQC 전환 필요성이 커지고 있다. 특히 기업 기밀이나 설계도면처럼 장기간 보호해야 하는 데이터는 해커가 암호화된 상태로 탈취한 뒤 향후 발전된 기술로 해독할 위험이 있어 선제적인 암호체계 전환이 중요하다. 국내에서도...]]></description>
-		</item>
-		<item>
-			<title>인텔리콘연구소, 제3회 대한민국 AI 혁신대상 종합대상 수상…교육행정 AI 성과 인정</title>
-			<link>https://www.etnews.com/20261209000337</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000337</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:34:34 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 기반 법률·교육행정 솔루션 기업 인텔리콘연구소(대표 임영익)가 제3회 대한민국 인공지능 혁신대상에서 AI혁신 종합대상을 수상했다. 법률 AI 기술을 학교폭력과 교권보호 등 공교육 현장의 실제 행정업무에 적용하고, 교육청 도입과 교원 실증을 통해 서비스 완성도를 높여온 성과를 인정받았다. 인텔리콘연구소는 지난 7일 서울 여의도 국회박물관에서 열린 시상식에서 종합대상을 받았다고 밝혔다. 대한민국 인공지능 혁신대상은 대한민국 인공지능...]]></description>
-		</item>
-		<item>
-			<title>AI기본법 &apos;용어 정비·최소규제 유지&apos; 가닥…에이전트는 현재 법제로</title>
-			<link>https://www.etnews.com/20261209000326</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000326</guid>
+			<title>교원, 글로벌 출판사 36위 기록…국내 기업 중 최고점</title>
+			<link>https://www.etnews.com/20261209000407</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000407</guid>
 			<author>박종진</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:27:21 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 기본법 제도개선 연구반이 현재 법령상 혼재된 용어를 정리하고 범용 AI에 대한 최소규제는 유지하는 정비안 초안을 마련한 것으로 확인됐다. 9일 업계·학계에 따르면 과학기술정보통신부가 이상용 건국대 교수를 의장으로 약 8개월 간 운영한 AI기본법 제도개선 연구반에서 이같은 내용을 논의했다. 이 교수와 정지은 코딧 대표, 최호웅 법무법인 덕수 변호사가 각각 학술·법체계, 산업계, 시민사회 등 분과장을 맡아 분과회의와 전체회의를 거듭...]]></description>
+			<pubDate>Wed, 09 Dec 2026 16:01:05 +0900</pubDate>
+			<description><![CDATA[교원이 프랑스 출판·문화 주간지 '리브르 에브도'가 발표한 '2026 글로벌 리딩 출판기업' 순위에서 36위에 선정됐다. 국내 기업 가운데 가장 높은 순위다. 이번 랭킹은 글로벌 출판기업 중 영향력 있는 기업 50개사를 선정해 집계됐다. 교원은 40여 년간 축적해온 도서 콘텐츠 개발 역량과 국내외 출판 사업 성과를 바탕으로 36위를 기록했다. 교원은 교육 브랜드 빨간펜을 통해 자체 개발한 전집과 독서교육 서비스를 선보이며 독서교육 사업 경쟁력을...]]></description>
 		</item>
 		<item>
-			<title>네이버클라우드, 내년 국방 AI 인프라에 힘 싣는다…“국방 AIDC 기획부터 참여”</title>
-			<link>https://www.etnews.com/20261209000322</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000322</guid>
+			<title>[人사이트] 이기문 모노플로우 대표 “AI 비용 장벽 낮춰 기업 전사 도입 이끌 것”</title>
+			<link>https://www.etnews.com/20261209000245</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000245</guid>
+			<author>박정은</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[“인공지능(AI)을 사용하는 직원이 늘고 활용하는 업무가 많아질수록 비용도 빠르게 증가합니다. 한정된 예산으로도 기업이 짧은 기간 안에 AI를 전사적으로 도입하고 실질적인 생산성 향상을 이룰 수 있도록 지원하겠습니다.” 이기문 모노플로우 대표는 기업의 AI 전환(AX)을 가속하기 위한 핵심 과제로 비용 부담 완화와 업무 현장에 특화된 기능 구현을 꼽았다. 다양한 생성형 AI 모델을 하나의 플랫폼에서 활용할 수 있도록 지원하는 데서 나아가 기업의...]]></description>
+		</item>
+		<item>
+			<title>[ET단상] AX 시대, 이제는 조직의 병목을 해결할 때</title>
+			<link>https://www.etnews.com/20261209000116</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000116</guid>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[개발자가 인공지능(AI)으로 코드를 더 빨리 작성하면 조직도 그만큼 빨라질까. 구현 시간을 줄여도 다른 직군의 작업을 기다리고 맥락을 반복해 설명하며, 뒤늦게 품질 문제를 발견한다면 제품이 고객에게 도달하는 시간은 크게 달라지지 않는다. AI로 업무와 조직을 혁신하는 AX(AI Transformation)를 추진할 때 개인의 도구 활용뿐 아니라 조직의 일하는 방식을 살펴야 하는 이유다. 구글 클라우드가 운영하는 소프트웨어(SW) 개발 성과 연구...]]></description>
+		</item>
+		<item>
+			<title>[박정수의 CEO 독서노트]〈12〉사장으로 견딘다는 것</title>
+			<link>https://www.etnews.com/20261209000220</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000220</guid>
+			<category>오피니언</category>
+			<pubDate>Wed, 09 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[2026년 9월 현재 우리나라의 자영업자는 약 570만명이다. 취업자 5명 중 1명꼴로 자영업에 종사하고 있다. 특히 국내 정보기술(IT)·소프트웨어(SW) 산업 기업의 99% 이상이 중소기업이다. 대한민국 경제의 모세혈관을 지탱하는 주역은 수많은 중소기업 사장과 자영업자들이다. 크든 작든 회사를 경영한다는 것은 하루하루 살얼음판을 걷는 것과 같은 긴 여정이다. 때로는 생존하는 것만으로도 승자가 될 수 있다. 불황기에는 더욱 그렇다. 지속가능한...]]></description>
+		</item>
+		<item>
+			<title>[ET시론]세계로 뻗어가는 한국형 전자통관시스템 UNI-PASS</title>
+			<link>https://www.etnews.com/20261209000106</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000106</guid>
+			<category>오피니언</category>
+			<pubDate>Wed, 09 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[우리나라 무역 규모가 처음으로 100억달러를 넘어선 1974년, 부산세관에 관세청 최초의 컴퓨터 'UNIVAC-9480'이 들어왔다. 이 컴퓨터는 전국 세관에 접수된 수출입 신고자료를 전산으로 처리해 무역통계를 작성하는 데 쓰였다. 교역량이 늘면서 관세청은 전산화의 범위를 통계 작성에서 통관 업무 전반으로 넓혀 갔다. 그 과정에서 종이 신고서는 전자문서로 바뀌었고, 업무별로 운영되던 전산시스템도 하나로 통합됐다. 오늘날 수출입 신고부터 화물 관...]]></description>
+		</item>
+		<item>
+			<title>[과학산책]지능의 혁명, 이제는 사회의 혁신이다</title>
+			<link>https://www.etnews.com/20261209000080</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000080</guid>
+			<category>오피니언</category>
+			<pubDate>Wed, 09 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[챗GPT가 등장한 지 4년, 세상은 놀라운 속도로 변했다. 지능을 생산하는 기술이 과학기술 혁신과 산업 발전, 국가 경쟁력의 핵심 요소로 떠오르면서 글로벌 경쟁 질서도 재편되고 있다. 반도체(Chip), 전력(Watt), 데이터(Bit)가 핵심 전략자산으로 부상하고, 이를 확보하고 결합해 지능을 생산하는 새로운 산업구조가 형성되고 있다. 인공지능(AI) 인프라 확보를 넘어 AI 모델 개발 경쟁도 치열해지고 있다. 선두권 AI 모델 간 성능 격차...]]></description>
+		</item>
+		<item>
+			<title>[기고] SW진흥법 개정, 합리적인 과업 조정과 적정대가 실현을 위한 첫걸음</title>
+			<link>https://www.etnews.com/20261209000067</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000067</guid>
+			<category>오피니언</category>
+			<pubDate>Wed, 09 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[지난 7월 23일 국회 본회의를 통과하고 8월 11일 공포된 '소프트웨어 진흥법'이 2027년 2월 12일 시행을 앞두고 있다. 당시 이해민 의원이 대표 발의한 이번 개정안은 과업심의위원회 의무 개최와 심의 결과 이행에 필요한 재원 확보 의무를 법률에 명문화했다. 공공소프트웨어(SW)사업은 수행 과정에서 기능이나 요구사항이 추가되고 과업이 구체화되면서 실질적인 업무 범위가 확대되는 경우가 빈번하다. 문제는 이에 따른 추가 비용과 수행 기간이 계...]]></description>
+		</item>
+		<item>
+			<title>[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정</title>
+			<link>https://www.etnews.com/20261209000404</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000404</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 15:52:59 +0900</pubDate>
+			<description><![CDATA[공공 정보화 사업에 인공지능(AI) 코딩 에이전트의 개발 생산성을 수치로 측정하는 과업이 처음 반영됐다. 사업자가 AI로 개발 환경을 꾸리고, 개발에 든 인력과 기간, 코드 품질, 비용이 기준에 비해 얼마나 나아졌는지 검증한다. 실제 공공 사업에서 AI 개발 생산성을 확인하는 만큼, 공공 소프트웨어(SW) 개발 방식과 대가 산정 기준을 마련하는 데 주요 참고 사례가 될 전망이다. 8일 한국지역정보개발원이 발주한 차세대 지방행정공통시스템(시도행정...]]></description>
+		</item>
+		<item>
+			<title>에스넷그룹, &apos;AI 비전 나이트 2026&apos; 개최…기업 AI 도입 전략 공유</title>
+			<link>https://www.etnews.com/20261209000393</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000393</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 15:43:24 +0900</pubDate>
+			<description><![CDATA[에스넷그룹(에스넷시스템·인성정보)이 기업 고객을 대상으로 인공지능(AI) 도입과 확장 전략을 공유했다. 에스넷그룹은 9일 서울 JW 메리어트 호텔에서 고객 세미나 'AI 비전 나이트(AI VISION NIGHT) 2026'을 개최했다. 에스넷시스템과 인성정보가 공동으로 마련한 첫 고객 행사로 기업 고객 등 230여명이 참석했다. 에스넷그룹은 이번 행사에서 기업이 기존 정보기술(IT) 인프라를 활용해 AI 도입을 시작하고, 활용 규모와 업무 목적...]]></description>
+		</item>
+		<item>
+			<title>터틀날리지로 사명 바꾼 유클릭, AI 전환·경영 컨설팅 서비스 &apos;에이파이 26&apos; 출시</title>
+			<link>https://www.etnews.com/20261209000392</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000392</guid>
 			<author>강성전</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:25:45 +0900</pubDate>
-			<description><![CDATA[네이버클라우드가 내년 국방 인공지능(AI) 사업에서 군 AI 인프라 구축에 주력한다. 군 전용 AI 데이터센터(AIDC)의 규모와 운영 방식을 정하는 정보화전략계획(ISP) 수립 단계부터 참여해 군 자체 데이터 기반의 AI 학습·실증 환경을 조성한다는 계획이다. 전용 센터 가동 전까지는 민간 데이터센터를 활용해 군의 AI 학습 수요에도 대응한다. 유경범 네이버클라우드 국방사업총괄 전무는 9일 경기 고양시 글로스터호텔 킨텍스에서 진행된 미디어 간...]]></description>
-		</item>
-		<item>
-			<title>유니큐브, 23년 현장 경험에 AI 입혔다…자체 플랫폼으로 AX 혁신 가속</title>
-			<link>https://www.etnews.com/20261209000315</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000315</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:18:59 +0900</pubDate>
-			<description><![CDATA[2003년 온라인 사진인화 사업으로 출발한 유니큐브(대표 이관영)가 인공지능(AI)을 활용한 업무 혁신과 자체 플랫폼 개발을 통해 새로운 성장 동력을 확보하고 있다. 23년간 축적한 디지털 인쇄와 물류, 기업 업무 운영 경험에 AI와 정보기술(IT)을 접목해 기존 사업의 경쟁력을 강화하는 동시에 플랫폼 기반 신규 사업으로 영역을 넓히고 있다. 유니큐브는 다품종 소량 맞춤 제작 역량을 바탕으로 기업 프로모션, 경품 구매대행, 물류대행, 행사 운영...]]></description>
-		</item>
-		<item>
-			<title>풍력산업협회, 산업활성화 세미나…정책 과제 논의</title>
-			<link>https://www.etnews.com/20261209000293</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000293</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 14:09:10 +0900</pubDate>
-			<description><![CDATA[한국풍력산업협회(회장 김강학)는 9일 서울 여의도 켄싱턴호텔 첼시홀에서 풍력산업 경쟁력 강화와 활성화 방안을 논의하는 세미나를 개최했다고 밝혔다. 우원식 국회의원, 안세진 기후에너지환경부 에너지전환정책실장 등 국회와 정부 관계자 30여명이 참석해 정부 보급 정책과 산업 현장의 과제에 대해 의견을 나눴다고 설명했다. 발표를 맡은 권기성 기후에너지환경부 풍력산업과장은 '육상풍력 활성화를 위한 정부 정책방향'을 주제로 육상풍력 보급 확대를 위한 정부...]]></description>
-		</item>
-		<item>
-			<title>[글로벌 피우다프로젝트] 딥랩스, 고령자 추억을 AI 그림책으로…맞춤형 회고 서비스 선보여</title>
-			<link>https://www.etnews.com/20261130000083</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261130000083</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 13:58:19 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 기술기업 딥랩스(대표 김경환)가 고령자의 추억과 이야기를 개인 맞춤형 그림책으로 제작하는 AI 서비스 '스토리테일러(StoryTailor)'를 통해 시니어 정서 돌봄과 인지활동 지원에 나선다. 스토리테일러는 고령자가 직접 그린 그림이나 사진을 소재로 AI와 대화하면 개인의 삶과 기억을 담은 이야기책을 자동 생성하는 서비스다. 어린 시절과 가족 이야기, 일상의 경험 등을 디지털 콘텐츠로 제작해 소중한 기억을 기록하고 공유할 수 있...]]></description>
+			<pubDate>Wed, 09 Dec 2026 15:43:02 +0900</pubDate>
+			<description><![CDATA[터틀날리지가 27년간 축적한 IT 기술 전문성에 경영·브랜딩 컨설팅 역량을 결합해 기업의 AI 전환과 경영 성과 창출 지원한다. 이를 기반으로 중견·중소기업의 AI 전환 및 경영 컨설팅 시장을 본격 공략한다는 계획이다 . 터틀날리지(옛 유클릭)은 중견·중소기업의 인공지능 전환(AX)과 경영 혁신을 위한 구독형 멤버십 서비스 '에이파이 26'을 공식 출시했다고 9일 밝혔다. 27년 업력의 IT 전문 기업 유클릭은 올해 4월 터틀날리지로 사명을 변...]]></description>
 		</item>
 	</channel>
 </rss>
