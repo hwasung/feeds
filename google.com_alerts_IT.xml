@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Tue, 08 Dec 2026 06:31:30 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 09:31:35 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>&quot;남의 지갑 코인도 빼간다&quot;…전문가가 본 &apos;최악 시나리오&apos; - 마켓인</title>
+			<link>https://marketin.edaily.co.kr/News/ReadE?newsId=02417366645676552</link>
+			<guid isPermaLink="true">https://marketin.edaily.co.kr/News/ReadE?newsId=02417366645676552</guid>
+			<category>김승주 교수</category>
+			<pubDate>Tue, 08 Dec 2026 10:54:56 +0900</pubDate>
+			<description><![CDATA[2035년 양자컴퓨터 상용화 시점에 맞춰 대비하던 <b>보안</b> 교체 시간을 AI가 ... <b>김승주</b> 고려대 정보보호대학원 교수는 8일 MBC 라디오 &#39;김종배의 시선집중&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>AI 난제 풀이 속도에 커지는 보안 불확실성…비트코인 대응력은 - 뉴시스</title>
 			<link>https://www.newsis.com/view/NISX20261207_0003899038</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Sat, 14 Nov 2026 00:47:36 +0900</pubDate>
 			<description><![CDATA[대형 해킹 사고가 잇따를 때마다 강력한 사이버<b>보안</b> 컨트롤타워가 필요하다는 주장이 나온다. 최근에는 분야 전체를 총괄하는 책임자를 뜻하는 &#39;차르&#39;라는&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>2차 모두의창업 개인정보 유출, API 취약점 재발 - 스페셜타임스</title>
-			<link>https://www.specialtimes.co.kr/news/articleView.html?idxno=485423</link>
-			<guid isPermaLink="true">https://www.specialtimes.co.kr/news/articleView.html?idxno=485423</guid>
-			<category>김승주 교수</category>
-			<pubDate>Fri, 13 Nov 2026 21:55:48 +0900</pubDate>
-			<description><![CDATA[고려대 정보보호대학원 <b>김승주</b> 교수는 &quot;1차 사고 이후 몇 달 만에 다시 발생한 것은 정부 전체 <b>보안</b> 관리체계에 문제가 있다는 방증&quot;이라며 점검 필요성을 강조&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
