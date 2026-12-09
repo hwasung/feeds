@@ -4,7 +4,7 @@
 		<title>국방전자조달시스템 용역 입찰결과</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰결과</description>
-		<lastBuildDate>Wed, 09 Dec 2026 09:30:05 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 11:30:05 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
 			<title>[낙찰] 2026년도 4분기 2차 전산(프린터) 소모품 구매</title>
@@ -128,6 +128,28 @@
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
+			<title>[낙찰] 국방보안체계 정립을 위한 법령정비 방안 연구</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=44921&amp;csrt_numb=44921&amp;dmst_itnb=***&amp;bidx_date=20261119&amp;benf_pldt=20261119&amp;anmt_numb=MCD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=1&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=44921&amp;csrt_numb=44921&amp;dmst_itnb=***&amp;bidx_date=20261119&amp;benf_pldt=20261119&amp;anmt_numb=MCD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=1&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
+			<author>국방부(운영지원과)</author>
+			<category>낙찰</category>
+			<pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 정상공고 MCD0078</li>
+	<li>발주기관: 국방부(운영지원과)</li>
+	<li>입찰결과
+		<ul>
+			<li>(사)한국전략문제연구소: 낙찰</li>
+			<li>명지대학교 산학협력단: 탈락</li>
+			<li>사단법인 한국국가전략연구원: 탈락</li>
+			<li>프런티어랩 주식회사: 탈락</li>
+			<li>사단법인 안보경영연구원: 탈락</li>
+		</ul>
+	</li>
+</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
 			<title>[순위확정] 국방보안체계 정립을 위한 법령정비 방안 연구</title>
 			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=44921&amp;csrt_numb=44921&amp;dmst_itnb=***&amp;bidx_date=20261119&amp;benf_pldt=20261119&amp;anmt_numb=MCD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
 			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MCD&amp;dcsn_numb=44921&amp;csrt_numb=44921&amp;dmst_itnb=***&amp;bidx_date=20261119&amp;benf_pldt=20261119&amp;anmt_numb=MCD0078&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=A&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
@@ -206,29 +228,6 @@
 		<ul>
 			<li>(사)한국능률협회: 1순위</li>
 			<li>사단법인 고등국방정책연구소: 탈락</li>
-		</ul>
-	</li>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[순위확정] 국산화 제고와 중소기업 육성을 위한 국내구매 제도</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=44486&amp;csrt_numb=44486&amp;dmst_itnb=***&amp;bidx_date=20261113&amp;benf_pldt=20261113&amp;anmt_numb=MHD0083&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidResultView.do?ordr_year=2026&amp;dprt_code=MHD&amp;dcsn_numb=44486&amp;csrt_numb=44486&amp;dmst_itnb=***&amp;bidx_date=20261113&amp;benf_pldt=20261113&amp;anmt_numb=MHD0083&amp;rqst_degr=1&amp;anmt_degr=1&amp;benf_degr=1&amp;anmt_divs=B&amp;bidx_stat=2&amp;anmt_cncl=N&amp;lvDivs1=PDB&amp;lvDivs2=BID&amp;pageDivs=S</guid>
-			<author>방위사업청(운영지원과)</author>
-			<category>순위확정</category>
-			<pubDate>Fri, 13 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MHD0083</li>
-	<li>발주기관: 방위사업청(운영지원과)</li>
-	<li>개찰/협상일시: 2026-11-13 15:00</li>
-	<li>입찰결과
-		<ul>
-			<li>산업연구원: 1순위</li>
-			<li>사단법인 안보경영연구원: 2순위</li>
-			<li>한성대학교 산학협력단: 탈락</li>
-			<li>씨앤에스공공행정연구소: 탈락</li>
-			<li>(사)한국전략문제연구소: 탈락</li>
 		</ul>
 	</li>
 </ul>]]></description>
