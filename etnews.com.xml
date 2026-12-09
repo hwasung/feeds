@@ -4,8 +4,42 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 09 Dec 2026 12:31:04 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 14:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[글로벌 피우다프로젝트] 딥랩스, 고령자 추억을 AI 그림책으로…맞춤형 회고 서비스 선보여</title>
+			<link>https://www.etnews.com/20261130000083</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261130000083</guid>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 13:58:19 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 기술기업 딥랩스(대표 김경환)가 고령자의 추억과 이야기를 개인 맞춤형 그림책으로 제작하는 AI 서비스 '스토리테일러(StoryTailor)'를 통해 시니어 정서 돌봄과 인지활동 지원에 나선다. 스토리테일러는 고령자가 직접 그린 그림이나 사진을 소재로 AI와 대화하면 개인의 삶과 기억을 담은 이야기책을 자동 생성하는 서비스다. 어린 시절과 가족 이야기, 일상의 경험 등을 디지털 콘텐츠로 제작해 소중한 기억을 기록하고 공유할 수 있...]]></description>
+		</item>
+		<item>
+			<title>[기고] 잇따른 IT 서비스 장애에도 디지털 회복탄력성 확보해야</title>
+			<link>https://www.etnews.com/20261209000251</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000251</guid>
+			<category>오피니언</category>
+			<pubDate>Wed, 09 Dec 2026 13:43:59 +0900</pubDate>
+			<description><![CDATA[일주일 사이 주요 기술 장애가 잇따라 발생하며 주목을 받았다. 미국 연방항공청(FAA)의 전국적인 항공기 운항 중단부터 금융 거래와 마이크로소프트 365 서비스에 영향을 미친 장애까지, 이러한 사건은 일상적인 업무 운영이 디지털 인프라에 얼마나 크게 의존하고 있는지를 보여줬다. 각 장애의 원인으로 보고된 내용은 서로 달랐지만, 이 사건들은 기업 IT 리더들에게 공통된 질문을 던진다. 직원들이 의존하는 기술이 갑자기 작동을 멈춘다면 기업은 어떻게...]]></description>
+		</item>
+		<item>
+			<title>업스테이지 &apos;솔라 미니 4.5&apos;, 소형 AI 모델 글로벌 최상위권 진입</title>
+			<link>https://www.etnews.com/20261209000229</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000229</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 13:23:51 +0900</pubDate>
+			<description><![CDATA[업스테이지는 개발한 소형 인공지능(AI) 파운데이션 모델 '솔라 미니 4.5'가 세계 매개변수(파라미터) 1500억 이하 경량언어모델(SLM) 가운데 최고 수준의 성능을 기록했다고 9일 밝혔다. 솔라 미니 4.5는 프런티어급 성능을 보유한 에이전트 특화 AI 모델이다. 340억 매개변수 규모로 전문가혼합(MoE) 구조를 적용했다. 추론할 때는 30억 매개변수만 활성화한다. 엔비디아 그래픽처리장치(GPU) A100 한 장으로 구동할 수 있는 소형...]]></description>
+		</item>
+		<item>
+			<title>반야AI, 고령장애인 통합돌봄 AI 에이전트 &apos;늘품AI&apos; 구축</title>
+			<link>https://www.etnews.com/20261209000222</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000222</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 13:06:18 +0900</pubDate>
+			<description><![CDATA[반야AI(대표 황병대)가 고령장애인 통합돌봄 현장의 기록 업무를 돕는 AI 에이전트 '늘품AI for 고령장애인 통합돌봄'(이하 늘품AI)을 한국장애인복지관협회에 구축했다고 10일 밝혔다. 지난 9월 누리인프라 등과 3자 업무협약을 맺고 개발을 시작한지 4개월여만이다. 2025년 기준 등록장애인 262만 명 중 56.9%가 65세 이상이다. 고령장애인 통합돌봄 담당자는 참여자 한 사람마다 위험요인 6가지, 강점요인 4가지, 욕구 8개 영역을 기...]]></description>
+		</item>
 		<item>
 			<title>나이언틱 스페이셜, 피지컬 AI 파운데이션 모델 &apos;베가&apos; 공개</title>
 			<link>https://www.etnews.com/20261209000210</link>
@@ -59,42 +93,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 09 Dec 2026 10:53:24 +0900</pubDate>
 			<description><![CDATA[통합 정보보안 전문기업 싸이버원은 컨설팅본부 모의해킹팀 소속 주민서·이종학으로 구성된 '숲' 팀이 '제8회 TS 보안 허점을 찾아라!' 공모전에서 일반부 우수상을 받았다고 밝혔다. 한국교통안전공단은 11월 25일 심사 결과를 발표했으며, '숲' 팀을 포함한 일반부 우수상 수상팀 두 팀에 상금을 수여했다. 이번 공모전은 한국교통안전공단이 운영하는 대국민 웹서비스의 보안 취약점을 찾아 서비스 개선에 활용하기 위해 마련됐다. 국토교통부가 주최하고 한...]]></description>
-		</item>
-		<item>
-			<title>싸이버원, &apos;2026 AI 해킹방어대회&apos; 오픈챌린지 특별상 수상</title>
-			<link>https://www.etnews.com/20261209000160</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000160</guid>
-			<author>이원지</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 10:44:45 +0900</pubDate>
-			<description><![CDATA[통합 정보보안 전문기업 싸이버원은 컨설팅본부 모의해킹팀 소속 유성모 컨설턴트가 '2026 인공지능(AI) 해킹방어대회(ACDC)'의 'AI해킹방어 오픈챌린지'에서 특별상을 수상했다고 밝혔다. 지난 12월 2일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스에서 열린 시상식에서 카카오뱅크 대표이사상과 상금 100만 원을 받았다. 이번 대회는 과학기술정보통신부가 주최하고 한국인터넷진흥원(KISA)과 한국정보보호산업협회(KISIA)가 주관했다. 'AI...]]></description>
-		</item>
-		<item>
-			<title>“상담원 연결 전에 끝낸다”… 에이에쓰아이, 세일즈포스 AI 상담 에이전트 &apos;Fin&apos;과 공식 파트너십 체결</title>
-			<link>https://www.etnews.com/20261209000159</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000159</guid>
-			<author>이원지</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 10:44:32 +0900</pubDate>
-			<description><![CDATA[에이에쓰아이(ASI)가 세일즈포스 산하 AI 고객지원 에이전트 'Fin'의 국내 공식 파트너로서 기업 고객센터 시장 공략에 나선다. 질문에 답하는 데 그쳤던 AI 상담을 고객사 시스템과 연결해 조회·환불 같은 업무까지 맡기는 것이 핵심이다. 상담 시스템을 새로 구축하지 않고 기존 고객센터에 연동해 사용할 수 있어 도입 부담도 줄일 수 있다. AI 에이전트 도입 플랫폼 기업 에이에쓰아이(대표 정운상)는 인터컴(현 Fin)과 공식 파트너십을 체결했...]]></description>
-		</item>
-		<item>
-			<title>씨엔티테크, 벤처스튜디오 1호 프로젝트 AI·XR 뮤지컬 &apos;닥터 두리틀&apos;로 한류 공연 수출 도전…무대 제작 방식 바꾼다</title>
-			<link>https://www.etnews.com/20261209000120</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000120</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 10:08:26 +0900</pubDate>
-			<description><![CDATA[국내 벤처투자 및 액셀러레이팅 전문기업 씨엔티테크(대표 전화성)가 인공지능(AI)과 확장현실(XR) 기술을 접목한 공연 콘텐츠를 앞세워 한류 공연의 글로벌 시장 진출에 도전한다. 씨엔티테크는 벤처스튜디오 1호 프로젝트인 창작 가족뮤지컬 '닥터 두리틀'을 통해 AI·XR 기반 공연 제작 모델 사업화 가능성을 검증하고 있다고 밝혔다. 공연 제작사 에이뉴프로덕션과 협력해 AI 영상, 대형 LED, 홀로그램, 실시간 렌더링 기술을 배우 라이브 연기와...]]></description>
-		</item>
-		<item>
-			<title>토마토시스템, DGIST 차세대 통합정보시스템 구축 착수</title>
-			<link>https://www.etnews.com/20261209000113</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000113</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 10:02:42 +0900</pubDate>
-			<description><![CDATA[토마토시스템(대표 조길주·이강찬)은 대구경북과학기술원(DGIST) 차세대 통합정보시스템 구축에 돌입했다고 9일 밝혔다. 인공지능(AI)과 디지털 기술을 기반으로 대학 운영 효율성과 정보 서비스 품질을 향상시키기 위해 추진되는 사업으로, 지난 2012년 구축된 기존 정보시스템을 최신 IT 환경으로 전면 재구축해 지능형 정보서비스 체계를 마련하는 것이 핵심이다. 사업 범위는 ▲학사·연구·행정 업무를 지원하는 통합정보시스템과 교직원 및 학생 포털 ▲...]]></description>
 		</item>
 	</channel>
 </rss>
