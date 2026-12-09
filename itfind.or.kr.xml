@@ -4,7 +4,7 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Wed, 09 Dec 2026 15:38:20 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 15:43:47 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]</title>
@@ -18,11 +18,11 @@
 <div class="feed-attachments">
 	<strong>첨부파일</strong>
 	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/9ZKOPHTvq7ILpZBkTRkuBcofzj-XujazpuM8phxlPlA">중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)] (0.01 MB)</a></li>
+		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/9ZKOPHTvq7ILpZBkTRkuBcofzj-XujazpuM8phxlPlA">중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]</a></li>
 	</ul>
 </div>]]></description>
-			<x-step-done>resolve_redirect</x-step-done>
-			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
+			<x-step-done>itfind_fetch_attachment_head</x-step-done>
 		</item>
 		<item>
 			<title>BCI 일상 도구화, 궤도 데이터센터 승인, EU 규제 간소화 [AI·ICT Brief 2026-42호]</title>
@@ -31,16 +31,8 @@
 			<author>정보통신기획평가원</author>
 			<category>정기간행물</category>
 			<pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[Ⅰ  주요 이슈<br/><br/> 	1. BCI, 뇌 신호를 읽는 기술에서 사용자가 스스로 쓰는 도구로<br/><br/>Ⅱ	주요국 동향<br/> <br/> 	1. FCC, 美 첫 궤도 데이터센터 위성군 조건부 승인 <br/> 	2. EU, 데이터·우주 규제의 기업 의무 축소로 '간소화' 기조 본격화 <br/><br/>Ⅲ	ICT 부문별 모니터링<br/> <br/>Ⅳ	주요 ICT 행사 일정
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/D5egaXuMzY-ERNNXhRJhSErP_MtacPxsZO368LqAzIM">BCI 일상 도구화, 궤도 데이터센터 승인, EU 규제 간소화 [AI·ICT Brief 2026-42호] (0.01 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>resolve_redirect</x-step-done>
-			<x-step-done>fetch_attachment_head</x-step-done>
+			<description><![CDATA[Ⅰ  주요 이슈<br/><br/> 	1. BCI, 뇌 신호를 읽는 기술에서 사용자가 스스로 쓰는 도구로<br/><br/>Ⅱ	주요국 동향<br/> <br/> 	1. FCC, 美 첫 궤도 데이터센터 위성군 조건부 승인 <br/> 	2. EU, 데이터·우주 규제의 기업 의무 축소로 '간소화' 기조 본격화 <br/><br/>Ⅲ	ICT 부문별 모니터링<br/> <br/>Ⅳ	주요 ICT 행사 일정]]></description>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
 		</item>
 		<item>
 			<title>글로벌 양자산업 생태계 및 공급망 구축 동향 [주간기술동향 2226호]</title>
@@ -49,16 +41,8 @@
 			<author>정보통신기획평가원</author>
 			<category>분석리포트</category>
 			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[중첩, 얽힘, 양자 터널링 등 미시 원자 세계의 물리 현상을 설명하는 양자역학을 기반으로 반도체, 광학, 원자시계 등의 기술 혁신을 이룬 1차 양자혁명 이후, 양자 상태 자체를 정밀 제어하여 양자컴퓨팅, 통신, 센싱 기술을 다루는 2차 양자혁명과 응용이 크게 발전하고 있다. 최근 2차 양자혁명 기술이 국가 미래산업 경쟁력과 경제안보를 좌우할 수 있는 전략기술로 부상하면서, 글로벌 양자 정책의 초점 또한 변화하고 있다. 그 동안 연구소 또는 산업계에서의 기술적인 성능 향상에 초점을 맞추었다면, 지난 3~4년의 기간은 미국, EU 등 주요국을 중심으로 인력양성, 글로벌 공급망 참여, 상용화, 스타트업 육성을 포괄하는 양자산업 생태계 구축으로 중심이 이동되는 추세이다. 본 고에서는 이러한 양자산업의 패러다임 전환 시기에 국가별 양자전략과 정책적 변화와 함께 산업생태계 구축 관련 주요 정책과제를 살펴보고, 이러한 분석을 통해 향후 글로벌 양자 기술 경쟁의 핵심이 개별 기술의 우위에서 연구ㆍ인프라ㆍ공급망ㆍ시장창출ㆍ인력양성 분야를 통합적으로 연결하고 확장할 수 있는 정책 방향을 설정할 수 있다.
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/dXlhexW4inv2mQfKbeBjXt1vdPdOJ_5Wjr39tGWnsDw">글로벌 양자산업 생태계 및 공급망 구축 동향 [주간기술동향 2226호] (0.01 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>resolve_redirect</x-step-done>
-			<x-step-done>fetch_attachment_head</x-step-done>
+			<description><![CDATA[중첩, 얽힘, 양자 터널링 등 미시 원자 세계의 물리 현상을 설명하는 양자역학을 기반으로 반도체, 광학, 원자시계 등의 기술 혁신을 이룬 1차 양자혁명 이후, 양자 상태 자체를 정밀 제어하여 양자컴퓨팅, 통신, 센싱 기술을 다루는 2차 양자혁명과 응용이 크게 발전하고 있다. 최근 2차 양자혁명 기술이 국가 미래산업 경쟁력과 경제안보를 좌우할 수 있는 전략기술로 부상하면서, 글로벌 양자 정책의 초점 또한 변화하고 있다. 그 동안 연구소 또는 산업계에서의 기술적인 성능 향상에 초점을 맞추었다면, 지난 3~4년의 기간은 미국, EU 등 주요국을 중심으로 인력양성, 글로벌 공급망 참여, 상용화, 스타트업 육성을 포괄하는 양자산업 생태계 구축으로 중심이 이동되는 추세이다. 본 고에서는 이러한 양자산업의 패러다임 전환 시기에 국가별 양자전략과 정책적 변화와 함께 산업생태계 구축 관련 주요 정책과제를 살펴보고, 이러한 분석을 통해 향후 글로벌 양자 기술 경쟁의 핵심이 개별 기술의 우위에서 연구ㆍ인프라ㆍ공급망ㆍ시장창출ㆍ인력양성 분야를 통합적으로 연결하고 확장할 수 있는 정책 방향을 설정할 수 있다.]]></description>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
 		</item>
 		<item>
 			<title>2027 AI·ICT 10대 이슈</title>
@@ -72,10 +56,10 @@
 <div class="feed-attachments">
 	<strong>첨부파일</strong>
 	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8">2027 AI·ICT 10대 이슈 (0.01 MB)</a></li>
+		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8">file5821458400640728595-2027 AI·ICT 10대 이슈.pdf</a></li>
 	</ul>
 </div>]]></description>
-			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>itfind_fetch_attachment_head</x-step-done>
 		</item>
 		<item>
 			<title>[미국(LA) 산업동향보고서 7호] 라이선싱 IP</title>
@@ -98,10 +82,10 @@
 <div class="feed-attachments">
 	<strong>첨부파일</strong>
 	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/-3Qy45V4nxycvhi44w_6GjB3qhl33BphwKNbF5C2BLs">월드모델, 가상 학습에서 실제 행동까지 外 [IITP 디지털 아웃룩 2026-11월호] (0.01 MB)</a></li>
+		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/-3Qy45V4nxycvhi44w_6GjB3qhl33BphwKNbF5C2BLs">file3877808277895597215-월드모델, 가상 학습에서 실제 행동까지 外 [IITP 디지털 아웃룩 2026-11월호].pdf</a></li>
 	</ul>
 </div>]]></description>
-			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>itfind_fetch_attachment_head</x-step-done>
 		</item>
 		<item>
 			<title>글로벌 양자산업 생태계 및 공급망 구축 동향 [주간기술동향 2226호]</title>
@@ -110,7 +94,7 @@
 			<author>정보통신기획평가원</author>
 			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[기획시리즈<br/>- 글로벌 양자산업 생태계 및 공급망 구축 동향<br/>- 양자화학 계산을 위한 샘플링 기반 양자 대각화(SQD) 기술 동향<br/><br/>ICT 신기술<br/>- AI 데이터센터 디지털트윈 기술 동향 및 발전 전략]]></description>
-			<x-step-done>resolve_redirect</x-step-done>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
 		</item>
 		<item>
 			<title>AI반도체, EU AI정상회의, 중국 6G [AI·ICT Brief 2026-41호]</title>
@@ -119,16 +103,8 @@
 			<author>정보통신기획평가원</author>
 			<category>정기간행물</category>
 			<pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[Ⅰ  주요 이슈<br/><br/> 	1. AI 반도체 경쟁, 다양한 칩을 결합하는 첨단 패키징으로 확대<br/><br/>Ⅱ	주요국 동향<br/> <br/> 	1. EU, AI 주권 확보를 위한 첫 AI 정상회의 개최 <br/> 	2. 중국, 8개 지역 6G 시범사업 승인으로 상용화 기반 구축 추진 <br/><br/>Ⅲ	ICT 부문별 모니터링<br/> <br/>Ⅳ	주요 ICT 행사 일정
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/Y-oUi3qYFiSzoyHTBeonWOypIyJt2fe1gESSAE8epQ0">AI반도체, EU AI정상회의, 중국 6G [AI·ICT Brief 2026-41호] (0.01 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>resolve_redirect</x-step-done>
-			<x-step-done>fetch_attachment_head</x-step-done>
+			<description><![CDATA[Ⅰ  주요 이슈<br/><br/> 	1. AI 반도체 경쟁, 다양한 칩을 결합하는 첨단 패키징으로 확대<br/><br/>Ⅱ	주요국 동향<br/> <br/> 	1. EU, AI 주권 확보를 위한 첫 AI 정상회의 개최 <br/> 	2. 중국, 8개 지역 6G 시범사업 승인으로 상용화 기반 구축 추진 <br/><br/>Ⅲ	ICT 부문별 모니터링<br/> <br/>Ⅳ	주요 ICT 행사 일정]]></description>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
 		</item>
 	</channel>
 </rss>
