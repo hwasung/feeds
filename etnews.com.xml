@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 09 Dec 2026 21:30:53 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 10 Dec 2026 06:30:59 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[HP AI 전략] HP, 메모리 &apos;장기공급계약&apos; 전환…中 반도체 조달도 검토</title>
+			<link>https://www.etnews.com/20261209000303</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000303</guid>
+			<author>이호길</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 10 Dec 2026 03:45:00 +0900</pubDate>
+			<description><![CDATA[HP가 메모리 반도체 조달 전략을 바꾼다. 기존 현물시장 중심 구매에서 장기공급계약(LTA) 위주로 전환하고, 중국 메모리 반도체 조달도 검토한다. 인공지능(AI) 데이터센터 투자 확대에 따른 메모리 반도체 수급 불안이 장기화하자 안정적인 부품 확보를 위한 전략으로 풀이된다. HP는 내년부터 메모리 제조사와 LTA를 중심으로 거래할 방침이다. 현물시장에서 메모리를 구매하면 유리한 가격으로 제품을 조달할 수 있지만, 공급난이 심화하면 필요한 물량...]]></description>
+		</item>
+		<item>
+			<title>[HP AI 전략] AI 에이전트 격리부터 프린터 위협 탐지까지…“보안 영역 확장”</title>
+			<link>https://www.etnews.com/20261209000291</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000291</guid>
+			<author>이호길</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 10 Dec 2026 03:45:00 +0900</pubDate>
+			<description><![CDATA[HP가 인공지능(AI) 시대에 대응해 PC와 프린터 보안 기술을 고도화한다. AI 에이전트 확산으로 기업 데이터 유출 등 새로운 보안 위협이 부상하고 있는 만큼 업무에 활용되는 다양한 기기에서 보안 경쟁력을 높일 방침이다. HP는 AI 보안 솔루션 'HP 울프 포 AI'를 공개했다. 기업용 PC에서 사용되는 AI를 파악하고, AI 데이터 접근 권한을 통제하는 동시에 AI 에이전트를 격리하는 기능을 제공한다. AI 에이전트는 기존 생성형 AI와...]]></description>
+		</item>
+		<item>
+			<title>[HP AI 전략] HP, 에이전틱 AI 시대 맞춰 PC 재편…기업용 PC 교체 수요 창출</title>
+			<link>https://www.etnews.com/20261209000289</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000289</guid>
+			<author>이호길</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 10 Dec 2026 03:45:00 +0900</pubDate>
+			<description><![CDATA[HP가 에이전틱 인공지능(AI) 구동에 최적화된 기업용 PC를 선보인다. 고성능 게이밍 PC 라인업도 기업용 시장으로 확대한다. 자율적으로 업무를 수행하는 AI 에이전트 확산에 대응해 제품 포트폴리오를 다변화하고, 신규 PC 교체 수요를 창출하겠다는 전략이다. 가간 싱 HP 기업용 시스템·디스플레이 수석부사장은 “AI는 제품 포트폴리오 핵심으로, HP는 AI 전략을 구현하기 위해 PC 아키텍처를 전면 재설계하고 있다”며 “HP 전략에서 중요한...]]></description>
+		</item>
+		<item>
+			<title>LG엔솔, 글로벌 생산시설 15곳 모두 재가동…사이버 공격 사흘여 만</title>
+			<link>https://www.etnews.com/20261209000535</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261209000535</guid>
+			<author>김명희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 09 Dec 2026 22:22:53 +0900</pubDate>
+			<description><![CDATA[사이버 공격으로 국내외 생산시설 가동을 중단했던 LG에너지솔루션이 사흘여 만에 모든 생산시설의 가동을 재개했다. LG에너지솔루션은 9일 오후 10시 기준 글로벌 생산시설 15곳 모두 시스템 복구와 안전성 점검을 마치고 생산을 재개했다고 밝혔다. LG에너지솔루션은 지난 6일 새벽 외부로부터 사이버 공격을 확인하고 추가 피해를 막기 위해 국내외 시스템을 선제적으로 차단했다. 이후 전사적 역량을 집중해 대응 솔루션을 확보하고 생산시설별 안전성 점검을...]]></description>
+		</item>
 		<item>
 			<title>박효대 에스넷 회장 “GPU·AI 인프라 수주 1600억원 돌파...AI 운영·관리로 사업 확장”</title>
 			<link>https://www.etnews.com/20261209000522</link>
@@ -58,39 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
 			<description><![CDATA[LG유플러스가 차별화된 AI 안심과 교육 서비스를 앞세워 '2026 대한민국 모바일서비스 대상' AI키즈폰 부문에서 대상을 수상했다. 회사는 2025년 자사 대표 캐릭터 IP '무너'를 활용한 'U+키즈폰 무너에디션'을 출시한 이후, AI 안심 기능과 캐릭터의 친근함을 결합한 캠페인으로 AI키즈폰 시장 내 입지를 다져왔다. 2027년에는 AI 안심 기능에 교육 콘텐츠를 한층 강화한 'U+키즈폰 무너에디션3(무너폰3)'를 선보이며 리더십을 더욱...]]></description>
-		</item>
-		<item>
-			<title>배경훈 부총리 “AI 보안 예산 확대…내년 정보보호 전환점 삼을 것”</title>
-			<link>https://www.etnews.com/20261209000283</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261209000283</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[정부가 인공지능(AI) 보안 분야 예산을 대폭 확대하고 정보보호 인프라 확충과 핵심 인재 양성에 역량을 집중한다. AI 기술 발전에 따른 사이버 위협에 대응하는 동시에 국내 정보보호산업의 경쟁력을 높여 AI 보안 주권을 확립한다는 구상이다. 배경훈 부총리 겸 과학기술정보통신부 장관은 9일 서울 양재 엘타워에서 열린 '2026 정보보호 산업인의 밤'에서 “내년 한 해를 대한민국 정보보호의 새로운 전환점으로 삼고자 한다”고 밝혔다. 이어 “지금까지...]]></description>
-		</item>
-		<item>
-			<title>[2026 대한민국 모바일서비스 대상] 제제컴즈 &apos;QR알리미&apos;, 모바일 생활편의 서비스 대상</title>
-			<link>https://www.etnews.com/20261208000383</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000383</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[제제컴즈(대표 김준강)의 개인정보 보호 주차 이동 알림 플랫폼 'QR알리미'가 '2026 대한민국 모바일서비스 대상'에서 QR 기반 모바일 생활편의 서비스 부문 대상을 받았다. QR알리미는 차량 앞 유리에 노출된 휴대전화 번호를 악용한 스팸·보이스피싱·스토킹 등 2차 범죄 피해를 예방하기 위해 개발된 O2O 주차 커뮤니케이션 플랫폼이다. 차량 번호와 연동된 암호화 고유 QR코드(및 NFC 태그)를 부착해 차주와 이동요청자 연락처를 100% 비공...]]></description>
-		</item>
-		<item>
-			<title>[2026 대한민국 모바일서비스 대상] 에이에스엑스컴퍼니 &apos;플립톡(FlipToc)&apos;, 웰니스 플랫폼 부문 대상</title>
-			<link>https://www.etnews.com/20261208000380</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000380</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[에이에스엑스컴퍼니(대표 이재석)의 라이브 포츈텔링 플랫폼 '플립톡(FlipToc)'이 '2026 대한민국 모바일서비스 대상'에서 웰니스 플랫폼 부문 대상을 수상했다. 플립톡은 사주·타로·신점 등 운세·상담 마스터와 24시간 일대일 라이브 영상으로 만나는 모바일 서비스다. 지난 10월 9일 정식 출시와 함께 60개 언어 실시간 자막·번역을 지원해 마스터가 한국어로 말해도 해외 이용자가 자신의 언어로 표정과 대화를 나누며 즉시 상담할 수 있는 환경...]]></description>
-		</item>
-		<item>
-			<title>[2026 대한민국 모바일서비스 대상] 한줌 &apos;한키(HANKEY)&apos;, 스마트 도어락·공용함 제어 부문 대상</title>
-			<link>https://www.etnews.com/20261208000379</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261208000379</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[스마트안전제어 전문기업 한줌(대표 최경식)의 사물인터넷(IoT) 원터치 제어 앱 '한키(HANKEY)'가 '2026 대한민국 모바일서비스 대상'에서 스마트 도어락·공용함 제어 부문 대상을 받았다. 한키는 IoT 장치와 인증서버를 이동통신망으로 연결해 양방향 일회용 비밀번호(OTP) 인증을 자동 처리하는 스마트안전제어(Keyless) 솔루션이다. 사용자가 별도 OTP 값을 입력하거나 추가 통신망을 연계할 필요 없이 앱 원터치만으로 스마트도어락과...]]></description>
 		</item>
 	</channel>
 </rss>
