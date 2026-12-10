@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 10 Dec 2026 19:31:03 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 08:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>美타임 &apos;올해의 인물&apos;에 다리오 아모데이 앤트로픽 CEO</title>
+			<link>https://www.etnews.com/20261211000006</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000006</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 07:50:23 +0900</pubDate>
+			<description><![CDATA[미국 시사주간지 타임이 10일(현지시간) '올해의 인물'로 인공지능(AI) 기업 앤트로픽의 다리오 아모데이 최고경영자(CEO)를 선정했다. 타임은 “새로운 형태의 지능을 개척하고, 새로운 시대가 가져올 가능성과 위험성에 목소리를 내며, 시대를 규정할 경쟁을 이끌었다”며 선정 이유를 밝혔다. 타임은 1927년부터 긍정적이든 부정적이든 한 해 동안 세계에 가장 큰 영향을 미친 개인이나 집단을 올해의 인물로 선정해왔다. 샘 제이컵스 타임 편집장은 독...]]></description>
+		</item>
 		<item>
 			<title>과기정통부, LG 계열사 3곳 해킹 사고 민관합동조사 착수</title>
 			<link>https://www.etnews.com/20261210000525</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 10 Dec 2026 17:14:47 +0900</pubDate>
 			<description><![CDATA[웅진컴퍼스가 학원 운영 플랫폼 '랠리즈' 메인화면이 개편했다. 실제 교육 현장 의견을 반영해 화면 가독성과 사용 편의성을 높이고 주요 업무 처리단계를 줄였다. 개편된 메인 화면은 출결, 학원비, 공지 등 주요 기능을 3개의 카드형 대시보드로 구성했다. 미처리 출결 인원과 미납 학원비 등 핵심 정보를 한눈에 확인할 수 있고 우선 확인이 필요한 항목은 별도 색상으로 표시해 가시성을 높였다. 주요 업무를 처리하는 과정도 간소화했다. 메인 대시보드에서...]]></description>
-		</item>
-		<item>
-			<title>AI가 불러온 &apos;뉴 르네상스&apos; 시대…“AI 발전, 균형적 접근 필요”</title>
-			<link>https://www.etnews.com/20261210000486</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261210000486</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 10 Dec 2026 17:12:41 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 지식 생산의 장벽을 낮추고 인간의 능력을 확장하는 가운데 기술 혁신의 성과가 사회 전반에 고르게 확산하도록 균형을 갖춘 접근이 필요하다는 제언이 나왔다. 성욱준 서울과학기술대 IT정책전문대학원 교수는 10일 서울 중구 한국프레스센터에서 열린 'IT정책전문대학원 학술세미나'에서 “르네상스가 19세기에 명명됐듯 AI 시대도 누가 어떤 의미로 정의할지 고민해야 할 때”며 “AI 시대가 인간을 재발견하는 '뉴 르네상스'로 기록되기를...]]></description>
 		</item>
 	</channel>
 </rss>
