@@ -4,13 +4,21 @@
 		<title>SK AX Trends</title>
 		<link>https://www.skax.co.kr/insight/trends</link>
 		<description>SK AX Trends</description>
-		<lastBuildDate>Mon, 07 Dec 2026 18:38:43 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 10 Dec 2026 18:39:52 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>에이전틱 AI 공급망 운영의 출발점, KPI 너머 선택지를 보여주는 의사결정 데이터</title>
+			<link>https://www.skax.co.kr/insight/trend/3942/</link>
+			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3942/</guid>
+			<pubDate>Thu, 10 Dec 2026 16:44:09 +0900</pubDate>
+			<description><![CDATA[/insight/trend/3942]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>신소재 R&amp;D 비용을 줄이는 AI, 실험 전에 우선순위를 정하는 연구 전략</title>
 			<link>https://www.skax.co.kr/insight/trend/3940/</link>
 			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3940/</guid>
-			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+			<pubDate>Mon, 07 Dec 2026 09:39:47 +0900</pubDate>
 			<description><![CDATA[<div>
 	<p><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_1200x800_신소재-RD-비용-절감-AI.png" alt=""/></p>
 	<table>
@@ -625,71 +633,6 @@
 <p><a href="https://www.skax.co.kr/support/contact?In_SupportType=contact&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=scm_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_문의하기-6.png" alt=""/></a></p>
 <p><a href="https://www.skax.co.kr/support/contact?In_SupportType=newsletter&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=scm_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_뉴스레터-구독하기-6.png" alt=""/></a></p>
 <p>#SCM, #공급망관리, #경영의사결정, #DecisionData, #SCM솔루션, #ControlTower, #E2E가시성, #시나리오분석, #수요예측, #재고최적화, #KPI관리, #SCMAnalytics, #실행형ERP, #MI리포트, #SKAX</p>
-</div></div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[리포트 다운로드] 첨단 산업의 오픈이노베이션으로 보는 세상과 Insight | 11월 MI리포트</title>
-			<link>https://www.skax.co.kr/insight/trend/3922/</link>
-			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3922/</guid>
-			<pubDate>Wed, 18 Nov 2026 15:19:29 +0900</pubDate>
-			<description><![CDATA[<div><div><p><img src="https://www.skax.co.kr/wp-content/uploads/1.-오픈이노베이션.png" alt=""/></p>
-
-<h3><strong>모든 것을 직접 만드는 기업이 아닌, 연결을 지배하는 기업이 승리하는 첨단 산업의 새로운 경쟁 공식</strong></h3>
-<p>본 리포트는 Intel, Microsoft와 OpenAI, 현대자동차와 Boston Dynamics, NVIDIA 등 첨단 산업의 주요 사례를 통해 독자적 추진 전략의 한계와 오픈이노베이션의 성공 요인을 분석하고, AI 시대 기업이 외부 혁신을 연결해 생태계 주도권을 확보하기 위한 전략적 시사점을 제시합니다. 자세한 내용은 아래 리포트에서 확인할 수 있습니다.</p>
-<p><a href="https://www.skax.co.kr/insight/salespack-preview?In_SalesPackID=content_mi%EB%A6%AC%ED%8F%AC%ED%8A%B8_2611_open-innovation&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=open-innovation_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_자료-다운로드-6.png" alt=""/></a></p>
-
-<h2><strong>리포트 핵심 내용 한눈에 보기</strong></h2>
-
-<table>
-<tbody>
-<tr>
-<td>
-<h3><strong>1. 첨단 산업의 경쟁 공식 변화: Closed Innovation에서 Open Innovation으로</strong></h3>
-<p>– AI, 반도체, 로보틱스, 자율주행과 같은 첨단 산업은 기술 복잡도와 투자 규모가 폭발적으로 증가하면서, 한 기업이 모든 기술 계층을 독자적으로 통제하는 방식만으로는 경쟁력을 유지하기 어려운 시대로 전환되고 있습니다.</p>
-
-<h3><strong>2. 독자적 추진 전략의 한계: Intel 사례가 보여준 실패의 본질</strong></h3>
-<p>– Intel은 설계부터 제조까지 직접 통제하는 IDM 모델로 CPU 시대를 지배했지만, 모바일·AI·파운드리 생태계로 산업 패러다임이 이동하면서 내부 통제 중심의 성공 공식이 변화 대응을 늦추는 병목이 되었습니다.</p>
-
-<h3><strong>3. 성공하는 오픈이노베이션: 외부 혁신을 자사 플랫폼 성장으로 연결</strong></h3>
-<p>– Microsoft는 OpenAI와의 전략적 공생관계를 통해 AI 기술, Azure 인프라 수요, Copilot 제품 경쟁력을 동시에 확보했습니다. 이러한 특성은 기존 상품과 서비스 제공의 전략과 제공방식에서 변화를 필요로 합니다.</p>
-
-<h3><strong>4. NVIDIA의 전략: GPU를 파는 회사가 아니라 AI 생태계를 설계하는 회사</strong></h3>
-<p>– NVIDIA는 GPU 단품 판매만으로는 장기 지배력을 유지하기 어렵다는 한계를 인식하고, CUDA, Mellanox, Run.AI, NGC, AI Enterprise, Hugging Face 협력, AI 스타트업 투자 등을 통해 외부 AI 기업의 성장을 자사 GPU·네트워크·소프트웨어 수요로 연결하는 생태계 전략을 추진하고 있습니다. 이는 기술 공급을 넘어 시장 수요 자체를 설계하는 오픈이노베이션 모델입니다.</p>
-
-<h3><strong>5. 첨단 산업의 승자는 모든 것을 만드는 기업이 아니라 연결을 지배하는 기업</strong></h3>
-<p>– 첨단 산업에서 오픈이노베이션은 단순한 협력이나 투자 방식이 아니라, 기술 변화 속도와 산업 복잡성에 대응하기 위한 생존 전략입니다. 앞으로의 승자는 모든 것을 내부에서 직접 만드는 기업이 아니라, 외부의 기술·자본·인프라·데이터·인재를 빠르게 흡수하고 이를 자사 플랫폼과 생태계의 성장으로 전환하는 기업이 될 것입니다.</p></td>
-</tr>
-</tbody>
-</table>
-
-<p><img src="https://www.skax.co.kr/wp-content/uploads/슬라이드0-116-724x1024.jpg" alt=""/></p>
-<p><img src="https://www.skax.co.kr/wp-content/uploads/조기수-Lab장-1.png" alt=""/></p>
-<p><img src="https://www.skax.co.kr/wp-content/uploads/황재문-전문위원.png" alt=""/></p>
-<h2><strong>[FAQ]</strong></h2>
-
-<h3><strong>Q1. 첨단 산업에서 오픈이노베이션이 생존 전략으로 꼽히는 이유는 무엇인가요?</strong></h3>
-<p>AI, 반도체, 로보틱스, 자율주행 같은 첨단 산업은 기술 복잡도와 투자 규모가 폭발적으로 커지면서 한 기업이 모든 기술 계층을 독자적으로 통제하기 어려워졌습니다. 과거에는 R&amp;D, 제조, 판매로 이어지는 선형적 가치사슬 안에서 핵심 기술을 직접 개발하거나 구매하면 경쟁력을 확보할 수 있었습니다. 지금은 AI 칩, 센서, 데이터 플랫폼, 클라우드, 제조와 서비스가 동시에 연결되는 비선형적 네트워크 구조로 바뀌고 있습니다. 이에 따라 경쟁의 핵심도 ‘무엇을 만들거나 살 것인가’에서 ‘어떤 기술·기업·데이터를 연결해 새로운 생태계를 만들 것인가’로 이동하고 있습니다.</p>
-
-<h3><strong>Q2. Intel의 IDM 모델은 왜 한계에 부딪혔나요?</strong></h3>
-<p>Intel은 설계부터 제조까지 직접 통제하는 IDM 모델로 40년 이상 CPU 시장을 지배했지만, 그 성공 경험 때문에 모바일 시장을 기존 PC 시장의 연장선으로 바라보게 되었습니다. 초기 iPhone용 칩 공급 기회를 받아들이지 않았고, 이후 Apple, Qualcomm, ARM, TSMC가 결합한 모바일 생태계가 부상하면서 주도권을 잃었습니다. 설계와 제조가 내부에 묶여 있어 공정 지연이 곧 제품 경쟁력 저하로 이어졌고, 외부 혁신을 빠르게 흡수해 생태계를 구축하는 역량도 상대적으로 부족했습니다. 그 결과 시가총액은 2000년 8월 정점인 5,027억 달러에서 2024년 말 876억 달러로 82.6% 감소했고, 2024년에는 188억 달러의 순손실을 기록했습니다.</p>
-
-<h3><strong>Q3. Microsoft는 OpenAI 투자를 통해 어떤 효과를 얻었나요?</strong></h3>
-<p>Microsoft의 OpenAI 투자는 단순한 지분 투자가 아니라 자본 투자, 클라우드 수요 선점, 기술 접근권 확보를 결합한 전략적 오픈이노베이션 모델입니다. OpenAI는 추가로 2,500억 달러 규모의 Azure 서비스 구매를 약정했고, Microsoft는 2032년까지 OpenAI 모델과 제품에 대한 IP 라이선스 권한을 확보했습니다. 이를 바탕으로 Microsoft는 OpenAI 기술을 Microsoft 365, GitHub Copilot, Azure 등에 빠르게 내재화해 AI-Native Platform으로 전환했습니다. OpenAI 역시 대규모 컴퓨팅 인프라와 Microsoft의 엔터프라이즈 고객망을 활용해 금융, 제조, 공공 등 기업 시장에 진입할 수 있었습니다.</p>
-
-<h3><strong>Q4. 현대자동차는 Google, SoftBank와 달리 어떻게 Boston Dynamics 인수를 성과로 연결했나요?</strong></h3>
-<p>Google은 소프트웨어 중심 기업이었고 SoftBank는 금융 투자사여서, 두 기업 모두 세계 최고 수준의 기술을 보유하고도 제조 공급망, 양산 노하우, 즉시 적용 가능한 고객이 없어 상업화에 실패했습니다. 반면 현대자동차그룹은 휴머노이드 로봇을 구성하는 하드웨어 레이어를 그룹사가 모두 보유하고 있었습니다. 제조 비용의 50~60%를 차지하는 액추에이터, 모터, 인버터, 구동계는 현대모비스가, 경량 소재 양산은 현대제철과 현대차가, 글로벌 부품 공급망은 현대글로비스가 맡았습니다. 첫 번째 고객으로 현대차와 기아의 공정 자동화까지 확보하면서, 외부의 선도 기술을 그룹의 제조 역량과 결합한 오픈이노베이션 사례가 되었습니다.</p>
-
-<h3><strong>Q5. NVIDIA의 생태계 전략은 GPU 수요를 어떻게 키우나요?</strong></h3>
-<p>NVIDIA는 CUDA, Omniverse, Isaac 같은 플랫폼으로 개발자와 산업이 NVIDIA 기술 위에서 일하도록 만들고, Mellanox와 Run.AI 인수로 GPU 단품 기업에서 AI 데이터센터 전체 아키텍처를 제공하는 기업으로 전환했습니다. 또한 NGC, NeMo, AI Enterprise, Hugging Face 협력을 통해 기업 고객이 AI 모델과 도구를 쉽게 찾고 배포할 수 있도록 지원하고 있습니다. 핵심은 투자 기반의 선순환 구조입니다. NVIDIA가 AI 기업에 투자하면 해당 기업이 더 큰 모델과 서비스를 만들고, 그만큼 더 많은 GPU와 네트워크가 필요해져 NVIDIA의 매출과 생태계 영향력이 커집니다.</p>
-
-<hr/>
-
-<p><strong>AX 컨설팅부터 비즈니스 모델 발굴까지</strong><br/>
-<strong>Global Top 10 AX Service Company｜SK AX</strong></p>
-<p><a href="https://www.skax.co.kr/support/contact?In_SupportType=contact&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=open-innovation_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_문의하기-6.png" alt=""/></a></p>
-<p><a href="https://www.skax.co.kr/support/contact?In_SupportType=newsletter&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=open-innovation_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_뉴스레터-구독하기-6.png" alt=""/></a></p>
-<p>#오픈이노베이션, #OpenInnovation, #첨단산업, #생태계전략, #플랫폼전략, #인텔IDM, #MicrosoftOpenAI, #NVIDIA, #CUDA, #보스턴다이내믹스, #휴머노이드, #기술제휴, #AX컨설팅, #MI리포트, #SKAX</p>
 </div></div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
