@@ -4,7 +4,7 @@
 		<title>정책정보포털</title>
 		<link>https://policy.nl.go.kr/pages/trend/newest.jsp?bbsSe=5&amp;brmCode1=0005</link>
 		<description>정책정보포털</description>
-		<lastBuildDate>Thu, 10 Dec 2026 18:38:44 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 05:20:29 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>국군 체력검정 향상을 위한 훈련방법: 체계적 문헌고찰 (Training Methods for Improving Physical Fitness Tests in the Republic of Korea Armed Forces: A Systematic Review)</title>
@@ -51,8 +51,16 @@
 									</p><div><a href="https://kjss.sports.re.kr/v.37/3/468/1145" target="_blank">첨부파일 출처</a></div>
 			<p></p>
 							</li>
-						</ul>]]></description>
+						</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385184&amp;fileSn=212850">journal-37-3-468.pdf (0.74 MB)</a></li>
+	</ul>
+</div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
 		</item>
 		<item>
 			<title>그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합</title>
