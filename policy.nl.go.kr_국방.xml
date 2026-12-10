@@ -1,11 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 	<channel>
-		<title>정책정보포털 - 최신정책동향 - 국방</title>
+		<title>정책정보포털</title>
 		<link>https://policy.nl.go.kr/pages/trend/newest.jsp?bbsSe=5&amp;brmCode1=0005</link>
-		<description>정책정보포털 - 최신정책동향 - 국방</description>
-		<lastBuildDate>Wed, 09 Dec 2026 21:29:19 +0900</lastBuildDate>
+		<description>정책정보포털</description>
+		<lastBuildDate>Thu, 10 Dec 2026 18:38:44 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>국군 체력검정 향상을 위한 훈련방법: 체계적 문헌고찰 (Training Methods for Improving Physical Fitness Tests in the Republic of Korea Armed Forces: A Systematic Review)</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385184</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385184</guid>
+			<pubDate>Thu, 10 Dec 2026 18:38:12 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385184&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612100114463091_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="국군 체력검정 향상을 위한 훈련방법: 체계적 문헌고찰 (Training Methods for Improving Physical Fitness Tests in the Republic of Korea Armed Forces: A Systematic Review) 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">수록잡지</strong>
+								<p class="txt">
+									체육과학연구, 제37권 제3호</p>
+							</li>
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									한국스포츠정책과학원 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									일반자료 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 병력운영</p>
+							</li>
+						<li class="desc clearfix">
+								<strong class="tit">소개</strong>
+								<p class="txt">
+									국군 장병의 체력검정 성적 향상에 효과적인 훈련방법을 체계적으로 검토한 논문이다.
+ </p>
+								<button type="button" class="btn_more">더보기</button>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://kjss.sports.re.kr/v.37/3/468/1145" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385143</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385143</guid>
+			<pubDate>Thu, 10 Dec 2026 18:38:11 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385143&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612101236021161_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									국회미래연구원 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									보고서 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 방위력 개선</p>
+							</li>
+						<li class="desc clearfix">
+								<strong class="tit">소개</strong>
+								<p class="txt">
+									미·중 양국의 미래전 대비와 민군융합 기반 국방AX 전략을 분석하고, 전략적 과제를 제시한 보고서이다.
+ </p>
+								<button type="button" class="btn_more">더보기</button>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://www.nafi.re.kr/home/kor/board.do?menuPos=9&amp;act=detail&amp;idx=4272&amp;sortTarget=&amp;sortType=&amp;searchValue1=0&amp;searchKeyword=&amp;pageIndex=1" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>전시 인지전의 개념과 체제별 차이 : 러시아-우크라이나 전쟁을 중심으로</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384371</link>
@@ -404,113 +495,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=384297&amp;fileSn=212193">_5d40ae33-c78d-4c6a-adb9-e84b0f236fc91788153735688.pdf (13.14 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>미국-이란 전쟁 분석: 기술·경제안보 차원의 시사점</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384290</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384290</guid>
-			<pubDate>Wed, 09 Dec 2026 21:27:34 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384290&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612090932501481_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="미국-이란 전쟁 분석: 기술·경제안보 차원의 시사점 표지"><ul class="list_bull keycolor">
-						<li>
-								<strong class="tit">발행처</strong>
-								<p class="txt">
-									한국국방연구원 </p>
-							</li>
-						<li>
-								<strong class="tit">발행연도</strong>
-								<p class="txt">
-									2026 </p>
-							</li>
-						<li>
-								<strong class="tit">유형</strong>
-								<p class="txt">
-									보고서 </p>
-							</li>
-						<li>
-								<strong class="tit">분류(BRM)</strong>
-								<p class="txt">
-									국방
-			     			 			&gt; 방위력 개선</p>
-							</li>
-						<li class="desc clearfix">
-								<strong class="tit">소개</strong>
-								<p class="txt">
-									미국-이란 전쟁을 기술·경제안보 관점에서 분석하고 시사점을 정리한 자료이다.
- </p>
-								<button type="button" class="btn_more">더보기</button>
-							</li>
-						<li>
-								<strong class="tit">출처</strong>
-								<p class="txt">
-									</p><div><a href="https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zMjQ0JmlkeD0xMTcmZGVwdGg9MiZsYW5nPWty" target="_blank">첨부파일 출처</a></div>
-			<p></p>
-							</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=384290&amp;fileSn=212189">[FOCUS+26-27]미국-이란+전쟁+분석_기술·경제안보+차원에서의+시사점.pdf (0.43 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>장교 장기복무를 위한 복무관리체계 변화 제언</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384284</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384284</guid>
-			<pubDate>Wed, 09 Dec 2026 21:27:33 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384284&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612090928014421_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="장교 장기복무를 위한 복무관리체계 변화 제언 표지"><ul class="list_bull keycolor">
-						<li>
-								<strong class="tit">수록잡지</strong>
-								<p class="txt">
-									국방논단, 제2112호</p>
-							</li>
-						<li>
-								<strong class="tit">발행처</strong>
-								<p class="txt">
-									한국국방연구원 </p>
-							</li>
-						<li>
-								<strong class="tit">발행연도</strong>
-								<p class="txt">
-									2026 </p>
-							</li>
-						<li>
-								<strong class="tit">유형</strong>
-								<p class="txt">
-									발간자료 </p>
-							</li>
-						<li>
-								<strong class="tit">분류(BRM)</strong>
-								<p class="txt">
-									국방
-			     			 			&gt; 전력유지</p>
-							</li>
-						<li class="desc clearfix">
-								<strong class="tit">소개</strong>
-								<p class="txt">
-									장교의 장기복무를 유도하기 위한 복무관리체계 개선 방향을 제언한 국방논단 글이다.
- </p>
-								<button type="button" class="btn_more">더보기</button>
-							</li>
-						<li>
-								<strong class="tit">출처</strong>
-								<p class="txt">
-									</p><div><a href="https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=382&amp;idx=2178&amp;depth=3" target="_blank">첨부파일 출처</a></div>
-			<p></p>
-							</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=384284&amp;fileSn=212185">편집(제2112호)+한서영+안석기.pdf (0.49 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
