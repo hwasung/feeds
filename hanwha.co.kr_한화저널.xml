@@ -4,8 +4,31 @@
 		<title>한화저널</title>
 		<link>https://www.hanwha.co.kr/newsroom/discover/list.do</link>
 		<description>한화저널</description>
-		<lastBuildDate>Mon, 23 Nov 2026 18:34:24 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 10 Dec 2026 18:35:24 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>테크클립 #14 | 지구를 읽는 기술, 초정밀 관측 위성과 우주 AI 솔루션</title>
+			<link>https://www.hanwha.co.kr/newsroom/discover/view.do?seq=16482</link>
+			<guid isPermaLink="true">https://www.hanwha.co.kr/newsroom/discover/view.do?seq=16482</guid>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<figure><img src="https://www.hanwha.co.kr/upload/news/journalContentPart/2026/12/04/1796370439175_60.png" alt="지구를 읽는 기술, 초정밀 관측 위성과 우주 AI 솔루션"/></figure>
+<iframe src="https://youtu.be/iIFZ_JCEuC0"></iframe>
+<figure><img src="https://www.hanwha.co.kr/upload/news/journalContentPart/2026/12/04/1796370505214_53.png" alt="테크클립 한 눈에 보기"/></figure>
+<figure><img src="https://www.hanwha.co.kr/upload/news/journalContentPart/2026/12/08/1796724441402_97.gif" alt="TC #14_1"/></figure>
+<p>한화는 <strong>초정밀 관측 위성과 AI 기반 영상 분석 솔루션을 결합</strong>해, 산불의 확산부터 바다의 거친 풍랑까지 지구 곳곳에서 일어나는 변화를 빠르고 정확하게 읽어냅니다.</p>
+<figure><img src="https://www.hanwha.co.kr/upload/news/journalContentPart/2026/12/04/1796370751410_20.gif" alt="TC #14_2"/></figure>
+<p>한화의 초저궤도(VLEO) 초고해상도(UHR) 관측 위성군은 <strong>EO 위성*과 SAR 위성**을 함께 활용해 서로의 한계를 보완</strong>하며 보다 정확한 정보를 파악합니다.<br/>
+	<br/>
+	<strong>*EO(전자광학) 위성:</strong> 광학 카메라로 가시광선을 촬영해 직관적인 고해상도 컬러 영상을 얻는 위성<br/>
+	<strong>**SAR(합성개구레이다) 위성</strong>: 마이크로파 레이다 신호를 이용해 악천후나 야간에도 지표면을 촬영하는 전천후 관측 위성</p>
+<figure><img src="https://www.hanwha.co.kr/upload/news/journalContentPart/2026/12/04/1796370792041_68.gif" alt="TC #14_3"/></figure>
+<p>한화는 <strong>세계 최고 수준의 해상도를 목표</strong>로 0.15m급 SAR 위성과 0.1m급 EO 위성을 개발하고 있습니다.</p>
+<figure><img src="https://www.hanwha.co.kr/upload/news/journalContentPart/2026/12/04/1796370829076_66.gif" alt="TC #14_4"/></figure>
+<p>고도 400km 이하 초저궤도에 배치될 SAR 위성 64기, 그리고 EO 위성 4기를 조합한 위성군을 구축해, <strong>30분 이하의 주기로 특정 지역을 살피며 변화를 면밀하게 포착</strong>할 예정입니다.</p>
+<figure><img src="https://www.hanwha.co.kr/upload/news/journalContentPart/2026/12/04/1796370873462_45.gif" alt="TC #14_5"/></figure>
+<p>한화의 '우주 AI 솔루션'은 SAR·EO 영상을 AI 기술로 빠르게 정밀 판독·분석해 <strong>자동 객체 탐지부터 상황 패턴 분석, 이상 징후 감지까지 수행</strong>하며 신속한 판단을 돕습니다.</p>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>일상으로 다가온 미식 경험, 한화의 방식으로 넓혀가는 프리미엄 F&amp;B</title>
 			<link>https://www.hanwha.co.kr/newsroom/discover/view.do?seq=16443</link>
