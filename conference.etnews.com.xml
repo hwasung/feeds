@@ -4,8 +4,27 @@
 		<title>전자신문 컨퍼런스/웨비나</title>
 		<link>https://conference.etnews.com/</link>
 		<description>전자신문 컨퍼런스/웨비나</description>
-		<lastBuildDate>Fri, 11 Dec 2026 07:00:53 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 18:31:02 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>AI 에이전트 시대, 기업 보안의 새로운 기준</title>
+			<link>https://www.allshowtv.com/detail.html?idx=1779</link>
+			<guid isPermaLink="true">https://www.allshowtv.com/detail.html?idx=1779</guid>
+			<category>allshowTV</category>
+			<pubDate>Fri, 11 Dec 2026 18:31:00 +0900</pubDate>
+			<description><![CDATA[<li>
+              <figure>
+                <a href="https://www.allshowtv.com/detail.html?idx=1779" target="_blank">
+                  <img src="https://img.etnews.com/photo_main/conference/2026/12/07/cms_conference_list_07100912766005.jpg">
+                </a>
+              </figure>
+              <div class="text">
+                <span class="date">2026-12-23(수)</span>
+                <strong><a href="https://www.allshowtv.com/detail.html?idx=1779">AI 에이전트 시대, 기업 보안의 새로운 기준</a></strong>
+                <span class="category">allshowTV</span>
+              </div>
+            </li>]]></description>
+		</item>
 		<item>
 			<title>폐쇄망에서도 AI에게 일을 맡길 수 있을까?</title>
 			<link>https://www.allshowtv.com/detail.html?idx=1780</link>
@@ -179,26 +198,6 @@
                 <span class="date">2026-12-16(수)</span>
                 <strong><a href="https://www.allshowtv.com/detail.html?idx=1776">공공 AI 이제 실행하고, 증명하고, 생산한다</a></strong>
                 <span class="category">allshowTV</span>
-              </div>
-            </li>]]></description>
-		</item>
-		<item>
-			<title>AI·클라우드 네이티브 서밋 2026</title>
-			<link>https://conference.etnews.com/conf_info.html?uid=539</link>
-			<guid isPermaLink="true">https://conference.etnews.com/conf_info.html?uid=539</guid>
-			<category>Conference</category>
-			<pubDate>Wed, 09 Dec 2026 18:31:22 +0900</pubDate>
-			<description><![CDATA[<li>
-              <figure>
-				<span class="label_day">D-8</span>
-                <a href="https://conference.etnews.com/conf_info.html?uid=539" target="_blank">
-                  <img src="https://img.etnews.com/photo_main/conference/2026/12/09/cms_conference_list_09114627917722.jpg">
-                </a>
-              </figure>
-              <div class="text">
-                <span class="date">2026-12-17(목)</span>
-                <strong><a href="https://conference.etnews.com/conf_info.html?uid=539">AI·클라우드 네이티브 서밋 2026</a></strong>
-                <span class="category">Conference</span>
               </div>
             </li>]]></description>
 		</item>
