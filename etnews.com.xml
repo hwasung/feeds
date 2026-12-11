@@ -4,8 +4,53 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 11 Dec 2026 17:31:00 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 18:33:28 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>강원대, AI·빅데이터 산학연구 성과 공유…지역 AX 생태계 구축 본격화</title>
+			<link>https://www.etnews.com/20261211000367</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000367</guid>
+			<author>권상희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 18:05:20 +0900</pubDate>
+			<description><![CDATA[강원대학교가 인공지능(AI)과 빅데이터를 활용한 지역산업 혁신 성과를 공유하고 기업 재직자 중심의 인재양성과 산학 공동연구를 연계한 강원형 인공지능 전환(AX) 생태계 구축에 나선다. 강원대학교(총장 정재연) 강원AX센터(센터장 손경호)는 10일 춘천 미래컨벤션에서 '2026년 하반기 지역지능화혁신인재양성사업 성과공유회'를 개최하고 올해 산학 공동연구와 재직자 인재양성 성과, 2027년 사업 추진 방향을 발표했다. 행사에서는 산학 공동연구와 인...]]></description>
+		</item>
+		<item>
+			<title>베슬AI, GPU 클러스터 장애 대응 AI 벤치마크 &apos;GC-벤치&apos; 공개</title>
+			<link>https://www.etnews.com/20261211000363</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000363</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 17:50:42 +0900</pubDate>
+			<description><![CDATA[베슬AI는 인공지능(AI) 에이전트의 그래픽처리장치(GPU) 클러스터 장애 대응 능력을 평가하는 벤치마크 'GC-벤치'를 개발했다고 11일 밝혔다. 장애 원인 분석부터 복구 조치, 결과 보고까지 GPU 인프라 운영 과정에서 AI 에이전트의 업무 수행 능력을 검증한다. GPU 클러스터는 여러 대의 GPU 서버를 연결해 AI 학습과 추론에 활용하는 인프라다. GC-벤치는 개별 GPU의 상태 점검을 넘어 GPU 클러스터 전반에서 발생하는 장애에 대응...]]></description>
+		</item>
+		<item>
+			<title>인핸스, AI 에이전트 운용체계 &apos;에이전트OS&apos; GS인증 1등급 획득</title>
+			<link>https://www.etnews.com/20261211000362</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000362</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 17:50:00 +0900</pubDate>
+			<description><![CDATA[인핸스는 인공지능(AI) 에이전트 운용체계(OS) '에이전트OS V1'이 한국정보통신기술협회(TTA)의 소프트웨어(SW) 품질 인증 'GS인증' 1등급을 받았다고 11일 밝혔다. GS인증은 SW 품질을 평가하는 국가 인증 제도로 실제 운영 환경과 유사한 시험 환경에서 기능 적합성, 성능 효율성, 신뢰성, 보안성 등을 종합 평가한다. 1등급은 GS인증 최고 등급이다. 에이전트OS는 여러 시스템에 흩어진 데이터를 연결하고 조직 데이터와 업무 규칙을...]]></description>
+		</item>
+		<item>
+			<title>포티투마루, 한국AI서비스학회서 공공·산업 AX 전략 제시</title>
+			<link>https://www.etnews.com/20261211000361</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000361</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 17:49:52 +0900</pubDate>
+			<description><![CDATA[포티투마루가 한국AI서비스학회에서 공공·산업 인공지능(AI) 전환(AX) 전략을 제시했다. 김동환 포티투마루 대표(한국AI서비스학회 LLM응용서비스 분과장)는 11일 서울 강남구 한국과학기술회관에서 열린 '한국AI서비스학회 학술대회·서비스강국코리아 그랜드콘퍼런스'에서 '거대언어모델(LLM) 기반 공공·산업 AX 혁신' 세션을 진행했다. 김 대표는 “대한민국이 AI G3를 넘어 AI 서비스 강국으로 도약하려면 원천 기술에 대한 연구개발(R&D)...]]></description>
+		</item>
+		<item>
+			<title>제논, 누적 매출 270억원 돌파…공모가 8000원 확정</title>
+			<link>https://www.etnews.com/20261211000360</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000360</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 17:49:41 +0900</pubDate>
+			<description><![CDATA[제논이 코스닥 상장을 위한 공모가를 주당 8000원으로 확정했다. 제논은 지난 3일부터 9일까지 국내외 기관투자자를 대상으로 수요예측을 진행한 결과 국내외 431개 기관이 참여해 65.5대 1의 경쟁률을 기록했다고 11일 밝혔다. 확정 공모가 기준으로 총 공모 금액은 140억8000만원, 상장 후 예상 시가총액은 1111억8000만원이다. 이날 정정 제출한 제논 증권신고서에 따르면 올해 1~11월 누적 매출액은 한국채택국제회계기준(K-IFRS)...]]></description>
+		</item>
 		<item>
 			<title>애니파이브, 인니 &apos;IISE 2026&apos; 참가… 한국형 AI 기반 IP·R&amp;D 원스톱 플랫폼 선보여</title>
 			<link>https://www.etnews.com/20261211000348</link>
@@ -16,7 +61,7 @@
 			<description><![CDATA[인공지능(AI) 기반 지식재산(IP) 서비스 전문기업 애니파이브(ANYFIVE·대표 김기종)는 인도네시아 국가연구혁신청(BRIN)의 공식 초청을 받아 10일부터 13일까지 인도네시아 탕에랑 ICE BSD에서 열린 '2026 인도네시아 혁신서밋 & 엑스포(IISE 2026)'에 참가했다고 11일 밝혔다. IISE 2026은 BRIN이 주최하는 인도네시아 대표 과학기술·산업혁신 행사다. 올해는 '인도네시아 골든 2045를 향한 혁신 협력 가속화'를...]]></description>
 		</item>
 		<item>
-			<title>더존비즈온, 한국AI서비스학회 컨퍼런스서 참가…엔터프라이즈 AI 전략 제시</title>
+			<title>더존비즈온, 한국AI서비스학회 컨퍼런스 참가…엔터프라이즈 AI 전략 제시</title>
 			<link>https://www.etnews.com/20261211000324</link>
 			<guid isPermaLink="true">https://www.etnews.com/20261211000324</guid>
 			<author>강성전</author>
@@ -50,51 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 11 Dec 2026 15:12:31 +0900</pubDate>
 			<description><![CDATA[국가공인 데이터 품질인증 기업 와이즈스톤(대표 이영석)은 딘웍스(대표 김형철)의 '다양한 가족형태(한부모, 다문화 등)를 포용하는 영유아 육아 코칭 및 심리 상담 다국어 질의응답(Q&A) 텍스트 데이터'에 대해 데이터 품질인증(DQ인증) 최고 등급인 클래스 A를 부여했다고 11일 밝혔다. 딘웍스는 인공지능(AI) 기술을 기반으로 부모와 아이의 일상을 지원하는 AI 전문기업이다. 육아비서 AI 보니(Bonny, hibonny.com)를 서비스하고...]]></description>
-		</item>
-		<item>
-			<title>AI 해킹에 산업시설 비상…“보안 모니터링 10% 미만”</title>
-			<link>https://www.etnews.com/20261211000192</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000192</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 13:00:36 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 산업시설에 대한 사이버 공격의 진입장벽을 낮췄지만 기업들 보안은 허술한 것으로 나타났다. 전 세계 산업시설 운영기술(OT) 네트워크 가운데 사이버 위협을 능동적으로 모니터링하는 곳은 10곳 중 한 곳도 채 되지 않는 것으로 추정됐다. 로버트 리 드라고스 최고경영자(CEO)는 10일(현지시간) 미국 하원 국토안보위원회 사이버보안·기반시설보호 소위원회 청문회에 제출한 서면 증언에서 “전 세계 OT 네트워크 가운데 이상 활동이나 적...]]></description>
-		</item>
-		<item>
-			<title>한컴, 노마디안 주요 기능 공개…지메일부터 계약서 검토까지 &apos;AI 팀&apos;이 맡는다</title>
-			<link>https://www.etnews.com/20261211000190</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000190</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 13:00:13 +0900</pubDate>
-			<description><![CDATA[한컴이 글로벌 인공지능(AI) 워크포스 플랫폼 '노마디안'의 주요 기능을 공식 유튜브 채널을 통해 공개했다. 한컴은 15일 노마디안 미국 베타 출시를 앞두고 주요 기능과 업무 활용 장면을 담은 영상 '어떻게 노마디안은 일하는가(How Nomadian Works)'를 공개했다고 10일 밝혔다. 노마디안은 AI 직원을 채용해 회사를 운영하는 플랫폼이다. 노마디안의 AI 팀은 팀장 아라와 직무별 AI 직원 11명 등 모두 12명으로 꾸려진다. 브랜드...]]></description>
-		</item>
-		<item>
-			<title>아이티센그룹 위드센, &apos;올해의 편한 일터&apos; 우수사업장 선정</title>
-			<link>https://www.etnews.com/20261211000185</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000185</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 12:50:11 +0900</pubDate>
-			<description><![CDATA[아이티센그룹 위드센은 한국장애인고용공단이 주최한 '2026년 올해의 편한 일터'에서 우수사업장으로 선정돼 한국장애인고용공단 이사장상을 수상했다고 11일 밝혔다. '올해의 편한 일터'는 장애인 편의시설 설치와 장애인 고용 확대에 기여한 우수 사업장을 발굴하고, 장애인이 일하기 좋은 근무환경 조성에 대한 사회적 관심을 높이기 위해 마련된 시상이다. 올해는 최우수 사업장 1곳과 우수 사업장 3곳을 선정했으며, 위드센은 우수사업장에 이름을 올렸다. 위...]]></description>
-		</item>
-		<item>
-			<title>티오리, 글로벌 클라우드 해킹대회 3위…상금 1억원 확보</title>
-			<link>https://www.etnews.com/20261211000184</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000184</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 12:46:36 +0900</pubDate>
-			<description><![CDATA[티오리는 자사 인공지능(AI) 보안 플랫폼 '진트(Xint)' 팀이 글로벌 클라우드 해킹대회 '제로데이 클라우드 2026'에서 최종 3위를 차지했다고 11일 밝혔다. 글로벌 보안기업 위즈(Wiz)가 주최한 대회 참가팀은 클라우드와 컨테이너 인프라에 사용되는 핵심 오픈소스 소프트웨어의 미공개 취약점을 발굴하고 실제 공격 가능성을 검증하는 방식으로 경쟁했다. 티오리는 △우분투 커널 △컨테이너디(containerd) △엔비디아 컨테이너 툴킷 등 출전...]]></description>
-		</item>
-		<item>
-			<title>엔키화이트햇, 코스닥 상장…AI 보안·글로벌 사업 확대</title>
-			<link>https://www.etnews.com/20261211000182</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000182</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 12:41:56 +0900</pubDate>
-			<description><![CDATA[엔키화이트햇이 11일 코스닥 시장에 상장했다. 공모자금을 활용해 인공지능(AI) 기반 모의해킹 자동화 기술을 고도화하고 글로벌 시장 공략을 본격화한다. 엔키화이트햇은 앞서 기관투자자 대상 수요예측에서 933.57대 1의 경쟁률을 기록하며 공모가를 희망 범위 최상단인 1만6500원으로 확정했다. 일반투자자 대상 공모주 청약 경쟁률은 523.63대 1로 약 1조8360억원의 청약 증거금을 모았다. 총 공모금액은 280억5000만원이다. 2016년...]]></description>
 		</item>
 	</channel>
 </rss>
