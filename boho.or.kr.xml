@@ -4,8 +4,30 @@
 		<title>KISA 보호나라</title>
 		<link>https://www.boho.or.kr/</link>
 		<description>KISA 보호나라</description>
-		<lastBuildDate>Thu, 10 Dec 2026 18:30:54 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 18:30:52 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>Goddamn 랜섬웨어 분석 보고서</title>
+			<link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000127&amp;searchWrd=&amp;menuNo=205021&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73322</link>
+			<guid isPermaLink="true">https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000127&amp;searchWrd=&amp;menuNo=205021&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73322</guid>
+			<category>보고서/가이드</category>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p><strong>I. 개요</strong></p>
+<p><strong>II. 랜섬웨어 분석</strong></p>
+<p>  2.1. 실행 과정</p>
+<p>  2.2. 암호기능 상세 분석</p>
+<p>  2.3. 실행 결과</p>
+<p><strong>III. 대응 방안</strong></p>
+<p><strong>Ⅳ. 침해 지표(IoC)</strong></p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.boho.or.kr/common/cmm/fms/FileDown.do?atchFileId=oRW1jQ9iSW1AIQtLJ0Yx01YgFzFHVVpZqVPYFm3SrHc&amp;fileSn=1&amp;bbsId=B0000127">Goddamn 랜섬웨어 상세 분석 보고서.pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>2026 국가 사이버 안보 전략 발표</title>
 			<link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000132&amp;searchWrd=&amp;menuNo=205022&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73313</link>
@@ -521,70 +543,6 @@
 	<p>※ 하단의 참고사이트를 확인하여 업데이트 수행</p>
 	<p>□ 참고사이트<br/>
 		[1] <a href="https://github.com/genians/security-research/security/advisories/GHSA-8mjh-295r-5hf2">https://github.com/genians/security-research/security/advisories/GHSA-8mjh-295r-5hf2</a></p>
-	<p>□ 작성: 디지털위협대응본부 취약점관리센터</p>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>CVE-2026-76144 | 지니언스 Genian SSL PNS 위험한 형식 파일 업로드</title>
-			<link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000302&amp;searchWrd=&amp;menuNo=205023&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72272</link>
-			<guid isPermaLink="true">https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000302&amp;searchWrd=&amp;menuNo=205023&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72272</guid>
-			<category>취약점 정보</category>
-			<pubDate>Wed, 04 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<div>
-	<p>□ 개요<br/>
-		o 지니언스社의 Genian SSL PNS 제품의 파일 업로드 과정에서 발생하는 확장자 검증 미흡 취약점</p>
-	<p>□ 설명<br/>
-		o 지니언스 Genian SSL PNS의 파일 확장자 및 무결성 검증 미흡 취약점으로 공격자가 정식 패치 파일이 아닌 위험한 형식의 파일을 업로드할 수 있는 취약점</p>
-	<div>
-		<table>
-			<thead>
-				<tr>
-					<th>CVE</th>
-					<th>CVSS</th>
-					<th>심각도</th>
-					<th>CWE</th>
-					<th>영향</th>
-				</tr>
-			</thead>
-			<tbody>
-				<tr>
-					<td>CVE-2026-76144</td>
-					<td>1.8</td>
-					<td>Low</td>
-					<td>CWE-434</td>
-					<td>CAPEC-650</td>
-				</tr>
-			</tbody>
-		</table>
-	</div>
-	<p>□ 영향받는 제품 및 해결 방안</p>
-	<div>
-		<table>
-			<thead>
-				<tr>
-					<th>제품</th>
-					<th>영향받는 버전</th>
-					<th>해결 버전</th>
-				</tr>
-			</thead>
-			<tbody>
-				<tr>
-					<td>Genian SSL PNS (frodo-core)</td>
-					<td>5.0.0 미만</td>
-					<td>5.0.0</td>
-				</tr>
-				<tr>
-					<td>Genian SSL PNS (watchcat-ui)</td>
-					<td>5.0.0 미만</td>
-					<td>5.0.0</td>
-				</tr>
-			</tbody>
-		</table>
-	</div>
-	<p>※ 하단의 참고사이트를 확인하여 업데이트 수행</p>
-	<p>□ 참고사이트<br/>
-		[1] <a href="https://github.com/genians/security-research/security/advisories/GHSA-7c2x-ph7p-5m2f">https://github.com/genians/security-research/security/advisories/GHSA-7c2x-ph7p-5m2f</a></p>
 	<p>□ 작성: 디지털위협대응본부 취약점관리센터</p>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
