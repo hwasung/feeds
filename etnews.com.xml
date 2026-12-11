@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 11 Dec 2026 11:31:03 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 12:30:58 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>엔텔스, 팜스코에 &apos;AI 에이전트&apos; 구축…“제조 AX 사업 확대”</title>
+			<link>https://www.etnews.com/20261211000151</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000151</guid>
+			<author>윤건일</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 11:09:58 +0900</pubDate>
+			<description><![CDATA[AX 솔루션 전문기업 엔텔스(대표 최일규)는 축산·사료 전문기업 팜스코(대표 김남욱)가 추진하는 인공지능(AI) 기반 업무지원 시스템 1차 구축 사업을 수주했다고 11일 밝혔다. 엔텔스는 팜스코 영업사원이 현장에서 업무를 효율적으로 처리할 수 있도록 돕는 영업 AI 에이전트를 구축한다. 시스템이 가동되면 영업사원은 모바일 앱으로 거래처 방문 전 거래 이력과 주요 이슈를 요약해 받아보고, 제품·가격·재고 문의를 대화하듯 확인할 수 있다. AI 에...]]></description>
+		</item>
+		<item>
+			<title>휴네시온, 한국부동산원 N2SF 구축…공공·금융시장 공략</title>
+			<link>https://www.etnews.com/20261211000149</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000149</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 11:08:48 +0900</pubDate>
+			<description><![CDATA[휴네시온은 한국부동산원 업무망에서 외부 생성형 인공지능(AI) 서비스를 안전하게 활용할 수 있는 국가 망 보안체계(N2SF) 기반 보안환경을 구축했다고 11일 밝혔다. 휴네시온은 지난 10일 한국인터넷진흥원(KISA)이 개최한 '2026년 국가 망 보안체계(N2SF) 도입 지원사업 사례공유회'에서 사업 주관기관으로서 구축 성과를 공개했다. 휴네시온은 크로스 도메인 솔루션(CDS) '아이원넷 CDS'를 비롯해 제로트러스트 기반 접근통제, 데이터...]]></description>
+		</item>
 		<item>
 			<title>KB유니콘클럽 6기 &apos;사업화 결실 잇따라&apos;…3개사 투자·2개사 팁스 선정</title>
 			<link>https://www.etnews.com/20261210000242</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 11 Dec 2026 10:38:23 +0900</pubDate>
 			<description><![CDATA[국방정보통신협회(회장 신인섭)는 한국조지메이슨대학교 산학협력단, 미국 조지메이슨대학교 미래연구소와 'AI 기반 조직운영 사이버네틱스 전문가(AICP)' 교육과정의 공동 개발과 운영을 협의했다고 11일 밝혔다. 3개 기관은 9일 서울 용산 전쟁기념관 내 국방정보통신협회 사무실에서 교육과정 공동 추진 방안을 논의했다. 협회의 국내 국방·방산 네트워크와 조지메이슨대의 지휘·통제·통신·컴퓨터·사이버·정보(C5I) 연구 역량을 결합해 민·군·산·학·연을...]]></description>
-		</item>
-		<item>
-			<title>에누마, 디지털 기초학습 &apos;에누마스쿨&apos; 가나에 서비스</title>
-			<link>https://www.etnews.com/20261211000109</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000109</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 10:26:02 +0900</pubDate>
-			<description><![CDATA[에누마가 글로벌 교육 기업 '코디어스'와 가나 국립 유치원 330곳에 '에누마스쿨'을 공급하는 계약을 체결했다. 이번 계약으로 디지털 기초학습 솔루션인 에누마스쿨 소프트웨어(SW)는 유치원마다 10개씩 총 3300개가 제공된다. 가나 정부는 2019년 유아교육 과정에 놀이 기반 커리큘럼과 ICT 활용 교육 정책을 도입했으며 코디어스는 가나 내 6개 지역에서 유치원에 ICT를 도입하는 첫 시범사업을 이끌었다. 코디어스는 시범사업 성과를 바탕으로...]]></description>
-		</item>
-		<item>
-			<title>서울AI재단-MIT, &apos;어반 AI 세미나&apos; 열고 공동연구 성과 공유</title>
-			<link>https://www.etnews.com/20261211000108</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000108</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 10:26:00 +0900</pubDate>
-			<description><![CDATA[서울AI재단은 지난 10일 상암동 서울글로벌AI연구소에서 MIT 센서블 시티 랩과 함께 '하반기 어반(Urban) AI 세미나'를 개최했다고 밝혔다. 이번 세미나는 'AI로 읽는 서울의 공공공간'을 주제로 국내 도시 AI 관련 주요 대학 및 연구기관 참가자 50여 명을 대상으로 열렸다. 세미나에서는 MIT 센서블 시티 랩 소속 박사 연구원 4명이 연사로 나서 재단과 MIT 센서블 시티 랩이 서울시 정책수요를 바탕으로 수행 중인 8대 공동연구 가...]]></description>
 		</item>
 	</channel>
 </rss>
