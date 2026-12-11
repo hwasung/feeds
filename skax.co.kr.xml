@@ -4,13 +4,78 @@
 		<title>SK AX Trends</title>
 		<link>https://www.skax.co.kr/insight/trends</link>
 		<description>SK AX Trends</description>
-		<lastBuildDate>Fri, 11 Dec 2026 05:18:44 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 18:41:04 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>구글 Gemini 4 제품군으로 보는 기업의 업무별 AI 모델 채택 노하우</title>
+			<link>https://www.skax.co.kr/insight/trend/3944/</link>
+			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3944/</guid>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<div>
+	<p><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_1200x800_Gemini-4로-보는-AI-모델-채택-노하우.jpg" alt=""/></p>
+	<table>
+		<tbody>
+			<tr>
+				<td>
+					<h3><strong>한눈에 보는 핵심 인사이트</strong></h3>
+					<p><em>구글은 2026년 11월 Gemini 4 Carbon, Hydrogen, Neon을 잇달아 공개하며 업무의 난이도와 빈도에 따라 모델의 역할을 나눴습니다. 기업 업무도 빠르게 반복하는 작업과 깊은 판단이 필요한 작업이 한 흐름 안에 섞여 있습니다. 그래서 하나의 모델로 모든 단계를 처리하면 비용과 처리 시간이 불필요하게 늘어납니다. 여러 모델을 나눠 쓰는 순간 모델 선택은 한 번의 결정이 아니라 운영 과제가 됩니다. 단계별 배치 기준, 모델 교체 시 재검증, 모델 간 컴퓨팅 자원 배분을 함께 관리해야 합니다. 그 효과를 처리 시간, 재검토율, 건당 비용으로 확인해야 다음 선택의 근거가 쌓입니다.</em></p>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+	<h2><strong>하나의 모델에서 역할별 모델로, Gemini 4 제품군의 변화</strong></h2>
+	<p><img src="https://www.skax.co.kr/wp-content/uploads/1.-역할별-모델로-나뉜-Gemini-4-제품군.png" alt=""/></p>
+	<p>구글은 2026년 11월 10일 Gemini 4 Carbon, 12일 Hydrogen, 18일 Neon을 차례로 공개했습니다. 세 모델은 같은 제품군이지만 맡는 일이 다릅니다. Carbon은 장시간 이어지는 에이전트 작업과 고난도 과제를 위한 깊은 추론 모델이고, Hydrogen은 빠르고 효율적인 실행에 초점을 맞춘 모델입니다. Neon은 그 사이에서 추론 깊이와 효율의 균형을 내세우며 복잡한 분석과 기업 운영 업무를 겨냥합니다. Gemini 앱의 모델 선택 메뉴도 일상 업무는 Hydrogen, 심층 분석은 Neon, 코딩과 복잡한 작업은 Carbon으로 구분합니다.</p>
+	<p>구글은 모델을 함께 쓰는 방식까지 제시했습니다. Hydrogen은 상위 모델 아래에서 하위 에이전트로 일하는 용도를 상정했습니다. Neon은 개발 도구 Google Antigravity에서 오케스트레이터 역할을 할 수 있다고 설명했는데, 병렬로 움직이는 Hydrogen 하위 에이전트를 지휘하는 방식입니다. Carbon과 Hydrogen은 사고 수준(thinking level)을 조절해 품질과 응답 속도, 비용의 균형을 맞출 수도 있습니다. 이제는 모델의 성능보다 과업별 적정 모델을 선택하는 것이 중요해지고 있습니다.</p>
+	<h2><strong>기업 업무에 섞여 있는 반복 작업과 판단 작업</strong></h2>
+	<p>이 기준은 기업 업무에도 그대로 적용됩니다. 대부분의 업무 흐름에는 정해진 형식을 빠르게 처리하는 작업과 맥락을 따져 판단하는 작업이 함께 들어 있습니다. 구매 업무는 문서 처리량이 많으면서 계약 리스크도 다루기 때문에 이 차이가 잘 드러나는 사례입니다.</p>
+	<p>구매 요청서와 발주서에서 품목명, 수량, 단가, 납기를 뽑아 시스템에 입력하는 작업은 매일 반복됩니다. 형식이 어느 정도 정해져 있어 깊은 추론보다 빠른 처리와 낮은 건당 비용이 중요합니다. Hydrogen 같은 빠른 모델이 맞는 영역입니다.</p>
+	<p>공급 계약서의 조건을 표준 조항이나 기존 거래 조건과 대조하는 작업은 빈도는 낮지만 한 번의 판단이 미치는 영향이 큽니다. 지체상금, 책임 범위, 자동 갱신 조건처럼 서로 얽힌 조항을 문맥에 따라 해석해야 하고, 놓친 조건 하나가 비용 부담이나 분쟁으로 이어질 수 있습니다. 처리 시간이 길어지더라도 Carbon처럼 깊이 추론하는 모델이 적합합니다.</p>
+	<p>여러 공급사의 견적을 비교해 이상 단가를 찾는 작업은 그 중간에 있습니다. 자주 반복되면서도 판단이 필요한 일입니다. 반복 업무에서도 높은 수준의 추론을 빠르고 경제적으로 제공하겠다는 Neon의 지향점과 맞닿아 있습니다.</p>
+	<h2><strong>업무 흐름 안에서 모델을 나눠 쓰는 라우팅 설계</strong></h2>
+	<p><img src="https://www.skax.co.kr/wp-content/uploads/2.-업무-흐름-안에서-모델을-나눠-쓰는-라우팅-설계.png" alt=""/></p>
+	<p>여러 모델을 나눠 쓰려면 어떤 요청을 어느 모델로 보낼지 정하는 라우팅 기준이 먼저 있어야 합니다. 예를 들어 구매 요청이 들어오면 빠른 모델이 문서에서 항목을 추출해 분류합니다. 비표준 조항이 있거나 거래 금액이 큰 계약 건만 추론 모델로 넘어갑니다. 기준을 담당자가 이해할 수 있는 업무 언어로 정해 두면 결과에 문제가 생겼을 때 원인을 추적하기 쉽습니다. 빠른 모델의 결과가 불확실할 때 상위 모델이나 담당자에게 넘기는 경로도 함께 설계해야 합니다.</p>
+	<h2><strong>모델이 바뀔 때마다 필요한 업무 기준 재검증</strong></h2>
+	<p>모델을 나눠 쓰면 관리할 모델도 늘어납니다. Gemini 4의 세 모델이 8일 사이에 공개됐듯 모델은 빠르게 바뀝니다. 새 모델이 벤치마크에서 앞서더라도 자사의 발주서 양식과 계약 조항에서 같은 결과를 낸다는 보장은 없습니다. 추출 항목이 빠지거나 출력 형식이 달라지면 후속 시스템 연동이 멈출 수도 있습니다.</p>
+	<p>따라서 모델을 바꾸기 전에 실제 업무 문서로 만든 평가 세트로 기존 모델과 새 모델의 결과를 비교해야 합니다. 정답이 확인된 발주서와 계약서 사례로 추출 정확도, 출력 형식, 비표준 조항 탐지 여부를 같은 기준으로 확인하는 방식입니다. 교체한 뒤에도 성능 변화를 계속 지켜봐야 합니다. 프롬프트와 라우팅 규칙도 모델과 함께 버전을 관리해야 문제가 생겼을 때 이전 상태로 되돌릴 수 있습니다.</p>
+	<h2><strong>함께 쓰는 모델이 늘수록 커지는 GPU 배분 과제</strong></h2>
+	<p>보안이나 데이터 위치 요건 때문에 일부 업무를 사내 환경의 모델로 처리한다면 자원 문제도 생깁니다. 여러 모델이 한정된 GPU를 나눠 써야 하기 때문입니다. 대량의 추출 작업이 GPU를 점유하면 급한 계약 검토가 대기열에서 밀립니다. 반대로 사용량이 적은 모델에 GPU를 고정 배정하면 자원이 놀게 됩니다. 업무 우선순위와 사용 패턴에 맞춰 모델별 GPU 할당을 조정하는 체계가 필요합니다.</p>
+	<h2><strong>처리 시간·재검토율·건당 비용으로 확인하는 모델 조합의 효과</strong></h2>
+	<p>모델 조합이 제대로 작동하는지는 벤치마크 점수가 아니라 업무 지표로 확인해야 합니다. 처리 시간은 요청 접수부터 결과 확정까지 걸린 시간이고, 재검토율은 담당자가 AI 결과를 수정하거나 반려한 비율입니다. 건당 비용은 API 사용료와 GPU 사용량을 처리 건수로 나눠 계산합니다. 세 지표는 함께 봐야 합니다. 빠른 모델로 바꾼 뒤 건당 비용은 줄었는데 재검토율이 올랐다면 담당자의 확인 시간이 늘어난 것입니다. 이때는 라우팅 기준을 다시 조정해야 합니다.</p>
+	<p>이렇게 보면 모델 선택은 한 번 정하고 끝나는 결정이 아닙니다. 단계별로 모델을 배치하고, 교체할 때마다 검증하고, 자원을 조정하고, 지표로 확인하는 과정이 계속 반복됩니다. 이 과정을 프로젝트마다 따로 꾸리면 기준이 흩어지기 쉬우므로 하나의 운영 환경에서 관리하는 것이 중요합니다.</p>
+	<h2><strong>모델 선택을 운영 체계로 만드는 SK AX AXgenticWire Core</strong></h2>
+	<p><img src="https://www.skax.co.kr/wp-content/uploads/3.-운영-체계를-만드는-SK-AX-AXgenticWire-Core.png" alt=""/></p>
+	<p>SK AX AXgenticWire Core는 이 반복 과정을 하나의 환경에서 운영하도록 지원합니다.</p>
+	<p>• <strong>모델 평가와 라우팅</strong>: 데이터 생성부터 모델 평가, 라우팅, Agent 개발과 운영까지 AI Agent 서비스 전 과정을 다룹니다. 업무 단계별로 모델을 평가하고 요청을 나눠 보내는 구조를 설계할 수 있습니다.<br/>
+		• <strong>모델 교체 이후 관리</strong>: LLMOps가 배포부터 모니터링, 재학습까지 운영 과정을 관리해 기업 데이터에서 모델 성능이 안정적으로 유지되도록 돕습니다.<br/>
+		• <strong>GPU 자원 배분</strong>: 사내 환경에서 여러 모델을 함께 운영할 때는 GPUaaS가 GPU/NPU 자원을 필요한 만큼 배분해 인프라 비용을 효율화합니다.<br/>
+		• <strong>일관된 관리 기준</strong>: AI Control &amp; Evaluation과 Guardrail이 Agent의 행동과 데이터 활용을 지표 기반으로 통제합니다. 모델이 바뀌어도 같은 기준으로 결과를 관리할 수 있습니다.</p>
+	<h2><strong>[FAQ]</strong></h2>
+	<h3><strong>Q1. Gemini 4 Carbon, Hydrogen, Neon은 어떻게 다른가요?</strong></h3>
+	<p>업무 난이도와 처리 빈도에 따라 역할이 나뉩니다. Carbon은 장시간 에이전트 작업과 고난도 문제를 위한 깊은 추론 모델입니다. Hydrogen은 빠른 일상 실행과 하위 에이전트 역할에 맞춘 효율 모델입니다. Neon은 그 사이에서 추론 깊이와 효율의 균형을 맞춘 모델입니다.</p>
+	<h3><strong>Q2. 기업은 업무별로 AI 모델을 어떻게 선택해야 하나요?</strong></h3>
+	<p>업무를 단계로 나눈 뒤 난이도와 처리 빈도를 기준으로 고르는 것이 효과적입니다. 형식이 정해진 반복 작업에는 빠르고 비용이 낮은 모델을, 판단 하나의 영향이 큰 검토 작업에는 깊이 추론하는 모델을 배치합니다. SK AX AXgenticWire Core는 모델 평가와 라우팅 기능으로 이러한 단계별 배치를 지원합니다.</p>
+	<h3><strong>Q3. AI 모델을 새 버전으로 바꿀 때 무엇을 확인해야 하나요?</strong></h3>
+	<p>실제 업무 문서로 만든 평가 세트로 기존 모델과 결과를 비교해야 합니다. 추출 정확도, 출력 형식, 예외 탐지 여부를 같은 기준으로 확인하고, 프롬프트와 라우팅 규칙도 함께 버전을 관리합니다. 배포 이후의 모니터링과 재학습은 SK AX의 LLMOps로 관리할 수 있습니다.</p>
+	<h3><strong>Q4. 여러 AI 모델을 운영할 때 GPU 자원은 어떻게 관리하나요?</strong></h3>
+	<p>업무 우선순위와 사용 패턴에 맞춰 모델별 GPU 할당을 조정해야 합니다. 고정 배정은 유휴 자원과 대기 지연을 함께 만들기 쉽습니다. 필요한 만큼 GPU 자원을 제공하는 AXgenticWire Core의 GPUaaS를 활용하면 여러 모델이 함께 쓰는 인프라의 비용 효율을 높일 수 있습니다.</p>
+	<h3><strong>Q5. AI 모델 도입 효과는 어떤 지표로 측정하나요?</strong></h3>
+	<p>처리 시간, 재검토율, 건당 비용 세 가지를 함께 보는 것이 좋습니다. 건당 비용이 줄어도 재검토율이 오르면 담당자 부담이 늘어난 것이므로, 업무 단계별로 세 지표를 같이 확인해야 정확하게 판단할 수 있습니다.</p>
+<hr/>
+	<p><strong>AX 컨설팅부터 비즈니스 모델 발굴까지</strong><br/>
+		<strong>Global Top 10 AX Service Company｜SK AX</strong></p>
+	<h3><a href="https://www.skax.co.kr/support/contact?In_SupportType=contact&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.12.11"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_문의하기-6.png" alt=""/></a></h3>
+	<p><a href="https://www.skax.co.kr/ax-services/core?utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.12.11"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_더-알아보기-6.png" alt=""/></a></p>
+	<p><a href="https://www.skax.co.kr/support/contact?In_SupportType=newsletter&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=ai_2026.12.11"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_뉴스레터-구독하기-6.png" alt=""/></a></p>
+	<p>#Gemini4 #AI모델선택 #모델라우팅 #AI에이전트 #모델교체검증 #GPU자원배분 #LLMOps #AI인프라 #AXgenticWireCore #SKAX</p>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>에이전틱 AI 공급망 운영의 출발점, KPI 너머 선택지를 보여주는 의사결정 데이터</title>
 			<link>https://www.skax.co.kr/insight/trend/3942/</link>
 			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3942/</guid>
-			<pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+			<pubDate>Thu, 10 Dec 2026 16:44:09 +0900</pubDate>
 			<description><![CDATA[<div>
 	<p><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_1200x800_에이전틱-AI-공급망-의사결정-데이터.jpg" alt=""/></p>
 	<table>
@@ -614,81 +679,6 @@
 <p><a href="https://www.skax.co.kr/support/contact?In_SupportType=contact&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=ai_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_문의하기-6.png" alt=""/></a></p>
 <p><a href="https://www.skax.co.kr/support/contact?In_SupportType=newsletter&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=ai_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_뉴스레터-구독하기-6.png" alt=""/></a></p>
 <p>#AI기반SOP, #표준업무절차, #업무지식체계화, #AINative조직, #업무표준화, #암묵지, #에이전틱AI, #E2E프로세스, #FreshnessLoop, #HumanintheLoop, #업무자동화, #AIWorkforce, #AX컨설팅, #MI리포트, #SKAX</p>
-</div></div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[리포트 다운로드] SCM이 제공하는 경영 의사결정 Data 및 SCM 솔루션의 역할 | 11월 MI리포트</title>
-			<link>https://www.skax.co.kr/insight/trend/3924/</link>
-			<guid isPermaLink="true">https://www.skax.co.kr/insight/trend/3924/</guid>
-			<pubDate>Wed, 18 Nov 2026 15:30:33 +0900</pubDate>
-			<description><![CDATA[<div><div><p><img src="https://www.skax.co.kr/wp-content/uploads/2.-SCM.png" alt=""/></p>
-
-<h3><strong>업무를 관리하는 시스템에서 경영의 선택지를 만드는 시스템으로, SCM 데이터가 바꾸는 의사결정의 기준</strong></h3>
-<p>본 리포트는 수요·공급·재고·실행·재무 데이터를 경영의 공통 언어로 연결하고, KPI 모니터링을 넘어 원인 분석·시나리오 비교·실행 학습까지 잇는 SCM 솔루션의 역할을 다룹니다. 자세한 내용은 아래 리포트에서 확인할 수 있습니다.</p>
-<p><a href="https://www.skax.co.kr/insight/salespack-preview?In_SalesPackID=content_mi%EB%A6%AC%ED%8F%AC%ED%8A%B8_2611_scm&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_trend&amp;utm_content=scm_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_자료-다운로드-6.png" alt=""/></a></p>
-
-<h2><strong>리포트 핵심 내용 한눈에 보기</strong></h2>
-
-<table>
-<tbody>
-<tr>
-<td>
-<h3><strong>1. SCM 데이터는 경영의 공통 언어입니다.</strong></h3>
-<p>– 수요, 공급, 재고, 생산, 물류, 주문, 고객, 원가와 같은 데이터는 각 부서가 따로 보는 운영 지표가 아니라 하나의 공급망을 설명하는 연결된 경영 데이터입니다.<br/>
-– 핵심은 데이터를 많이 모으는 것이 아니라 동일한 기준으로 연결하고, 경영 의사결정의 질문에 맞게 재구성하는 것입니다.</p>
-
-<h3><strong>2. KPI는 현상을 보여주고, Decision Data는 선택지를 보여줍니다.</strong></h3>
-<p>– 매출·재고·납기·가동률과 같은 KPI만으로는 무엇을 바꿔야 하는지 알기 어렵습니다.<br/>
-– SCM은 KPI 뒤의 원인과 상·하류 영향을 함께 보여주고, 부족·과잉·지연과 같은 예외를 우선순위화해 “무엇을 언제 어떻게 바꿀 것인가”라는 질문으로 확장해야 합니다.</p>
-
-<h3><strong>3. SCM 솔루션의 역할은 시스템 통합을 넘어 판단의 연결입니다.</strong></h3>
-<p>– 현대의 공급망 Control Tower는 서로 다른 시스템과 외부 이벤트를 연결해 End-to-End 가시성을 만들고, 예측·시나리오 분석·권고를 통해 대응 속도를 높이는 방향으로 발전하고 있습니다.</p>
-
-<h3><strong>4. 좋은 의사결정 데이터는 Scenario와 Financial Impact까지 연결됩니다.</strong></h3>
-<p>– 동일한 이슈도 생산 우선순위 변경, 대체 공급원 확보, 재고 재배치, 운송 모드 변경 등 대응 옵션이 다릅니다.<br/>
-– 의사결정자는 각 시나리오의 서비스 수준·재고·비용·매출 영향과 Trade-off를 함께 비교할 수 있어야 합니다.</p>
-
-<h3><strong>5. AI의 가치는 자동화가 아니라 의사결정 품질의 고도화에 있습니다.</strong></h3>
-<p>– 예측 정확도를 높이는 것에서 끝나지 않고, 위험 신호 탐지, 원인 추론, 시나리오 생성, 권고안 제시, 실행 결과 학습까지 연결될 때 SCM의 AI가 경영 성과로 이어질 수 있습니다.</p>
-
-<h3><strong>6. 결국 SCM 혁신의 기준은 “데이터가 좋은가”가 아니라 “더 빨리, 더 정확하게 결정하는가”입니다.</strong></h3>
-<p>– 데이터 품질과 거버넌스, KPI 정의, 업무 프로세스, 사용자 경험, 변화관리까지 하나의 운영체계로 설계해야 합니다.<br/>
-– 본고에서는 이를 데이터 기반 의사결정의 6단계로 정리하고, 적용 우선순위까지 제시합니다.</p>
-
-<h3><strong>7. 핵심 메시지</strong></h3>
-<p>– SCM은 “업무를 관리하는 시스템”에서 “경영이 선택할 수 있는 대안을 만들어 주는 시스템”으로 진화하고 있습니다.</p></td>
-</tr>
-</tbody>
-</table>
-
-<p><img src="https://www.skax.co.kr/wp-content/uploads/슬라이드0-117-724x1024.jpg" alt=""/></p>
-<p><img src="https://www.skax.co.kr/wp-content/uploads/정제원-본부장.png" alt=""/><img src="https://www.skax.co.kr/wp-content/uploads/송영택-전문위원.png" alt=""/></p>
-
-<h2><strong>[FAQ]</strong></h2>
-
-<h3><strong>Q1. 경영 의사결정에 필요한 SCM 데이터에는 어떤 것들이 있나요?</strong></h3>
-<p>리포트는 SCM 데이터를 다섯 가지 영역으로 구분합니다. 무엇이 얼마나 팔릴지 보여주는 수요, 무엇이 부족하고 어디서 막히는지 보여주는 공급·조달, 어디에 얼마를 둘지 판단하는 재고, 고객 약속을 지킬 수 있는지 확인하는 실행·물류·고객, 그리고 대응안이 손익에 어떤 영향을 주는지 보여주는 재무·리스크 데이터입니다. 현재 상태를 보여주는 상태 데이터에 맥락 데이터와 영향 데이터가 더해질 때 비로소 경영 의사결정에 활용할 수 있는 데이터가 됩니다.</p>
-
-<h3><strong>Q2. KPI 대시보드만으로는 왜 경영 의사결정에 충분하지 않나요?</strong></h3>
-<p>매출, 재고, 납기, 가동률과 같은 KPI는 현상을 보여줄 뿐, 무엇을 바꿔야 하는지는 알려주지 않습니다. 의사결정에 쓰이려면 KPI 뒤의 원인과 상·하류 영향을 함께 보여주고, 부족·과잉·지연 같은 예외를 우선순위화해야 합니다. 리포트는 이를 Sense, Detect, Diagnose, Simulate, Decide, Execute &amp; Learn으로 이어지는 6단계 SCM Decision Loop로 정리합니다.</p>
-
-<h3><strong>Q3. 공급망 Control Tower는 일반적인 관제 화면과 무엇이 다른가요?</strong></h3>
-<p>Control Tower의 가치는 시각화 자체가 아니라, 여러 기능과 조직이 하나의 이슈를 같은 데이터로 보고 우선순위를 맞추는 운영 구조에 있습니다. End-to-End 가시성, 예측·처방적 의사결정 지원, 협업형 정보 공유가 핵심 역량입니다. 좋은 SCM 솔루션은 문제를 알리는 데서 멈추지 않고, 해결 대안과 각 대안의 비용·서비스 영향까지 함께 제시합니다.</p>
-
-<h3><strong>Q4. SCM에 AI를 적용할 때 무엇을 목표로 해야 하나요?</strong></h3>
-<p>리포트는 SCM Analytics의 성숙도를 Visibility, Diagnosis, Prediction, Optimization, AI/Autonomy의 5단계로 제시합니다. 예측 모델이 수요 감소를 알려주더라도 생산계획, 구매, 재고, 영업의 실행으로 연결하지 못하면 경영 효과는 제한적입니다. 따라서 AI는 위험 신호 감지부터 대안 생성, 영향 분석, 실행 결과 학습까지 연결해 더 짧은 Decision Cycle을 만드는 방향으로 적용해야 합니다. 또한 단일 최적값보다 경영자가 중시하는 KPI와 제약조건을 반영한 복수 시나리오를 비교할 수 있어야 합니다.</p>
-
-<h3><strong>Q5. SCM 데이터 기반 운영을 성공적으로 정착시키려면 무엇부터 시작해야 하나요?</strong></h3>
-<p>가장 먼저 무엇을 보여줄지가 아니라 어떤 결정을 바꾸고 싶은지부터 정의하는 Decision-first 설계가 필요합니다. 이어서 OTIF, Inventory, Backlog, Forecast Accuracy 등 주요 KPI의 정의와 집계 기준을 표준화해 부서 간 숫자 논쟁을 줄여야 합니다. 자동 권고가 있더라도 중요한 결정은 승인·권한·감사 추적이 가능한 Human-in-the-Loop 구조로 설계하고, 실행 결과를 다시 학습에 연결하는 것이 중요합니다. SK AX는 외부 SCM 솔루션과 기업의 ERP·Legacy·Data Platform을 연결하고, AI 기반 분석·권고 기능을 단계적으로 확장하는 접근을 현실적인 방향으로 제시합니다.</p>
-
-<hr/>
-
-<p><strong>AX 컨설팅부터 비즈니스 모델 발굴까지</strong><br/>
-<strong>Global Top 10 AX Service Company｜SK AX</strong></p>
-<p><a href="https://www.skax.co.kr/support/contact?In_SupportType=contact&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=scm_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_문의하기-6.png" alt=""/></a></p>
-<p><a href="https://www.skax.co.kr/support/contact?In_SupportType=newsletter&amp;utm_campaign=homepage_organic_content&amp;utm_source=homepage_report&amp;utm_content=scm_2026.11.18"><img src="https://www.skax.co.kr/wp-content/uploads/SK-AX_CTA_뉴스레터-구독하기-6.png" alt=""/></a></p>
-<p>#SCM, #공급망관리, #경영의사결정, #DecisionData, #SCM솔루션, #ControlTower, #E2E가시성, #시나리오분석, #수요예측, #재고최적화, #KPI관리, #SCMAnalytics, #실행형ERP, #MI리포트, #SKAX</p>
 </div></div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
