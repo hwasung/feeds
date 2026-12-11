@@ -4,355 +4,224 @@
 		<title>정책정보포털</title>
 		<link>https://policy.nl.go.kr/pages/trend/newest.jsp?bbsSe=5&amp;brmCode1=0005</link>
 		<description>정책정보포털</description>
-		<lastBuildDate>Fri, 11 Dec 2026 17:19:42 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 17:41:17 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
-			<title>MZ세대 특성에 기반한 해병대 초급간부 복무여건 개선과 새로운 리더십 방향 연구 - MZ세대 특성과 국방 AI 전환을 중심으로 -</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385826</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385826</guid>
+			<title>우리나라 병역특례제도의 변천 과정에 관한 연구: 역사적 제도주의 관점을 중심으로</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385696</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385696</guid>
 			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 17:18:54 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385826&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110216357511_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="MZ세대 특성에 기반한 해병대 초급간부 복무여건 개선과 새로운 리더십 방향 연구 - MZ세대 특성과 국방 AI 전환을 중심으로 - 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 인적자원관리연구, 제33권 제1호</li>
-						<li>발행처: 한국인적자원관리학회</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 국방
-			     			 			&gt; 병력운영</li>
-						<li class="desc clearfix">소개: MZ세대 특성을 반영해 해병대 초급간부의 복무여건 개선과 리더십 전환 방향을 제시한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003320789</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385826&amp;fileSn=213285">KCI_FI003320789.pdf (0.39 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>군 직무별 인력 활용을 위한 신분 판단기준 연구: 공무직근로자와 민간위탁을 중심으로 한 신분 활용 결정모델</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385823</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385823</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 17:18:53 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385823&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110212570751_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="군 직무별 인력 활용을 위한 신분 판단기준 연구: 공무직근로자와 민간위탁을 중심으로 한 신분 활용 결정모델 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 국방정책연구, 제41권 제4호</li>
+			<pubDate>Fri, 11 Dec 2026 17:22:52 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385696&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110949344851_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="우리나라 병역특례제도의 변천 과정에 관한 연구: 역사적 제도주의 관점을 중심으로 표지"><ul class="list_bull keycolor">
+						<li>수록잡지: 국방정책연구, 제42권 제3호</li>
 						<li>발행처: 한국국방연구원</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 국방
-			     			 			&gt; 병력운영</li>
-						<li class="desc clearfix">소개: 국방 분야 직무별로 공무직근로자와 민간위탁 활용 여부를 판단하는 신분 판단기준을 의사결정 흐름도로 제시한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003296079</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385823&amp;fileSn=213283">KCI_FI003296079.pdf (0.8 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>국방 분야 아웃소싱 성공요인에 관한 실증분석</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385821</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385821</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 17:18:52 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385821&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110211149651_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="국방 분야 아웃소싱 성공요인에 관한 실증분석 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 국방정책연구, 제41권 제4호</li>
-						<li>발행처: 한국국방연구원</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 국방
-			     			 			&gt; 병력운영</li>
-						<li class="desc clearfix">소개: 군 인력 감소에 대응한 국방 분야 아웃소싱의 효과성과 효율성에 영향을 미치는 요인을 실증 분석한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003296083</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385821&amp;fileSn=213282">KCI_FI003296083.pdf (0.55 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>부분동원 법체계 개선방안 연구: 긴급명령권 활용을 중심으로</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385716</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385716</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 17:18:51 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385716&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612111013028721_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="부분동원 법체계 개선방안 연구: 긴급명령권 활용을 중심으로 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 입법과 정책, 제18권 제1호</li>
-						<li>발행처: 국회입법조사처</li>
 						<li>발행연도: 2026</li>
 						<li>유형: 일반자료</li>
 						<li>분류(BRM): 국방
 			     			 			&gt; 병무행정</li>
-						<li class="desc clearfix">소개: 국지전 대응을 위한 부분동원 법체계의 한계를 분석하고 긴급명령권 활용을 중심으로 개선방안을 제시한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003330504</li>
+						<li class="desc clearfix">소개: 역사적 제도주의 관점에서 1969년 이후 우리나라 병역특례제도의 정부별 변천 과정을 분석한 논문이다.</li>
+						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393782</li>
 						</ul>
 <hr/>
 <div class="feed-attachments">
 	<strong>첨부파일</strong>
 	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385716&amp;fileSn=213217">KCI_FI003330504.pdf (0.63 MB)</a></li>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385696&amp;fileSn=213205">KCI_FI003393782.pdf (0.53 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 			<x-step-done>fetch_policy_attachment</x-step-done>
 		</item>
 		<item>
-			<title>AI 엔지니어 인력 양성 방안 : 표준훈련과정 개발을 중심으로</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385825</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385825</guid>
+			<title>한국과 이스라엘의 복수국적 및 병역제도 비교- 해외거주 시민을 중심으로-</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385691</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385691</guid>
 			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 17:01:25 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385825&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110215169221_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="AI 엔지니어 인력 양성 방안 : 표준훈련과정 개발을 중심으로 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 기본연구, 2026-18</li>
-						<li>발행처: 한국직업능력연구원</li>
+			<pubDate>Fri, 11 Dec 2026 17:22:51 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385691&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110942535131_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="한국과 이스라엘의 복수국적 및 병역제도 비교- 해외거주 시민을 중심으로- 표지"><ul class="list_bull keycolor">
+						<li>수록잡지: 재외한인연구, 제74호</li>
+						<li>발행처: 재외한인학회</li>
+						<li>발행연도: 2026</li>
+						<li>유형: 일반자료</li>
+						<li>분류(BRM): 국방
+			     			 			&gt; 병무행정</li>
+						<li class="desc clearfix">소개: 징병제와 복수국적 제도를 함께 유지하는 한국과 이스라엘의 해외거주 시민에 대한 병역제도를 비교한 논문이다.</li>
+						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376295</li>
+						</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385691&amp;fileSn=213203">KCI_FI003376295.pdf (0.34 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
+		</item>
+		<item>
+			<title>병역법상 국외여행허가제도의 문제점과 개선방안</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385679</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385679</guid>
+			<category>최신정책동향</category>
+			<pubDate>Fri, 11 Dec 2026 17:22:50 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385679&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110935137581_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="병역법상 국외여행허가제도의 문제점과 개선방안 표지"><ul class="list_bull keycolor">
+						<li>수록잡지: 홍익법학, 제27권 제3호</li>
+						<li>발행처: 법학연구소</li>
+						<li>발행연도: 2026</li>
+						<li>유형: 일반자료</li>
+						<li>분류(BRM): 국방
+			     			 			&gt; 병무행정</li>
+						<li class="desc clearfix">소개: 병역법상 국외여행허가제도의 운영상 문제점을 검토하고 병역의무자 간 형평성을 고려한 개선방안을 제시한 논문이다.</li>
+						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387635</li>
+						</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385679&amp;fileSn=213195">KCI_FI003387635.pdf (0.62 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
+		</item>
+		<item>
+			<title>국군 체력검정 향상을 위한 훈련방법: 체계적 문헌고찰 (Training Methods for Improving Physical Fitness Tests in the Republic of Korea Armed Forces: A Systematic Review)</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385184</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385184</guid>
+			<category>최신정책동향</category>
+			<pubDate>Fri, 11 Dec 2026 17:22:49 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385184&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612100114463091_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="국군 체력검정 향상을 위한 훈련방법: 체계적 문헌고찰 (Training Methods for Improving Physical Fitness Tests in the Republic of Korea Armed Forces: A Systematic Review) 표지"><ul class="list_bull keycolor">
+						<li>수록잡지: 체육과학연구, 제37권 제3호</li>
+						<li>발행처: 한국스포츠정책과학원</li>
+						<li>발행연도: 2026</li>
+						<li>유형: 일반자료</li>
+						<li>분류(BRM): 국방
+			     			 			&gt; 병력운영</li>
+						<li class="desc clearfix">소개: 국군 장병의 체력검정 성적 향상에 효과적인 훈련방법을 체계적으로 검토한 논문이다.</li>
+						<li>출처: https://kjss.sports.re.kr/v.37/3/468/1145</li>
+						</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385184&amp;fileSn=212850">journal-37-3-468.pdf (0.74 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
+		</item>
+		<item>
+			<title>그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385143</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385143</guid>
+			<category>최신정책동향</category>
+			<pubDate>Fri, 11 Dec 2026 17:22:48 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385143&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612101236021161_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합 표지"><ul class="list_bull keycolor">
+						<li>발행처: 국회미래연구원</li>
 						<li>발행연도: 2026</li>
 						<li>유형: 보고서</li>
-						<li>분류(BRM): 교육
-			     			 			&gt; 평생·직업교육, 과학기술
-			     			 			&gt; 과학기술진흥</li>
-						<li>출처: https://www.krivet.re.kr/kor/sub.do?pageIndex=&amp;menuSn=12&amp;pstNo=PB0000000942&amp;orderType=date&amp;dataSeType=all&amp;fileType=full&amp;searchYear=&amp;searchType=all&amp;searchText=</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385825&amp;fileSn=213284">AI+엔지니어+인력+양성+방안_+표준훈련과정+개발을+중심으로.pdf (4.37 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>광역지방자치단체 행정통합에 관한 법제연구 : 통합특별시의 사무 및 입법권한 배분을 중심으로</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385820</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385820</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 17:01:22 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385820&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110207090441_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="광역지방자치단체 행정통합에 관한 법제연구 : 통합특별시의 사무 및 입법권한 배분을 중심으로  표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 인구변화·지방소멸 대응 법제연구사업 , 26-04</li>
-						<li>발행처: 한국법제연구원</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 보고서</li>
-						<li>분류(BRM): 일반공공행정
-			     			 			&gt; 지방행정·재정지원, 일반공공행정
-			     			 			&gt; 일반행정</li>
-						<li>출처: https://www.klri.re.kr/kor/publication/2410/view.do</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385820&amp;fileSn=213281">광역지방자치단체+행정통합에+관한+연구-+통합특별시의+사무+및+입법권한+배분을+중심으로+-_김지민+(2).pdf (2.37 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>유럽4개국의 부모휴가와 영유아교육․보육 정책 연계 비교와 한국의 개선 과제: 포르투갈, 영국, 프랑스, 스웨덴을 중심으로</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385818</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385818</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 17:01:21 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385818&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110204385511_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="유럽4개국의 부모휴가와 영유아교육․보육 정책 연계 비교와  한국의 개선 과제: 포르투갈, 영국, 프랑스, 스웨덴을  중심으로 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 유아교육연구, 제46권 제6호</li>
-						<li>발행처: 한국유아교육학회</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 교육
-			     			 			&gt; 영유아교육·보육</li>
-						<li class="desc clearfix">소개: 유럽 4개국의 부모휴가와 영유아교육·보육 정책 연계를 비교해 한국의 개선 과제를 도출한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003409822</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385818&amp;fileSn=213280">KCI_FI003409822.pdf (0.66 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>경기도 중소기업의 산업기술보호 수준 영향요인과 정책 수요 분석</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385816</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385816</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 17:01:20 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385816&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110201482281_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="경기도 중소기업의 산업기술보호 수준  영향요인과 정책 수요 분석 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 한국산업안보연구, 제16권 제2호</li>
-						<li>발행처: 한국산업안보학회</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 산업·통상·중소기업
-			     			 			&gt; 산업기술지원</li>
-						<li class="desc clearfix">소개: 경기도 중소기업을 대상으로 산업기술보호 수준의 영향요인과 정책 수요를 분석한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003380690</li>
-						</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>유도무기 ASRP 결과의 창정비 연계 적용에 관한 연구</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385839</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385839</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 16:57:35 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385839&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110231198341_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="유도무기 ASRP 결과의 창정비 연계 적용에 관한 연구 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 국방품질연구논집(JDQS), 제8권 제1호</li>
-						<li>발행처: 국방기술품질원</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
 						<li>분류(BRM): 국방
-			     			 			&gt; 전력유지</li>
-						<li class="desc clearfix">소개: 장기 저장 유도무기의 저장신뢰성평가(ASRP) 결과를 창정비와 연계해 적용하는 방안을 연구한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355049</li>
+			     			 			&gt; 방위력 개선</li>
+						<li class="desc clearfix">소개: 미·중 양국의 미래전 대비와 민군융합 기반 국방AX 전략을 분석하고, 전략적 과제를 제시한 보고서이다.</li>
+						<li>출처: https://www.nafi.re.kr/home/kor/board.do?menuPos=9&amp;act=detail&amp;idx=4272&amp;sortTarget=&amp;sortType=&amp;searchValue1=0&amp;searchKeyword=&amp;pageIndex=1</li>
 						</ul>
 <hr/>
 <div class="feed-attachments">
 	<strong>첨부파일</strong>
 	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385839&amp;fileSn=213294">KCI_FI003355049.pdf (0.78 MB)</a></li>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385143&amp;fileSn=212830">(연구보고서+제26-10호)+그들은+미래+전쟁을++어떻게+대비하고+있는가-미국의+민간기술우선(commercial+first)+vs.+중국의+당주도+군민융합.pdf (5.51 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 			<x-step-done>fetch_policy_attachment</x-step-done>
 		</item>
 		<item>
-			<title>우리나라 무기체계를 위한 통합체계지원(IPS) 지원정보체계(Computer Resources) 요소의 강화 전략</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385837</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385837</guid>
+			<title>전시 인지전의 개념과 체제별 차이 : 러시아-우크라이나 전쟁을 중심으로</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384371</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384371</guid>
 			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 16:57:34 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385837&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110229558721_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="우리나라 무기체계를 위한 통합체계지원(IPS) 지원정보체계(Computer Resources) 요소의 강화 전략 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 국방품질연구논집(JDQS), 제8권 제1호</li>
-						<li>발행처: 국방기술품질원</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 국방
-			     			 			&gt; 전력유지</li>
-						<li class="desc clearfix">소개: 무기체계 통합체계지원(IPS)의 지원정보체계(Computer Resources) 요소를 강화하기 위한 전략을 제시한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355045</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385837&amp;fileSn=213293">KCI_FI003355045.pdf (0.43 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>병력 감소에 따른 해군기지 경계 민간인력 활용방안 연구</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385835</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385835</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 16:57:33 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385835&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110227395781_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="병력 감소에 따른 해군기지 경계 민간인력 활용방안 연구 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 한국해양안보논총, 제9권 제1호</li>
-						<li>발행처: 한국해양안보포럼</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 국방
-			     			 			&gt; 병력운영</li>
-						<li class="desc clearfix">소개: 병역자원 부족과 상비병력 감축에 대응해 해군기지 경계에 민간인력을 활용하는 방안을 제시한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355060</li>
-						</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>워게임 기반 시스템다이내믹스 모형을 활용한 공군 전투지원 병력소요 산정 연구</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385832</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385832</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 16:57:32 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385832&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110225529871_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="워게임 기반 시스템다이내믹스 모형을  활용한 공군 전투지원 병력소요 산정 연구 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 한국시스템다이내믹스연구, 제27권 제2호</li>
-						<li>발행처: 한국시스템다이내믹스학회</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 국방
-			     			 			&gt; 병력운영</li>
-						<li class="desc clearfix">소개: 워게임 결과를 활용한 시스템다이내믹스 모형으로 전시 공군 전투지원 병력소요를 산정한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003356327</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385832&amp;fileSn=213290">KCI_FI003356327.pdf (1.52 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>군 간부 이탈요인의 그룹별 차이와 정책적 우선순위 도출에 관한 실증적 연구</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385830</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385830</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 16:57:31 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385830&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110223158301_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="군 간부 이탈요인의 그룹별 차이와 정책적 우선순위 도출에 관한 실증적 연구 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 국방연구, 제69권 제1호</li>
-						<li>발행처: 국가안전보장문제연구소</li>
-						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
-						<li>분류(BRM): 국방
-			     			 			&gt; 병력운영</li>
-						<li class="desc clearfix">소개: 청년층과 복무기간별 간부 집단을 대상으로 군 간부 이탈요인과 정책적 우선순위를 실증 분석한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003327344</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385830&amp;fileSn=213287">KCI_FI003327344.pdf (1.44 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>미래전을 대비한 전쟁지속역량 강화 방안 연구: 물자동원 분야 혁신을 중심으로</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385828</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385828</guid>
-			<category>최신정책동향</category>
-			<pubDate>Fri, 11 Dec 2026 16:57:30 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385828&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110226113811_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="미래전을 대비한 전쟁지속역량 강화 방안 연구: 물자동원 분야 혁신을 중심으로 표지"><ul class="list_bull keycolor">
-						<li>수록잡지: 국방정책연구, 제42권 제1호</li>
+			<pubDate>Fri, 11 Dec 2026 17:22:47 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384371&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091045382201_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="전시 인지전의 개념과 체제별 차이 : 러시아-우크라이나 전쟁을 중심으로 표지"><ul class="list_bull keycolor">
+						<li>수록잡지: 국방논단, 제2115호</li>
 						<li>발행처: 한국국방연구원</li>
 						<li>발행연도: 2026</li>
-						<li>유형: 일반자료</li>
+						<li>유형: 보고서</li>
+						<li>분류(BRM): 국방
+			     			 			&gt; 병력운영</li>
+						<li>출처: https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODEmZGVwdGg9MyZsYW5nPWty</li>
+						</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>택티컬 버블, 우리 군은 어떻게 구현할 것인가?</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384366</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384366</guid>
+			<category>최신정책동향</category>
+			<pubDate>Fri, 11 Dec 2026 17:22:46 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384366&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091041353351_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="택티컬 버블, 우리 군은 어떻게 구현할 것인가? 표지"><ul class="list_bull keycolor">
+						<li>수록잡지: 국방논단, 제2116호</li>
+						<li>발행처: 한국국방연구원</li>
+						<li>발행연도: 2026</li>
+						<li>유형: 발간자료</li>
+						<li>분류(BRM): 국방
+			     			 			&gt; 방위력 개선, 통신
+			     			 			&gt; 방송통신</li>
+						<li>출처: https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODImZGVwdGg9MyZsYW5nPWty</li>
+						</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>드론 신속 전력화를 위한 외국 제도 분석과 시사점</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384357</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384357</guid>
+			<category>최신정책동향</category>
+			<pubDate>Fri, 11 Dec 2026 17:22:45 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384357&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091033162051_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="드론 신속 전력화를 위한 외국 제도 분석과 시사점 표지"><ul class="list_bull keycolor">
+						<li>수록잡지: 국방논단, 제2117호</li>
+						<li>발행처: 한국국방연구원</li>
+						<li>발행연도: 2026</li>
+						<li>유형: 발간자료</li>
+						<li>분류(BRM): 국방
+			     			 			&gt; 방위력 개선, 산업·통상·중소기업
+			     			 			&gt; 산업진흥·고도화</li>
+						<li>출처: https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODMmZGVwdGg9MyZsYW5nPWty</li>
+						</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>현대 전장에서의 AI 활용 실태와 안보적 시사점 : LLM 기반 에이전트의 위험성과 안전한 운용 방안</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384349</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384349</guid>
+			<category>최신정책동향</category>
+			<pubDate>Fri, 11 Dec 2026 17:22:44 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384349&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091028404291_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="현대 전장에서의 AI 활용 실태와 안보적 시사점 : LLM 기반 에이전트의 위험성과 안전한 운용 방안 표지"><ul class="list_bull keycolor">
+						<li>수록잡지: 국방논단, 제2119호</li>
+						<li>발행처: 한국국방연구원</li>
+						<li>발행연도: 2026</li>
+						<li>유형: 보고서</li>
+						<li>분류(BRM): 국방
+			     			 			&gt; 방위력 개선, 국방
+			     			 			&gt; 병력운영</li>
+						<li>출처: https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODUmZGVwdGg9MyZsYW5nPWty</li>
+						</ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>2026년도 군인복무기본정책 시행계획</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384343</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384343</guid>
+			<category>최신정책동향</category>
+			<pubDate>Fri, 11 Dec 2026 17:22:43 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384343&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091019057241_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="2026년도 군인복무기본정책 시행계획 표지"><ul class="list_bull keycolor">
+						<li>발행처: 국방부</li>
+						<li>발행연도: 2026</li>
+						<li>유형: 정책자료</li>
 						<li>분류(BRM): 국방
 			     			 			&gt; 전력유지</li>
-						<li class="desc clearfix">소개: 미래전에 대비해 물자동원 분야 혁신을 중심으로 전쟁지속역량 강화 방안을 제시한 논문이다.</li>
-						<li>출처: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003326314</li>
-						</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385828&amp;fileSn=213291">KCI_FI003326314.pdf (1 MB)</a></li>
-	</ul>
-</div>]]></description>
+						<li class="desc clearfix">소개: 국방부가 2026년도 군인 복무 관련 기본정책의 세부 추진계획을 정리한 시행계획이다.</li>
+						<li>출처: https://mnd.go.kr/bbs/mnd/12201224/I_13090674/download.do</li>
+						</ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
 		</item>
 	</channel>
 </rss>
