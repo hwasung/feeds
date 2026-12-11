@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 11 Dec 2026 09:31:10 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 10:31:01 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>지티원, DataHawk 대규모 프로그램 분석 기술 특허 등록… 정적 분석 경쟁력 강화</title>
+			<link>https://www.etnews.com/20261211000025</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000025</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 11 Dec 2026 09:13:12 +0900</pubDate>
+			<description><![CDATA[소프트웨어의 규모와 복잡성이 커지면서 프로그램을 직접 실행하지 않고 소스코드만으로 오류와 문제점을 찾아내는 정적 분석 기술의 중요성이 높아지고 있다. 그러나 대규모 프로그램을 분석하려면 방대한 분석 데이터를 컴퓨터 메모리에 저장해야 하기 때문에 시스템에 부담을 주고 분석 효율이 떨어지는 문제가 있었다. 지티원(대표 이수용)은 자사의 데이터 흐름 분석 솔루션 '데이터 호크(DataHawk)'에 적용되는 '프로그램 정적 분석 그래프 데이터의 계층적...]]></description>
+		</item>
 		<item>
 			<title>AI·SW마에스트로 새 출발 첫해, 실전형 AI·SW 인재 274명 배출</title>
 			<link>https://www.etnews.com/20261211000016</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 10 Dec 2026 18:21:01 +0900</pubDate>
 			<description><![CDATA[개인정보보호위원회가 중소기업과 공공기관의 개인정보 유출 예방을 위해 민간 보안 전문가와 함께 긴급 기술지원 체계를 11일부터 가동한다. 최근 개인정보 유출 사고가 잇따르자 지난달 27일 마련한 긴급대응 및 점검지원 체계의 후속 조치다. 올해 1~10월 개인정보 유출 신고 건수는 1019건으로 지난해 연간 신고 건수(447건)의 두 배를 넘어섰다. 지원 대상은 개인정보 보호조치에 어려움을 겪는 중소기업과 공공기관 등이다. 민간 전문가가 기관별 여...]]></description>
-		</item>
-		<item>
-			<title>국회 AI 미래전환, 국가AI전략위 찾아 입법·정책 협력 논의</title>
-			<link>https://www.etnews.com/20261210000499</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261210000499</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 10 Dec 2026 17:40:55 +0900</pubDate>
-			<description><![CDATA[국회의원연구단체 '국회 AI 미래전환'이 국가인공지능전략위원회를 찾아 '모두의 AI' 프로젝트를 비롯한 국가 인공지능(AI) 정책 현안을 공유하고 입법·정책 협력 방안을 논의했다. 임문영 더불어민주당 의원(광주 광산구을)을 비롯한 '국회 AI 미래전환' 소속 의원들은 10일 서울 중구 국가AI전략위원회를 방문해 국가 AI 정책 방향 등을 공유했다. 이날 간담회에는 하정우 국가AI전략위 부위원장을 비롯해 분과위원장·특별위장 등 운영위원들이 참석했...]]></description>
 		</item>
 	</channel>
 </rss>
