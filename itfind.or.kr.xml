@@ -4,8 +4,45 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Fri, 11 Dec 2026 07:03:10 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 12 Dec 2026 18:33:32 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>산업 AI, 기술을 넘어 현장으로 : 2026 산업 AI EXPO에서 읽은 산업 AX의 변화</title>
+			<link>https://www.pwc.com/kr/ko/insights/industry-focus/samilpwc_industrial-ai-expo2026-report.pdf</link>
+			<guid isPermaLink="true">https://www.pwc.com/kr/ko/insights/industry-focus/samilpwc_industrial-ai-expo2026-report.pdf</guid>
+			<author>삼일PwC</author>
+			<category>분석리포트</category>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅁ AI EXPO 현장에서 확인한 변화<br/><br/>o 행사 개요 Pain Point 중심의 구성 기술 탐색에서 업무 변화로 한국산업지능화협회가 주최한 2026 산업AI EXPO는 10월 21일부터 23일까지 일산 킨텍스에서 개최됐으며, 201개 기업이 430개 부스로 참가하고 26,629명의 참관객이 현장을 찾았습니다. 전시는 AI 인프라와 플랫폼에서 Embodied AI, Agentic AI, AI Orchestration에 이르기까지 산업AI 구현에 필요한 기술을 폭넓게 다뤘습니다. 함께 운영된 수출상담에서는 455건의 상담을 통해 상담금액 USD 184.4 million, 계약 추진액 USD 22.1 million이 집계되어, 기술 전시를 넘어 실제 사업 접점으로 확장되는 모습도 확인됐습니다]]></description>
+			<x-step-failed>fetch_detail</x-step-failed>
+		</item>
+		<item>
+			<title>글로벌 AI 인프라 확보 경쟁 : 주요국 핵심 사업 이행 현황 분석[The LENS 2026-14]</title>
+			<link>https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&amp;bcIdx=30268&amp;parentSeq=30268</link>
+			<guid isPermaLink="true">https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&amp;bcIdx=30268&amp;parentSeq=30268</guid>
+			<author>한국지능정보사회진흥원</author>
+			<category>분석리포트</category>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[[분석 목적]<br/> - ’24~’25년 주요국은 AI 경쟁의 축을 모델에서 인프라로 옮겨가며 컴퓨팅·전력·반도체를 아우르는 대형 정책과 사업을 잇달아 발표<br/> - 본 보고서는 ’24~’25년 주요국 AI 핵심 인프라 정책·사업의 이행 현황을 추적하고, 발표 당시 목표와 실제 이행 실적 등을 비교하여 정책적 시사점 도출<br/><br/>[분석 체계]<br/> - ①컴퓨팅 자원 확충·활용, ②부지·전력 기반 조성, ③핵심 기술·공급망으로 유형화하여 분야별로 비교·분석하고, 영역 전반의 정부·민간 역할 분담 방식 등을 검토<br/><br/>[분석 대상]<br/> - ①컴퓨팅 자원 확충·활용: (인도)IndiaAI 컴퓨팅 포털, (영국)AI 연구자원 확충, (미국)스타게이트 프로젝트, (프랑스)AI 캠퍼스, (아랍에미리트)스타게이트 UAE, (EU)AI 기가팩토리, (미국)국가 AI 컴퓨팅 인프라 민관협력 구축<br/> - ②부지·전력 기반 조성: (중국)동수서산·컴퓨팅-전력 협동 정책, (중국)컴퓨팅파워 상호연결 행동계획, (영국)AI 성장 거점, (미국)에너지부 부지 활용 AI 인프라 개발<br/> - ③핵심기술·공급망: (중국)반도체 자립 정책, (일본)Rapidus 2nm 생산·공적 지원<br/><br/>[분석 결과]<br/> - 주요국은 정부 직접투자와 민관협력을 병행하며, 컴퓨팅 자원 확충부터 부지·전력 기반 조성, 핵심 반도체 육성에 이르기까지 AI 인프라 전반의 확보를 추진<br/> · 컴퓨팅 자원: 신규 시설 구축과 민간 자원 활용으로 공급은 확대되었으나, 확보한 자원을 실제 이용과 활용 효율 개선으로 연결하는 것이 과제<br/> · 부지·전력: 데이터센터와 발전·송전 기반의 연계 개발이 확대되는 가운데, 전력 공급 시점과 비용이 시설 가동 규모와 속도를 좌우<br/> · 핵심 공급망: 첨단 제조 역량·양산 경쟁력 확보는 여전히 과제이나, 중국과 일본은 공적 투자 집중으로 국산화와 시범 생산에서 진전<br/> · 정부 역할: 직접투자, 민관 공동투자, 공공자산 제공 등을 사업 목적에 맞게 활용하여, 재정 부담과 사업 위험을 분담<br/><br/>[정책적 시사점]<br/> - 컴퓨팅 자원: 수요 특성에 따라 직접 구축과 민간 임차를 나누어 공급하고, 민관 협력 시 공공 이용 권한을 계약으로 확보하며, 실제 사용률 중심의 성과 관리 체계 마련<br/> - 부지·전력 기반: 기존 송전망과 유휴 부지를 우선 활용하고, 실제 전력망 연결 시점과 비용을 기준으로 시설 규모를 결정하며, 지역 이익공유를 사업 조건으로 반영<br/> - 핵심 기술·공급망: 성능이 검증된 영역부터 공공 수요를 국산 반도체에 단계적으로 연계하고, 고객사 확보와 민간 자본 참여를 공적 지원의 조건으로 설계<br/> - 정부 역할: 단계별 사업 위험을 기준으로 지원 수단을 선택하고, 거점 지정·투자 발표보다 전력 연결·정책금융·인허가 등 실행 지원에 정부 역할 집중]]></description>
+		</item>
+		<item>
+			<title>행동하는 AI 시대, 새로운 통제 기술의 부상 [ICT SPOT ISSUE(2026-11호)]</title>
+			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261211-000001</link>
+			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261211-000001</guid>
+			<author>정보통신기획평가원</author>
+			<category>정기간행물</category>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅁ AI 에이전트의 확산과 통제 문제의 부상<br/>ㅇ AI가 답변 생성을 넘어 외부 도구·시스템에 직접 접근해 업무를 수행하는 AI 에이전트로 진화하며, 안전관리 초점이 '출력물'에서 '행동'으로 이동<br/>ㅇ 오픈AI·앤트로픽 모델의 평가 환경 이탈·외부 침투, 호주 메디케어 포털 무단 접근 등 실제 통제 실패 사고가 잇따라 발생<br/>ㅇ 과제 완수 편향과 불완전한 격리가 결합한 데다 실시간 감시·주체 식별·사고 통보 체계가 없어, 사고 인지와 대응이 지연<br/><br/>ㅁ AI 에이전트 통제 기술 및 산업 동향<br/>ㅇ 모델 정렬부터 실행 통제, 실시간 감독, 사고 추적까지 전 단계에 걸친 통제 기술 발전<br/>- (모델 수준) 추론·도구 사용 과정 정렬, 중단 명령 수용성 확보, 출시 전 위험 역량 평가<br/>- (실행 통제) 에이전트별 고유 신원·최소 권한, 격리 실행환경, 고위험 행동 사전 승인<br/>- (실시간 감독) 독립 감독 모델 기반 맥락 분석과 즉시 중단·권한 회수<br/>- (식별·추적) 서명 기반 외부 인증, 위임 경로 검증, 종단간 사고 추적<br/>ㅇ 통제 기술이 다층 체계로 통합되며, AI 개발사·보안기업 간 플랫폼 경쟁으로 생태계 재편<br/><br/>ㅁ 국내외 AI 에이전트 안전관리 정책 동향<br/>ㅇ 주요국은 실제 사고를 계기로 기업 자율 관리에서 사고 보고·대응 의무화로 전환 중<br/>- (호주) 메다케어 사고 신속검토 권고 18개 수용, 사고 의무 보고·전담 규제기관 신설 추진<br/>- (미국) 백약관의 사고 즉시 공개 요구, 캘리포니아 SB 53의 중대 사고 15일 내 보고 의무화<br/>- (EU) AI법 제55조의 중대 사고 보고 의무 적용, 에이전트 사고 관련 첫 공식 정보 요청<br/>- (영국·중국) 도입·운영기관 중심의 사고 대응 법제화, 에이전트 전용 규범 마련<br/>ㅇ 국내는 「에이전틱 AI 제로트러스트 안내서」 발간, 에이전트 안전·신뢰 가이드라인 마련 등을 추진 중이나, R&D는 모델 입출력 검증 중심으로 실행 통제 기술은 보완 필요<br/><br/>ㅁ 결론 및 시사점<br/>ㅇ 모델 검증 중심에서 실행 전 과정의 행동 통제로 안전관리 패러다임 전환 필요<br/>ㅇ 단계별 실행 통제, 내부 해석 기반 탐지, 고위험 AI 검증 등 핵심기술 확보와 실제 업무 환경 실증, 국제표준 대응, 전문기관 간 사고 공조 체계 마련 필요
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/oOp_jNJ7mHZVg5uBfSR9de-0oGM2Dl5Gi8UmBQR9Gvs">file7261773842833785902-행동하는 AI 시대, 새로운 통제 기술의 부상 [ICT SPOT ISSUE(2026-11호)].pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
+			<x-step-done>itfind_fetch_attachment_head</x-step-done>
+		</item>
 		<item>
 			<title>2026년 국가별 ICT 진출환경 보고서_말레이시아</title>
 			<link>https://www.globalict.kr/country/country_list.do?menuCode=040100&amp;knwldNo=146052</link>
@@ -619,33 +656,6 @@
 			<category>분석리포트</category>
 			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[Part 1. 글로벌 정책·경영 환경 변화와 기업의 대응<br/>글로벌 정책지형의 변화와 경영환경의 불확실성이 확대되는 가운데, 주요 산업에 미치는 영향을 진단하고 변화하는 경영환경에 선제적으로 대응하기 위한 전략적 방향을 모색합니다.<br/><br/>Part 2. AI 토큰 경제의 부상과 기업의 수익성 관리 전략<br/>AI 토큰 사용량과 단가는 기업의 AI 운영비용과 수익성을 결정하는 핵심 변수로 부상하고 있습니다. 인프라별 총소유비용(TCO) 분석, 토큰 비용 최적화, 사업 가치 기반의 AI 손익관리를 중심으로 기업의 전략적 대응 방안을 살펴봅니다.<br/><br/>Part 3. 실질적 가치 창출 중심의 ESG 패러다임 전환<br/>규제 준수를 넘어 재무적 실익과 사업 가치 창출로 진화하는 ESG 경영의 새로운 방향을 조명합니다.]]></description>
-		</item>
-		<item>
-			<title>최근 북한 시장의 물가·환율 급등 배경과 시사점 [BOK 이슈노트 제2026-32호]</title>
-			<link>https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&amp;searchCnd=1&amp;searchKwd=&amp;depth2=201156&amp;depth3=200433&amp;depth=200433&amp;pageUnit=10&amp;pageIndex=1&amp;programType=newsData&amp;menuNo=200433&amp;oldMenuNo=200433</link>
-			<guid isPermaLink="true">https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&amp;searchCnd=1&amp;searchKwd=&amp;depth2=201156&amp;depth3=200433&amp;depth=200433&amp;pageUnit=10&amp;pageIndex=1&amp;programType=newsData&amp;menuNo=200433&amp;oldMenuNo=200433</guid>
-			<author>한국은행</author>
-			<category>분석리포트</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[1. 최근 북한 시장의 물가와 환율은 2024년 하반기부터 급등하여 2025년에는 각각 전년대비 63.1%, 119.9% 상승하였다. 특히 과거와 달리 물가와 환율의 변동률 격차가 크게 확대되는 한편, 상승 속도는 2002년 「7.1경제관리개선조치」 당시보다 느린 특징을 보인다.<br/><br/>2. 최근의 물가·환율 급등은 대규모 임금 인상에 따른 통화량 증가가 주된 요인으로 작용한 가운데, 시장공급 제약과 외화수급 불균형 등이 복합적으로 영향을 미친 결과로 해석된다. 2023년 말부터 시행된 것으로 알려진 임금 인상이 원화가치 하락을 초래한 가운데, 국가유통망 강화에 따른 시장공급 제약과 대중무역 회복 및 지방발전정책 추진에 따른 외화수요 확대 등이 물가·환율상승에 영향을 미친 것으로 보인다.<br/><br/>3. 이러한 변화의 배경에는 북한당국이 추진하는 경제관리체계 개편이 자리하고 있다. 북한당국은 상품유통에 대한 국가의 관리기능을 강화하는 한편, 시장가격과 괴리된 국정가격을 현실화하고 그에 따른 근로자들의 구매력 감소를 임금인상으로 보전하려 한 것으로 보인다. 특히 최근에 도입한 것으로 알려진 ‘기준가격’을 핵심으로 하는 새로운 가격체계는 시장가격을 일정 부분 수용하면서 국가의 가격관리 기능을 강화하려는 시도로 해석된다. 이는 국영 부문의 정상화를 도모한다는 점에서 7.1조치와 유사하지만, 기업의 자율성 확대와 금융결제수단의 발전 등으로 당시와는 다른 여건에서 추진되고 있다.]]></description>
-		</item>
-		<item>
-			<title>일본 경제산업성, 초상·음성 무단 사용에 대한 부정경쟁방지법 개정방안 구체화</title>
-			<link>https://www.kiip.re.kr/board/trend/view.do?bd_gb=trend&amp;bd_cd=1&amp;bd_item=0&amp;po_item_gb=&amp;po_no=24879</link>
-			<guid isPermaLink="true">https://www.kiip.re.kr/board/trend/view.do?bd_gb=trend&amp;bd_cd=1&amp;bd_item=0&amp;po_item_gb=&amp;po_no=24879</guid>
-			<author>한국지식재산연구원</author>
-			<category>분석리포트</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[o 2026년 11월 13일, 일본 경제산업성(METI)은 제32회 부정경쟁방지소위원회를 개최하고, 생성형 인공지능(AI) 등을 이용한 초상·음성 무단 사용에 대응하기 위한 부정경쟁방지법 개정방안을 논의함 <br/><br/>- (배경) 생성형 AI의 확산으로 타인의 초상·음성을 무단 활용하는 문제가 부각되면서, 기존 부정경쟁방지법상 보호 범위를 명확히 하고 새로운 규제 유형을 마련할 필요성이 제기되었으며 앞서 제31회 소위원회에서는 초상·음성을 상품 등 표시에 명시하고 새로운 부정경쟁 유형을 신설하는 방안을 검토한 바 있음<br/>- (주요내용) 이번 회의에서는 규제 대상 행위와 예외, 청구권자의 범위를 구체적으로 논의하는 가운데 경제산업성은 2012년 일본 최고재판소의 이른바 ‘핑크 레이디 사건’1) 판결을 참고하여 초상·음성의 고객흡인력을 이용하는 행위를 규제하는 방안을 제시하였으며, 주요내용은 다음과 같음]]></description>
-		</item>
-		<item>
-			<title>AI 동향과 이슈로 살펴보는 AI 시대에 꼭 알아야 할 핵심용어 2026</title>
-			<link>https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&amp;bcIdx=30245&amp;parentSeq=30245</link>
-			<guid isPermaLink="true">https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&amp;bcIdx=30245&amp;parentSeq=30245</guid>
-			<author>한국지능정보사회진흥원</author>
-			<category>분석리포트</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[[1장 수록 용어]<br/><br/>PART 1 모델·학습·데이터<br/><br/>AI 준비데이터 / 데이터중심 AI / 벡터 데이터베이스 / 개념 드리프트 / AI온톨로지 / AI 그라운딩 / 오픈웨이트 모델 / 장문맥모델 / 음성언어모델 / 확산언어모델 / 시각·언어·행동모델 / 복합 AI 시스템 / 체화 추론 / 근접정책최적화(PPO) / 머신 언러닝 / 모델 활성값 조정 / 재귀적 자기개선 / 프롬프트 캐싱<br/><br/>PART 2 에이전트·미들웨어<br/><br/>에이전트 실행체계 / 모델 라우팅 / 에이전트 도구검색 / 에이전트 도구 사용승인 / 컨텍스트 엔지니어링 / 컨텍스트 압축 / 프로그래밍 방식 도구호출 / 하위 에이전트 / 장기실행 에이전트 / 에이전트 상호운용성 / 에이전트 간 프로토콜 / 에이전트 관측가능성 / 에이전트 샌드박스<br/><br/>PART 3 보안·안전·평가<br/><br/>AI 모델평가 / 내부추론 모니터링 / 벤치마크 오염 / 데이터 드리프트 / AI 모델 능력은폐 / 모델 붕괴 / 포이즈닝 공격 / 브라우저 에이전트 보안 / 에이전트 신원·권한남용 / 에이전트 목표탈취 / 에이전트 연쇄장애 / 모델가중치 보안 / AI 공급망 보안 / AI 안전수준 / AI 안전표준 / AI 안전성 입증체계 / 배포 후 AI 시스템모니터링 / AI 사고보고 / AI 기만 / AI로 인한 실존적위험<br/><br/>PART 4 거버넌스·규제·신뢰<br/><br/>사람중심 AI도입 / 위험기반 AI규제 / 고영향 AI / 고위험 AI 시스템 / AI위험관리 프레임워크 / EU 범용AI 실천강령 / AI적합성 평가 / AI 규제샌드박스 / 알고리즘 영향평가 / 알고리즘 공정성 / 알고리즘 투명성 / AI생성콘텐츠 투명성 / 콘텐츠 자격증명 / AI 자재명세서 / AI데이터 거버넌스<br/><br/>PART 5 인프라·로보틱스·융합기술<br/><br/>AI컴퓨팅 인프라 / 네오클라우드 / 대규모 언어모델 서빙플랫폼 / 분리형추론서빙 / 추측디코딩 / 기밀컴퓨팅 / 다중 로봇 내비게이션 / 지능형 전신제어 / 뇌-컴퓨터 인터페이스 / 동작전이 / 휴머노이드 로봇<br/><br/>PART 6 서비스·산업·과학·경제<br/><br/>코딩 에이전트 / 앰비언트 임상기록 AI / 생성형 사용자 인터페이스 / 에이전틱 검색 / 생성형 엔진 최적화 / 대화형 AI광고 / 에이전틱 커머스 / 과학을 위한 AI / 디지털 노동 / 산업 AI / AI 탄소발자국]]></description>
 		</item>
 	</channel>
 </rss>
