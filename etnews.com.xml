@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 12 Dec 2026 11:31:03 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 12 Dec 2026 14:31:07 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>이름은 화성, 시선은 &apos;우주&apos;로…시, 지역 자동차 부품에 항공산업 날개도 모색</title>
+			<link>https://www.etnews.com/20261212000033</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261212000033</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 12 Dec 2026 14:02:33 +0900</pubDate>
+			<description><![CDATA[경기 화성특례시가 자동차 부품산업의 항공 분야 진출과 자체 위성 개발을 검토한다. 시는 지난 9일 동탄구청 대회의실에서 우주항공산업 추진단 제2차 회의를 열고 전기 수직이착륙기(eVTOL) 부품 공급망 참여와 인공지능(AI) 드론 캠퍼스 조성, 초소형위성 '화성샛(HwaseongSat)' 활용 방안을 논의했다고 12일 밝혔다. 강왕구 한국항공우주연구원 무인이동체사업단장은 전기차의 모터·배터리 등 부품 기술을 항공산업으로 확장하자고 제안했다. e...]]></description>
+		</item>
+		<item>
+			<title>앤트로픽, 러셀지수 편입…美 5개 주 재무당국 반대 이겨내</title>
+			<link>https://www.etnews.com/20261212000030</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261212000030</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 12 Dec 2026 12:06:23 +0900</pubDate>
+			<description><![CDATA[앤트로픽이 미국 주요 주가지수인 러셀1000에 편입됐다. 나스닥 상장 22일 만이다. 미국 5개 주 재무 책임자가 투자자 보호를 이유로 지수 편입 연기를 요청했지만 강행됐다. 글로벌 지수 산출기관 FTSE 러셀은 11일(현지시간) 미국 증시 장 마감 이후 앤트로픽을 러셀1000, 러셀 톱200, 러셀 스몰캡 컴플리트니스 지수에 편입했다. 변경된 지수는 14일 개장부터 적용된다. FTSE 러셀은 5월 도입한 신규 상장기업 신속 편입 규정을 적용했...]]></description>
+		</item>
 		<item>
 			<title>오픈AI, 24시간 작업·영상 이해하는 &apos;GPT-6.3 아스트라&apos; 공개</title>
 			<link>https://www.etnews.com/20261212000014</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 11 Dec 2026 22:41:21 +0900</pubDate>
 			<description><![CDATA[국가인공지능전략위원회가 11일 'AI가 앞당기는 암호 위협, 국가 양자보안 전략을 어떻게 다시 짤 것인가'를 주제로 세미나를 개최했다. 정부는 2035년까지 국가 암호체계를 양자내성암호(PQC)로 전환하는 '범국가 양자내성 암호체계 전환 종합 추진계획'을 추진 중이다. 지난달에는 국가기밀·핵심기반시설 등 중요시스템의 전환 목표를 2031년으로 4년 앞당기는 정책도 발표했다. PQC는 양자컴퓨터를 이용한 공격에도 안전성을 유지할 수 있도록 설계된...]]></description>
-		</item>
-		<item>
-			<title>강원대, AI·빅데이터 산학연구 성과 공유…지역 AX 생태계 구축 본격화</title>
-			<link>https://www.etnews.com/20261211000367</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000367</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 18:05:20 +0900</pubDate>
-			<description><![CDATA[강원대학교가 인공지능(AI)과 빅데이터를 활용한 지역산업 혁신 성과를 공유하고 기업 재직자 중심의 인재양성과 산학 공동연구를 연계한 강원형 인공지능 전환(AX) 생태계 구축에 나선다. 강원대학교(총장 정재연) 강원AX센터(센터장 손경호)는 10일 춘천 미래컨벤션에서 '2026년 하반기 지역지능화혁신인재양성사업 성과공유회'를 개최하고 올해 산학 공동연구와 재직자 인재양성 성과, 2027년 사업 추진 방향을 발표했다. 행사에서는 산학 공동연구와 인...]]></description>
-		</item>
-		<item>
-			<title>베슬AI, GPU 클러스터 장애 대응 AI 벤치마크 &apos;GC-벤치&apos; 공개</title>
-			<link>https://www.etnews.com/20261211000363</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000363</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 17:50:42 +0900</pubDate>
-			<description><![CDATA[베슬AI는 인공지능(AI) 에이전트의 그래픽처리장치(GPU) 클러스터 장애 대응 능력을 평가하는 벤치마크 'GC-벤치'를 개발했다고 11일 밝혔다. 장애 원인 분석부터 복구 조치, 결과 보고까지 GPU 인프라 운영 과정에서 AI 에이전트의 업무 수행 능력을 검증한다. GPU 클러스터는 여러 대의 GPU 서버를 연결해 AI 학습과 추론에 활용하는 인프라다. GC-벤치는 개별 GPU의 상태 점검을 넘어 GPU 클러스터 전반에서 발생하는 장애에 대응...]]></description>
 		</item>
 	</channel>
 </rss>
