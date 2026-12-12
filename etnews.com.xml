@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 12 Dec 2026 08:30:55 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 12 Dec 2026 11:31:03 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>오픈AI, 24시간 작업·영상 이해하는 &apos;GPT-6.3 아스트라&apos; 공개</title>
+			<link>https://www.etnews.com/20261212000014</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261212000014</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 12 Dec 2026 09:55:09 +0900</pubDate>
+			<description><![CDATA[오픈AI가 24시간 문제를 풀어내고 작업을 이어가는 'GPT-6.3 아스트라'를 12일 공개했다. 코딩·시각 디자인·전문 업무 성능이 강화되고 오디오와 영상까지 직접 이해하는 프런티어 인공지능(AI) 모델이다. 챗GPT·코덱스·API로 복잡한 소프트웨어(SW) 개발부터 하드웨어(HW) 설계, 콘텐츠 제작, 업무 분석까지 다양한 작업에 활용할 수 있다는 게 오픈AI 설명이다. GPT-6.3 아스트라는 난이도가 더 높은 작업을 처음부터 끝까지 수행...]]></description>
+		</item>
+		<item>
+			<title>제타큐브, 두바이 GITEX서 중동 AI 인프라 시장 공략</title>
+			<link>https://www.etnews.com/20261212000005</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261212000005</guid>
+			<author>정동수</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 12 Dec 2026 09:12:50 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 인프라 전문기업 제타큐브는 8일부터 11일까지 아랍에미리트(UAE) 두바이에서 열린 GITEX GLOBAL 2026에 참가해 NANODC와 SAI, 라피스 스튜디오 등 AI 인프라 제품군을 선보였다고 12일 밝혔다. 이번 기회로 제타큐브는 중동 시장 진출을 위한 사업 기회를 확보했다. 현지 데이터센터 구축 기업들로부터 초소형 AI 데이터센터 '나노디씨(NANODC)' 도입 요청을 받았으며, 중동 대형 서버 제조사와는 기업용 AI...]]></description>
+		</item>
+		<item>
+			<title>로봇도 &apos;24시간 근무&apos; 준비…배터리 자동교체 기술 개발 활발</title>
+			<link>https://www.etnews.com/20261211000242</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000242</guid>
+			<author>김명희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+			<description><![CDATA[로봇의 산업 현장 투입이 확대되면서 충전에 따른 작업 공백을 줄이기 위한 배터리 자동교체 기술 경쟁이 본격화하고 있다. 로봇이 스스로 배터리를 갈아 끼우는 등 연속 가동 능력을 확보하기 위한 개발이 잇따르고 있다. 11일 업계에 따르면 미국 공군은 지난 8일(현지시간) 로봇 전문기업 애실론과 815만7000달러 규모의 사족보행 로봇 배터리 자동교체 시스템 개발 계약을 체결했다. 애실론의 경비용 로봇 '드론독'은 임무를 마치면 전용 충전 시설인...]]></description>
+		</item>
 		<item>
 			<title>광명시, 기업 현장 애로부터 미래 성장까지 지원…기업SOS 최우수상</title>
 			<link>https://www.etnews.com/20261212000004</link>
@@ -68,33 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 11 Dec 2026 17:50:42 +0900</pubDate>
 			<description><![CDATA[베슬AI는 인공지능(AI) 에이전트의 그래픽처리장치(GPU) 클러스터 장애 대응 능력을 평가하는 벤치마크 'GC-벤치'를 개발했다고 11일 밝혔다. 장애 원인 분석부터 복구 조치, 결과 보고까지 GPU 인프라 운영 과정에서 AI 에이전트의 업무 수행 능력을 검증한다. GPU 클러스터는 여러 대의 GPU 서버를 연결해 AI 학습과 추론에 활용하는 인프라다. GC-벤치는 개별 GPU의 상태 점검을 넘어 GPU 클러스터 전반에서 발생하는 장애에 대응...]]></description>
-		</item>
-		<item>
-			<title>인핸스, AI 에이전트 운용체계 &apos;에이전트OS&apos; GS인증 1등급 획득</title>
-			<link>https://www.etnews.com/20261211000362</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000362</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 17:50:00 +0900</pubDate>
-			<description><![CDATA[인핸스는 인공지능(AI) 에이전트 운용체계(OS) '에이전트OS V1'이 한국정보통신기술협회(TTA)의 소프트웨어(SW) 품질 인증 'GS인증' 1등급을 받았다고 11일 밝혔다. GS인증은 SW 품질을 평가하는 국가 인증 제도로 실제 운영 환경과 유사한 시험 환경에서 기능 적합성, 성능 효율성, 신뢰성, 보안성 등을 종합 평가한다. 1등급은 GS인증 최고 등급이다. 에이전트OS는 여러 시스템에 흩어진 데이터를 연결하고 조직 데이터와 업무 규칙을...]]></description>
-		</item>
-		<item>
-			<title>포티투마루, 한국AI서비스학회서 공공·산업 AX 전략 제시</title>
-			<link>https://www.etnews.com/20261211000361</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000361</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 17:49:52 +0900</pubDate>
-			<description><![CDATA[포티투마루가 한국AI서비스학회에서 공공·산업 인공지능(AI) 전환(AX) 전략을 제시했다. 김동환 포티투마루 대표(한국AI서비스학회 LLM응용서비스 분과장)는 11일 서울 강남구 한국과학기술회관에서 열린 '한국AI서비스학회 학술대회·서비스강국코리아 그랜드콘퍼런스'에서 '거대언어모델(LLM) 기반 공공·산업 AX 혁신' 세션을 진행했다. 김 대표는 “대한민국이 AI G3를 넘어 AI 서비스 강국으로 도약하려면 원천 기술에 대한 연구개발(R&D)...]]></description>
-		</item>
-		<item>
-			<title>제논, 누적 매출 270억원 돌파…공모가 8000원 확정</title>
-			<link>https://www.etnews.com/20261211000360</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000360</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 11 Dec 2026 17:49:41 +0900</pubDate>
-			<description><![CDATA[제논이 코스닥 상장을 위한 공모가를 주당 8000원으로 확정했다. 제논은 지난 3일부터 9일까지 국내외 기관투자자를 대상으로 수요예측을 진행한 결과 국내외 431개 기관이 참여해 65.5대 1의 경쟁률을 기록했다고 11일 밝혔다. 확정 공모가 기준으로 총 공모 금액은 140억8000만원, 상장 후 예상 시가총액은 1111억8000만원이다. 이날 정정 제출한 제논 증권신고서에 따르면 올해 1~11월 누적 매출액은 한국채택국제회계기준(K-IFRS)...]]></description>
 		</item>
 	</channel>
 </rss>
