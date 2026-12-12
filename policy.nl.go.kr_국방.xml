@@ -4,7 +4,7 @@
 		<title>정책정보포털</title>
 		<link>https://policy.nl.go.kr/pages/trend/newest.jsp?bbsSe=5&amp;brmCode1=0005</link>
 		<description>정책정보포털</description>
-		<lastBuildDate>Sat, 12 Dec 2026 09:39:21 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 12 Dec 2026 09:49:35 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>유도무기 ASRP 결과의 창정비 연계 적용에 관한 연구</title>
@@ -12,20 +12,49 @@
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385839</guid>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 09:37:35 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385839&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110231198341_0_cover.jpg&amp;orgName=" alt="유도무기 ASRP 결과의 창정비 연계 적용에 관한 연구 표지"/>
-<ul>
-	<li> <strong>수록잡지:</strong> 국방품질연구논집(JDQS), 제8권 제1호</li>
-	<li> <strong>발행처:</strong> 국방기술품질원</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 일반자료</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 전력유지</li>
-	<li> <strong>소개:</strong> 장기 저장 유도무기의 저장신뢰성평가(ASRP) 결과를 창정비와 연계해 적용하는 방안을 연구한 논문이다.</li>
-	<li>
-		<div><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355049">첨부파일 출처</a></div>
-	</li>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
+			<pubDate>Sat, 12 Dec 2026 09:47:51 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385839&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110231198341_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="유도무기 ASRP 결과의 창정비 연계 적용에 관한 연구 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">수록잡지</strong>
+								<p class="txt">
+									국방품질연구논집(JDQS), 제8권 제1호</p>
+							</li>
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									국방기술품질원 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									일반자료 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 전력유지</p>
+							</li>
+						<li class="desc clearfix">
+								<strong class="tit">소개</strong>
+								<p class="txt">
+									장기 저장 유도무기의 저장신뢰성평가(ASRP) 결과를 창정비와 연계해 적용하는 방안을 연구한 논문이다.
+ </p>
+								<button type="button" class="btn_more">더보기</button>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355049" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>우리나라 무기체계를 위한 통합체계지원(IPS) 지원정보체계(Computer Resources) 요소의 강화 전략</title>
@@ -33,20 +62,49 @@
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385837</guid>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 09:37:34 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385837&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110229558721_0_cover.jpg&amp;orgName=" alt="우리나라 무기체계를 위한 통합체계지원(IPS) 지원정보체계(Computer Resources) 요소의 강화 전략 표지"/>
-<ul>
-	<li> <strong>수록잡지:</strong> 국방품질연구논집(JDQS), 제8권 제1호</li>
-	<li> <strong>발행처:</strong> 국방기술품질원</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 일반자료</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 전력유지</li>
-	<li> <strong>소개:</strong> 무기체계 통합체계지원(IPS)의 지원정보체계(Computer Resources) 요소를 강화하기 위한 전략을 제시한 논문이다.</li>
-	<li>
-		<div><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355045">첨부파일 출처</a></div>
-	</li>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
+			<pubDate>Sat, 12 Dec 2026 09:47:50 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385837&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110229558721_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="우리나라 무기체계를 위한 통합체계지원(IPS) 지원정보체계(Computer Resources) 요소의 강화 전략 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">수록잡지</strong>
+								<p class="txt">
+									국방품질연구논집(JDQS), 제8권 제1호</p>
+							</li>
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									국방기술품질원 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									일반자료 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 전력유지</p>
+							</li>
+						<li class="desc clearfix">
+								<strong class="tit">소개</strong>
+								<p class="txt">
+									무기체계 통합체계지원(IPS)의 지원정보체계(Computer Resources) 요소를 강화하기 위한 전략을 제시한 논문이다.
+ </p>
+								<button type="button" class="btn_more">더보기</button>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355045" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>미래전을 대비한 전쟁지속역량 강화 방안 연구: 물자동원 분야 혁신을 중심으로</title>
@@ -54,78 +112,138 @@
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385828</guid>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 09:37:30 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385828&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110226113811_0_cover.jpg&amp;orgName=" alt="미래전을 대비한 전쟁지속역량 강화 방안 연구: 물자동원 분야 혁신을 중심으로 표지"/>
-<ul>
-	<li> <strong>수록잡지:</strong> 국방정책연구, 제42권 제1호</li>
-	<li> <strong>발행처:</strong> 한국국방연구원</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 일반자료</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 전력유지</li>
-	<li> <strong>소개:</strong> 미래전에 대비해 물자동원 분야 혁신을 중심으로 전쟁지속역량 강화 방안을 제시한 논문이다.</li>
-	<li>
-		<div><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003326314">첨부파일 출처</a></div>
-	</li>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
+			<pubDate>Sat, 12 Dec 2026 09:47:46 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385828&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110226113811_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="미래전을 대비한 전쟁지속역량 강화 방안 연구: 물자동원 분야 혁신을 중심으로 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">수록잡지</strong>
+								<p class="txt">
+									국방정책연구, 제42권 제1호</p>
+							</li>
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									한국국방연구원 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									일반자료 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 전력유지</p>
+							</li>
+						<li class="desc clearfix">
+								<strong class="tit">소개</strong>
+								<p class="txt">
+									미래전에 대비해 물자동원 분야 혁신을 중심으로 전쟁지속역량 강화 방안을 제시한 논문이다.
+ </p>
+								<button type="button" class="btn_more">더보기</button>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003326314" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385143</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385143</guid>
-			<author>차정미</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선</category>
-			<pubDate>Sat, 12 Dec 2026 09:20:51 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385143&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612101236021161_0_cover.jpg&amp;orgName=" alt="그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합 표지"/>
-<ul>
-	<li> <strong>발행처:</strong> 국회미래연구원</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 보고서</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 방위력 개선</li>
-	<li> <strong>소개:</strong> 미·중 양국의 미래전 대비와 민군융합 기반 국방AX 전략을 분석하고, 전략적 과제를 제시한 보고서이다.</li>
-	<li>
-		<div><a href="https://www.nafi.re.kr/home/kor/board.do?menuPos=9&amp;act=detail&amp;idx=4272&amp;sortTarget=&amp;sortType=&amp;searchValue1=0&amp;searchKeyword=&amp;pageIndex=1">첨부파일 출처</a></div>
-	</li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=212830&amp;fileSn=0">그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
+			<pubDate>Sat, 12 Dec 2026 09:31:07 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385143&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612101236021161_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									국회미래연구원 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									보고서 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 방위력 개선</p>
+							</li>
+						<li class="desc clearfix">
+								<strong class="tit">소개</strong>
+								<p class="txt">
+									미·중 양국의 미래전 대비와 민군융합 기반 국방AX 전략을 분석하고, 전략적 과제를 제시한 보고서이다.
+ </p>
+								<button type="button" class="btn_more">더보기</button>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://www.nafi.re.kr/home/kor/board.do?menuPos=9&amp;act=detail&amp;idx=4272&amp;sortTarget=&amp;sortType=&amp;searchValue1=0&amp;searchKeyword=&amp;pageIndex=1" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>택티컬 버블, 우리 군은 어떻게 구현할 것인가?</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384366</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384366</guid>
-			<author>고현호</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선, 통신 &gt; 방송통신</category>
-			<pubDate>Sat, 12 Dec 2026 09:20:49 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384366&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091041353351_0_cover.jpg&amp;orgName=" alt="택티컬 버블, 우리 군은 어떻게 구현할 것인가? 표지"/>
-<ul>
-	<li> <strong>수록잡지:</strong> 국방논단, 제2116호</li>
-	<li> <strong>발행처:</strong> 한국국방연구원</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 발간자료</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 방위력 개선, 통신 &gt; 방송통신</li>
-	<li>
-		<div><a href="https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODImZGVwdGg9MyZsYW5nPWty">첨부파일 출처</a></div>
-	</li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=212250&amp;fileSn=0">택티컬 버블, 우리 군은 어떻게 구현할 것인가?</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
+			<pubDate>Sat, 12 Dec 2026 09:31:05 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384366&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091041353351_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="택티컬 버블, 우리 군은 어떻게 구현할 것인가? 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">수록잡지</strong>
+								<p class="txt">
+									국방논단, 제2116호 </p>
+							</li>
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									한국국방연구원 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									발간자료 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 방위력 개선, 통신
+			     			 			&gt; 방송통신</p>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODImZGVwdGg9MyZsYW5nPWty" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>드론 신속 전력화를 위한 외국 제도 분석과 시사점</title>
@@ -133,27 +251,52 @@
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384357</guid>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선, 산업·통상·중소기업 &gt; 산업진흥·고도화</category>
-			<pubDate>Sat, 12 Dec 2026 09:20:48 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384357&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091033162051_0_cover.jpg&amp;orgName=" alt="드론 신속 전력화를 위한 외국 제도 분석과 시사점 표지"/>
-<ul>
-	<li> <strong>수록잡지:</strong> 국방논단, 제2117호</li>
-	<li> <strong>발행처:</strong> 한국국방연구원</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 발간자료</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 방위력 개선, 산업·통상·중소기업 &gt; 산업진흥·고도화</li>
-	<li>
-		<div><a href="https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODMmZGVwdGg9MyZsYW5nPWty">첨부파일 출처</a></div>
-	</li>
-</ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
+			<pubDate>Sat, 12 Dec 2026 09:31:04 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384357&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091033162051_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="드론 신속 전력화를 위한 외국 제도 분석과 시사점 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">수록잡지</strong>
+								<p class="txt">
+									국방논단, 제2117호 </p>
+							</li>
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									한국국방연구원 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									발간자료 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 방위력 개선, 산업·통상·중소기업
+			     			 			&gt; 산업진흥·고도화</p>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODMmZGVwdGg9MyZsYW5nPWty" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>현대 전장에서의 AI 활용 실태와 안보적 시사점 : LLM 기반 에이전트의 위험성과 안전한 운용 방안</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384349</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384349</guid>
+			<author>채지훈</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선, 국방 &gt; 병력운영</category>
-			<pubDate>Sat, 12 Dec 2026 09:20:47 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:31:03 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384349&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091028404291_0_cover.jpg&amp;orgName=" alt="현대 전장에서의 AI 활용 실태와 안보적 시사점 : LLM 기반 에이전트의 위험성과 안전한 운용 방안 표지"/>
 <ul>
 	<li> <strong>수록잡지:</strong> 국방논단, 제2119호</li>
@@ -166,6 +309,7 @@
 	</li>
 </ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
 		</item>
 		<item>
 			<title>2026년도 군인복무기본정책 시행계획</title>
@@ -173,27 +317,44 @@
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384343</guid>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 09:20:46 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384343&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091019057241_0_cover.jpg&amp;orgName=" alt="2026년도 군인복무기본정책 시행계획 표지"/>
-<ul>
-	<li> <strong>발행처:</strong> 국방부</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 정책자료</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 전력유지</li>
-	<li> <strong>소개:</strong> 국방부가 2026년도 군인 복무 관련 기본정책의 세부 추진계획을 정리한 시행계획이다.</li>
-	<li>
-		<div><a href="https://mnd.go.kr/bbs/mnd/12201224/I_13090674/download.do">첨부파일 출처</a></div>
-	</li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=212231&amp;fileSn=0">2026년도 군인복무기본정책 시행계획</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
+			<pubDate>Sat, 12 Dec 2026 09:31:02 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384343&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091019057241_0_cover.jpg&amp;orgName=" onerror="this.src='https://policy.nl.go.kr/common/images/book_cover_5.png';" alt="2026년도 군인복무기본정책 시행계획 표지"><ul class="list_bull keycolor">
+						<li>
+								<strong class="tit">발행처</strong>
+								<p class="txt">
+									국방부 </p>
+							</li>
+						<li>
+								<strong class="tit">발행연도</strong>
+								<p class="txt">
+									2026 </p>
+							</li>
+						<li>
+								<strong class="tit">유형</strong>
+								<p class="txt">
+									정책자료 </p>
+							</li>
+						<li>
+								<strong class="tit">분류(BRM)</strong>
+								<p class="txt">
+									국방
+			     			 			&gt; 전력유지</p>
+							</li>
+						<li class="desc clearfix">
+								<strong class="tit">소개</strong>
+								<p class="txt">
+									국방부가 2026년도 군인 복무 관련 기본정책의 세부 추진계획을 정리한 시행계획이다.
+ </p>
+								<button type="button" class="btn_more">더보기</button>
+							</li>
+						<li>
+								<strong class="tit">출처</strong>
+								<p class="txt">
+									</p><div><a href="https://mnd.go.kr/bbs/mnd/12201224/I_13090674/download.do" target="_blank">첨부파일 출처</a></div>
+			<p></p>
+							</li>
+						</ul>]]></description>
+			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 	</channel>
 </rss>
