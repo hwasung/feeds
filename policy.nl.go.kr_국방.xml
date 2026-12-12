@@ -4,16 +4,15 @@
 		<title>정책정보포털</title>
 		<link>https://policy.nl.go.kr/pages/trend/newest.jsp?bbsSe=5&amp;brmCode1=0005</link>
 		<description>정책정보포털</description>
-		<lastBuildDate>Sat, 12 Dec 2026 09:32:40 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 12 Dec 2026 09:36:14 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>유도무기 ASRP 결과의 창정비 연계 적용에 관한 연구</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385839</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385839</guid>
-			<author>김영현, 홍성돈, 한성재, 김철수, 박순우</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 09:31:01 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:34:31 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385839&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110231198341_0_cover.jpg&amp;orgName=" alt="유도무기 ASRP 결과의 창정비 연계 적용에 관한 연구 표지"/>
 <ul>
 	<li> <strong>수록잡지:</strong> 국방품질연구논집(JDQS), 제8권 제1호</li>
@@ -25,24 +24,17 @@
 	<li>
 		<div><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355049">첨부파일 출처</a></div>
 	</li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=213294&amp;fileSn=0">유도무기 ASRP 결과의 창정비 연계 적용에 관한 연구</a></li>
-	</ul>
-</div>]]></description>
+</ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
 		</item>
 		<item>
 			<title>우리나라 무기체계를 위한 통합체계지원(IPS) 지원정보체계(Computer Resources) 요소의 강화 전략</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385837</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385837</guid>
+			<author>박윤규, 김상부, 배인화</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 09:31:00 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:34:30 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385837&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110229558721_0_cover.jpg&amp;orgName=" alt="우리나라 무기체계를 위한 통합체계지원(IPS) 지원정보체계(Computer Resources) 요소의 강화 전략 표지"/>
 <ul>
 	<li> <strong>수록잡지:</strong> 국방품질연구논집(JDQS), 제8권 제1호</li>
@@ -54,8 +46,16 @@
 	<li>
 		<div><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355045">첨부파일 출처</a></div>
 	</li>
-</ul>]]></description>
+</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=213293&amp;fileSn=0">우리나라 무기체계를 위한 통합체계지원(IPS) 지원정보체계(Computer Resources) 요소의 강화 전략</a></li>
+	</ul>
+</div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
 		</item>
 		<item>
 			<title>미래전을 대비한 전쟁지속역량 강화 방안 연구: 물자동원 분야 혁신을 중심으로</title>
@@ -64,7 +64,7 @@
 			<author>반정민</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 09:30:56 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:34:26 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385828&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612110226113811_0_cover.jpg&amp;orgName=" alt="미래전을 대비한 전쟁지속역량 강화 방안 연구: 물자동원 분야 혁신을 중심으로 표지"/>
 <ul>
 	<li> <strong>수록잡지:</strong> 국방정책연구, 제42권 제1호</li>
@@ -94,7 +94,7 @@
 			<author>차정미</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선</category>
-			<pubDate>Sat, 12 Dec 2026 09:14:17 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:17:47 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385143&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612101236021161_0_cover.jpg&amp;orgName=" alt="그들은 미래 전쟁을 어떻게 대비하고 있는가 - 미국의 민간기술우선(commercial first) vs. 중국의 당주도 군민융합 표지"/>
 <ul>
 	<li> <strong>발행처:</strong> 국회미래연구원</li>
@@ -120,10 +120,9 @@
 			<title>택티컬 버블, 우리 군은 어떻게 구현할 것인가?</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384366</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384366</guid>
-			<author>고현호</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선, 통신 &gt; 방송통신</category>
-			<pubDate>Sat, 12 Dec 2026 09:14:15 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:17:45 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384366&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091041353351_0_cover.jpg&amp;orgName=" alt="택티컬 버블, 우리 군은 어떻게 구현할 것인가? 표지"/>
 <ul>
 	<li> <strong>수록잡지:</strong> 국방논단, 제2116호</li>
@@ -134,16 +133,8 @@
 	<li>
 		<div><a href="https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODImZGVwdGg9MyZsYW5nPWty">첨부파일 출처</a></div>
 	</li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=212250&amp;fileSn=0">택티컬 버블, 우리 군은 어떻게 구현할 것인가?</a></li>
-	</ul>
-</div>]]></description>
+</ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
 		</item>
 		<item>
 			<title>드론 신속 전력화를 위한 외국 제도 분석과 시사점</title>
@@ -152,7 +143,7 @@
 			<author>황인빈, 남기헌</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선, 산업·통상·중소기업 &gt; 산업진흥·고도화</category>
-			<pubDate>Sat, 12 Dec 2026 09:14:14 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:17:44 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384357&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091033162051_0_cover.jpg&amp;orgName=" alt="드론 신속 전력화를 위한 외국 제도 분석과 시사점 표지"/>
 <ul>
 	<li> <strong>수록잡지:</strong> 국방논단, 제2117호</li>
@@ -181,7 +172,7 @@
 			<author>채지훈</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선, 국방 &gt; 병력운영</category>
-			<pubDate>Sat, 12 Dec 2026 09:14:13 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:17:43 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384349&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091028404291_0_cover.jpg&amp;orgName=" alt="현대 전장에서의 AI 활용 실태와 안보적 시사점 : LLM 기반 에이전트의 위험성과 안전한 운용 방안 표지"/>
 <ul>
 	<li> <strong>수록잡지:</strong> 국방논단, 제2119호</li>
@@ -209,7 +200,7 @@
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384343</guid>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 09:14:12 +0900</pubDate>
+			<pubDate>Sat, 12 Dec 2026 09:17:42 +0900</pubDate>
 			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384343&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091019057241_0_cover.jpg&amp;orgName=" alt="2026년도 군인복무기본정책 시행계획 표지"/>
 <ul>
 	<li> <strong>발행처:</strong> 국방부</li>
