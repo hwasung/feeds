@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Sat, 12 Dec 2026 20:31:21 +0900</lastBuildDate>
+		<lastBuildDate>Sun, 13 Dec 2026 11:31:24 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>해커는 못 잡고 기업만 때리나…&apos;과징금 만능주의&apos;의 함정 [김현아의 IT세상읽기] - 이데일리</title>
+			<link>https://www.edaily.co.kr/News/Read?newsId=01134886645678192</link>
+			<guid isPermaLink="true">https://www.edaily.co.kr/News/Read?newsId=01134886645678192</guid>
+			<category>김승주 교수</category>
+			<pubDate>Sun, 13 Dec 2026 09:16:01 +0900</pubDate>
+			<description><![CDATA[<b>김승주</b> 고려대 정보보호대학원 교수는 최근 페이스북에 <b>보안</b> 현장의 ... <b>보안</b> 투자 액수뿐 아니라 평소 <b>보안</b> 체계 운영과 취약점 조치, 피해 확산&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>AI가 암호체계 흔든다…국가AI전략위, 양자보안 대응 논의 - 지디넷코리아</title>
 			<link>https://zdnet.co.kr/view/?no=20261211161455</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Fri, 27 Nov 2026 23:58:12 +0900</pubDate>
 			<description><![CDATA[... <b>김승주</b> 고려대학교 정보보호대학원 교수가 기조연설을 한다. 지능화하는 사이버위협 환경에서 <b>보안</b>의 기본 원칙과 대응 역량의 중요성을 강조한다. 이어&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>[신간] 보안에 돈을 쓰고도 왜 뚫릴까…김홍선의 &apos;뚫려도 털리지 않는 회사&apos; - 데일리시큐</title>
-			<link>https://www.dailysecu.com/news/articleView.html?idxno=209783</link>
-			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=209783</guid>
-			<category>김승주 교수</category>
-			<pubDate>Fri, 27 Nov 2026 08:36:46 +0900</pubDate>
-			<description><![CDATA[<b>보안</b>기업 대표로 20년, 은행 CISO로 10년…공격을 막고 고객 정보를 지켜온 ... <b>김승주</b> 고려대 정보보호대학원 교수는 “<b>보안</b> 제품과 인증을 갖추고도 왜&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
