@@ -4,8 +4,47 @@
 		<title>시큐리티팩트</title>
 		<link>https://www.securityfact.co.kr</link>
 		<description>시큐리티팩트</description>
-		<lastBuildDate>Fri, 11 Dec 2026 17:32:10 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 08:32:01 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>안두릴, 공격헬기에도 무인 전투 동료 붙인다… 영국서 개발사업 수주</title>
+			<link>https://www.securityfact.co.kr/news/view.php?no=8221</link>
+			<guid isPermaLink="true">https://www.securityfact.co.kr/news/view.php?no=8221</guid>
+			<author>sc.minugi@gmail.com 최미옥 기자</author>
+			<category>방산기업</category>
+			<category>20140925141337_5787</category>
+			<pubDate>Mon, 14 Dec 2026 07:51:31 +0900</pubDate>
+			<description><![CDATA[<div>
+	<figure>
+		<img src="https://securityfact.co.kr/data/tmp/2612/20261214074633_f6916be6.jpg" alt="안두릴이 미국 공군의 협력 전투 항공기(CCA) 사업을 위해 개발한 YFQ-44A 퓨리(Fury). 출처=안두릴.jpg"/>
+		<figcaption>안두릴이 미국 공군의 협력 전투 항공기(CCA) 사업을 위해 개발한 YFQ-44A 퓨리(Fury). 출처=안두릴</figcaption>
+	</figure>
+</div>
+<p>[시큐리티팩트=최미옥 기자] 미국 신흥 방산기업 안두릴이 영국 육군의 아파치 공격헬기와 함께 정찰, 표적 탐지, 공격, 전자전 등의 임무를 수행할 자율 전투 드론을 개발한다.</p>
+<p>13일(현지시각) 튀르키예 방산 전문매체 인벤테르 메디아(Envanter Medya) 보도에 따르면, 영국 국방부는 '프로젝트 닉스(NYX)'의 산업 파트너로 안두릴의 영국 법인인 안두릴 UK를 선정하고 2700만 파운드(약 460억 원) 규모의 계약을 체결했다고 발표했다.</p>
+<p>이번 계약에는 무인 항공기 시제품과 아파치 헬기의 연계 운용을 위한 자율 운용 소프트웨어 개발이 포함됐다. 무인 항공기가 아파치 헬기 승무원을 지원하는 충실한 동료(Loyal Wingman) 역할을 수행하도록 하는 것이 사업의 핵심이다.</p>
+<p>안두릴은 무인 항공기의 핵심 운용 소프트웨어로 자체 개발한 '래티스(Lattice)'를 적용한다. 래티스는 여러 센서와 무인체계에서 수집한 정보를 통합하고 운용자가 복수의 무인체계에 임무를 부여할 수 있도록 지원하는 소프트웨어다. 아파치 헬기 조종사는 무인 항공기를 일일이 직접 조종하지 않고도 임무를 부여하고 무인 항공기가 수집한 정보를 전달받을 수 있다.</p>
+<p>영국에서 개발된 '임무 자율화(Mission Autonomy) 기술'도 적용된다. 무인 항공기가 유인 항공기와 협력하면서 비행 중 변화하는 작전 상황에 대응하도록 지원하는 기술이다.</p>
+<p>영국 국방부는 자율 무인 항공기가 정찰과 표적 탐지뿐 아니라 공격 및 전자전 임무도 수행할 수 있다고 설명했다. 다만 무기 사용으로 이어지는 모든 결정은 인간이 내린다는 원칙을 명시했다. 무인 항공기의 구체적인 명칭과 제원은 공개되지 않았다.</p>
+<div>
+	<figure>
+		<img src="https://securityfact.co.kr/data/tmp/2612/20261214075003_41a49556.jpg" alt="영국 육군 항공대의 AH-64E 아파치 공격헬기. 출처=영국 국방부·Danny Houghton.jpg"/>
+		<figcaption>영국 육군 항공대의 AH-64E 아파치 공격헬기. 출처=영국 국방부·Danny Houghton</figcaption>
+	</figure>
+</div>
+<h3>BAE시스템즈 등 7개 기업 경쟁 거쳐 시제품 개발사 선정</h3>
+<p>프로젝트 닉스의 사업자 선정 절차는 2025년 시작됐다. 영국 국방부는 올해 1월 안두릴, BAE시스템즈, 레오나르도, 록히드마틴 UK, 시오스 에어로스페이스, 테케버, 탈레스 등 7개 기업을 후보로 선정했다.</p>
+<p>지난 5월에는 안두릴, BAE시스템즈, 테케버, 탈레스 등 4개 기업으로 후보를 압축했다. 영국 국방부는 이들 기업에 총 1000만 파운드(약 171억 원)를 투입해 각 기업이 제안한 무인 항공기 설계를 평가하기로 했다. 기업별 지원 금액은 공개되지 않았다.</p>
+<p>안두릴은 이번 경쟁을 거쳐 시제품 개발사업을 확보했다. 나머지 3개 기업에 대한 후속 계약 여부는 공개되지 않았다.</p>
+<p>2017년 설립된 안두릴은 인공지능(AI) 기반 소프트웨어와 자율 무인체계를 개발하는 미국 방산기업이다. 미국 공군의 협력 전투 항공기(CCA) 개발사업에도 참여하고 있다.</p>
+<p>영국 국방부는 프로젝트 닉스의 참여 자격을 영국에 등록된 기업으로 제한했다. 정부 자금이 지원되는 작업의 90% 이상을 영국 내에서 수행하도록 하는 조건도 부과했다.</p>
+<h3>프로젝트 닉스에 2억 2000만 파운드 예산 배정</h3>
+<p>영국 정부는 국방투자계획을 통해 프로젝트 닉스에 2억 2000만 파운드(약 3770억 원)의 예산을 배정했다. 안두릴이 이번에 확보한 계약은 전체 사업 가운데 시제품과 자율 운용 소프트웨어를 개발하는 단계로, 양산 계약은 아니다.</p>
+<p>영국 정부는 국방투자계획에서 향후 4년간 군 전반의 자율 운용 능력 강화를 위해 50억 파운드(약 8조 5600억 원)를 투입하기로 했다. 프로젝트 닉스 예산이 이 금액에 포함되는지는 공개된 자료에서 확인되지 않았다.</p>
+<p>안두릴은 2027년 개발 기체를 공식 공개하고 스테드패스트 디펜더(Steadfast Defender) 훈련에서 영국 육군과 함께 시연할 계획이다.</p>
+<p>영국 국방부는 시제품 개발과 시연을 거쳐 2030년 자율 무인 항공기를 아파치 헬기와 함께 운용하는 것을 목표로 하고 있다. 구체적인 양산 규모와 확정된 배치 일정은 공개되지 않았다.</p>
+<p>* AI 활용 안내: 이 기사의 제작 과정에 생성형 AI를 활용했습니다.</p>]]></description>
+		</item>
 		<item>
 			<title>독일, 패트리엇 GEM-T 미사일 24억 유로 400발 구매 승인</title>
 			<link>https://www.securityfact.co.kr/news/view.php?no=8220</link>
@@ -486,72 +525,6 @@
 <p>이번 게란-5 정면 요격은 요격 드론의 속도만으로 고속 공격 드론에 대응하던 방식에서 AI 기반 자율비행과 정밀 유도 기술이 새로운 대안으로 부상하고 있음을 보여준다. 특히 고가의 지대공 미사일을 반복적으로 사용하는 방공 방식과 비교해 상대적으로 저렴한 요격 드론을 대량 운용할 수 있다면 방공 비용 부담을 줄이는 데도 기여할 수 있다.</p>
 <p>실제로 미하일로 드라파티 우크라이나군 총사령관은 6일(현지시간) 기자 간담회에서 우크라이나 방공망이 러시아의 제트엔진 추진 샤헤드형 공격 드론 가운데 최소 80%를 요격하고 있다고 밝혔다. 이와 별도로 F-16 전투기가 전체 제트엔진 드론의 약 40%를 격추하고 있다고 설명했다. 그는 러시아의 고속 드론에 대응하는 과정에서 지대공 미사일과 F-16·미그(MiG) 전투기에 탑재할 공대공 미사일 공급이 부족하다는 점도 지적했다.</p>
 <p>우크라이나가 공개한 이번 정면 요격 사례는 고속 제트엔진 드론에 대응하기 위한 방공 수단이 전투기와 미사일 중심에서 AI 기반 무인 요격 플랫폼으로 다변화하고 있음을 보여준다. 향후 고속 표적에 대한 요격 성공률과 대량 운용 능력이 AI 기반 요격체계의 실전 경쟁력을 가늠할 기준이 될 전망이다.</p>
-<p>※ AI 활용 안내: 이 기사의 제작 과정에 생성형 AI를 활용했습니다.</p>]]></description>
-		</item>
-		<item>
-			<title>[SF 포커스] 드론 49대를 단 한 번에 떨어뜨렸다…전장 판도 바꾸는 &apos;HPM&apos;의 정체</title>
-			<link>https://www.securityfact.co.kr/news/view.php?no=8211</link>
-			<guid isPermaLink="true">https://www.securityfact.co.kr/news/view.php?no=8211</guid>
-			<author>sbtm2epdl@gmail.com 강지현 기자</author>
-			<category>무기체계</category>
-			<category>20250407120846_2514</category>
-			<pubDate>Wed, 09 Dec 2026 11:36:58 +0900</pubDate>
-			<description><![CDATA[ 
-<div>
-	<figure>
-		<img src="https://www.securityfact.co.kr/data/tmp/2612/20261209112028_2ac3054d.jpg" alt="20261209 HPM.jpg"/>
-		<figcaption>HPM 조사 이미지/출처=아랍 디펜스</figcaption>
-	</figure>
-</div>
-<p>[시큐리티팩트=강지현 기자] 저비용 드론을 대량 투입하는 군집 공격이 현대전의 핵심 위협으로 부상하면서 고출력 마이크로파(HPM·High-Power Microwave) 기반 차세대 대드론 무기 개발 경쟁이 본격화하고 있다. 미사일이나 기관포로 표적을 개별 격추하는 대신 강력한 전자기 에너지를 방사해 다수의 드론 전자회로를 동시에 무력화하는 비운동에너지 무기다.</p>
-<p>특히 조종·항법 신호를 차단하는 기존 전파교란장비(재머)와 달리 드론 내부 전자장비 자체에 영향을 미칠 수 있어 광섬유 유도 드론이나 자율비행 드론 등 새로운 위협에 대응할 대안으로 주목받고 있다.</p>
-<div>
-	<figure>
-		<img src="https://imgnews.pstatic.net/image/001/2026/12/09/AKR20261209030800003_01_i_P4_20261209085818575.jpg?type=w860" alt="LIG D&amp;A, 미국 에피루스와 고출력 마이크로파 기술협력 MOU
-[LIG D&amp;A 제공. 재판매 및 DB 금지]"/>
-		<figcaption>LIG D&amp;A-미국 에피루스, 고출력 마이크로파 기술협력 MOU 체결/사진=LIG D&amp;A</figcaption>
-	</figure>
-</div>
-<p>LIG 디펜스&amp;에어로스페이스(LIG D&amp;A)는 9일 전날 개막한 대한민국 국제지상군방위산업전(K-DEX 2026)에서 미국 방산 기술기업 에피루스(Epirus)와 HPM 기술협력 양해각서(MOU)를 체결했다고 밝혔다. 양사는 LIG D&amp;A의 체계개발 역량과 에피루스의 HPM 기술을 결합해 군집 드론 등 미래 전장 위협에 대응할 솔루션을 모색할 계획이다.</p>
-<h3>통신 차단 넘어 전자회로 직접 무력화…군집·광섬유 드론 대응 강점</h3>
-<p>HPM은 고출력 마이크로파를 표적에 방사해 내부 전자회로에 과부하나 오작동을 유발하는 지향성 에너지 무기다. 기존 재머가 조종자와 드론 간 무선통신이나 위성항법(GPS) 신호 교란에 집중한다면 HPM은 표적 내부 전자시스템 자체를 겨냥한다.</p>
-<p>이 차이는 드론 운용 방식이 고도화되면서 더욱 부각되고 있다. 우크라이나 전쟁에서 실전 투입이 늘어난 광섬유 유도 드론은 유선 케이블로 조종 신호를 주고받아 무선 전파교란으로 막기 어렵다. 사전 입력 경로로 비행하는 자율비행 드론 역시 단순 통신 차단만으로는 무력화에 한계가 있다. HPM은 무선 링크에 의존하지 않는 표적에도 전자기 에너지를 직접 가할 수 있다는 점에서 차별화된다.</p>
-<p>군사적 효용성이 큰 이유는 군집 표적 동시 대응 능력이다. 요격미사일은 표적당 1발 이상의 탄약이 필요하지만 HPM은 일정 영역에 에너지를 방사해 복수 표적을 한 번에 제압할 수 있다. 탄약 소모가 없어 반복 교전 시 군수·재고 부담도 줄일 수 있다.</p>
-<p>다만 작전 운용상 리스크와 제약도 뚜렷하다. 드론의 전자파 차폐 수준과 조사 거리·출력에 따라 무력화 효과가 달라지며 전력 공급과 냉각 장치 등 초기 도입·유지 비용 부담이 크다. 무엇보다 고출력 전자기파가 아군의 통신망과 레이더 그리고 지휘통제(C5ISR) 센서와 아군 무인기까지 교란할 수 있어 엄격한 주파수·방사 구역 통제와 전자기 양립성 확보가 필수 과제로 꼽힌다.</p>
-<p>  <img src="https://www.securityfact.co.kr/data/tmp/2612/20261209112426_93841f30.png" alt="20261209 재머와 HPM 구분표.png"/></p>
-<h3>美 에피루스 49대 단일 조사 제압…영국도 RFDEW 실증 가속</h3>
-<p>글로벌 HPM 분야에서는 미국 에피루스가 선두권으로 평가된다. 주력 체계인 레오니다스(Leonidas)는 질화갈륨(GaN) 기반 고체소자 반도체와 소프트웨어 제어를 결합해 마이크로파 출력을 정밀 조절한다.</p>
-<div>
-	<figure>
-		<img src="https://images.openai.com/static-rsc-4/rBm_CWjq7SmQQ8Ofnc4yU_JdILMUlHQ5UPkY7XDjdooSLT5FTCHCAMmuNd_qJhXjS4QSCNHQSeT2J6mDIYYOhN-BOFUogN05sg_9p5VFLk07pLJ0QRTg6d2BvIQmOWyGQ3qx9FaVyX7Z8EM9S7GLfVS68_4__v8XCOK9NxaoOJlTUWuITi8s4tkTXG4bBdsN?purpose=fullsize" alt="High-power microwave system downs 49 drones in one shot – weaponized electromagnetic interference erases drone swarms en masse | Tom's Hardware"/>
-		<figcaption>에피루스의 HPM 무기 모습/사진=에피루스</figcaption>
-	</figure>
-</div>
-<p>에피루스는 2025년 8월 미국 인디애나주 캠프 애터버리 실사격 시험에서 표적 드론 61대를 모두 무력화했으며 이 가운데 49대의 군집 드론을 단 한 차례 조사로 제압했다. 이어 2025년 12월 미국 정부 시험시설 시연에서는 차량 탑재형 레오니다스로 광섬유 유도 드론 무력화에도 성공했다.</p>
-<div>
-	<figure>
-		<img src="https://ichef.bbci.co.uk/news/480/cpsprodpb/B244/production/_109163654_microwave.weapon.jpg.webp" alt="Raytheon The US Air Force has just taken delivery of Phaser, a microwave-based weapon from defence giant Raytheon."/>
-		<figcaption>레이시온의 HPM무기 '페이저' 모습/사진=레이시온</figcaption>
-	</figure>
-</div>
-<p>미국 군 당국의 도입 움직임도 빨라지고 있다. 에피루스는 2024년 5월 미 육군에 HPM 체계 4대를 인도한 데 이어 2025년 7월 차세대 간접화력방호능력 고출력 마이크로파(IFPC-HPM) 체계 2대 추가 계약을 체결했다. 2026년 10월에는 미 국방부의 기지 방어용 지향성 에너지 무기 시범사업에도 선정됐다. 미국은 이 밖에도 레이시온의 페이저(Phaser)와 미 공군연구소(AFRL)의 토르(THOR) 등을 통해 기지 방호용 HPM 전력화를 추진 중이다.</p>
-<div>
-	<figure>
-		<img src="https://www.navylookout.com/app/uploads/2024/12/RF-DEW-On-Army-truck-Thorney-Island.jpg"/>
-		<figcaption>영국 무선주파수 지향성 에너지 무기(RFDEW) 모습/출처=navylookout.com</figcaption>
-	</figure>
-</div>
-<p>영국 역시 무선주파수 지향성 에너지 무기(RFDEW·Radiofrequency Directed Energy Weapon) 개발에 속도를 내고 있다. 영국 국방부는 2025년 4월 실증시험에서 100대 이상의 드론을 추적·교전해 무력화했으며 두 개 군집에 대한 동시 대응도 검증했다. 최대 교전거리는 약 1㎞이며 발사당 에너지 비용은 약 10펜스 수준으로 추산됐다.</p>
-<div>
-	<figure>
-		<img src="https://images.openai.com/static-rsc-4/HzgiXNIYbM2vZ2gAMQtYRZ6hoO0O_X86pYm99LF9BTTE_JvdfSBBmJDC8dw2VSiukFZ-z7iXZ4LrA00JdJceJr5rFM6AUUmASjtpEgzjRJsz270Vbn4TdvnYpZYfQotOwkEEEYRjSet5s-AeR7YPx_QWrZSWYwo2C8p3VnIAc2ckhLOFn0jrEdSJ46lhmLSa?purpose=fullsize" alt="News - LIG Defense&amp;Aerospace"/>
-		<figcaption>K-DEX 2026의 전시장 모습/사진=LIG D&amp;A</figcaption>
-	</figure>
-</div>
-<h3>LIG D&amp;A L-GaN 공개 및 해외 협력…기술 실증·보안 통제가 과제</h3>
-<p>LIG D&amp;A도 K-DEX 2026에서 자체 개발한 군집 드론 대응용 L-GaN HPM을 공개했다. 질화갈륨(GaN) 화합물 반도체는 고전력 밀도와 고주파 특성이 뛰어나 차세대 레이더와 전자전 장비의 핵심 소재로 쓰인다. 다만 L-GaN HPM의 구체적 출력과 유효 사거리 등 세부 제원은 공개되지 않았다.</p>
-<p>회사는 전파교란장비와 레이저 그리고 원격사격통제체계(RCWS)를 결합한 인공지능(AI) 기반 복합 대드론체계 L-BEAM+도 함께 선보였다. 재머의 신호 교란과 레이저의 정밀 물리 타격 그리고 HPM의 광역 전자회로 무력화를 작전 환경에 맞게 조합하겠다는 구상이다. 미국 의회예산처(CBO) 역시 2025년 보고서에서 단일 체계로는 모든 소형 무인기 위협을 차단하기 어렵다며 다층 방어체계 구축의 필요성을 강조했다.</p>
-<p>에피루스와의 이번 MOU는 국내 HPM 개발 역량에 해외 실증 경험을 접목할 발판으로 평가된다. 그러나 현 단계에서 기술이전이나 공동생산 또는 체계개발이 확정된 것은 아니다. 향후 국내 군 신속시범사업 진입을 통한 실전 성능 검증과 함께 한미 방산 기술협력 과정에서의 보안·수출통제 관리와 아군 전자전 환경과의 간섭 해소 여부가 실질적인 전력화의 관건이 될 전망이다.</p>
 <p>※ AI 활용 안내: 이 기사의 제작 과정에 생성형 AI를 활용했습니다.</p>]]></description>
 		</item>
 	</channel>
