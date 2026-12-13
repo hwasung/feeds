@@ -4,8 +4,24 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sun, 13 Dec 2026 17:30:55 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 06:30:53 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[테크차이나] 반품된 재킷 한 벌, 中 직구 두 번째 거래</title>
+			<link>https://www.etnews.com/20261211000091</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000091</guid>
+			<category>오피니언</category>
+			<pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate>
+			<description><![CDATA[유럽 소비자가 중국 판매자에게 산 재킷을 돌려보낸다고 하자. 소매가 조금 길었을 뿐 옷에는 흠이 없다. 소비자는 환불 날짜를 기다린다. 판매자는 같은 치수를 찾는 다음 손님에게 그 옷을 내놓기까지 며칠이 걸릴지 헤아린다. 한겨울에는 제값을 받을 옷도 봄이 되면 할인해야 한다. 반품이 늦어지는 동안 정가에 팔 기회가 사라진다. 지난 7월부터 유럽 통관 비용이 바뀌면서 중국 판매자 반품 계산도 달라졌다. 새 재킷 열 벌은 같은 품번의 재고 열 개다...]]></description>
+		</item>
+		<item>
+			<title>[테크차이나] 중국 무선 리콜, 마지막 한 대는 누가 고치나</title>
+			<link>https://www.etnews.com/20261211000090</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261211000090</guid>
+			<category>오피니언</category>
+			<pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate>
+			<description><![CDATA[중국에서 지난 8월에 나온 테슬라 리콜 공고에는 서로 다른 두 문장이 들어 있다. 차주는 정비소에 오지 않아도 된다. 원격으로 업데이트할 수 없는 차에는 서비스센터가 연락한다. 앞 문장은 차주의 편의, 뒤 문장은 제조사의 책임을 말한다. 수정본은 한꺼번에 보낼 수 있다. 받지 못한 차가 어디에 있으며 소유자가 바뀌지는 않았는지 알아보는 일은 한 대씩 해야 한다. 운전자 주의 경고 관련 리콜 대상은 중국산 모델3와 모델Y 일부, 274만642대였...]]></description>
+		</item>
 		<item>
 			<title>AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상</title>
 			<link>https://www.etnews.com/20261213000046</link>
@@ -33,7 +49,7 @@
 			<description><![CDATA['중국차에 대한 소비자 거부감이 커 한국 시장에선 통하지 않을 것'이라던 국내 자동차 업계의 낙관론은 불과 1년 만에 깨졌다. 중국 BYD는 올해 1~11월 2만3093대를 등록하며 수입차 4위에 올랐다. 2000만원대 소형 전기 해치백 '돌핀'이 가성비로 소비자의 심리적 장벽을 허문 결과다. 국산차 내수가 4.8% 뒷걸음질 친 사이 수입차가 13.4% 급증한 한복판에도 중국차가 서 있다. 더 큰 문제는 올해의 안방 돌풍이 예고편에 불과하다는...]]></description>
 		</item>
 		<item>
-			<title>양자암호 전환 물결 보안장비 교체 가속</title>
+			<title>양자암호 전환 물결…보안장비 교체 가속</title>
 			<link>https://www.etnews.com/20261213000086</link>
 			<guid isPermaLink="true">https://www.etnews.com/20261213000086</guid>
 			<author>박진형</author>
@@ -73,24 +89,6 @@
 			<category>오피니언</category>
 			<pubDate>Sun, 13 Dec 2026 16:00:00 +0900</pubDate>
 			<description><![CDATA[중소기업이 대기업에 1억 원어치의 부품을 납품했다고 하자. 회계상 매출은 발생했지만 대금은 3개월 뒤에 들어온다면, 그동안 직원들의 급여와 원자재 구매비용, 공장 운영비는 계속 지출해야 한다. 자금 여력이 부족한 중소기업의 경우 매출이 늘어날수록 오히려 자금 사정이 어려워진다는 역설이 발생하는 이유다. 그런데 이 기업이 3개월 뒤 받을 매출채권을 소액 단위의 증권으로 만들어 자본시장에서 현금화할 수 있다면 어떨까. 은행에서 추가로 돈을 빌리거나...]]></description>
-		</item>
-		<item>
-			<title>엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로</title>
-			<link>https://www.etnews.com/20261211000244</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000244</guid>
-			<author>김명희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 13 Dec 2026 15:00:00 +0900</pubDate>
-			<description><![CDATA[의료용 웨어러블 로봇 전문기업 엔젤로보틱스가 자체 구동·제어 기술을 기반으로 피지컬 인공지능(AI) 플랫폼 사업을 본격 확대한다. 엔젤로보틱스는 내년부터 연구·교육기관을 시작으로 스타트업과 대기업으로 로봇 플랫폼 공급을 확대하고 AI 기반 로봇 기계 설계 기술 개발 등 신규 사업 영역을 넓힌다고 13일 밝혔다. 공경철 엔젤로보틱스 대표는 “웨어러블 로봇 연구개발의 절반 가까이가 액추에이터 연구였다”며 “기존에 확보한 기술을 플랫폼화해 다양한 시...]]></description>
-		</item>
-		<item>
-			<title>[사설] 모두의AI, &apos;010발신&apos; 좋은 선택지다</title>
-			<link>https://www.etnews.com/20261213000085</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261213000085</guid>
-			<author>이진호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 13 Dec 2026 14:00:00 +0900</pubDate>
-			<description><![CDATA[정부가 역점 추진해온 전 국민 인공지능(AI) 서비스 '모두의AI'가 14일 드디어 베일을 벗는다. 국가적 차원의 AI 대중화 프로젝트가 과연 어떤 모습으로 구현될지, 서비스 공개를 앞둔 지금 국민의 기대감이 높아지고 있다. 첫발을 내딛는 시점에서 주관 사업자인 SK텔레콤이 내놓은 발신번호 정책은 매우 적정한 판단으로 평가된다. SK텔레콤은 모두의AI 서비스인 '에이닷올'의 AI 에이전트가 이용자 대신 전화를 걸 때, 기존의 '02' 같은 사업...]]></description>
 		</item>
 	</channel>
 </rss>
