@@ -4,8 +4,62 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 14 Dec 2026 12:31:02 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 13:30:57 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>와이즈스톤, 한국자동차연구원 운전자 모니터링 데이터 품질 검증…최고 등급 획득</title>
+			<link>https://www.etnews.com/20261214000256</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000256</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 12:57:53 +0900</pubDate>
+			<description><![CDATA[와이즈스톤이 한국자동차연구원의 운전자 모니터링 데이터 품질을 검증, 정형·비정형 데이터 모두 최고 등급 인증을 지원했다. 자율주행과 소프트웨어정의차량(SDV) 연구에 활용되는 데이터의 완전성과 정확성을 확인했다. 와이즈스톤은 한국자동차연구원이 보유한 운전자 모니터링 데이터가 데이터 품질인증에서 클래스 A를 획득했다고 14일 밝혔다. 이번 인증은 정형 데이터와 비정형 데이터를 대상으로 각각 진행됐으며, 두 유형 모두 최고 등급을 받았다. 평가 대...]]></description>
+		</item>
+		<item>
+			<title>데이터브릭스, 금융 특화 AI 솔루션 출시…은행·보험 핵심 업무 자동화</title>
+			<link>https://www.etnews.com/20261214000254</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000254</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 12:53:13 +0900</pubDate>
+			<description><![CDATA[데이터브릭스가 은행·보험·자본시장 업무에 특화한 인공지능(AI) 솔루션을 출시했다. 금융기관의 내부 데이터와 산업별 전문 지식을 결합해 신용 리스크 분석부터 자금세탁방지, 보험 인수, 투자 리서치까지 주요 업무를 자동화하고 의사결정의 정확성을 높인다. 데이터브릭스는 산업별 AI 솔루션 '지니 포 인더스트리'의 첫 제품으로 '지니 포 파이낸셜 서비스'를 출시했다고 14일 밝혔다. 이 솔루션은 신용 리스크, 재무·자금 관리, 고객확인·자금세탁방지,...]]></description>
+		</item>
+		<item>
+			<title>EDB, AI 에이전트 권한·활동 통제하는 거버넌스 솔루션 출시</title>
+			<link>https://www.etnews.com/20261214000251</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000251</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 12:50:56 +0900</pubDate>
+			<description><![CDATA[EDB가 기업이 인공지능(AI) 에이전트의 데이터 접근 권한과 업무 수행 과정을 통제하고 감사할 수 있는 데이터베이스 솔루션을 출시했다. AI 에이전트가 기업 업무에 본격 투입되면서 발생할 수 있는 권한 오남용과 데이터 유출 위험을 데이터베이스 단계에서 관리하는 것이 핵심이다. EDB는 데이터베이스 기반 AI 에이전트 통제 솔루션 '에이전트 거버넌스'를 정식 출시했다고 14일 밝혔다. 이 솔루션은 EDB의 데이터 플랫폼 'EDB 포스트그레스 A...]]></description>
+		</item>
+		<item>
+			<title>한컴, AI 플랫폼 &apos;노마디안&apos; 미국 베타 론칭…긱와이어와 생중계</title>
+			<link>https://www.etnews.com/20261214000249</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000249</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 12:47:56 +0900</pubDate>
+			<description><![CDATA[한글과컴퓨터(한컴)가 인공지능(AI) 워크포스 플랫폼 '노마디안'의 미국 베타 서비스를 시작하고 현지 시장 공략에 나선다. 미국 테크 전문매체와 론칭 행사를 생중계하며 서비스 기능과 활용 사례를 알린다. 한컴은 15일(현지시간) 오전 9시 미국 시애틀 테크 전문매체 긱와이어와 노마디안 베타 론칭 라이브 쇼를 진행한다고 14일 밝혔다. 행사는 유튜브를 통해 30분간 생중계하며, 실제 서비스 가입부터 AI 팀 구성, 업무 수행까지 전 과정을 시연한...]]></description>
+		</item>
+		<item>
+			<title>구글 클라우드, MBC에 기업용 제미나이 공급…AI 에이전트 업무 환경 구축</title>
+			<link>https://www.etnews.com/20261214000248</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000248</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 12:45:59 +0900</pubDate>
+			<description><![CDATA[구글 클라우드가 문화방송(MBC)에 기업용 인공지능(AI) 플랫폼을 공급하고 전사적인 AI 업무 환경 구축을 지원한다. 임직원이 업무에 맞는 AI 에이전트를 직접 만들고 공유하는 체계를 마련해 반복 업무를 줄이고 콘텐츠 기획·제작과 저널리즘 경쟁력을 높인다는 목표다. 구글 클라우드는 MBC에 기업용 AI 플랫폼 '제미나이 엔터프라이즈'를 공급했다고 14일 밝혔다. 이번 도입은 임직원의 AI 활용을 조직 차원에서 관리하고 업무 시스템과 연계하기...]]></description>
+		</item>
+		<item>
+			<title>링네트, 주당 450원 배당 결정…시가배당률 약 9%, 전년대비 50% 파격 증액</title>
+			<link>https://www.etnews.com/20261214000245</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000245</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 12:42:04 +0900</pubDate>
+			<description><![CDATA[링네트는 2026년도 사업연도 결산 현금배당으로 보통주 1주당 450원을 결정했다고 14일 밝혔다. 이는 전년(주당 300원) 대비 50%이상 증액된 규모로, 배당총액은 99.3억원에 달하며 전년보다 62% 이상 크게 증가했다. 이번 고배당은 올해 AI 인프라 투자 확대에 따른 견고한 실적과 현금흐름을 주주와 적극 나누겠다는 경영진의 의지라고 회사측은 설명했다. 배당총액 약 100억원중 일반주주에게 70억원, 대주주에게 30억원 규모로 배당되는...]]></description>
+		</item>
 		<item>
 			<title>한국첨단안전산업협회, &apos;2026 첨단안전산업인의 밤&apos; 개최…우수기업·유공자 시상</title>
 			<link>https://www.etnews.com/20261214000208</link>
@@ -41,60 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 14 Dec 2026 11:05:08 +0900</pubDate>
 			<description><![CDATA[마이크로소프트(MS)의 클라우드 서비스 '애저'가 세계 여러 지역에서 장애를 일으켰다. 국내 서울·부산 리전의 주요 서비스에도 장애 경고가 표시됐다. MS는 장애 영향을 받은 가상머신(VM)의 약 80%를 복구했으며 나머지 서비스 정상화에 총력을 기울이고 있다. 14일 MS 애저 공식 서비스 상태 페이지에 따르면 이날 오전 2시30분께(한국시간) 세계 여러 리전의 일부 스토리지 인프라에서 장애가 발생했다. 일부 고객이 클라우드에 저장된 데이터에...]]></description>
-		</item>
-		<item>
-			<title>기업에 맡긴 내 개인정보, 직접 받기 쉬워진다</title>
-			<link>https://www.etnews.com/20261214000161</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000161</guid>
-			<author>이동은</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 11:00:00 +0900</pubDate>
-			<description><![CDATA[내년 2월 20일부터 소비자가 여러 기업에 흩어진 자신의 개인정보를 받아 활용하기가 한층 쉬워진다. 개인정보 본인전송요구권이 민간 전 분야로 확대되면서 개인의 데이터 활용 편의성이 높아지고 맞춤형 서비스 개발도 활성화될 것으로 기대된다. ▶동영상 콘텐츠는 더존비즈온 '원스튜디오'를 활용해 제작되었습니다....]]></description>
-		</item>
-		<item>
-			<title>유클리드소프트, AI·디지털트윈으로 국민 생활안전 강화…정부혁신 박람회서 기술 선보여</title>
-			<link>https://www.etnews.com/20261214000183</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000183</guid>
-			<author>이원지</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 10:58:09 +0900</pubDate>
-			<description><![CDATA[㈜유클리드소프트(대표이사 박주한)는 지난 11월 25일부터 27일까지 경기도 고양시 킨텍스에서 개최된 '2026 대한민국 정부혁신 박람회'에 참가해 국민 생활안전 향상을 위한 AI·디지털트윈 기반 도시가스 안전관리 기술을 선보였다. 이번 전시에서는 과학기술정보통신부가 주최하고 한국지능정보사회진흥원이 주관하는 'AI·디지털트윈 융합 기반 도시가스 정압기 구조 건전성 실시간 예측 및 다중 위험 안전 관리 실증 시스템 구축' 과제의 주요 기술과 실증...]]></description>
-		</item>
-		<item>
-			<title>나루데이타, 그레이노이즈 실시간 위협 인텔리전스로 기업 보안관제 고도화</title>
-			<link>https://www.etnews.com/20261214000180</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000180</guid>
-			<author>조호현</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 10:56:19 +0900</pubDate>
-			<description><![CDATA[최근 인공지능(AI)을 활용한 사이버 공격이 고도화되면서 취약점 탐색부터 공격 도구 제작, 실행까지 자동화되는 추세다. 매일 새로운 고위험 보안 취약점(CVE)이 공개되는 가운데 기업 보안 담당자가 수많은 보안 경고 중 실제 공격으로 이어지는 위협을 신속하게 구분하는 것이 중요해지고 있다. 보안 전문기업 나루데이타(대표 유동균)는 글로벌 위협 인텔리전스 전문기업 그레이노이즈(GreyNoise)의 실시간 공격 분석 기술을 기반으로 국내 기업 사이...]]></description>
-		</item>
-		<item>
-			<title>체크포인트, 가트너 이메일 보안 부문 3년 연속 리더 선정</title>
-			<link>https://www.etnews.com/20261214000159</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000159</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 10:38:36 +0900</pubDate>
-			<description><![CDATA[체크포인트 소프트웨어 테크놀로지스는 '2026 가트너 매직 쿼드런트 이메일 보안 부문'에서 3년 연속 리더로 선정됐다고 14일 밝혔다. 체크포인트는 이메일을 통한 사이버 공격으로부터 사람뿐만 아니라 인공지능(AI) 어시스턴트까지 보호하는 기술력을 인정받았다. 체크포인트는 이메일 에이전트 하이재킹(EAH) 보호 기능을 제공한다. 이메일에 삽입된 악성 지시문이나 콘텐츠가 AI 어시스턴트의 동작에 영향을 미치는 공격을 차단하는 기술이다. 또 AI 기...]]></description>
-		</item>
-		<item>
-			<title>스패로우, &apos;GITEX GLOBAL 2026&apos; 참가… 중동·아프리카 사업 확대 박차</title>
-			<link>https://www.etnews.com/20261214000155</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000155</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 10:36:07 +0900</pubDate>
-			<description><![CDATA[애플리케이션 보안 전문 기업 스패로우(대표 장일수)는 지난 8일부터 11일까지 아랍에미리트 두바이에서 열린 '자이텍스(GITEX GLOBAL 2026)'에 참가해 공급망 보안 솔루션을 소개했다고 14일 밝혔다. 이를 통해 중동과 아프리카 지역 정부기관 및 금융기관과 접점을 넓히며 현지 시장 공략에 속도를 낸다. 자이텍스는 세계 각국의 기술 기업과 스타트업, 투자자, 정부기관이 모여 인공지능(AI), 사이버보안 등 주요 기술 동향을 공유하고 사업...]]></description>
-		</item>
-		<item>
-			<title>엔텔스-메이머스트, AI 데이터센터 운영 플랫폼 개발</title>
-			<link>https://www.etnews.com/20261214000141</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000141</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 10:24:19 +0900</pubDate>
-			<description><![CDATA[엔텔스와 메이머스트가 인공지능(AI) 데이터센터 시장 공략을 위해 힘을 합친다. 센터 운영에 필요한 플랫폼을 만들어 사업화에 나선다. 엔텔스(대표 최일규)는 메이머스트(대표 박상현)와 AI 데이터센터 사업을 위한 전략적 제휴를 맺었다고 14일 밝혔다. 양사는 각사가 보유한 기술을 합쳐 AI 데이터센터 운영 플랫폼을 만들어 공동 영업하기로 했다고 설명했다. 엔텔스는 통신사에 고객 관리·과금·정책 솔루션을 공급한 회사다. 메이머스트는 AI·클라우드...]]></description>
 		</item>
 	</channel>
 </rss>
