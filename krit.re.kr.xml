@@ -4,8 +4,24 @@
 		<title>국방기술진흥연구소 발간물</title>
 		<link>https://www.krit.re.kr/krit/bbs/publication_list.do</link>
 		<description>국방기술진흥연구소 발간물</description>
-		<lastBuildDate>Wed, 02 Dec 2026 14:12:37 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 18:36:05 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>2026년 방산혁신기업 디렉토리 북</title>
+			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20261214171450374&amp;fileSn=0</link>
+			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20261214171450374&amp;fileSn=0</guid>
+			<category>기타발간물</category>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20261214171450374&atchFileImgId=F20261214171450376&fileSn=0&noimageFileNum=book" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-12-01</li></ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.krit.re.kr/common/download.do?atchFileId=F20261214171450374&amp;fileSn=0">방산혁신기업 디렉토리북(국문)_20261211.pdf (36.62 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
 		<item>
 			<title>국방과학기술정보 134호</title>
 			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20261016104027159&amp;fileSn=0</link>
@@ -85,14 +101,6 @@
 			<category>이슈페이퍼</category>
 			<pubDate>Fri, 29 May 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20260630153917521&atchFileImgId=F20260630153917523&fileSn=0&noimageFileNum=brief1" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-05-29</li></ul>]]></description>
-		</item>
-		<item>
-			<title>[26-5] 현대전 대비를 위한 한국군 드론/대드론 확보 전략 제안 (중동전쟁 분석을 바탕으로)</title>
-			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20260526143059966&amp;fileSn=0</link>
-			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20260526143059966&amp;fileSn=0</guid>
-			<category>이슈페이퍼</category>
-			<pubDate>Mon, 18 May 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20260526143059966&atchFileImgId=F20260526143059968&fileSn=0&noimageFileNum=brief1" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-05-18</li></ul>]]></description>
 		</item>
 	</channel>
 </rss>
