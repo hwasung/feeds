@@ -4,8 +4,25 @@
 		<title>한국국방연구원 발간물</title>
 		<link>https://www.kida.re.kr/</link>
 		<description>한국국방연구원 발간물</description>
-		<lastBuildDate>Thu, 10 Dec 2026 07:03:15 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 18:35:06 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>고출력 레이저 무기의 국가별 개발 동향과 국내 발전을 위한 제언</title>
+			<link>https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=382&amp;idx=2186&amp;depth=3&amp;lang=kr</link>
+			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=382&amp;idx=2186&amp;depth=3&amp;lang=kr</guid>
+			<author>강민규, 정연오</author>
+			<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<h4>초록</h4><br/>
+<p>  최근 전쟁은 저가-소형 무인기가 대량으로 운용되면서, 수백만 원짜리 표적에 수억 원짜리 요격탄을 소모하는 공격수단과 요격수단 간 비용 불균형이 기존 방공체계의 구조적 약점으로 드러나고 있다. 고출력 레이저 무기는 광속 교전과 발당 수천 원 수준의 저비용, 사실상 무제한에 가까운 교전 능력으로 이러한 비용 불균형을 역전시킬 수 있는 수단으로 주목받는다. 본고는 미국-이스라엘을 비롯한 주요국의 고출력 레이저 무기 개발 동향을 정리하고, 2024년 12월에 레이저 대공무기를 실전배치한 국내 현황과 비교-분석하여 발전 방향을 모색하였다. 이와 같은 비교-분석 결과, 100kW급 이상 고출력에서는 파장제어 빔결합(SBC)과 위상제어 빔결합(CBC)으로의 전환과, 대기외란을 극복하기 위한 적응광학(AO) 기술의 확보가 필수적이며, 나아가 군집 위협 대응을 위한 복합 방어체계로의 편입, 플랫폼-산업 생태계의 다변화가 병행되는 것이 필요하다는 함의와 시사점을 확인하였다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.kida.re.kr/cmm/viewBoardImageFile.do?idx=49218">편집(제2120호) 강민규 정연오.pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>국방 인플레이션에 대한 쟁점과 안보적 함의 (제26-70호)</title>
 			<link>https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=162&amp;depth=2&amp;lang=kr</link>
@@ -40,15 +57,6 @@
 			<author>이상규</author>
 			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<ul><ul><li>저자: 이상규</li><li>발행일자: 2026-12-03</li></ul></ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>2027 국방정책 환경 전망과 과제</title>
-			<link>https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=2142&amp;idx=36&amp;depth=3&amp;lang=kr</link>
-			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=2142&amp;idx=36&amp;depth=3&amp;lang=kr</guid>
-			<author>미래전략실</author>
-			<pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul><ul><li>저자: 미래전략실</li><li>발행일자: 2026-11-30</li></ul></ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
