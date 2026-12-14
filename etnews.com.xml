@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 15 Dec 2026 06:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 15 Dec 2026 08:31:02 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>에스티로직 &apos;오렌지GRE&apos;, 국가 K-테스트베드서 성능 요구사항 100% 달성</title>
+			<link>https://www.etnews.com/20261215000021</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000021</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 07:51:35 +0900</pubDate>
+			<description><![CDATA[에스티로직은 그래픽처리장치(GPU) 기반 빅데이터 인공지능(AI) 통합플랫폼 '오렌지 GRE(Orange GRE)'가 한국수자원공사가 총괄 운영하는 국가 K-테스트베드에서 12개월 실증을 거쳐 사전 제시한 성능 요구사항 5개 항목을 모두 충족해 기술·제품 성능확인서를 획득했다고 15일 밝혔다. 지난 9일 에스티로직은 대전 한국수자원공사 본사에서 열린 '국가 K-테스트베드 중소기업 성과인증 수여식'에서 상패를 받고 참여기업 우수사례를 발표했다....]]></description>
+		</item>
+		<item>
+			<title>오픈AI, 실시간 컴퓨터 제어 &apos;스카이다이브&apos; 공개…자연어 중심 지원</title>
+			<link>https://www.etnews.com/20261215000020</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000020</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 07:46:12 +0900</pubDate>
+			<description><![CDATA[오픈AI가 음성이나 텍스트 명령으로 컴퓨터를 실시간 제어하는 새로운 인공지능(AI) 인터페이스를 공개했다. 기존 컴퓨터 유즈 기능보다 작동 속도를 10배 이상 높인 것이 특징이다. 마우스와 키보드 중심의 컴퓨터 사용 환경을 자연어 기반으로 전환하려는 시도로 풀이된다. 오픈AI는 14일(현지시간) 공식 블로를 통해 '스카이다이브'를 공개했다. GPT-6 계열 모델의 컴퓨터 사용 속도와 정확도, 정렬(Alignment) 역량 개선을 토대로 개발했다...]]></description>
+		</item>
+		<item>
+			<title>구글, 오픈AI·메타 이어 에이전트 출시…&apos;모두의 AI&apos; 공개일 상륙</title>
+			<link>https://www.etnews.com/20261215000018</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000018</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 07:34:09 +0900</pubDate>
+			<description><![CDATA[구글이 이용자의 일상을 관리하고 각종 업무를 대신 수행하는 개인용 인공지능(AI) 에이전트를 한국 등 4개국에 출시했다. '모두의 AI' 출시일에 오픈AI '닷츠', 앤트로픽 '클로드 듀엣', 메타 '뮤즈'에 이은 출사표로 빅테크 기업 간 경쟁이 심화될 전망이다. 구글은 14일(현지시간) 공식 블로그를 통해 미국과 캐나다, 호주, 한국에서 '제미나이 에이전트'를 출시한다고 밝혔다. 안드로이드와 iOS, 웹, 맥OS, 윈도 등에서 이용할 수 있으...]]></description>
+		</item>
+		<item>
+			<title>앤트로픽, &apos;클로드 파트너&apos;로 삼성·LG·SK·메가존 선정</title>
+			<link>https://www.etnews.com/20261215000017</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000017</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 07:26:20 +0900</pubDate>
+			<description><![CDATA[앤트로픽 국내 공식 파트너로 삼성SDS, LG CNS, SK AX, 메가존클라우드 등 4개사가 선정됐다. 앤트로픽은 한국과 일본에서 '클로드 파트너 네트워크' 리셀러 프로그램을 처음 선보인다고 15일 밝혔다. 현지 정보기술(IT) 서비스·클라우드 기업과 협력해 기업용 인공지능(AI) 시장 공략을 가속화하겠다는 취지다. 기업 AI 활용이 실증 단계를 넘어 산업과 업무 전반으로 확산되는 가운데 현지 파트너를 중심으로 판매·기술 지원 체계를 강화한다...]]></description>
+		</item>
 		<item>
 			<title>[테크차이나] 허페이 가스 경보가 꺼지기까지…中 도시 안전 계약</title>
 			<link>https://www.etnews.com/20261211000092</link>
@@ -58,42 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 14 Dec 2026 19:29:35 +0900</pubDate>
 			<description><![CDATA[어도비가 메타 개인용 인공지능(AI) 에이전트 '뮤즈'에서 자사 콘텐츠 제작·편집 도구를 활용할 수 있는 '어도비 포 뮤즈'를 발표했다. 챗GPT와 구글 제미나이, 마이크로소프트(MS) 코파일럿, 앤트로픽 클로드, 슬랙에 이어 뮤즈까지 AI 기반 작업 환경을 확장했다. 뮤즈는 개인화 AI 에이전트로 어도비 포 뮤즈는 익스프레스, 포토샵, 라이트룸, 애크로뱃의 주요 기능을 제공한다. 사용자는 자연어로 원하는 작업을 요청하면 별도 애플리케이션으로...]]></description>
-		</item>
-		<item>
-			<title>서울, 세계 5위 도시 등극…싱가포르 제치고 18년 만에 &apos;톱5&apos;</title>
-			<link>https://www.etnews.com/20261214000512</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000512</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 19:18:42 +0900</pubDate>
-			<description><![CDATA[서울이 세계 도시 종합경쟁력 평가에서 처음 5위에 올랐다. 2008년 첫 평가에서 13위로 시작한 지 18년 만에 톱5 진입이다. 연구개발과 문화·교류, 환경 분야에서 역대 최고 순위를 기록하며 17년간 5위 자리를 지켜온 싱가포르를 제쳤다. 서울시는 14일 일본 모리기념재단 도시전략연구소가 발표한 '2026 세계 도시 종합경쟁력지수(GPCI)'에서 세계 주요 48개 도시 가운데 5위를 차지했다고 밝혔다. 영국 런던이 1위에 올랐으며 일본 도쿄...]]></description>
-		</item>
-		<item>
-			<title>크라우드웍스, 전주서 피지컬 AI 특화 데이터 플라이휠 시연</title>
-			<link>https://www.etnews.com/20261214000489</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000489</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 18:24:44 +0900</pubDate>
-			<description><![CDATA[크라우드웍스가 전북 전주첨단벤처단지에서 열린 '피지컬 AI 기업 간담회'에 참석해 데이터 플라이휠 핵심 과정을 시연했다. 행사는 캠틱종합기술원이 'AI 특별도시 전주' 실현을 목표로 피지컬 AI 산업 육성과 지역 기업간 협력을 도모하기 위해 마련했다. 조지훈 전주시장과 노상흡 캠틱종합기술원 원장을 비롯해 지자체와 유관기관, 지역 피지컬 AI 기업 관계자 30여명이 참석해 관련 기술과 산업 발전 방향을 논의했다. 데이터 플라이휠은 로봇 작업 과정...]]></description>
-		</item>
-		<item>
-			<title>솔트룩스, 오픈AI·MS 등 주도 &apos;글로벌 AI 표준화 협력체&apos; 합류</title>
-			<link>https://www.etnews.com/20261214000482</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000482</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 17:23:43 +0900</pubDate>
-			<description><![CDATA[솔트룩스가 오픈AI·마이크로소프트(MS)·엔비디아·노션이 주도하는 글로벌 인공지능(AI) 표준화 협력체 '인터오퍼러블 컨텍스트'에 합류했다고 14일 밝혔다. 인터오퍼러블 컨텍스트는 AI 모델과 에이전트 간 상호운용성 확보를 위한 AI 표준화 협력체로 지난 7일 출범했다. 세일즈포스·드롭박스·캔바·아사나 등이 공식 지원 기업으로 참여한다. 국내 AI 기업 중에서는 솔트룩스가 유일하게 이름을 올렸다. 협력체는 사용자가 AI 모델을 교체하더라도 기존...]]></description>
-		</item>
-		<item>
-			<title>[사설] 국민 누구나 똑똑한 AI비서 갖는다</title>
-			<link>https://www.etnews.com/20261214000412</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000412</guid>
-			<author>논설위원실</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[15일 SK텔레콤, KT, 카카오 컨소시엄이 전국민을 대상으로 '모두의AI' 공식 서비스를 시작한다. 이는 국민 누구나 차별 없이 AI 혜택을 누리는 '국민 AI 활용 시대'의 본격적인 개막을 뜻한다. 스마트폰이나 PC 사용이 익숙하지 않은 고령층과 디지털 취약계층까지도 전화, 문자, TV, 메신저 등 평소 친숙한 매체를 통해 AI를 손쉽게 쓸 수 있는 길이 열린다. 지난 초고속인터넷, 스마트폰 보급 등 정보통신기술(ICT) 혁명의 파도 맨 앞...]]></description>
 		</item>
 	</channel>
 </rss>
