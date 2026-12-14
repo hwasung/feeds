@@ -4,97 +4,96 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 14 Dec 2026 10:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 11:30:58 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>S2W, AI 기반 소스코드 워터마크 제거 공격 방어 기술 공개</title>
-			<link>https://www.etnews.com/20261214000095</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000095</guid>
-			<author>박진형</author>
+			<title>기업에 맡긴 내 개인정보, 직접 받기 쉬워진다</title>
+			<link>https://www.etnews.com/20261214000161</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000161</guid>
+			<author>이동은</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 09:59:01 +0900</pubDate>
-			<description><![CDATA[에스투더블유(S2W)가 인공지능(AI)을 활용한 소스코드 워터마크 제거 공격에 대응하는 기술을 개발했다. AI 코딩 에이전트 확산으로 소프트웨어(SW) 저작권 침해 우려가 커지는 가운데 기업 핵심 기술 자산을 보호하는 데 활용할 수 있을 전망이다. S2W는 지난 7~11일(현지시간) 미국 로스앤젤레스에서 열린 국제 사이버보안 학술대회 'IEEE ACSAC 2026'에서 소스코드 워터마킹 기술 '스위프트(SWIFT)' 연구 성과를 발표했다고 14...]]></description>
+			<pubDate>Mon, 14 Dec 2026 11:00:00 +0900</pubDate>
+			<description><![CDATA[내년 2월 20일부터 소비자가 여러 기업에 흩어진 자신의 개인정보를 받아 활용하기가 한층 쉬워진다. 개인정보 본인전송요구권이 민간 전 분야로 확대되면서 개인의 데이터 활용 편의성이 높아지고 맞춤형 서비스 개발도 활성화될 것으로 기대된다. ▶동영상 콘텐츠는 더존비즈온 '원스튜디오'를 활용해 제작되었습니다....]]></description>
 		</item>
 		<item>
-			<title>안랩 이명수 팀장, &apos;한국인터넷진흥원장 표창&apos; 수상</title>
-			<link>https://www.etnews.com/20261214000080</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000080</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 09:53:30 +0900</pubDate>
-			<description><![CDATA[안랩은 이명수 안랩 시큐리티대응센터(ASEC) A-FIRST팀 팀장이 '제17회 시큐어코리아 2026 콘퍼런스'에서 '한국인터넷진흥원장 표창'을 수상했다고 14일 밝혔다. 이 팀장은 안랩의 침해사고 대응·위협 인텔리전스 전담 조직인 A-FIRST팀을 이끌며, 국가배후 해킹과 랜섬웨어의 연계 정황을 분석하고 AI 기반 신종 위협에 대한 대응 정보를 제공한 공로를 인정받았다. 특히 기술 분석 결과를 민관 공동 대응과 기업·기관의 보안 점검에 활용할...]]></description>
-		</item>
-		<item>
-			<title>유라클, 업스테이지 &apos;솔라 미니 4.5&apos; 탑재 폐쇄망 AI 코딩 에이전트로 금융·공공 공략</title>
-			<link>https://www.etnews.com/20261214000027</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000027</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 09:16:42 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 플랫폼 전문 기업 유라클(대표 조준희·권태일)은 자사 AI 코딩 솔루션 '아테나 코드 어시스턴트(Athena Code Assistant)'에 업스테이지(대표 김성훈)의 자체 거대언어모델(LLM) '솔라 미니 4.5(Solar Mini 4.5)'를 탑재하고 금융·공공 시장 공략에 나선다고 14일 밝혔다. 아테나 코드 어시스턴트는 인터넷과 분리된 폐쇄망 안에서 외부 모델 연결 없이 구동되는 게 특징이다. 금융권과 공공기관, 국방 분...]]></description>
-		</item>
-		<item>
-			<title>영림원소프트랩, 우수 파트너사 7곳 시상…&apos;2026 파트너스 데이&apos; 개최</title>
-			<link>https://www.etnews.com/20261214000022</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000022</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 09:09:08 +0900</pubDate>
-			<description><![CDATA[영림원소프트랩(대표 권영범)은 최근 파트너스데이를 개최하고 한 해 동안 우수한 사업 성과와 협력 실적을 거둔 파트너사 7곳과 개인 4명을 시상했다고 14일 밝혔다. 구축형 전사적자원관리(ERP) 부문에서는 우수한 매출 실적을 기록한 케이엔아이씨가 매출 총액 우수상을, 높은 매출 성장세를 보인 티에이케이정보시스템이 매출 성장 우수상을 받았다. 클라우드 부문에서는 신규 계약 확보와 시장 확대에 기여한 지투지웨이와 엔지아이테크가 각각 계약 건수 우수...]]></description>
-		</item>
-		<item>
-			<title>씨에이에스, AI 기반 &apos;정보보호 공시 자동화 점검 도구&apos; 고도화… 공시 의무 대상 확대 선제 대응</title>
-			<link>https://www.etnews.com/20261211000311</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000311</guid>
+			<title>유클리드소프트, AI·디지털트윈으로 국민 생활안전 강화…정부혁신 박람회서 기술 선보여</title>
+			<link>https://www.etnews.com/20261214000183</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000183</guid>
 			<author>이원지</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-			<description><![CDATA[정보시스템 감리 전문기업 씨에이에스(대표 전영하)가 온디바이스 경량화 AI 모델을 적용한 '정보보호 공시 자동화 점검 도구'를 고도화하고 본격적인 시장 공략에 나선다고 밝혔다. 이번 고도화는 내년부터 급증하는 사전점검 수요와 기업들의 데이터 보안 요구를 동시에 맞추기 위해 추진됐다. 정보보호 공시 의무 대상 기관은 기존 686개사에서 유가증권·코스닥 전체 상장사와 ISMS 인증 의무대상자 등을 포함해 4배 이상 늘어난다. 씨에이에스는 기존 공시...]]></description>
+			<pubDate>Mon, 14 Dec 2026 10:58:09 +0900</pubDate>
+			<description><![CDATA[㈜유클리드소프트(대표이사 박주한)는 지난 11월 25일부터 27일까지 경기도 고양시 킨텍스에서 개최된 '2026 대한민국 정부혁신 박람회'에 참가해 국민 생활안전 향상을 위한 AI·디지털트윈 기반 도시가스 안전관리 기술을 선보였다. 이번 전시에서는 과학기술정보통신부가 주최하고 한국지능정보사회진흥원이 주관하는 'AI·디지털트윈 융합 기반 도시가스 정압기 구조 건전성 실시간 예측 및 다중 위험 안전 관리 실증 시스템 구축' 과제의 주요 기술과 실증...]]></description>
 		</item>
 		<item>
-			<title>장비 하나로 PQC 통신 환경 대응”… 엑스게이트 &apos;SSL INSIDE&apos;, 관련 특허 2건 출원</title>
-			<link>https://www.etnews.com/20261214000015</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000015</guid>
+			<title>나루데이타, 그레이노이즈 실시간 위협 인텔리전스로 기업 보안관제 고도화</title>
+			<link>https://www.etnews.com/20261214000180</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000180</guid>
+			<author>조호현</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 10:56:19 +0900</pubDate>
+			<description><![CDATA[최근 인공지능(AI)을 활용한 사이버 공격이 고도화되면서 취약점 탐색부터 공격 도구 제작, 실행까지 자동화되는 추세다. 매일 새로운 고위험 보안 취약점(CVE)이 공개되는 가운데 기업 보안 담당자가 수많은 보안 경고 중 실제 공격으로 이어지는 위협을 신속하게 구분하는 것이 중요해지고 있다. 보안 전문기업 나루데이타(대표 유동균)는 글로벌 위협 인텔리전스 전문기업 그레이노이즈(GreyNoise)의 실시간 공격 분석 기술을 기반으로 국내 기업 사이...]]></description>
+		</item>
+		<item>
+			<title>체크포인트, 가트너 이메일 보안 부문 3년 연속 리더 선정</title>
+			<link>https://www.etnews.com/20261214000159</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000159</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 10:38:36 +0900</pubDate>
+			<description><![CDATA[체크포인트 소프트웨어 테크놀로지스는 '2026 가트너 매직 쿼드런트 이메일 보안 부문'에서 3년 연속 리더로 선정됐다고 14일 밝혔다. 체크포인트는 이메일을 통한 사이버 공격으로부터 사람뿐만 아니라 인공지능(AI) 어시스턴트까지 보호하는 기술력을 인정받았다. 체크포인트는 이메일 에이전트 하이재킹(EAH) 보호 기능을 제공한다. 이메일에 삽입된 악성 지시문이나 콘텐츠가 AI 어시스턴트의 동작에 영향을 미치는 공격을 차단하는 기술이다. 또 AI 기...]]></description>
+		</item>
+		<item>
+			<title>스패로우, &apos;GITEX GLOBAL 2026&apos; 참가… 중동·아프리카 사업 확대 박차</title>
+			<link>https://www.etnews.com/20261214000155</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000155</guid>
 			<author>이경민</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 08:59:12 +0900</pubDate>
-			<description><![CDATA[네트워크 보안 전문기업 엑스게이트(대표 주갑수)는 양자내성암호(PQC) 전환에 대비해 자사의 SSL 복호화 전용 솔루션 'AXGATE SSL INSIDE'를 기반으로 차세대 암호화 보안 시장 대응에 나선다고 14일 밝혔다. 최근 양자컴퓨터의 발전에 따른 보안 위협에 대비해 양자내성암호로의 전환이 주요 보안 과제로 떠오르고 있다. 기업과 공공기관의 네트워크에서 암호화 통신이 보편화되면서 공격자들도 악성코드 유포와 정보 유출 등에 암호화 채널을 활...]]></description>
+			<pubDate>Mon, 14 Dec 2026 10:36:07 +0900</pubDate>
+			<description><![CDATA[애플리케이션 보안 전문 기업 스패로우(대표 장일수)는 지난 8일부터 11일까지 아랍에미리트 두바이에서 열린 '자이텍스(GITEX GLOBAL 2026)'에 참가해 공급망 보안 솔루션을 소개했다고 14일 밝혔다. 이를 통해 중동과 아프리카 지역 정부기관 및 금융기관과 접점을 넓히며 현지 시장 공략에 속도를 낸다. 자이텍스는 세계 각국의 기술 기업과 스타트업, 투자자, 정부기관이 모여 인공지능(AI), 사이버보안 등 주요 기술 동향을 공유하고 사업...]]></description>
 		</item>
 		<item>
-			<title>[AI·SW마에스트로 창업 우수팀] ①버디버디에서 팀만듦…공방 18곳 만나 사업 전환, 유료 결제 284건 성과</title>
-			<link>https://www.etnews.com/20261214000013</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000013</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 08:37:21 +0900</pubDate>
-			<description><![CDATA[과학기술정보통신부가 주최하고 정보통신기획평가원(IITP)과 한국정보산업연합회(FKII)가 주관하는 인공지능(AI)·소프트웨어(SW)마에스트로 사업이 교육생의 창업·사업화까지 지원 영역을 넓혔다. 올해 처음 도입한 창업 집중형 프로그램은 기술 인재가 창업 아이디어를 구체화해 시장에 진출하도록 기술·사업화 멘토링과 활동비를 지원한다. 우수팀으로 선정된 4개팀의 사업화 과정을 따라가며, 이 프로그램이 만들어낸 변화를 짚어봤다. 우수팀으로 선정된 '버...]]></description>
-		</item>
-		<item>
-			<title>인티큐브, AI 캐릭터 대화 서비스 &apos;후츄&apos; 출시…IP 기반 AI 엔터테인먼트 시장 진출</title>
-			<link>https://www.etnews.com/20261214000012</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000012</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 08:33:46 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 및 콘택트센터 전문기업 인티큐브(대표 조형석)가 콘텐츠 지식재산권(IP)과 대화형 AI를 결합한 AI 캐릭터 대화 서비스 시장에 진출했다. 인티큐브는 공식 IP 기반 AI 캐릭터와 실시간으로 대화를 나누고 원작 세계관 속 이야기에 직접 참여할 수 있는 AI 엔터테인먼트 플랫폼 '후츄(WhoChu)'를 지난 11일 정식 출시했다고 14일 밝혔다. 이번 출시는 기업 간 거래(B2B) 중심으로 성장해 온 인티큐브가 소비자 대상(B2C...]]></description>
-		</item>
-		<item>
-			<title>과기정통부, AI·디지털트윈으로 감염병 관리…의료현장 확산 모색</title>
-			<link>https://www.etnews.com/20261214000006</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000006</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 08:30:00 +0900</pubDate>
-			<description><![CDATA[과학기술정보통신부가 인공지능(AI)과 디지털트윈을 결합한 감염병 관리시스템의 현장 확산에 나선다. AI로 공기 중 바이러스와 환자 위험도를 분석하고 디지털트윈으로 병실 공조 설계를 최적화해 국민이 체감하는 AI 전환(AX)을 앞당긴다는 구상이다. 과학기술정보통신부(이하 과기정통부)는 류제명 제2차관이 충북 청주시 오송읍에 위치한 베스티안병원을 방문했다고 14일 밝혔다. 이날 류 차관은 AI과 디지털트윈을 결합한 감염병 관리시스템의 실증 현장을...]]></description>
-		</item>
-		<item>
-			<title>“천장형 로봇 자동화 시장 연다” 인아텍앤코포, 獨 실릭스(CeiliX) 대리점 계약</title>
-			<link>https://www.etnews.com/20261211000058</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000058</guid>
+			<title>엔텔스-메이머스트, AI 데이터센터 운영 플랫폼 개발</title>
+			<link>https://www.etnews.com/20261214000141</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000141</guid>
 			<author>윤건일</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 08:30:00 +0900</pubDate>
-			<description><![CDATA[인아텍앤코포는 독일 실릭스(CeiliX)와 대리점 계약을 맺고 차세대 천장형 이동 로봇을 국내 공급한다고 13일 밝혔다. 실릭스는 로봇 자동화 전문 기업으로, 한국에서 대리점 계약을 맺은 것은 인아텍앤코포가 처음이라고 했다. 인아텍앤코포는 천장형 로봇을 국내 제조와 물류 산업에 공급해 기존 지상 중심의 로봇 자동화 시장을 천장 공간으로 확장할 계획이라고 전했다. 실릭스 핵심 기술은 천장에 설치된 모듈형 레일 시스템을 기반으로 로봇이 전후좌우 자...]]></description>
+			<pubDate>Mon, 14 Dec 2026 10:24:19 +0900</pubDate>
+			<description><![CDATA[엔텔스와 메이머스트가 인공지능(AI) 데이터센터 시장 공략을 위해 힘을 합친다. 센터 운영에 필요한 플랫폼을 만들어 사업화에 나선다. 엔텔스(대표 최일규)는 메이머스트(대표 박상현)와 AI 데이터센터 사업을 위한 전략적 제휴를 맺었다고 14일 밝혔다. 양사는 각사가 보유한 기술을 합쳐 AI 데이터센터 운영 플랫폼을 만들어 공동 영업하기로 했다고 설명했다. 엔텔스는 통신사에 고객 관리·과금·정책 솔루션을 공급한 회사다. 메이머스트는 AI·클라우드...]]></description>
+		</item>
+		<item>
+			<title>유락, 온디바이스 AI 포렌식 솔루션 출시…수사 현장서 즉시 분석</title>
+			<link>https://www.etnews.com/20261214000137</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000137</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 10:22:19 +0900</pubDate>
+			<description><![CDATA[유락은 엔비디아 그래픽처리장치(GPU)를 탑재한 휴대형 온디바이스 인공지능(AI) 포렌식 솔루션 '디파스 엣지(DFAS Edge)'를 출시했다고 14일 밝혔다. 디파스 엣지는 별도 프로그램 설치 없이 조사 대상 PC에 USB 케이블을 연결해 사용할 수 있다. 인터넷 연결 없이 디지털 증거 수집부터 AI 분석, 보고서 작성까지 1~2시간 이내에 처리한다. 유락은 자체 포렌식 온톨로지와 경량화한 거대언어모델(LLM), 멀티모달 임베딩 모델을 적용했...]]></description>
+		</item>
+		<item>
+			<title>[기고] 고액 과징금 시대, 징벌적 손해배상과의 어색한 동거</title>
+			<link>https://www.etnews.com/20261214000120</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000120</guid>
+			<category>오피니언</category>
+			<pubDate>Mon, 14 Dec 2026 10:10:56 +0900</pubDate>
+			<description><![CDATA[오늘날 기업의 위법행위에 대응하는 주요 법적 수단으로 과징금과 징벌적 손해배상이 주목받고 있다. 예컨대 개인정보 보호법은 일정한 위반행위에 대해 매출액을 기준으로 과징금을 부과할 수 있도록 하는 한편, 개인정보처리자의 고의 또는 중대한 과실로 개인정보가 유출되는 등의 사유로 정보주체에게 손해가 발생한 경우에는 법원이 손해액의 5배 이내에서 배상액을 정할 수 있도록 하고 있다. 또한 하도급법에서도 부당한 하도급대금 결정 등 일정한 위반행위에 대하...]]></description>
+		</item>
+		<item>
+			<title>아톤, 디지털자산 플랫폼에 양자내성암호 적용</title>
+			<link>https://www.etnews.com/20261214000114</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000114</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 10:09:26 +0900</pubDate>
+			<description><![CDATA[아톤이 디지털자산 플랫폼에 양자내성암호(PQC)를 적용했다. 디지털자산 제도화를 앞두고 금융권 보안 요구에 선제 대응하고 내년 초부터 은행 등 금융권을 대상으로 시장 공략을 본격화한다. 아톤은 디지털자산 발행·운영 플랫폼 '밴티지(VANTAGE)'에 종단간(E2E) 암호화 솔루션 '퀀텀 세이프라인'과 애플리케이션 프로그래밍 인터페이스(API) 인증 솔루션 '퀀텀 세이프API'를 적용했다고 14일 밝혔다. 밴티지는 금융사와 기업이 원화 연동 스테...]]></description>
+		</item>
+		<item>
+			<title>“아가야 사랑해! 수면조끼로 나눔 실천” 노르마, 취약계층 영유아 위한 수면조끼 만들기</title>
+			<link>https://www.etnews.com/20261214000107</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000107</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 10:06:43 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 시대의 양자 인프라 기업 노르마(대표 정현철))는 10일 본사에서 임직원들과 함께 취약계층 영유아를 위한 수면조끼 만들기 캠페인 '아가야 사랑해!'를 진행했다고 밝혔다. 캠페인은 연말연시를 맞아 취약계층을 위한 따뜻한 나눔을 실천하고자 마련한 참여형 사회공헌(CSR) 활동이다. 체온 조절 능력이 미숙한 영유아들이 추운 겨울을 보다 따뜻하고 건강하게 보낼 수 있도록 지원한다는 취지다. 완성된 수면조끼는 사단법인 더함께새희망을 통해...]]></description>
 		</item>
 	</channel>
 </rss>
