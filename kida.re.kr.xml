@@ -4,7 +4,7 @@
 		<title>한국국방연구원 발간물</title>
 		<link>https://www.kida.re.kr/</link>
 		<description>한국국방연구원 발간물</description>
-		<lastBuildDate>Mon, 14 Dec 2026 18:35:06 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 15 Dec 2026 07:03:12 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>고출력 레이저 무기의 국가별 개발 동향과 국내 발전을 위한 제언</title>
@@ -12,13 +12,33 @@
 			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=382&amp;idx=2186&amp;depth=3&amp;lang=kr</guid>
 			<author>강민규, 정연오</author>
 			<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<h4>초록</h4><br/>
-<p>  최근 전쟁은 저가-소형 무인기가 대량으로 운용되면서, 수백만 원짜리 표적에 수억 원짜리 요격탄을 소모하는 공격수단과 요격수단 간 비용 불균형이 기존 방공체계의 구조적 약점으로 드러나고 있다. 고출력 레이저 무기는 광속 교전과 발당 수천 원 수준의 저비용, 사실상 무제한에 가까운 교전 능력으로 이러한 비용 불균형을 역전시킬 수 있는 수단으로 주목받는다. 본고는 미국-이스라엘을 비롯한 주요국의 고출력 레이저 무기 개발 동향을 정리하고, 2024년 12월에 레이저 대공무기를 실전배치한 국내 현황과 비교-분석하여 발전 방향을 모색하였다. 이와 같은 비교-분석 결과, 100kW급 이상 고출력에서는 파장제어 빔결합(SBC)과 위상제어 빔결합(CBC)으로의 전환과, 대기외란을 극복하기 위한 적응광학(AO) 기술의 확보가 필수적이며, 나아가 군집 위협 대응을 위한 복합 방어체계로의 편입, 플랫폼-산업 생태계의 다변화가 병행되는 것이 필요하다는 함의와 시사점을 확인하였다.</p>
+			<description><![CDATA[<ul><ul><li>저자: 강민규, 정연오</li><li>발행일자: 2026-12-14</li></ul></ul>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>기후변화에 따른 수자원 분쟁의 심화 (제26-71호)</title>
+			<link>https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=163&amp;depth=2&amp;lang=kr</link>
+			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=163&amp;depth=2&amp;lang=kr</guid>
+			<author>이재준</author>
+			<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>◎ 수자원 파산 시대 도래로 분쟁 위험 증대</p>
+<p>  - (개념) 공유 수자원의 접근·통제권을 둘러싼 대립·경제적 보복·무력 충돌을 의미하며, 국제 하천·호수·지하수 대수층 공유 시 국제정치적 분쟁으로 전개</p>
+<p>  - 기후변화가 물 부족과 군사적 충돌 위험을 동시에 증대하면서, 분쟁 위험을 줄였던 제도화된 조약마저 유수량 변동성이 심화하면서 한계를 노정</p>
+<p>◎ 수자원 분쟁의 구조적 특징</p>
+<p>  - (하이드로-헤게모니) 상·하류 지리와 국력 격차에 따른 권력의 비대칭을 노정함.</p>
+<p>  - (갈등과 협력의 공존) 수자원 조약 체결을 통한 협력이 무력 충돌보다 약 2배 많음.</p>
+<p>  - (위협 승수) 수자원 분쟁이 기존 민족·종교적 적대감과 영토 분쟁을 더욱 심화시킴.</p>
+<p>◎ 수자원 분쟁에 대한 접근 방식과 한국에 대한 함의</p>
+<p>  - 수자원을 나누는 방식보다는 수자원의 혜택을 공유하는 접근 방식이 필요하며, 변동하는 유량에 대한 국가 간 협력의 적응이 요구되며, 수자원 데이터를</p>
+<p>  국가 간 공유함으로써 상호 신뢰를 형성해야 함.</p>
+<p>  - 향후 기후변화로 인한 유량 감소나 변동성으로 인해, 한국은 임진강, 북한강, 한탄강, 사천강 등 북한을 경유하는 하천의 이용을 두고 분쟁이 벌어질</p>
+<p>  수 있음.</p>
+<p>  - 한국이 북한과 수자원 분쟁 상황에 처할 경우, 이익 공유라는 관점에서 협상을 통해 문제에 접근할 필요가 있음.</p>
 <hr/>
 <div class="feed-attachments">
 	<strong>첨부파일</strong>
 	<ul>
-		<li><a href="https://www.kida.re.kr/cmm/viewBoardImageFile.do?idx=49218">편집(제2120호) 강민규 정연오.pdf</a></li>
+		<li><a href="https://www.kida.re.kr/cmm/viewBoardImageFile.do?idx=49220">[FOCUS 26-71] 기후변화에 따른 수자원 분쟁의 심화.pdf</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
@@ -48,15 +68,6 @@
 			<author>채지훈</author>
 			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<ul><ul><li>저자: 채지훈</li><li>발행일자: 2026-12-07</li></ul></ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>북한 핵시설 공개 의도 분석과 우리의 대응 방향 (제26-68호)</title>
-			<link>https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=160&amp;depth=2&amp;lang=kr</link>
-			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=160&amp;depth=2&amp;lang=kr</guid>
-			<author>이상규</author>
-			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul><ul><li>저자: 이상규</li><li>발행일자: 2026-12-03</li></ul></ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
