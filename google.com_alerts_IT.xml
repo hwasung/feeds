@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Mon, 14 Dec 2026 06:31:20 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 17:31:24 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>AI發 위협...전세계 기존 암호체계 &apos;엑소더스&apos; - 주간한국</title>
+			<link>https://weekly.hankooki.com/news/articleView.html?idxno=7198378</link>
+			<guid isPermaLink="true">https://weekly.hankooki.com/news/articleView.html?idxno=7198378</guid>
+			<category>김승주 교수</category>
+			<pubDate>Mon, 14 Dec 2026 09:09:35 +0900</pubDate>
+			<description><![CDATA[국내 <b>보안</b>통으로 꼽히는 <b>김승주</b> 고려대학교 정보보호대학원 교수는 AI발 &#39;크립토칼립스&#39;(Cryptocalypse·암호체계 붕괴) 논란을 두 국면으로 구분했다.]]></description>
+		</item>
 		<item>
 			<title>[이슈 체크] 한ㆍ미 사이버안보 전략의 차이…美 이행 기한·제재 감면 명문화, 韓 세부 실행계획 과제</title>
 			<link>https://www.dailysecu.com/news/articleView.html?idxno=210212</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Tue, 01 Dec 2026 08:53:17 +0900</pubDate>
 			<description><![CDATA[무신사 개러지와 KT&amp;G 상상마당, 클럽 FF, 프리즘홀 등 6개 공연장에서 <b>김승주</b> ... KISA, `솔라윈즈 서브유` <b>보안</b> 취약점 11건 업데이트 권고. 박광하 기자&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>[이슈 분석] RSA-2048 해독설에 글로벌 암호학계 긴장…국내 전문가들 “국가 양자보안 전략 서둘러야”</title>
-			<link>https://www.dailysecu.com/news/articleView.html?idxno=209856</link>
-			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=209856</guid>
-			<category>김승주 교수</category>
-			<pubDate>Tue, 01 Dec 2026 05:56:42 +0900</pubDate>
-			<description><![CDATA[데일리시큐가 이번 사안과 관련해 이원태 양자<b>보안</b>포럼 회장(국가인공지능전략위원회 <b>보안</b>특별위원회 위원장·국민대학교 특임교수), <b>김승주</b> 고려대학교 정보&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
