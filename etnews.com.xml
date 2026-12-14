@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 14 Dec 2026 09:31:05 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 10:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>S2W, AI 기반 소스코드 워터마크 제거 공격 방어 기술 공개</title>
+			<link>https://www.etnews.com/20261214000095</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000095</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 09:59:01 +0900</pubDate>
+			<description><![CDATA[에스투더블유(S2W)가 인공지능(AI)을 활용한 소스코드 워터마크 제거 공격에 대응하는 기술을 개발했다. AI 코딩 에이전트 확산으로 소프트웨어(SW) 저작권 침해 우려가 커지는 가운데 기업 핵심 기술 자산을 보호하는 데 활용할 수 있을 전망이다. S2W는 지난 7~11일(현지시간) 미국 로스앤젤레스에서 열린 국제 사이버보안 학술대회 'IEEE ACSAC 2026'에서 소스코드 워터마킹 기술 '스위프트(SWIFT)' 연구 성과를 발표했다고 14...]]></description>
+		</item>
+		<item>
+			<title>안랩 이명수 팀장, &apos;한국인터넷진흥원장 표창&apos; 수상</title>
+			<link>https://www.etnews.com/20261214000080</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000080</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 09:53:30 +0900</pubDate>
+			<description><![CDATA[안랩은 이명수 안랩 시큐리티대응센터(ASEC) A-FIRST팀 팀장이 '제17회 시큐어코리아 2026 콘퍼런스'에서 '한국인터넷진흥원장 표창'을 수상했다고 14일 밝혔다. 이 팀장은 안랩의 침해사고 대응·위협 인텔리전스 전담 조직인 A-FIRST팀을 이끌며, 국가배후 해킹과 랜섬웨어의 연계 정황을 분석하고 AI 기반 신종 위협에 대한 대응 정보를 제공한 공로를 인정받았다. 특히 기술 분석 결과를 민관 공동 대응과 기업·기관의 보안 점검에 활용할...]]></description>
+		</item>
+		<item>
+			<title>유라클, 업스테이지 &apos;솔라 미니 4.5&apos; 탑재 폐쇄망 AI 코딩 에이전트로 금융·공공 공략</title>
+			<link>https://www.etnews.com/20261214000027</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000027</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 09:16:42 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 플랫폼 전문 기업 유라클(대표 조준희·권태일)은 자사 AI 코딩 솔루션 '아테나 코드 어시스턴트(Athena Code Assistant)'에 업스테이지(대표 김성훈)의 자체 거대언어모델(LLM) '솔라 미니 4.5(Solar Mini 4.5)'를 탑재하고 금융·공공 시장 공략에 나선다고 14일 밝혔다. 아테나 코드 어시스턴트는 인터넷과 분리된 폐쇄망 안에서 외부 모델 연결 없이 구동되는 게 특징이다. 금융권과 공공기관, 국방 분...]]></description>
+		</item>
+		<item>
+			<title>영림원소프트랩, 우수 파트너사 7곳 시상…&apos;2026 파트너스 데이&apos; 개최</title>
+			<link>https://www.etnews.com/20261214000022</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000022</guid>
+			<author>윤건일</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 09:09:08 +0900</pubDate>
+			<description><![CDATA[영림원소프트랩(대표 권영범)은 최근 파트너스데이를 개최하고 한 해 동안 우수한 사업 성과와 협력 실적을 거둔 파트너사 7곳과 개인 4명을 시상했다고 14일 밝혔다. 구축형 전사적자원관리(ERP) 부문에서는 우수한 매출 실적을 기록한 케이엔아이씨가 매출 총액 우수상을, 높은 매출 성장세를 보인 티에이케이정보시스템이 매출 성장 우수상을 받았다. 클라우드 부문에서는 신규 계약 확보와 시장 확대에 기여한 지투지웨이와 엔지아이테크가 각각 계약 건수 우수...]]></description>
+		</item>
 		<item>
 			<title>씨에이에스, AI 기반 &apos;정보보호 공시 자동화 점검 도구&apos; 고도화… 공시 의무 대상 확대 선제 대응</title>
 			<link>https://www.etnews.com/20261211000311</link>
@@ -59,40 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 14 Dec 2026 08:30:00 +0900</pubDate>
 			<description><![CDATA[인아텍앤코포는 독일 실릭스(CeiliX)와 대리점 계약을 맺고 차세대 천장형 이동 로봇을 국내 공급한다고 13일 밝혔다. 실릭스는 로봇 자동화 전문 기업으로, 한국에서 대리점 계약을 맺은 것은 인아텍앤코포가 처음이라고 했다. 인아텍앤코포는 천장형 로봇을 국내 제조와 물류 산업에 공급해 기존 지상 중심의 로봇 자동화 시장을 천장 공간으로 확장할 계획이라고 전했다. 실릭스 핵심 기술은 천장에 설치된 모듈형 레일 시스템을 기반으로 로봇이 전후좌우 자...]]></description>
-		</item>
-		<item>
-			<title>AI 윤리·정직 인성 공감대 확산…제18회 클린콘텐츠 정직 UCC 공모전 성료</title>
-			<link>https://www.etnews.com/20261214000010</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000010</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 08:24:42 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 인간의 삶과 사회 전반을 변화시키는 AI 인류혁명 시대를 맞아 AI 윤리와 정직한 인성의 중요성을 알리는 국민 참여형 문화운동이 확산됐다. '제18회 AI윤리 인성 클린콘텐츠 정직 UCC 공모전 시상식 및 발표대회'가 지난 12일 국회 의원회관 제1소회의실에서 주요 내외빈과 수상자, 관계자 등 300여명이 참석한 가운데 개최됐다. 이번 공모전은 클린콘텐츠국민운동본부, 한국정직운동본부, 국제IofC(MRA·도덕재무장)한국본부,...]]></description>
-		</item>
-		<item>
-			<title>인텔리콘연구소 &apos;AI나눔이&apos;, 교육행정 에듀테크 실증 우수사례 장려상 수상</title>
-			<link>https://www.etnews.com/20261214000007</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000007</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 08:06:06 +0900</pubDate>
-			<description><![CDATA[법률·교육행정 AI 전문기업 인텔리콘연구소(대표 임영익)의 교육행정 특화 AI 서비스 'AI나눔이'가 공교육 현장 실증 성과를 인정받았다. 인텔리콘연구소는 AI나눔이가 한국교육학술정보원(KERIS)이 주최한 '2026년 초중등교육 에듀테크 소프트랩 우수 실증 사례 공모전'에서 장려상인 한국교육학술정보원장상을 수상했다고 밝혔다. 지난해에 이어 2년 연속 우수 실증사례 공모전에서 입상하며 교육 현장 중심 AI 서비스 개발 역량을 입증했다. AI나눔...]]></description>
-		</item>
-		<item>
-			<title>[테크차이나] 반품된 재킷 한 벌, 中 직구 두 번째 거래</title>
-			<link>https://www.etnews.com/20261211000091</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000091</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate>
-			<description><![CDATA[유럽 소비자가 중국 판매자에게 산 재킷을 돌려보낸다고 하자. 소매가 조금 길었을 뿐 옷에는 흠이 없다. 소비자는 환불 날짜를 기다린다. 판매자는 같은 치수를 찾는 다음 손님에게 그 옷을 내놓기까지 며칠이 걸릴지 헤아린다. 한겨울에는 제값을 받을 옷도 봄이 되면 할인해야 한다. 반품이 늦어지는 동안 정가에 팔 기회가 사라진다. 지난 7월부터 유럽 통관 비용이 바뀌면서 중국 판매자 반품 계산도 달라졌다. 새 재킷 열 벌은 같은 품번의 재고 열 개다...]]></description>
-		</item>
-		<item>
-			<title>[테크차이나] 중국 무선 리콜, 마지막 한 대는 누가 고치나</title>
-			<link>https://www.etnews.com/20261211000090</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000090</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate>
-			<description><![CDATA[중국에서 지난 8월에 나온 테슬라 리콜 공고에는 서로 다른 두 문장이 들어 있다. 차주는 정비소에 오지 않아도 된다. 원격으로 업데이트할 수 없는 차에는 서비스센터가 연락한다. 앞 문장은 차주의 편의, 뒤 문장은 제조사의 책임을 말한다. 수정본은 한꺼번에 보낼 수 있다. 받지 못한 차가 어디에 있으며 소유자가 바뀌지는 않았는지 알아보는 일은 한 대씩 해야 한다. 운전자 주의 경고 관련 리콜 대상은 중국산 모델3와 모델Y 일부, 274만642대였...]]></description>
 		</item>
 	</channel>
 </rss>
