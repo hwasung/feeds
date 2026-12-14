@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 14 Dec 2026 17:30:57 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 18:33:20 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>크라우드웍스, 전주서 피지컬 AI 특화 데이터 플라이휠 시연</title>
+			<link>https://www.etnews.com/20261214000489</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000489</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 18:24:44 +0900</pubDate>
+			<description><![CDATA[크라우드웍스가 전북 전주첨단벤처단지에서 열린 '피지컬 AI 기업 간담회'에 참석해 데이터 플라이휠 핵심 과정을 시연했다. 행사는 캠틱종합기술원이 'AI 특별도시 전주' 실현을 목표로 피지컬 AI 산업 육성과 지역 기업간 협력을 도모하기 위해 마련했다. 조지훈 전주시장과 노상흡 캠틱종합기술원 원장을 비롯해 지자체와 유관기관, 지역 피지컬 AI 기업 관계자 30여명이 참석해 관련 기술과 산업 발전 방향을 논의했다. 데이터 플라이휠은 로봇 작업 과정...]]></description>
+		</item>
+		<item>
+			<title>솔트룩스, 오픈AI·MS 등 주도 &apos;글로벌 AI 표준화 협력체&apos; 합류</title>
+			<link>https://www.etnews.com/20261214000482</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000482</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 17:23:43 +0900</pubDate>
+			<description><![CDATA[솔트룩스가 오픈AI·마이크로소프트(MS)·엔비디아·노션이 주도하는 글로벌 인공지능(AI) 표준화 협력체 '인터오퍼러블 컨텍스트'에 합류했다고 14일 밝혔다. 인터오퍼러블 컨텍스트는 AI 모델과 에이전트 간 상호운용성 확보를 위한 AI 표준화 협력체로 지난 7일 출범했다. 세일즈포스·드롭박스·캔바·아사나 등이 공식 지원 기업으로 참여한다. 국내 AI 기업 중에서는 솔트룩스가 유일하게 이름을 올렸다. 협력체는 사용자가 AI 모델을 교체하더라도 기존...]]></description>
+		</item>
 		<item>
 			<title>[사설] 국민 누구나 똑똑한 AI비서 갖는다</title>
 			<link>https://www.etnews.com/20261214000412</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 14 Dec 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[로그프레소가 잇단 수상과 국내외 특허 취득, 금융권 고객 확보로 인공지능(AI) 기반 보안관제 기술력을 인정받고 있다. 과학기술정보통신부의 '2026년 우수 정보보호 기술'로 지정된 '로그프레소 소나'는 AI가 보안 경보의 진위를 판정하고 분석부터 보고까지 수행하는 '에이전틱 SOC'로 확장할 수 있는 보안 운영 플랫폼이다. 로그프레소는 제4회 아시아AI대상에서 중소벤처기업부 장관상(대상)을, 2026 대한민국 인공지능대상에서 정보통신기획평가원...]]></description>
-		</item>
-		<item>
-			<title>[2026 우수 정보보호 기술 성과] 싸이터, 조선소에 선박 보안 솔루션 공급…52억 투자 유치</title>
-			<link>https://www.etnews.com/20261214000196</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000196</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[해양 사이버보안 전문기업 싸이터가 국내 대형 조선소에 선박 사이버위협 모델링 솔루션 '싸이터-TM'을 공급하고, 52억원 규모의 시리즈A 투자도 유치했다. 과학기술정보통신부의 '2026년 우수 정보보호 기술'로 지정된 싸이터-TM은 선박 설계도면과 기자재 정보를 분석해 사이버 공격 경로와 위험을 식별한다. 올해 국내 대형 조선소가 이 솔루션을 상용 도입해 설계 단계에서 분석한 위험을 실제 선박 건조 과정에 반영하고 있다. 싸이터는 지난 6월 선...]]></description>
-		</item>
-		<item>
-			<title>[2026 우수 정보보호 기술 성과] 테이텀 CNAPP, 5대 은행 이어 공공시장 공략</title>
-			<link>https://www.etnews.com/20261214000195</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000195</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[국내 5대 시중은행에 클라우드 보안 솔루션을 공급한 테이텀이 조달청 나라장터 디지털서비스몰에 입점하며 공공시장 공략에 나섰다. 테이텀은 클라우드 네이티브 애플리케이션 보호 플랫폼 '테이텀 CNAPP'가 과학기술정보통신부의 '2026년 우수 정보보호 기술'로 지정된 이후 공공 조달과 대기업의 제품 도입 문의가 늘었다고 밝혔다. 특히 지난 7월 나라장터 디지털서비스몰 입점을 계기로 공공 부문 도입 문의가 큰 폭으로 증가했다고 설명했다. 주요 금융사...]]></description>
 		</item>
 	</channel>
 </rss>
