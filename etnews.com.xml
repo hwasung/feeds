@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 14 Dec 2026 11:30:58 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 12:31:02 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>한국첨단안전산업협회, &apos;2026 첨단안전산업인의 밤&apos; 개최…우수기업·유공자 시상</title>
+			<link>https://www.etnews.com/20261214000208</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000208</guid>
+			<author>권상희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 11:15:45 +0900</pubDate>
+			<description><![CDATA[한국첨단안전산업협회(회장 이성진)는 10일 서울 삼성동 그랜드 인터컨티넨탈 서울 파르나스에서 '2026 첨단안전산업인의 밤'을 개최하고 우수기업과 산업 발전 유공자를 시상했다. 'AI 대전환, 첨단안전산업의 새로운 미래를 열다'를 주제로 열린 행사는 첨단안전산업 발전에 기여한 기업과 연구자의 성과를 공유하고 정부·공공기관과 산업계 협력을 확대하기 위해 마련됐다. 행사에서는 '제7회 첨단안전산업 제품 및 기술 대상'과 '제3회 첨단치안산업 신기술...]]></description>
+		</item>
+		<item>
+			<title>라닉스, 차세대 성장동력 &apos;온디바이스 AI 보안&apos;…반도체 시장 공략 본격화</title>
+			<link>https://www.etnews.com/20261214000200</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000200</guid>
+			<author>이원지</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 11:09:09 +0900</pubDate>
+			<description><![CDATA[보안 반도체 전문기업 라닉스가 양자내성암호(PQC) 기술과 하드웨어 보안 설계 역량을 기반으로 온디바이스 AI 보안 반도체 시장 진출을 추진한다. 라닉스는 지난 15년간 축적한 보안 칩 설계 기술을 활용해 기존 암호 체계와 양자내성암호 알고리즘을 통합한 하이브리드 보안 칩 개발을 완료했으며, 파운드리 공정을 거쳐 2027년 2분기 상용화할 계획이라고 밝혔다. 해당 칩은 기존 암호 기술과 양자컴퓨터의 공격에 대응하기 위한 PQC 알고리즘을 단일...]]></description>
+		</item>
+		<item>
+			<title>소하 AI, 국내 첫 &apos;뮤즈&apos; GEO 분석 기능 출시…답변 데이터 분석 가능해져</title>
+			<link>https://www.etnews.com/20261214000199</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000199</guid>
+			<author>이원지</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 11:08:35 +0900</pubDate>
+			<description><![CDATA[최근 인공지능(AI) 에이전트 비서가 빠르게 늘어나는 가운데, 브랜드나 제품이 AI 비서로부터 추천되는지 데이터로 확인할 수 있는 AI 검색 마케팅(GEO) 툴이 출시됐다. 주식회사 소하에이아이(대표 이효석)는 메타 뮤즈, 피클 같은 AI 비서가 어떤 브랜드나 제품을 추천하는지 확인할 수 있는 기능을 자사 GEO 분석 툴 '소하 에이아이'에 출시했다고 14일 밝혔다. 이날부터 소하 AI에서는 메타에서 출시한 AI 비서 뮤즈가 소비자의 질문에 어...]]></description>
+		</item>
+		<item>
+			<title>MS 애저, 글로벌 스토리지 장애…국내 리전도 영향권</title>
+			<link>https://www.etnews.com/20261214000194</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261214000194</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 14 Dec 2026 11:05:08 +0900</pubDate>
+			<description><![CDATA[마이크로소프트(MS)의 클라우드 서비스 '애저'가 세계 여러 지역에서 장애를 일으켰다. 국내 서울·부산 리전의 주요 서비스에도 장애 경고가 표시됐다. MS는 장애 영향을 받은 가상머신(VM)의 약 80%를 복구했으며 나머지 서비스 정상화에 총력을 기울이고 있다. 14일 MS 애저 공식 서비스 상태 페이지에 따르면 이날 오전 2시30분께(한국시간) 세계 여러 리전의 일부 스토리지 인프라에서 장애가 발생했다. 일부 고객이 클라우드에 저장된 데이터에...]]></description>
+		</item>
 		<item>
 			<title>기업에 맡긴 내 개인정보, 직접 받기 쉬워진다</title>
 			<link>https://www.etnews.com/20261214000161</link>
@@ -59,41 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 14 Dec 2026 10:24:19 +0900</pubDate>
 			<description><![CDATA[엔텔스와 메이머스트가 인공지능(AI) 데이터센터 시장 공략을 위해 힘을 합친다. 센터 운영에 필요한 플랫폼을 만들어 사업화에 나선다. 엔텔스(대표 최일규)는 메이머스트(대표 박상현)와 AI 데이터센터 사업을 위한 전략적 제휴를 맺었다고 14일 밝혔다. 양사는 각사가 보유한 기술을 합쳐 AI 데이터센터 운영 플랫폼을 만들어 공동 영업하기로 했다고 설명했다. 엔텔스는 통신사에 고객 관리·과금·정책 솔루션을 공급한 회사다. 메이머스트는 AI·클라우드...]]></description>
-		</item>
-		<item>
-			<title>유락, 온디바이스 AI 포렌식 솔루션 출시…수사 현장서 즉시 분석</title>
-			<link>https://www.etnews.com/20261214000137</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000137</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 10:22:19 +0900</pubDate>
-			<description><![CDATA[유락은 엔비디아 그래픽처리장치(GPU)를 탑재한 휴대형 온디바이스 인공지능(AI) 포렌식 솔루션 '디파스 엣지(DFAS Edge)'를 출시했다고 14일 밝혔다. 디파스 엣지는 별도 프로그램 설치 없이 조사 대상 PC에 USB 케이블을 연결해 사용할 수 있다. 인터넷 연결 없이 디지털 증거 수집부터 AI 분석, 보고서 작성까지 1~2시간 이내에 처리한다. 유락은 자체 포렌식 온톨로지와 경량화한 거대언어모델(LLM), 멀티모달 임베딩 모델을 적용했...]]></description>
-		</item>
-		<item>
-			<title>[기고] 고액 과징금 시대, 징벌적 손해배상과의 어색한 동거</title>
-			<link>https://www.etnews.com/20261214000120</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000120</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 14 Dec 2026 10:10:56 +0900</pubDate>
-			<description><![CDATA[오늘날 기업의 위법행위에 대응하는 주요 법적 수단으로 과징금과 징벌적 손해배상이 주목받고 있다. 예컨대 개인정보 보호법은 일정한 위반행위에 대해 매출액을 기준으로 과징금을 부과할 수 있도록 하는 한편, 개인정보처리자의 고의 또는 중대한 과실로 개인정보가 유출되는 등의 사유로 정보주체에게 손해가 발생한 경우에는 법원이 손해액의 5배 이내에서 배상액을 정할 수 있도록 하고 있다. 또한 하도급법에서도 부당한 하도급대금 결정 등 일정한 위반행위에 대하...]]></description>
-		</item>
-		<item>
-			<title>아톤, 디지털자산 플랫폼에 양자내성암호 적용</title>
-			<link>https://www.etnews.com/20261214000114</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000114</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 10:09:26 +0900</pubDate>
-			<description><![CDATA[아톤이 디지털자산 플랫폼에 양자내성암호(PQC)를 적용했다. 디지털자산 제도화를 앞두고 금융권 보안 요구에 선제 대응하고 내년 초부터 은행 등 금융권을 대상으로 시장 공략을 본격화한다. 아톤은 디지털자산 발행·운영 플랫폼 '밴티지(VANTAGE)'에 종단간(E2E) 암호화 솔루션 '퀀텀 세이프라인'과 애플리케이션 프로그래밍 인터페이스(API) 인증 솔루션 '퀀텀 세이프API'를 적용했다고 14일 밝혔다. 밴티지는 금융사와 기업이 원화 연동 스테...]]></description>
-		</item>
-		<item>
-			<title>“아가야 사랑해! 수면조끼로 나눔 실천” 노르마, 취약계층 영유아 위한 수면조끼 만들기</title>
-			<link>https://www.etnews.com/20261214000107</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000107</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 14 Dec 2026 10:06:43 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 시대의 양자 인프라 기업 노르마(대표 정현철))는 10일 본사에서 임직원들과 함께 취약계층 영유아를 위한 수면조끼 만들기 캠페인 '아가야 사랑해!'를 진행했다고 밝혔다. 캠페인은 연말연시를 맞아 취약계층을 위한 따뜻한 나눔을 실천하고자 마련한 참여형 사회공헌(CSR) 활동이다. 체온 조절 능력이 미숙한 영유아들이 추운 겨울을 보다 따뜻하고 건강하게 보낼 수 있도록 지원한다는 취지다. 완성된 수면조끼는 사단법인 더함께새희망을 통해...]]></description>
 		</item>
 	</channel>
 </rss>
