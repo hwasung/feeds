@@ -4,8 +4,44 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Tue, 15 Dec 2026 07:02:57 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 16 Dec 2026 07:02:57 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>양자인공지능의 정보공학적 의미와 활용 전략 [주간기술동향 2227호]</title>
+			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=TVOL_1412</link>
+			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=TVOL_1412</guid>
+			<author>정보통신기획평가원</author>
+			<pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[기획시리즈<br/>- 양자인공지능의 정보공학적 의미와 활용 전략<br/>- 양자컴퓨팅과 조합 최적화 <br/><br/>ICT 신기술<br/>- 6G 주파수와 스펙트럼 이용 기술 진화]]></description>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
+		</item>
+		<item>
+			<title>저탄소 시장기회를 산업 성장으로: 히트펌프, 해상풍력, 전력망의 사업화 전략</title>
+			<link>https://kpmg.com/kr/ko/insights/eri/2026/issuemonitor-1215.html</link>
+			<guid isPermaLink="true">https://kpmg.com/kr/ko/insights/eri/2026/issuemonitor-1215.html</guid>
+			<author>삼정KPMG 경제연구원</author>
+			<category>분석리포트</category>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[1. 저탄소 산업의 성장기회와 사업화 방향<br/><br/>글로벌 저탄소 전환은 청정전력 공급과 전력 인프라 확충, 열에너지 전기화에 대한 수요를 확대하고 있다. 이러한 변화는 한국 기업이 기존 제조·기술 역량을 활용해 새로운 시장에 참여하고 사업영역을 넓힐 기회를 제공한다. 저탄소 시장의 성장기회를 실제 투자와 수주로 연결하기 위해서는 수요자의 기술 도입 여건과 프로젝트의 사업성, 공급기업의 수행역량을 함께 살펴볼 필요가 있다.<br/><br/>앞서 발간한 Phase | 보고서가 7대 저탄소 기술의 시장 전망과 한국 산업의 성장 가능성을 분석했다면, 본 보고서는 이러한 기회가 실제 사업으로 연결되는 조건과 기업의 참여방식에 주목하였다. 히트펌프·해상풍력·전력망을 중심으로 국내외 시장의 제약과 대응 사례를 분석하고, 산업별 성장전략을 도출하였다. 세 산업은 시장의 발전단계와 국내 경쟁력에 차이가 있는 만큼, 히트펌프는 국내 수요 형성과 사업모델 다변화, 해상풍력은 국내시장 활성화와 동남아 진출 병행, 전력망은 미국·유럽 수요에 맞춘 해외사업 확대가 주요 성장 방향으로 제시된다.
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://kpmg.com/content/dam/kpmgsites/kr/pdf/2026/eri/issue-monitor/%EC%82%BC%EC%A0%95KPMG_%EC%A0%80%ED%83%84%EC%86%8C-%EC%8B%9C%EC%9E%A5%EA%B8%B0%ED%9A%8C%EB%A5%BC-%EC%82%B0%EC%97%85-%EC%84%B1%EC%9E%A5%EC%9C%BC%EB%A1%9C_20261215.pdf.coredownload.inline.pdf">삼정KPMG_저탄소-시장기회를-산업-성장으로_20261215.pdf</a></li>
+		<li><a href="https://kpmg.com/content/dam/kpmgsites/kr/pdf/2026/eri/issue-monitor/KPMG-Korea_Korea-in-Global-Low-Carbon-Markets_20261215.pdf.coredownload.inline.pdf">KPMG-Korea_Korea-in-Global-Low-Carbon-Markets_20261215.pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>국내 AI 공급망: 반도체 집중과 응용 부문의 확대 [BOK 이슈노트 제2026-35호]</title>
+			<link>https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&amp;searchCnd=1&amp;searchKwd=&amp;depth2=201156&amp;depth3=200433&amp;depth=200433&amp;pageUnit=10&amp;pageIndex=1&amp;programType=newsData&amp;menuNo=200433&amp;oldMenuNo=200433</link>
+			<guid isPermaLink="true">https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&amp;searchCnd=1&amp;searchKwd=&amp;depth2=201156&amp;depth3=200433&amp;depth=200433&amp;pageUnit=10&amp;pageIndex=1&amp;programType=newsData&amp;menuNo=200433&amp;oldMenuNo=200433</guid>
+			<author>한국은행</author>
+			<category>분석리포트</category>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[국내 AI 공급망의 구조와 특징을 기업 단위에서 분석하기 위해, 기업 공시정보와 대규모 언어모델(LLM)을 활용하여 국내 상장기업 중 AI 공급망에 참여하는 기업들을 식별하였다. 주요 분석 결과는 다음과 같다. <br/><br/>첫째, AI 기업(376개)은 전체 상장기업의 14.2%, 시가총액의 37.3%를 차지하며, 공급망 내에서는 Compute 층에 크게 집중되어 있다. AI 공급망을 Compute, Infrastructure, Data tools, Models, AI Applications(이하 Apps)의 5개 층으로 구분한 결과, Compute가 AI 기업 전체 시가총액의 88.3%를 차지하였다. 이러한 Compute 집중도는 해외 주요국과비 교해도 높은 수준이다.<br/><br/>둘째, 2020~2025년 중 AI 기업 수는 84.3% 증가하였으며, 특히 Apps 층을 중심으로 참여 기업의 저변이 확대되었다. Apps 기업은 이 기간 29개에서 124개로 95개(328%) 증가하였다. 특정 분야에 특화된 자체 모델을 보유한 Vertical AI 기업의 신규 상장과 함께, 기존 기업이 AI 제품 및 서비스로 사업을 확장하면서 공급망에 새롭게 참여하는 사례도 늘어났다.<br/><br/>셋째, AI 기업 간 거래연계는 Compute 층 내부의 반도체 생산과 소재·부품·장비 기업 사이에 집중되어 있다. 이들 간 거래는 관측된 AI 기업 간 거래연계의 약 60%를 차지하였다. 이는 경쟁력이 강한 Compute 내부의 연결이 두터운 반면, AI 공급망 하류층으로 이어지는 직접적인 거래연계는 상대적으로 제한적임을 보여준다.<br/><br/>넷째, AI 기업 간 지분투자는 동일 층 기업에 집중되었으며, 지분투자 관계의 15%에서는 거래관계가 함께 나타나는 순환관계가 확인되었다. 순환관계 중에서는 자사에 투입재를 공급하는 기업에 대한 투자가 57%로 가장 많았다. 반면 자사 제품을 구매하는 고객기업에 대한 투자는 19%로, 글로벌 AI 기업 표본의 64%보다 낮았다. 이는 국내 순환관계가 공급기업과의 관계 강화에 무게를 두고 있으며, 고객기업에 제공한 투자자금이 매출로 되돌아오는 순환적 자금 흐름에 따른 리스크는 상대적으로 낮음을 시사한다.<br/><br/>다섯째, Apps 기업은 유형자산 비중과 차입 의존도가 낮아, 자산구조와 성장단계에 적합한 자금 조달 여건이 중요하다. 담보로 활용할 수 있는 유형자산의 부족이 차입을 제약할 가능성이 있으며, 특히 연구개발 집약적인 Vertical AI 기업은 높은 연구개발 부담과 낮은 수익성으로 외부자금 조달의 중요성이 큰 것으로 보인다.<br/><br/>국내 AI 공급망의 Compute 집중은 반도체 산업의 경쟁력을 반영하는 동시에 글로벌 AI 투자 사이클의 변동에 크게 노출되어 있음을 의미한다. 따라서 Compute의 경쟁력을 유지하면서 Apps 부문의 성장 기반을 넓히고, 층간 사업 및 기술 협력을 촉진하여 AI 산업의 성장경로를 다변화할 필요가 있다. 또한 Apps 기업의 자산구조와 사업 특성에 적합한 자금 조달을 지원하기 위해 벤처캐피털과의 연계를 강화하고, 공공부문이 검증된 AI 제품 및 서비스의 초기 수요자로 참여하는 방안을 검토할 수 있다. 특히 Vertical AI 부문의 성장은 범용 모델을 산업별 수요에 맞게 적용하는 보완적 혁신을 촉진함으로써 경제 전반의 생산성 향상에 기여할 수 있다.]]></description>
+		</item>
 		<item>
 			<title>미래산업 리포트 2027_대한민국 미래 성장지도: Korea Next 8</title>
 			<link>https://www.pwc.com/kr/ko/insights/samil-insight/korea-next8.html</link>
@@ -14,7 +50,6 @@
 			<category>분석리포트</category>
 			<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[삼일PwC경영연구원의 미래 성장산업 선정 기준: ▲기존 경쟁우위 활용도, ▲시장 성장성과 전략적 가치, ▲한국의 글로벌 시장 선도 가능성, ▲국가 차원의 산업생태계 구축 효과를 종합 평가​<br/><br/>대한민국은 반도체, 자동차, 조선 등 세계적 경쟁력을 갖춘 주력 산업을 바탕으로 산업 강국으로 성장해 왔다. 이러한 산업 기반은 수출 확대와 경제 성장의 핵심 원동력이었다.<br/><br/>그러나 AI의 확산과 더불어 로봇, 첨단 바이오, 양자기술, 우주산업 등 미래 기술의 발전은 산업별 가치창출 구조를 빠르게 변화시키고 있다. 특히 AI가 범용기술로 자리 잡으면서 다양한 기술과 산업의 융합이 가속화되고 있으며, 기존 산업의 경계 역시 점차 희미해지고 있다. 과거에는 특정 산업에서 경쟁우위를 확보하는 것이 국가 경쟁력을 결정하는 핵심 요인이었다면, 앞으로는 개별 산업의 경쟁력만으로는 우위를 유지하기 어려울 것이다. Al를 중심으로 반도체, 전력, 데이터, 제조, 콘텐츠 등 다양한 분야의 역량을 얼마나 효과적으로 연결하고 융합하느냐가 새로운 경쟁력의 원천이 되고 있기 때문이다. <br/><br/>이러한 변화 속에서 대한민국은 새로운 성장동력을 모색해야 한다. 기존 주력 산업은 여전히 중요한 경쟁 기반이지만, 미래 기술이 산업 전반의 패러다임을 변화시키는 상황에서 향후 10~20년을 이끌 새로운 성장축을 발굴하고 육성해야 할 시점이다.<br/><br/>대한민국의 다음 도약은 기존 산업 경쟁력을 고도화하는 동시에 미래 유망 산업을 선제적으로 육성하는 데 달려있다. 이제는 어떤 산업이 성장할 것인가를 넘어, 어떤 역량을 축적하고 어떤 기술과 산업을 연결해 새로운 산업 생태계를 구축할 것인가를 고민해야 한다. 본 보고서는 이러한 관점에서 대한민국의 차세대 성장동력을 탐색하고 미래 성장 전략의 방향을 제시하고자 한다.]]></description>
-			<x-step-failed>fetch_detail</x-step-failed>
 		</item>
 		<item>
 			<title>美 상무부, AI 칩 원격 접근 규칙 유예 기준 공개 外 [디지털통상브리프 12월 1주]</title>
@@ -611,51 +646,6 @@
 			<category>정기간행물</category>
 			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[국내 지역산업정책은 ‘5극 3특’ 권역별 성장엔진을 중심으로 정부와 기업이 함께 투자계획을 수립하는 방향으로 전환되고 있습니다. 이에 이번 보고서는 대규모 투자가 지역 협력기업의 성장과 숙련인력의 정착, 후속 투자로 이어지려면 어떤 정책적 조건이 필요한지에 주목하였습니다.<br/><br/>이를 살펴보기 위해 해외 8개 산업 클러스터를 집적을 이끈 주체와 정책·투자의 추진 순서라는 두 기준으로 비교하였습니다.<br/><br/>집적을 이끈 주체에 따라, 대규모 생산시설을 유치해 협력기업과 인력이 모이는 ‘외부 앵커기업 유치형(A형)’과 대학·공공연구기관의 연구·실증시설을 기반으로 공동연구와 창업이 확대되고 기업이 모이는 ‘공공앵커형(B형)’으로 구분하였습니다.<br/><br/>정책·투자의 추진 순서에 따라, ① 법·제도와 공모 조건을 먼저 마련해 투자를 유도하는 ‘정책 선행 중심형’, ② 기존 앵커기업이나 연구거점을 중심으로 지원정책을 정비하는 ‘앵커·거점 선행형’, ③ 산업전략을 먼저 수립하고 개별 투자에 맞춰 입법과 지원수단을 구체화하는 ‘전략 선행·수단 맞춤형’으로 나누었습니다.<br/><br/>이러한 유형별 비교를 바탕으로, 대규모 투자의 성과를 지역의 공급망·숙련인력·연구 기반 등 산업공유자산으로 축적하기 위한 정책 방향을 제시하였습니다. 특히 ‘유치–착근–축적–확장’의 각 단계에서 실제 투자 집행, 지역 협력기업의 수주와 인력의 정착, 공동연구 성과의 양산 적용, 후속 재투자를 점검할 수 있도록 지원수단과 성과지표를 제안하였습니다.]]></description>
-		</item>
-		<item>
-			<title>2027년 국내 경제·산업 전망</title>
-			<link>https://kpmg.com/kr/ko/insights/eri/2026/businessfocus-1201.html</link>
-			<guid isPermaLink="true">https://kpmg.com/kr/ko/insights/eri/2026/businessfocus-1201.html</guid>
-			<author>삼정KPMG 경제연구원</author>
-			<category>IT동향정보</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[삼정KPMG는 불확실한 경영 환경에 대비하려는 기업들을 지원하기 위해 7년째 국내 경제·산업 전망 보고서를 발행하고 있습니다. <br/><br/>2027년 세계경제는 신흥국과 AI 공급망을 중심으로 완만하게 반등할 전망이며, 한국경제는 반도체 호황과 설비투자·재정지출이 성장을 이끌겠지만 수출 증가분이 반도체에 쏠리고 소비·건설 회복이 더뎌 업종·기업 규모별 체감경기 격차는 이어질 가능성이 있습니다.<br/><br/>2027년 국내 주요 25개 산업의 기상도를 살펴보면, 반도체, 조선,  전력·인프라, 제약·바이오, 화장품, 은행, 디지털자산 등 7개 산업은 ‘긍정적’인 업황을 맞을 것으로 기대됩니다. 한편 디스플레이, 자동차, 철강, 건설, 유통, 보험 등 15개 산업은 ‘중립’으로 분석됐습니다. 스마트폰, 카드, 저축은행·상호금융 등 3개 산업은 업황이 다소 어려울 것으로 예상됩니다.<br/><br/>2027년은 성장의 기회와 불확실성이 공존하는 한 해가 될 것으로 전망됩니다. 본 보고서가 금리·환율, 유가, 통상정책 등의 변동 범위를 반영해 사업계획을 수립하고, 성장 영역을 선별해 미래 성장동력을 선점하는 데 도움이 되기를 바랍니다.
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://kpmg.com/content/dam/kpmgsites/kr/pdf/2026/eri/business-focus/%EC%82%BC%EC%A0%95KPMG-2027%EB%85%84-%EA%B2%BD%EC%A0%9C-%EB%B0%8F-%EC%82%B0%EC%97%85-%EC%A0%84%EB%A7%9D-20261201.pdf.coredownload.inline.pdf">삼정KPMG-2027년-경제-및-산업-전망-20261201.pdf</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>中 보행로봇 관련 일부 품목 수출통제 시행(12.29) 주요 내용</title>
-			<link>https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=70&amp;CONTENTS_NO=1&amp;bbsGbn=00&amp;bbsSn=242,244,322,245,444,246,464,518,484,505,519&amp;pNttSn=245500&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=242,244,322,245,246,464,518,484,505,519&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pNewsAll=&amp;pNewsCd=242&amp;pNewsCd=244&amp;pNewsCd=322&amp;pNewsCd=245&amp;pNewsCd=246&amp;pNewsCd=464&amp;pNewsCd=518&amp;pNewsCd=484&amp;pNewsCd=505&amp;pNewsCd=519&amp;sSearchVal=</link>
-			<guid isPermaLink="true">https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pageNo=1&amp;pagePerCnt=10&amp;SITE_NO=3&amp;MENU_ID=70&amp;CONTENTS_NO=1&amp;bbsGbn=00&amp;bbsSn=242,244,322,245,444,246,464,518,484,505,519&amp;pNttSn=245500&amp;recordCountPerPage=10&amp;viewType=&amp;pNewsGbn=242,244,322,245,246,464,518,484,505,519&amp;pStartDt=&amp;pEndDt=&amp;sSearchVal=&amp;pRegnCd=&amp;pNatCd=&amp;pKbcCd=&amp;pIndustCd=&amp;pNewsAll=&amp;pNewsCd=242&amp;pNewsCd=244&amp;pNewsCd=322&amp;pNewsCd=245&amp;pNewsCd=246&amp;pNewsCd=464&amp;pNewsCd=518&amp;pNewsCd=484&amp;pNewsCd=505&amp;pNewsCd=519&amp;sSearchVal=</guid>
-			<author>대한무역투자진흥공사</author>
-			<category>IT동향정보</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>◈ 중국 상무부·해관총서, ❶보행형 로봇, ❷바퀴·다리 결합형 로봇, ❸일체형 관절, ❹소프트웨어, ❺기술을 '26.12.29부터 수출허가(수출금지가 아닌 건별 허가제) 대상으로 지정</p>
-<p>◈ 완제품뿐만 아니라 소프트웨어·기술이 별도의 통제 대상으로 지정될 수 있음에 유의 필요</p>
-<p>◈ 미국의 로봇 수입 제한, 원격접근 차단과 시기가 맞물려 미·중 기술 경쟁의 연장선이라는 해석</p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://dream.kotra.or.kr/ajaxa/fileCpnt/fileDown.do?gbn=n01&amp;nttSn=245500&amp;atFileSn=121588&amp;pFrontYn=Y">(GIM) 中 보행로봇 관련 일부 품목 수출통제 시행(12.29.) 주요 내용.pdf (0.21 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>인도네시아 스마트교통 시장 진출 [전문가 컨설팅]</title>
-			<link>https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146037</link>
-			<guid isPermaLink="true">https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146037</guid>
-			<author>정보통신산업진흥원</author>
-			<category>IT동향정보</category>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[글로벌ICT포털(GIP) 현지 전문가 비대면 상담 컨설팅 보고서<br/> - 컨설팅 일시 : 2026.11.25 (서면 리포트 상담)<br/> - 대상 국가 : 인도네시아<br/> - 현지 전문가 : 인도네시아 지능형교통체계(ITS)·스마트교통 시장 진출 자문 전문가<br/> - 컨설팅 주제 : 인도네시아 스마트교통 시장 진입 전략 및 현지 파트너 발굴<br/> - 대상 품목 : 고정밀지도(HD Map) 기반 교통 디지털트윈·스마트 교통분석 솔루션<br/><br/># 핵심 진출 정보<br/> 1. 시장 진입 전략·포지셔닝<br/> 2. 수요 현황 및 핵심 고객<br/> 3. 현지 파트너 발굴 및 네트워킹<br/> 4. 기술 현지화 및 실증·사업화 설계]]></description>
 		</item>
 	</channel>
 </rss>
