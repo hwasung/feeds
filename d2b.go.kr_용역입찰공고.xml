@@ -4,8 +4,30 @@
 		<title>국방전자조달시스템 용역 입찰공고</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰공고</description>
-		<lastBuildDate>Wed, 09 Dec 2026 11:30:16 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 15 Dec 2026 14:30:19 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[정상공고] 무기체계 디지털 트윈 제도화 방안 연구</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MHD&amp;anmt_divs=A&amp;anmt_numb=MHD0089&amp;rqst_degr=1&amp;dcsn_numb=55755&amp;rqst_year=2026&amp;pageDivs=S1</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MHD&amp;anmt_divs=A&amp;anmt_numb=MHD0089&amp;rqst_degr=1&amp;dcsn_numb=55755&amp;rqst_year=2026&amp;pageDivs=S1</guid>
+			<author>방위사업청(운영지원과)</author>
+			<category>정상공고</category>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 정상공고 MHD0089</li>
+	<li>발주기관: 방위사업청(운영지원과)</li>
+	<li>마감일시: 2027-01-26 14:00</li>
+	<li>개찰일시: 2027-01-26 15:00</li>
+</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024758031">2. 제안요청서(디지털트윈 정책연구).hwpx</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>[정상공고] 2027년 통합 문자발송 서비스 용역</title>
 			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MHD&amp;anmt_divs=A&amp;anmt_numb=MHD0088&amp;rqst_degr=1&amp;dcsn_numb=53964&amp;rqst_year=2026&amp;pageDivs=S1</link>
@@ -200,28 +222,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024592150">2. AI READY 데이터 구축 방안 연구 제안요청서.hwpx</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[긴급공고] AI READY 데이터 구축 방안 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MHD&amp;anmt_divs=B&amp;anmt_numb=MHD0084&amp;rqst_degr=1&amp;dcsn_numb=46419&amp;rqst_year=2026&amp;pageDivs=S1</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MHD&amp;anmt_divs=B&amp;anmt_numb=MHD0084&amp;rqst_degr=1&amp;dcsn_numb=46419&amp;rqst_year=2026&amp;pageDivs=S1</guid>
-			<author>방위사업청(운영지원과)</author>
-			<category>긴급공고</category>
-			<pubDate>Tue, 10 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MHD0084</li>
-	<li>발주기관: 방위사업청(운영지원과)</li>
-	<li>마감일시: 2026-11-23 14:00</li>
-	<li>개찰일시: 2026-11-23 15:00</li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024593071">2. AI READY 데이터 구축 방안 연구 제안요청서.hwpx</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
