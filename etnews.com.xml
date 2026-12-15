@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 15 Dec 2026 18:33:32 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 15 Dec 2026 19:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>“AI 시대에도 SW 제값 받아야”…KOSW, 창립 20주년 앞두고 재도약 선언</title>
+			<link>https://www.etnews.com/20261215000444</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000444</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 18:53:19 +0900</pubDate>
+			<description><![CDATA[한국상용인공지능소프트웨어협회(KOSW)가 창립 20주년을 앞두고 공공 소프트웨어(SW) 계약 개선과 회원사 해외 진출 지원을 내년 핵심 과제로 제시했다. KAIST 글로벌디지털혁신대학원과도 업무협약을 맺고 글로벌 사업 발굴에 나선다. 15일 KOSW는 서울 삼정호텔에서 회원사 대표와 유관기관 관계자 등이 참석한 가운데 '2026 송년의 밤'을 개최했다. 내년 창립 20주년을 맞는 KOSW는 '상용 SW의 신뢰를 넘어, 대한민국 AI 미래를 열다...]]></description>
+		</item>
+		<item>
+			<title>몸집키운 공공 SW·ICT 시장 &apos;7.3조 장터&apos;…AI 사업도 1조 돌파</title>
+			<link>https://www.etnews.com/20261215000443</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000443</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 18:46:27 +0900</pubDate>
+			<description><![CDATA[내년 정부와 공공기관의 소프트웨어(SW) 사업 및 정보통신기술(ICT) 장비 구매 예정액이 7조원을 넘어설 전망이다. 특히 SW 구축 사업 규모는 5조원을 웃돌고, 인공지능(AI) 관련 구축 사업 예정액은 1조원을 넘어섰다. 15일 SW산업정보종합시스템의 '2027년 SW 수요예보 예정조사'에 따르면 내년 공공부문의 SW 사업 및 ICT 장비 구매 예정액은 총 7조2931억원으로 집계됐다. 부문별로는 SW 구축 사업이 5조2077억원으로 전체의...]]></description>
+		</item>
 		<item>
 			<title>한국딥러닝, AI 에이전트 하반기 신규 수주액 4.6배 증가</title>
 			<link>https://www.etnews.com/20261215000442</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 15 Dec 2026 17:14:51 +0900</pubDate>
 			<description><![CDATA[제논이 한국가스공사의 인공지능 전환(AX) 후속사업을 수주했다. 기존 정보 검색과 질의응답 중심 생성형 인공지능(AI) 환경을 실제 업무를 수행하는 에이전틱 AI 기반으로 고도화한다. 제논은 한국가스공사 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 추가 수주하고 이달부터 사업에 착수한다고 15일 밝혔다. 사업 규모는 약 23억원이다. 이번 사업은 지난해 제논이 수주한 한국가스공사 사내 전용 생성형 AI 서비스 구축사업 후속 프로젝...]]></description>
-		</item>
-		<item>
-			<title>인스피언, 라온시큐리티 인력 2배 확대…AI 모의해킹 시장 공략</title>
-			<link>https://www.etnews.com/20261215000140</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261215000140</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 15 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[인스피언이 모의해킹·보안컨설팅 전문기업 라온시큐리티 인력을 2배로 확대한다. 내년 1분기 인공지능(AI) 기반 모의해킹 자동화 솔루션 개발을 완료하고 시장 공략에 나선다는 구상이다 인스피언은 최근 인수한 라온시큐리티의 인력을 2배 수준으로 늘린다는 계획을 수립·추진하는 것으로 10일 확인됐다. 라온시큐리티 임직원수는 18명으로 보안컨설팅, 연구개발(R&D) 인력으로 구성된다. 인스피언은 SAP 중심의 보안사업을 범용 사이버보안 시장으로 확장해...]]></description>
-		</item>
-		<item>
-			<title>[기획]직원이 이끄는 AI 혁신, 이파피루스의 AX 도전(상)5개월 만에 사내 AX 전환…흩어진 업무 데이터 AI로 연결</title>
-			<link>https://www.etnews.com/20261214000223</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261214000223</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 15 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[문서 인공지능(AI) 전문기업 이파피루스가 직원들의 자발적인 업무 개선 아이디어를 출발점으로 5개월 만에 사내 인공지능 전환(AX) 체계를 구축했다. 부서별로 흩어져 있던 업무 데이터를 하나로 통합하고, 이를 생성형 AI와 연결해 직원들이 일상적으로 활용하는 업무 환경을 마련했다. 대규모 전담조직을 구성하거나 새로운 AI 서비스를 일괄 도입하는 대신 기존 업무 시스템과 직원들이 사용하던 AI 도구를 연결하는 방식으로 전환 속도를 높였다. 특히...]]></description>
 		</item>
 	</channel>
 </rss>
