@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 15 Dec 2026 19:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 15 Dec 2026 21:30:53 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>양봉열 로그프레소 대표 “내년 XDR 고도화…AI로 방어체계 자동 개선”</title>
+			<link>https://www.etnews.com/20261215000450</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000450</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 20:56:50 +0900</pubDate>
+			<description><![CDATA[로그프레소가 내년 확장형 탐지·대응(XDR) 플랫폼을 고도화한다. 올해 이종 보안 솔루션을 인공지능(AI)으로 통합 제어하는 체계를 구현한 데 이어 AI가 기업의 방어체계를 지속적으로 개선하도록 자동화 범위를 확대한다. 양봉열 로그프레소 대표는 15일 서울 마포구 본사에서 열린 미디어데이에서 “내년에는 공격형 AI와 방어형 AI를 결합해 자율적으로 진화하는 방어체계를 만들어 나갈 것”이라고 밝혔다. 양 대표는 “지금까지 공격형 보안과 방어형 보...]]></description>
+		</item>
 		<item>
 			<title>“AI 시대에도 SW 제값 받아야”…KOSW, 창립 20주년 앞두고 재도약 선언</title>
 			<link>https://www.etnews.com/20261215000444</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 15 Dec 2026 17:17:10 +0900</pubDate>
 			<description><![CDATA[정부가 450억원 규모의 사이버보안 인공지능(AI) 학습용 데이터 구축 사업을 둘러싼 업계 우려 해소에 나섰다. 구축 데이터를 특정 기업에 독점 제공하지 않고, 참여 기업의 기존 데이터 권리를 보장하는 한편 사업적 활용도 허용할 방침이다. 과학기술정보통신부와 한국인터넷진흥원(KISA)은 15일 서울 중구 한국프레스센터에서 '2027년 사이버보안 데이터 확보·공급 지원사업' 설명회를 열고 이 같은 사업 추진 방향을 밝혔다. 하병욱 KISA AI보...]]></description>
-		</item>
-		<item>
-			<title>제논, 한국가스공사 에이전틱 AI 개발도 맡는다…24일 코스닥 입성</title>
-			<link>https://www.etnews.com/20261215000409</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261215000409</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 15 Dec 2026 17:14:51 +0900</pubDate>
-			<description><![CDATA[제논이 한국가스공사의 인공지능 전환(AX) 후속사업을 수주했다. 기존 정보 검색과 질의응답 중심 생성형 인공지능(AI) 환경을 실제 업무를 수행하는 에이전틱 AI 기반으로 고도화한다. 제논은 한국가스공사 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 추가 수주하고 이달부터 사업에 착수한다고 15일 밝혔다. 사업 규모는 약 23억원이다. 이번 사업은 지난해 제논이 수주한 한국가스공사 사내 전용 생성형 AI 서비스 구축사업 후속 프로젝...]]></description>
 		</item>
 	</channel>
 </rss>
