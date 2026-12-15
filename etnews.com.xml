@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 15 Dec 2026 10:31:00 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 15 Dec 2026 11:30:59 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[ET톡]줄어드는 숙련공, 인력 투자 지속해야</title>
+			<link>https://www.etnews.com/20261215000146</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000146</guid>
+			<author>전소연</author>
+			<category>오피니언</category>
+			<pubDate>Tue, 15 Dec 2026 11:01:15 +0900</pubDate>
+			<description><![CDATA[“현장에 숙련공이 줄어들고 있습니다. 이제는 기술을 전수하는 것조차 쉽지 않아요.” 조선업체에 종사하는 한 직원이 건넨 말이다. 인공지능(AI) 기술이 발전하면서 조선소의 생산 방식이 빠르게 변화하지만, 정작 현장에서는 오랜 기간 축적한 기술과 노하우가 사라질 수 있다는 우려가 나온다. 국내 조선업계는 10년간의 불황을 딛고 호황기를 맞았다. 고부가가치 선박을 중심으로 수년치 일감을 따냈고, 한미 조선 협력을 계기로 새로운 성장 기회도 마련했다...]]></description>
+		</item>
+		<item>
+			<title>스마일샤크, 컴업 2026 참가… 스타트업 대상 AWS 클라우드 운영 역량 소개</title>
+			<link>https://www.etnews.com/20261215000122</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000122</guid>
+			<author>이원지</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 10:40:00 +0900</pubDate>
+			<description><![CDATA[클라우드 AI MSP 기업 스마일샤크(대표 장진환)가 지난 9일부터 11일까지 서울 코엑스 C홀에서 열린 글로벌 스타트업 페스티벌 '컴업 2026'에 브론즈 파트너로 참가해 AWS 클라우드 운영 및 관리 역량을 소개했다. 컴업은 중소벤처기업부가 주최하는 국내 대표 스타트업 행사로, 2019년부터 매년 개최되고 있다. 올해 행사는 '창업가의 발견과 성장'을 주제로 진행됐으며, 55개국 463개 기업과 기관이 전시에 참여해 글로벌 창업 생태계의 다...]]></description>
+		</item>
+		<item>
+			<title>버넥트, 포항에 AI 로봇 보안 테스트베드 구축</title>
+			<link>https://www.etnews.com/20261215000121</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000121</guid>
+			<author>이원지</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 10:34:32 +0900</pubDate>
+			<description><![CDATA[공격받은 로봇이 어떻게 오동작하는지 시연하고, 로봇 기업이 출시 전 제품의 보안 취약점을 점검하는 시험장이 포항에 들어선다. 피지컬 AI 기업 버넥트가 포항테크노파크에 AI 로봇 보안 테스트베드를 구축하는 계약을 체결했다고 15일 밝혔다. 로봇은 제어 시스템이 공격받으면 실제 동작이 바뀐다. 제어 명령이 변조되면 로봇 팔과 이동부가 의도와 다르게 움직이고, 학습 데이터가 오염되면 AI가 물체를 잘못 인식한다. 공격 대상도 통신, AI 인지, 제...]]></description>
+		</item>
+		<item>
+			<title>포스코DX, HL D&amp;I한라에 생성형 AI &apos;P-GPT&apos; 공급…건설 현장 AX 추진</title>
+			<link>https://www.etnews.com/20261215000114</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261215000114</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 15 Dec 2026 10:28:37 +0900</pubDate>
+			<description><![CDATA[포스코DX가 포스코그룹에서 직접 운영하며 검증한 생성형 인공지능(AI) 서비스와 에이전트 기술로 건설 현장 맞춤 AI 전환(AX)를 추진한다. 포스코DX는 HL D&I한라에 기업용 생성형 AI 서비스 플랫폼 'P-GPT'를 공급한다고 15일 밝혔다, 포스코DX는 전문 AX 컨설팅 조직과 함께 과제 발굴부터 에이전트 구축, 확산까지 HL D&I한라의 AX 전 과정을 지원한다. P-GPT는 포스코그룹이 업무에 활용해 온 기업용 생성형 AI 서비스로...]]></description>
+		</item>
 		<item>
 			<title>쿠도커뮤니케이션 윤태석 이사, 항만 보안 유공으로 해양수산부 장관 표창</title>
 			<link>https://www.etnews.com/20261215000061</link>
@@ -59,42 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 15 Dec 2026 08:58:31 +0900</pubDate>
 			<description><![CDATA[에이전틱 커머스 기업 플래티어(대표 이상훈)가 앤트로픽의 인공지능(AI) 어시스턴트 '클로드(Claude)'에서 자사 AI 마케팅 기술 솔루션 '그루비(groobee)'를 활용할 수 있는 모델 콘텍스트 프로토콜(MCP) 커넥터를 베타 출시한다고 15일 밝혔다. 베타 서비스는 오는 22일부터 기존 고객사를 대상으로 제공된다. 이번 커넥터는 마케터가 클로드와 자연어로 대화하면서 고객 세그먼트 설정부터 마케팅 캠페인 생성, 고객 여정 설계, 성과 분...]]></description>
-		</item>
-		<item>
-			<title>에스티로직 &apos;오렌지GRE&apos;, 국가 K-테스트베드서 성능 요구사항 100% 달성</title>
-			<link>https://www.etnews.com/20261215000021</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261215000021</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 15 Dec 2026 07:51:35 +0900</pubDate>
-			<description><![CDATA[에스티로직은 그래픽처리장치(GPU) 기반 빅데이터 인공지능(AI) 통합플랫폼 '오렌지 GRE(Orange GRE)'가 한국수자원공사가 총괄 운영하는 국가 K-테스트베드에서 12개월 실증을 거쳐 사전 제시한 성능 요구사항 5개 항목을 모두 충족해 기술·제품 성능확인서를 획득했다고 15일 밝혔다. 지난 9일 에스티로직은 대전 한국수자원공사 본사에서 열린 '국가 K-테스트베드 중소기업 성과인증 수여식'에서 상패를 받고 참여기업 우수사례를 발표했다....]]></description>
-		</item>
-		<item>
-			<title>오픈AI, 실시간 컴퓨터 제어 &apos;스카이다이브&apos; 공개…자연어 중심 지원</title>
-			<link>https://www.etnews.com/20261215000020</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261215000020</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 15 Dec 2026 07:46:12 +0900</pubDate>
-			<description><![CDATA[오픈AI가 음성이나 텍스트 명령으로 컴퓨터를 실시간 제어하는 새로운 인공지능(AI) 인터페이스를 공개했다. 기존 컴퓨터 유즈 기능보다 작동 속도를 10배 이상 높인 것이 특징이다. 마우스와 키보드 중심의 컴퓨터 사용 환경을 자연어 기반으로 전환하려는 시도로 풀이된다. 오픈AI는 14일(현지시간) 공식 블로를 통해 '스카이다이브'를 공개했다. GPT-6 계열 모델의 컴퓨터 사용 속도와 정확도, 정렬(Alignment) 역량 개선을 토대로 개발했다...]]></description>
-		</item>
-		<item>
-			<title>구글, 오픈AI·메타 이어 에이전트 출시…&apos;모두의 AI&apos; 공개일 상륙</title>
-			<link>https://www.etnews.com/20261215000018</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261215000018</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 15 Dec 2026 07:34:09 +0900</pubDate>
-			<description><![CDATA[구글이 이용자의 일상을 관리하고 각종 업무를 대신 수행하는 개인용 인공지능(AI) 에이전트를 한국 등 4개국에 출시했다. '모두의 AI' 출시일에 오픈AI '닷츠', 앤트로픽 '클로드 듀엣', 메타 '뮤즈'에 이은 출사표로 빅테크 기업 간 경쟁이 심화될 전망이다. 구글은 14일(현지시간) 공식 블로그를 통해 미국과 캐나다, 호주, 한국에서 '제미나이 에이전트'를 출시한다고 밝혔다. 안드로이드와 iOS, 웹, 맥OS, 윈도 등에서 이용할 수 있으...]]></description>
-		</item>
-		<item>
-			<title>앤트로픽, &apos;클로드 파트너&apos;로 삼성·LG·SK·메가존 선정</title>
-			<link>https://www.etnews.com/20261215000017</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261215000017</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 15 Dec 2026 07:26:20 +0900</pubDate>
-			<description><![CDATA[앤트로픽 국내 공식 파트너로 삼성SDS, LG CNS, SK AX, 메가존클라우드 등 4개사가 선정됐다. 앤트로픽은 한국과 일본에서 '클로드 파트너 네트워크' 리셀러 프로그램을 처음 선보인다고 15일 밝혔다. 현지 정보기술(IT) 서비스·클라우드 기업과 협력해 기업용 인공지능(AI) 시장 공략을 가속화하겠다는 취지다. 기업 AI 활용이 실증 단계를 넘어 산업과 업무 전반으로 확산되는 가운데 현지 파트너를 중심으로 판매·기술 지원 체계를 강화한다...]]></description>
 		</item>
 	</channel>
 </rss>
