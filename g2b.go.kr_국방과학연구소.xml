@@ -4,8 +4,20 @@
 		<title>나라장터</title>
 		<link>https://www.g2b.go.kr/</link>
 		<description>나라장터</description>
-		<lastBuildDate>Wed, 16 Dec 2026 11:31:21 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 16 Dec 2026 17:31:23 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[사전규격][물품&#40;내자&#41;] 기동형 SAR위성 분석/교란장비 제작</title>
+			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00316882</link>
+			<guid isPermaLink="true">https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00316882</guid>
+			<author>국방과학연구소</author>
+			<category>사전규격</category>
+			<pubDate>Wed, 16 Dec 2026 17:05:39 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고/수요기관: 국방과학연구소</li>
+	<li>참고번호: R26BD00316882</li>
+</ul>]]></description>
+		</item>
 		<item>
 			<title>[사전규격][물품&#40;내자&#41;] 무인 지상 로봇 플랫폼</title>
 			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00316601</link>
@@ -396,18 +408,6 @@
 	<li>공고번호: R26BK01887548</li>
 	<li>마감일시: 2026-12-16 10:00</li>
 	<li>개찰일시: 2026-12-21 11:09</li>
-</ul>]]></description>
-		</item>
-		<item>
-			<title>[사전규격][물품&#40;내자&#41;] `27년 제록스 토너 단가계약</title>
-			<link>https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00313034</link>
-			<guid isPermaLink="true">https://www.g2b.go.kr/link/FIUA006_01/single/?bizNo=R26BD00313034</guid>
-			<author>국방과학연구소</author>
-			<category>사전규격</category>
-			<pubDate>Mon, 07 Dec 2026 19:40:32 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고/수요기관: 국방과학연구소</li>
-	<li>참고번호: R26BD00313034</li>
 </ul>]]></description>
 		</item>
 	</channel>
