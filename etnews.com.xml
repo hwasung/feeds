@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 17 Dec 2026 06:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 08:30:54 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>구글, 보안 특화 AI &apos;제미나이 티타늄&apos; 공개…벤치마크 8개 부문 1위</title>
+			<link>https://www.etnews.com/20261217000014</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000014</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 07:27:46 +0900</pubDate>
+			<description><![CDATA[구글이 소프트웨어(SW) 취약점 발굴부터 모의해킹, 보안 패치까지 수행하는 사이버보안 특화 인공지능(AI) 모델을 공개했다. 사전 테스트에서 불과 이틀 만에 기존에 알려지지 않은 제로데이 취약점 100개 이상을 찾아냈다. 구글 딥마인드는 16일(현지시간) 사이버보안 특화 AI 모델 '제미나이 티타늄'을 발표했다. 제미나이 티타늄은 △취약점 발굴 △취약점 악용 가능성 검증 △모의침투 테스트 △보안 패치 △악성코드 역공학 △보안 운영 지원 △AI...]]></description>
+		</item>
+		<item>
+			<title>구글, 아동 계정에 AI 강제 적용…1.4조원 벌금 &apos;역대 최대&apos;</title>
+			<link>https://www.etnews.com/20261217000011</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000011</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 07:19:32 +0900</pubDate>
+			<description><![CDATA[구글이 부모 동의 없이 13세 미만 아동 계정에 인공지능(AI) 챗봇을 기본으로 설정한 혐의로 10억달러(약 1조4000억원)를 내기로 했다. 미국 아동온라인개인정보보호법(COPPA) 위반 사례 중 역대 최대 규모다. 미국 연방거래위원회(FTC)는 16일(현지시간) 캘리포니아 북부연방지방법원에 구글의 COPPA 위반 혐의 등을 담은 소장과 합의문을 제출했다. COPPA는 온라인 서비스 사업자가 13세 미만 아동의 개인정보를 수집·이용하기에 앞서...]]></description>
+		</item>
+		<item>
+			<title>美 4개주, 美·中 AI 기업에 집단소송…고위험 AI 개발 중단 요구</title>
+			<link>https://www.etnews.com/20261217000010</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000010</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 07:12:13 +0900</pubDate>
+			<description><![CDATA[미국 4개 주 정부가 독립적인 안전성 검증을 마칠 때까지 고위험 인공지능(AI) 개발을 중단하라며 미국과 중국 주요 AI 기업을 상대로 공동 소송을 제기했다. 로드아일랜드·켄터키·뉴멕시코·뉴햄프셔주 법무장관은 16일(현지시간) 로드아일랜드 연방법원에 AI 기업의 안전 감독 강화를 요구하는 소장을 제출했다고 밝혔다. 피고에는 미국 오픈AI·앤트로픽·구글·알파벳·메타·스페이스X와 중국 알리바바·딥시크·문샷AI·Z.ai 등이 이름을 올렸다. 오픈AI...]]></description>
+		</item>
 		<item>
 			<title>상인 떠난 밤, AI 로봇이 전통시장 불씨 찾는다…버넥트, 서울 화재순찰로봇 공급</title>
 			<link>https://www.etnews.com/20261216000387</link>
@@ -67,32 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 16 Dec 2026 17:59:15 +0900</pubDate>
 			<description><![CDATA[종합 렌탈 전문기업 한국렌탈이 건설 현장 지원부터 법률 검토, 영업 견적 작성, 반납 자산 검수까지 주요 업무에 인공지능(AI)을 적용하며 전사 AI 전환(AX)에 속도를 내고 있다. 한국렌탈(대표 문동권)은 올해 자체 개발한 AI 업무 시스템 9종을 구축하고 업무 효율화와 고객 서비스 개선을 위한 고도화 작업을 진행하고 있다고 16일 밝혔다. 한국렌탈은 지난해부터 AI 도입을 준비해 왔으며 올해 내부 AX 추진위원회를 중심으로 3개년 AX 추...]]></description>
-		</item>
-		<item>
-			<title>[신간] 배재광, 한국 혁신생태계 개념어 정리한 『역설의 사전』 출간</title>
-			<link>https://www.etnews.com/20261216000425</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000425</guid>
-			<category>오피니언</category>
-			<pubDate>Wed, 16 Dec 2026 17:57:48 +0900</pubDate>
-			<description><![CDATA[배재광 국가혁신생태계포럼 공동의장이 한국 혁신생태계를 관통하는 개념과 역설을 정리한 신간 『역설의 사전-한국 혁신생태계를 읽는 개념들』을 출간했다. 신간은 저자가 올해 펴낸 『혁신의 이중나선』에 이어 한국 혁신생태계의 구조와 제도, 자본시장, 지식재산권, 규제 체계 등을 새로운 개념어로 설명한 해설서다. 저자는 지난 30여년간 벤처·창업 생태계와 정책 현장에서 경험한 사례를 바탕으로 한국 사회가 마주한 혁신의 역설을 21개 항목으로 정리했다....]]></description>
-		</item>
-		<item>
-			<title>모두의 AI, &apos;피클&apos; 연동하나…박채근 대표 “플랫폼 적극 제휴”</title>
-			<link>https://www.etnews.com/20261216000424</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000424</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 17:46:23 +0900</pubDate>
-			<description><![CDATA[정부가 대국민 무료 인공지능(AI) 에이전트 '모두의 AI'와 개인용 AI 비서 서비스 '피클' 간 연동을 타진한다. 피클은 외부 플랫폼 서비스 등과 공식 파트너십과 제휴에 적극 임하겠다는 방침을 갖고 있어 성사될지 관심이 쏠린다. 배경훈 부총리 겸 과학기술정보통신부 장관은 16일 소셜네트워크(SNS)를 통해 “생성형 AI 경쟁에서 출발이 늦었지만 AI가 질문에 답하는 데서 나아가 예약이나 신청 같은 일을 돕는 에이전틱 AI 시대에는 뒤처지지...]]></description>
-		</item>
-		<item>
-			<title>SPID-한국경영연구소, EU 사이버복원력법 컨설팅·교육사업 협력</title>
-			<link>https://www.etnews.com/20261216000418</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000418</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 17:29:23 +0900</pubDate>
-			<description><![CDATA[에스피아이디와 한국경영연구소가 유럽연합(EU) 사이버복원력법(CRA) 대응 컨설팅과 사이버보안 교육사업을 공동 추진한다. 양사는 국내 디지털 제품 제조·수출기업을 대상으로 CRA 대응 수요를 발굴하고 공동 영업·마케팅에 나선다고 16일 밝혔다. CRA는 디지털 요소가 포함된 하드웨어와 소프트웨어(SW)의 설계·개발부터 출시 후 유지보수까지 제품 전 생애주기에 걸쳐 사이버보안 요건 준수를 의무화하는 규제다. 지난 9월 11일부터 실제 악용된 취약...]]></description>
 		</item>
 	</channel>
 </rss>
