@@ -4,8 +4,43 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 16 Dec 2026 20:30:53 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 06:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>상인 떠난 밤, AI 로봇이 전통시장 불씨 찾는다…버넥트, 서울 화재순찰로봇 공급</title>
+			<link>https://www.etnews.com/20261216000387</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000387</guid>
+			<author>이원지</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+			<description><![CDATA[영업이 끝난 서울 전통시장을 야간과 휴일에 AI 로봇이 순찰하며 화재 징후를 감지한다. 피지컬 AI 기업 버넥트는 서울특별시 소방재난본부에 화재순찰로봇과 통합관제시스템을 공급하는 계약을 체결했다고 17일 밝혔다. 계약 금액은 약 10억 6,000만 원이다. 전통시장은 점포가 밀집해 있고 가연성 물품이 많아 작은 불도 빠르게 대형 화재로 번진다. 야간에는 위험이 더 크다. 서울시 분석에 따르면 최근 5년간 서울 전통시장에서 상인이 없는 시간에 발...]]></description>
+		</item>
+		<item>
+			<title>[테크차이나] 새 버전 지원이 아홉 달 먼저 끝난다…중국 오픈소스 유지비</title>
+			<link>https://www.etnews.com/20261216000348</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000348</guid>
+			<category>오피니언</category>
+			<pubDate>Thu, 17 Dec 2026 05:00:00 +0900</pubDate>
+			<description><![CDATA[내년 말까지 서버를 멈추기 어려운 공장에서 운용체계를 고른다고 하자. 후보는 중국 오픈소스 운용체계 오픈오일러(&#24320;源?拉) 24.03 장기지원판 두 종류다. 작년 12월에 나온 서비스팩 3과 올해 6월에 나온 서비스팩 4다. 어느 쪽을 설치해야 다음 정기 점검 때까지 개발자들이 오류를 고쳐줄까. 오픈오일러 공식 소프트웨어센터에 따르면 서비스팩 3의 유지보수 기한은 2027년 12월 30일, 서비스팩 4는 2027년 3월 30일이다....]]></description>
+		</item>
+		<item>
+			<title>마키나락스, LIG시스템과 국방·제조 AI 상호 협력 시동</title>
+			<link>https://www.etnews.com/20261217000002</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000002</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 00:10:28 +0900</pubDate>
+			<description><![CDATA[마키나락스가 LIG시스템과 국방·제조 분야 인공지능(AI) 상호 협력을 위한 업무협약(MOU)을 체결했다. 양사는 LIG시스템 정보체계 사업 역량과 마키나락스 제조·국방 특화 AI 기술을 결합, 정보체계·AI·사물인터넷(IoT) 등 새로운 사업 기회를 함께 발굴할 계획이다. 국방·제조 현장은 보안 요건이 까다롭고 기존 정보 시스템과 연동이 필수다. 개별 AI 모델을 개발하더라도 실제 생산·운용 체계까지 들어가기 위해서는 많은 절차와 시간을 필요...]]></description>
+		</item>
+		<item>
+			<title>추덕담 EBS 수석, 신임 사장 내정…방미통위 의결 남아</title>
+			<link>https://www.etnews.com/20261217000001</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000001</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 00:05:14 +0900</pubDate>
+			<description><![CDATA[한국교육방송공사(EBS) 신임 사장 최종 후보로 추덕담 EBS 협력제작부 수석이 선정됐다. EBS 이사회는 16일 제403회 이사회를 열고 EBS 사장 임명제청 대상자 선정 및 방송미디어통신위원회 임명제청 안건을 의결했다. 국민 150명 이상으로 구성된 EBS 사장후보국민추천위원회 심사와 면접을 거쳐 최종 3인의 후보가 결정된 지 18일 만이다. 앞서 열린 402회 이사회에서 후보 3명 중 상위 2인 대상 결선 투표를 통해 추 수석을 사장 임명...]]></description>
+		</item>
 		<item>
 			<title>정우마루, AI 에이전트 실행 통제 기술로 글로벌 기업용 AI 시장 공략</title>
 			<link>https://www.etnews.com/20261216000436</link>
@@ -58,42 +93,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 16 Dec 2026 17:29:23 +0900</pubDate>
 			<description><![CDATA[에스피아이디와 한국경영연구소가 유럽연합(EU) 사이버복원력법(CRA) 대응 컨설팅과 사이버보안 교육사업을 공동 추진한다. 양사는 국내 디지털 제품 제조·수출기업을 대상으로 CRA 대응 수요를 발굴하고 공동 영업·마케팅에 나선다고 16일 밝혔다. CRA는 디지털 요소가 포함된 하드웨어와 소프트웨어(SW)의 설계·개발부터 출시 후 유지보수까지 제품 전 생애주기에 걸쳐 사이버보안 요건 준수를 의무화하는 규제다. 지난 9월 11일부터 실제 악용된 취약...]]></description>
-		</item>
-		<item>
-			<title>오모션·KBS, AI 방송 제작 플랫폼으로 과기정통부 장관상 수상</title>
-			<link>https://www.etnews.com/20261216000414</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000414</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 17:11:28 +0900</pubDate>
-			<description><![CDATA[오모션은 한국방송공사(KBS)와 공동으로 구성한 'AI 방송 제작 혁신 프로젝트 그룹'이 2026년 AI·XR 얼라이언스 우수프로젝트그룹에 선정돼 부총리 겸 과학기술정보통신부 장관상을 수상했다고 16일 밝혔다. 프로젝트 그룹은 3D 디지털 휴먼과 생성형 AI를 결합한 방송 콘텐츠 제작 플랫폼을 개발하고 이를 실제 지상파 방송과 국제행사 현장에 적용했다. 오모션은 핵심 기술 및 플랫폼 개발을 주관하고, KBS는 방송 제작 요구사항 정의와 콘텐츠...]]></description>
-		</item>
-		<item>
-			<title>화인로보틱스, 릴리오와 휴머노이드 물류·제조 실증 추진</title>
-			<link>https://www.etnews.com/20261216000412</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000412</guid>
-			<author>김명희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 17:10:20 +0900</pubDate>
-			<description><![CDATA[화인로보틱스는 피지컬 인공지능(AI) 스타트업 릴리오와 경기도 안양 본사에서 '릴리오 데모데이 2026'을 열고 휴머노이드 로봇의 물류 작업을 시연했다고 16일 밝혔다. 양사는 애지봇(AGIBOT)의 휴머노이드 로봇 'G2' 두 대에 릴리오의 로봇 두뇌 소프트웨어 '릴리오 브레인'을 탑재해 물체 인식과 작업 계획 수립, 물품 이송 등을 시연했다. 이동형 G2는 관람객이 태블릿에서 품목을 선택하면 해당 선반으로 이동해 물품을 집어 시작 위치로 돌...]]></description>
-		</item>
-		<item>
-			<title>[AI·SW마에스트로 창업 우수팀] ②티송: 웹소설 독자가 이야기 바꾼다…선택형 독서 앱 &apos;플로팅&apos;으로 출판시장 도전</title>
-			<link>https://www.etnews.com/20261216000307</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000307</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[과학기술정보통신부가 주최하고 정보통신기획평가원(IITP)과 한국정보산업연합회(FKII)가 주관하는 인공지능(AI)·소프트웨어(SW)마에스트로 사업이 교육생의 창업·사업화까지 지원 영역을 넓혔다. 올해 처음 도입한 창업 집중형 프로그램은 기술 인재가 창업 아이디어를 구체화해 시장에 진출하도록 기술·사업화 멘토링과 활동비를 지원한다. 우수팀으로 선정된 4개팀의 사업화 과정을 따라가며, 이 프로그램이 만들어낸 변화를 짚어봤다. 우수팀으로 선정된 '티...]]></description>
-		</item>
-		<item>
-			<title>AI가 앞당긴 양자내성암호 전환…아톤, 금융 넘어 산업 전반 공략</title>
-			<link>https://www.etnews.com/20261216000327</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000327</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 발전으로 기존 암호체계에 대한 위협이 커지면서 국내외 양자내성암호(PQC) 전환에 속도가 붙고 있다. 보안기업 아톤은 금융권을 중심으로 PQC 기반 인증 솔루션 공급을 확대하는 한편 항공 등 비금융권으로 사업 영역을 넓히고 있다. 16일 업계에 따르면 메리츠증권·넥스트증권·뮤직카우는 아톤의 PQC 기반 인증 솔루션을 도입해 운영 중이다. NH투자증권은 모바일·웹·홈트레이딩시스템(MTS·WTS·HTS), Sh수협은행은 인터넷뱅킹...]]></description>
 		</item>
 	</channel>
 </rss>
