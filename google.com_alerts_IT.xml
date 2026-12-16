@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Mon, 14 Dec 2026 17:31:24 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 16 Dec 2026 14:31:40 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>망분리 빗장 풀렸지만…“영역 분리·컨트롤 플레인 숙제 남았다” - 아이티데일리</title>
+			<link>https://www.itdaily.kr/news/articleView.html?idxno=243692</link>
+			<guid isPermaLink="true">https://www.itdaily.kr/news/articleView.html?idxno=243692</guid>
+			<category>김승주 교수</category>
+			<pubDate>Wed, 16 Dec 2026 06:51:15 +0900</pubDate>
+			<description><![CDATA[<b>김승주</b> 고려대 교수와 윤대균 아주대 교수는 15일 열린 &#39;디지털 서비스 서밋 ... <b>보안</b> 기본 지침&#39; 제40조의 내부망·인터넷망 분리 조항을 삭제했다&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>AI發 위협...전세계 기존 암호체계 &apos;엑소더스&apos; - 주간한국</title>
 			<link>https://weekly.hankooki.com/news/articleView.html?idxno=7198378</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Wed, 02 Dec 2026 13:24:16 +0900</pubDate>
 			<description><![CDATA[<b>김승주</b> 고려대 정보대학원 교수 “자산 식별·데이터 분류 등 기본 <b>보안</b> 부실”. 2일 서울 강남구 삼성동 그랜드 인터콘티넨탈 서울 파르나스에서 열린 &#39;2026 AI&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>홍대 인디음악 생태계에 힘 보태는 카카오…라이브클럽데이 가보니 - 지디넷코리아</title>
-			<link>https://zdnet.co.kr/view/?no=20261201083646</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261201083646</guid>
-			<category>김승주 교수</category>
-			<pubDate>Tue, 01 Dec 2026 08:53:17 +0900</pubDate>
-			<description><![CDATA[무신사 개러지와 KT&amp;G 상상마당, 클럽 FF, 프리즘홀 등 6개 공연장에서 <b>김승주</b> ... KISA, `솔라윈즈 서브유` <b>보안</b> 취약점 11건 업데이트 권고. 박광하 기자&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
