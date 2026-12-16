@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 16 Dec 2026 10:31:02 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 16 Dec 2026 11:31:04 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>스틸리언-신한금융지주, 보안 인재 양성…인턴십·채용 연계 추진</title>
+			<link>https://www.etnews.com/20261216000141</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000141</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 16 Dec 2026 10:33:00 +0900</pubDate>
+			<description><![CDATA[스틸리언과 신한금융지주가 금융보안 전문인력 양성부터 금융서비스 취약점 점검까지 협력한다. 스틸리언은 신한금융지주와 내년 상반기 보안 인재 멘토링 프로그램 'SSL(Stealien Security Leader)'에 금융보안 특화 연구 과정을 신설한다고 16일 밝혔다. 신한금융그룹 실무자가 멘토로 참여하고 우수 수료생을 대상으로 인턴십과 채용 연계도 추진한다. SSL은 스틸리언이 2020년부터 매년 운영하는 보안 인재 양성 프로그램이다. 현직 화이...]]></description>
+		</item>
+		<item>
+			<title>가온아이, &apos;AI-클라우드인의 밤&apos; MVP 수상</title>
+			<link>https://www.etnews.com/20261216000139</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000139</guid>
+			<author>조호현</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 16 Dec 2026 10:29:15 +0900</pubDate>
+			<description><![CDATA[가온아이(대표 조창제)는 한국인공지능클라우드산업협회(KACI) 주최 'AI-클라우드인의 밤' 행사에서 클라우드 MVP를 수상했다고 16일 밝혔다. 회사는 2000년 KT와 함께 서비스형 그룹웨어를 공동 개발하며 SaaS 기술 확산에 기여한 점을 인정 받았다. KT 클라우드 기반 SaaS AI 그룹웨어 '비즈오피스'는 현재 5000여 기업, 45만 사용자가 쓰는 서비스로 성장했다. 공공 부문에서는 CSAP 인증을 받은 공공 SaaS 그룹웨어 '가...]]></description>
+		</item>
+		<item>
+			<title>비그라운드, “GPU, 더 사기 전에 제대로 쓰자”…&apos;Infinitystack GMP&apos; 12월 출시</title>
+			<link>https://www.etnews.com/20261216000118</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000118</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 16 Dec 2026 10:08:43 +0900</pubDate>
+			<description><![CDATA[비그라운드(대표 신동우)는 대학과 연구기관을 위한 그래픽처리장치(GPU) 관리 솔루션 '인피니티스택 GMP(Infinitystack GMP)'를 오는 12월 정식 출시한다고 15일 밝혔다. 교내에 흩어진 GPU 자원을 한곳에 모아 필요한 연구자에게 배정하고, 사용이 끝나면 회수하는 전 과정을 단일 웹 화면으로 통합 처리하는 제품이다. 인공지능(AI) 연구와 관련 수업이 늘면서 대학마다 GPU 서버 도입을 확대하지만, 사후 운영은 여전히 수작업에...]]></description>
+		</item>
 		<item>
 			<title>지미션, &apos;국가 K-테스트베드&apos; 선정… AI 안전관제 솔루션 &apos;DEXMA Watch&apos; 현장실증 나선다</title>
 			<link>https://www.etnews.com/20261216000075</link>
@@ -68,32 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 16 Dec 2026 07:59:26 +0900</pubDate>
 			<description><![CDATA[러시아의 우크라이나 전쟁에 투입할 외국인 병력을 모집하는 데 생성형 인공지능(AI)이 조직적으로 악용된 사실이 드러났다. AI 코딩 도구로 병력 모집·관리 시스템을 구축하고 AI 에이전트로 지원자를 관리하는 등 모집 조직 운영 전반에 AI를 활용했다. 오픈AI와 앤트로픽, 메타는 15일(현지시간) 이 같은 내용을 담은 AI 위협 분석 결과를 공동 공개하고 러시아군에 입대할 외국인을 허위 구인 광고로 모집하는 조직을 적발해 관련 계정을 차단했다고...]]></description>
-		</item>
-		<item>
-			<title>오픈AI, 美 정치권에 AI 전담 연방 규제기구 신설 촉구</title>
-			<link>https://www.etnews.com/20261216000016</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000016</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 07:35:07 +0900</pubDate>
-			<description><![CDATA[오픈AI가 미국 정치권에 인공지능(AI) 전담 연방 규제기구와 국제 표준기구 설립을 촉구했다. 샘 올트먼 최고경영자(CEO)와 그레그 브록먼 사장은 15일(현지시간) 미국 워싱턴DC를 방문해 도널드 트럼프 행정부 관계자들과 의회 의원들을 만나 이 같은 제안을 했다고 AP통신과 악시오스가 보도했다. 올트먼 CEO는 전날 플로리다주 도럴에서 열린 주요 20개국(G20) 정상회의와 팜비치 마러라고 리조트에서 열린 만찬에서도 스티븐 밀러 백악관 비서실...]]></description>
-		</item>
-		<item>
-			<title>인천시교육청, 교사 등 90여명과 &apos;AI 시대 진로교육&apos; 방향 논의</title>
-			<link>https://www.etnews.com/20261216000015</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000015</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 07:33:09 +0900</pubDate>
-			<description><![CDATA[인천시교육청이 교사들의 현장 의견을 내년 진로교육 계획에 반영한다. 인천시교육청은 지난 14일 송도센트럴파크호텔에서 교사 등 90여명이 참석한 가운데 '2026 초·중·고 진로교육 운영지원단 워크숍'을 열고 학교 안팎의 진로교육 방향과 지원 방안을 논의했다고 16일 밝혔다. 이번 연수는 '인공지능(AI) 시대, 진로교육의 길을 묻다'를 주제로, 기술 발전에 따른 직업과 일하는 방식의 변화에 대응하기 위해 마련됐다. 진로교육과정 운영 담당자 모임...]]></description>
-		</item>
-		<item>
-			<title>[테크차이나] 中 차량용 RISC-V 칩, 첫 고객이 사양부터 함께 정했다</title>
-			<link>https://www.etnews.com/20261211000094</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261211000094</guid>
-			<category>오피니언</category>
-			<pubDate>Wed, 16 Dec 2026 05:00:00 +0900</pubDate>
-			<description><![CDATA[전조등에 들어갈 칩을 바꿀 때 누가 무엇을 시험할까. 중국의 차량용 칩 M100을 개발한 후난쯔징반도체(湖南紫&#33606;半&#23548;&#20307;有限公司)는 자사 시험만 800여 항목이었다고 밝혔다. 조명 부품사 만더광뎬(曼德光&#30005;)이 검사한 항목은 1400여개였고, 완성차 회사는 다시 아홉 범주로 나눠 소프트웨어와 하드웨어를 시험했다. 자동차 전문매체 가스구(盖世汽&#36710;)가 9월에 전한 개발사 임원의 설명이다. 항...]]></description>
 		</item>
 	</channel>
 </rss>
