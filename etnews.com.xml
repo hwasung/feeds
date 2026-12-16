@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 16 Dec 2026 11:31:04 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 16 Dec 2026 12:31:09 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>인젠트, &apos;AI·SW 기업 ESG 경영 대상&apos; 부총리상 수상</title>
+			<link>https://www.etnews.com/20261216000189</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000189</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 16 Dec 2026 11:54:30 +0900</pubDate>
+			<description><![CDATA[인젠트(대표 이형배)가 한국인공지능·소프트웨어산업협회(KOSA) 주최 'AI·SW 기업 ESG 경영 대상'에서 중기업 부문 대상인 부총리 겸 과학기술정보통신부 장관상을 수상했다고 16일 밝혔다. AI·SW 기업 ESG 경영 대상은 AI·SW 업계에 ESG 경영 문화를 확산하고 우수 실천 기업을 발굴하기 위해 KOSA와 협회 ESG위원회가 주최하고 과학기술정보통신부 등이 후원하는 상이다. 협회가 운영하는 'AI·SW기업 ESG경영 진단' 결과와...]]></description>
+		</item>
+		<item>
+			<title>국가AI전략위, 조선·항만 등 부산·거제 AI전환 현장 점검</title>
+			<link>https://www.etnews.com/20261216000174</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000174</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 16 Dec 2026 11:11:53 +0900</pubDate>
+			<description><![CDATA[국가인공지능전략위원회가 부산과 경남 거제를 찾아 중소기업과 항만·조선 산업 인공지능(AI) 전환 추진 상황을 점검하고 현장 의견을 수렴했다. 하정우 국가AI전략위 부위원장은 울산에 이어 15~16일 부산과 거제를 방문했다. 정부 '3대 메가프로젝트 연계 권역별 성장엔진 육성' 정책 일환으로 지역 산업계와 청년 인재 의견을 청취했다. 조선·항만 등 지역 주력 산업 AI전환(AX)을 촉진하고 동남권을 초격차 제조 AI 산업 거점으로 육성하기 위한...]]></description>
+		</item>
+		<item>
+			<title>운전석 비운 채 비보호 좌회전도 척척…상암 레벨4 자율주행택시 타보니</title>
+			<link>https://www.etnews.com/20261216000168</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000168</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 16 Dec 2026 11:06:49 +0900</pubDate>
+			<description><![CDATA[“출발 버튼을 눌러주세요.” “곧 목적지에 도착합니다.” 지난 14일 서울 마포구 상암동에서 탑승한 자율주행택시에서는 출발부터 도착까지 기사의 목소리 대신 안내 음성이 흘러나왔다. 운전석을 비운 택시는 일반 차량과 함께 도로를 달리며 신호에 맞춰 교차로를 통과하고 맞은편에서 오는 차량을 살피며 비보호 좌회전도 수행했다. 서울시가 15일부터 상암 디지털미디어시티(DMC) 일대에서 국내 최초로 운전석을 비운 레벨4 자율주행택시 운행을 시작했다. 운...]]></description>
+		</item>
+		<item>
+			<title>유인넷, 금융거래 핵심 시스템이 인정…넥스트레이드와 3년 ULA</title>
+			<link>https://www.etnews.com/20261216000165</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000165</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 16 Dec 2026 11:03:12 +0900</pubDate>
+			<description><![CDATA[AI 데이터 플랫폼 전문기업 유엔넷이 국내 최초 대체거래소(ATS)인 넥스트레이드와 주력 데이터베이스관리시스템(DBMS)의 3년 무제한 라이선스 계약(ULA)을 체결했다. 금융거래 핵심 시스템에서 국산 상용 DBMS의 안정성과 기술력을 입증하고 장기 라이선스 계약까지 확보하면서 금융권 데이터 인프라 시장 확대를 위한 기반을 마련했다. 유엔넷은 넥스트레이드와 자체 개발한 포스트그레SQL(PostgreSQL) 기반 상용 DBMS '타란툴라DB(Ta...]]></description>
+		</item>
 		<item>
 			<title>스틸리언-신한금융지주, 보안 인재 양성…인턴십·채용 연계 추진</title>
 			<link>https://www.etnews.com/20261216000141</link>
@@ -59,42 +95,6 @@
 			<category>오피니언</category>
 			<pubDate>Wed, 16 Dec 2026 09:19:02 +0900</pubDate>
 			<description><![CDATA[기업 인공지능 전환(AX)을 선도하는 비즈니스 정보기술(IT) 솔루션 전문기업 비젠트로(대표 김홍근)는 겨울철 돌봄이 필요한 독거 어르신들을 대상으로 김장김치 나눔 봉사활동을 진행했다고 밝혔다. 이번 활동은 비젠트로가 스마일게이트 희망스튜디오와 함께 진행한 기부 캠페인 일환이다. 성남시독거노인종합지원센터와 협력해 지역 내 독거 어르신들의 겨울철 식생활을 지원하고 따뜻한 마음을 전하기 위해 마련됐다. 특히 기업의 후원과 비젠트로 임직원, 희망스튜...]]></description>
-		</item>
-		<item>
-			<title>글로벌 보안기업도 털렸다…트렌드마이크로, 해킹으로 고객정보 유출</title>
-			<link>https://www.etnews.com/20261216000050</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000050</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 09:15:00 +0900</pubDate>
-			<description><![CDATA[글로벌 사이버보안 기업 트렌드마이크로가 해킹으로 고객정보를 유출당했다. 최근 세계적으로 확산하는 마이크로소프트(MS) 웹서버 취약점 악용 공격에 보안 전문기업마저 뚫렸다. 트렌드마이크로는 15일 일본 공식 홈페이지를 통해 MS 웹서버 소프트웨어(SW) 인터넷정보서비스(IIS)의 취약점 '네메시스(NemesIIS)'를 악용한 공격으로 고객정보 일부가 유출됐다고 밝혔다. 유출된 정보는 협력사 전용 사이트인 '파트너 포털' 이용자의 이름, 회사명,...]]></description>
-		</item>
-		<item>
-			<title>피앤피시큐어·엔플러스랩, 공공 N2SF 보안 자동화 사업 협력</title>
-			<link>https://www.etnews.com/20261216000034</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000034</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 08:57:51 +0900</pubDate>
-			<description><![CDATA[피앤피시큐어와 엔플러스랩이 국가 망 보안체계(N2SF) 도입에 대응해 데이터 등급 분류부터 접근제어 정책 적용까지 연계하는 보안 자동화 기술 개발에 나선다. 통합 접근제어 및 계정관리 전문기업 피앤피시큐어(대표 박천오)는 데이터 등급 분류·보안 컨설팅 전문기업 엔플러스랩(대표 이철호)과 N2SF 기반 차세대 보안 사업 협력을 위한 업무협약(MOU)을 체결했다고 16일 밝혔다. 이번 협약은 국가·공공기관의 N2SF 도입에 필요한 데이터 식별과 등...]]></description>
-		</item>
-		<item>
-			<title>위세아이텍, AI 기반 통증 중증도 진단 특허 3건 취득…디지털 의료 기술력 강화</title>
-			<link>https://www.etnews.com/20261216000030</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000030</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 08:49:45 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)·데이터 플랫폼 기업 위세아이텍(대표 김다산·이제동)은 환자의 음성과 진술, 얼굴 표정을 AI로 분석해 통증 중증도를 객관적으로 진단 및 분류하는 기술에 관한 특허 3건을 취득했다고 15일 밝혔다. 특허는 위세아이텍이 주관기관으로 수행 중인 과학기술정보통신부와 정보통신기획평가원(IITP)의 '정신질환·통증 관리를 위한 BCI 기반 디지털 의료기술' 과제의 연구 성과다. 해당 과제는 실감콘텐츠핵심기술개발사업의 한계도전 연구개발(R&...]]></description>
-		</item>
-		<item>
-			<title>오픈AI·앤트로픽·메타, 러시아군 병력 모집에 AI 악용 적발…관련 계정 차단</title>
-			<link>https://www.etnews.com/20261216000018</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000018</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 07:59:26 +0900</pubDate>
-			<description><![CDATA[러시아의 우크라이나 전쟁에 투입할 외국인 병력을 모집하는 데 생성형 인공지능(AI)이 조직적으로 악용된 사실이 드러났다. AI 코딩 도구로 병력 모집·관리 시스템을 구축하고 AI 에이전트로 지원자를 관리하는 등 모집 조직 운영 전반에 AI를 활용했다. 오픈AI와 앤트로픽, 메타는 15일(현지시간) 이 같은 내용을 담은 AI 위협 분석 결과를 공동 공개하고 러시아군에 입대할 외국인을 허위 구인 광고로 모집하는 조직을 적발해 관련 계정을 차단했다고...]]></description>
 		</item>
 	</channel>
 </rss>
