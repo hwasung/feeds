@@ -4,8 +4,16 @@
 		<title>삼성테크블로그</title>
 		<link>https://techblog.samsung.com/</link>
 		<description>삼성테크블로그</description>
-		<lastBuildDate>Wed, 02 Dec 2026 07:05:45 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 07:05:36 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>AI는 똑똑하지만 우리 팀의 노하우를 모릅니다: 사내 지식 검색과 공용 스킬로 만든 자가 진화 개발 플랫폼</title>
+			<link>https://techblog.samsung.com/blog/article/115</link>
+			<guid isPermaLink="true">https://techblog.samsung.com/blog/article/115</guid>
+			<author>조연호</author>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://techblog.samsung.com/blogThumbnail/115" alt="">]]></description>
+		</item>
 		<item>
 			<title>두 개발자가 AI와 배포몬을 만든 7주</title>
 			<link>https://techblog.samsung.com/blog/article/114</link>
@@ -77,14 +85,6 @@
 			<author>조연호</author>
 			<pubDate>Fri, 13 Nov 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<img src="https://techblog.samsung.com/blogThumbnail/106" alt="">]]></description>
-		</item>
-		<item>
-			<title>1년 차 주니어의 AX 스토리: OS 동적 분석 로직 최적화</title>
-			<link>https://techblog.samsung.com/blog/article/104</link>
-			<guid isPermaLink="true">https://techblog.samsung.com/blog/article/104</guid>
-			<author>박수영</author>
-			<pubDate>Thu, 05 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<img src="https://techblog.samsung.com/blogThumbnail/104" alt="">]]></description>
 		</item>
 	</channel>
 </rss>
