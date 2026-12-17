@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 17 Dec 2026 19:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 20:30:57 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>크라우드웍스, 산업부 &apos;AI 가전 데이터 구축 플랫폼&apos; 과제 수주</title>
+			<link>https://www.etnews.com/20261217000502</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000502</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 19:03:02 +0900</pubDate>
+			<description><![CDATA[크라우드웍스가 인공지능(AI) 가전 개발에 필요한 학습 데이터를 구축하고 데이터 설계부터 가공·검수·유통까지 지원하는 플랫폼을 개발한다. 크라우드웍스는 산업통상부의 'AI 응용제품 신속 상용화 지원사업(AX스프린트)' 가운데 'AI 가전 데이터 구축·활용 플랫폼' 사업에 착수했다고 17일 밝혔다. 크라우드웍스가 컨소시엄을 주관하고 셀렉트스타·커머스톤·한국전자정보통신산업진흥회가 참여한다. 컨소시엄은 가전 AI 개발에 활용할 수 있는 학습 데이터셋...]]></description>
+		</item>
 		<item>
 			<title>[2026 AI·데이터인의 밤] 웨이버스, 20년 공간정보 기술력으로 AI 시장 공략</title>
 			<link>https://www.etnews.com/20261217000499</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 17 Dec 2026 17:23:42 +0900</pubDate>
 			<description><![CDATA[맵시의 '증강현실(AR) 기반 맵시 내비게이션(mapsea NAVIGATION) 3.0'이 신소프트웨어(SW)상품대상을 수상했다. 이 제품은 전 세계 선박의 실시간 선박자동식별시스템(AIS) 데이터에 인공지능(AI)과 AR 기술을 결합한 항해 지원 SW다. 주변 선박의 위치와 이동 방향, 충돌 위험을 분석해 선장·항해사·도선사의 판단을 돕는다. 스마트 기기 카메라로 비춘 실제 해상 화면 위에 주변 선박과 항해정보를 표시해 복잡한 항만이나 좁은...]]></description>
-		</item>
-		<item>
-			<title>[신SW상품대상 12월 수상작] 소프트힐스 &apos;비즈와이드3D&apos;</title>
-			<link>https://www.etnews.com/20261217000474</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261217000474</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 17 Dec 2026 17:23:20 +0900</pubDate>
-			<description><![CDATA[소프트힐스의 '비즈와이드3D(VIZWide3D) V2.1'이 신소프트웨어(SW)상품대상 일반SW 부문을 수상했다. 이 제품은 초대용량 3차원(3D) 모델을 별도 프로그램 설치 없이 웹 브라우저에서 별도의 설치없이 실시간으로 확인할 수 있는 웹 기반 디지털트윈 시각화 플랫폼이다. 자체 개발한 3D 시각화 엔진 '비즈코어3D(VIZCore3D)'를 기반으로 조선·플랜트·건설·반도체 등 대형 산업 현장의 설계 데이터 활용을 지원한다. PC·태블릿·모...]]></description>
 		</item>
 	</channel>
 </rss>
