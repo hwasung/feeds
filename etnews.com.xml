@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 17 Dec 2026 21:31:54 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 18 Dec 2026 06:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>김현철 클라이브 대표 “&apos;AI 예지보전&apos;으로 설비 고장 사전 대응 추진”</title>
+			<link>https://www.etnews.com/20261217000234</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000234</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 18 Dec 2026 04:00:00 +0900</pubDate>
+			<description><![CDATA[“고장 이후가 아니라 고장 이전을 설계해야 합니다.” 2021년 설립돼 전력·냉각·출입통제 등 현장 설비의 신호를 한곳에 모아 관리하는 통합관제 기업 클라이브를 이끄는 김현철 대표의 말이다. 서로 다른 제조사와 통신 방식의 설비를 연결하고, 인공지능(AI)으로 고장 징후를 미리 찾아 점검할 시간을 확보하는 서비스를 개발하고 있다. 핵심 제품은 설비 데이터를 수집하는 하드웨어 '호넷(Hornet)'과 통합관제 소프트웨어 '루퍼트(Lufert)'다...]]></description>
+		</item>
+		<item>
+			<title>인천시교육청, 교사 등 90여명과 &apos;AI 시대 진로교육&apos; 방향 논의</title>
+			<link>https://www.etnews.com/20261217000521</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000521</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 23:01:31 +0900</pubDate>
+			<description><![CDATA[인천시교육청이 교사들의 현장 의견을 내년 진로교육 계획에 반영한다. 인천시교육청은 지난 14일 송도센트럴파크호텔에서 교사 등 90여명이 참석한 가운데 '2026 초·중·고 진로교육 운영지원단 워크숍'을 열고 학교 안팎의 진로교육 방향과 지원 방안을 논의했다고 17일 밝혔다. 이 연수는 '인공지능(AI) 시대, 진로교육의 길을 묻다'를 주제로, 기술 발전에 따른 직업과 일하는 방식의 변화에 대응하기 위해 마련됐다. 진로교육과정 운영 담당자 모임인...]]></description>
+		</item>
 		<item>
 			<title>골프존클라우드, 개인정보 유출 가능성…이름·연락처·동반자 등</title>
 			<link>https://www.etnews.com/20261217000509</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 17 Dec 2026 17:26:08 +0900</pubDate>
 			<description><![CDATA[쿠도커뮤니케이션의 '헬로(HEALLO)'가 신소프트웨어(SW)상품대상 멀티미디어·서비스SW 부문을 수상했다. 이 제품은 일반 카메라로 약 30초간 얼굴 피부의 미세한 색 변화를 분석해 건강지표를 제공하는 인공지능(AI) 헬스모니터링 키오스크다. 별도의 웨어러블 기기나 접촉형 센서를 착용하지 않고 심박수, 호흡수, 산소포화도, 혈압 추정값, 스트레스 지수 등 5종의 지표를 확인할 수 있다. 얼굴 여러 영역의 변화와 시간 흐름을 함께 분석하도록 설...]]></description>
-		</item>
-		<item>
-			<title>[신SW상품대상 10월 수상작] 엔키화이트햇 &apos;오펜&apos;</title>
-			<link>https://www.etnews.com/20261217000477</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261217000477</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 17 Dec 2026 17:24:12 +0900</pubDate>
-			<description><![CDATA[엔키화이트햇의 '오펜(OFFen) v2.0'이 신소프트웨어(SW)상품대상 일반SW 부문을 수상했다. 이 제품은 기업의 외부 노출 정보기술(IT) 자산을 자동으로 찾아내고, 취약점이 실제 공격에 악용될 수 있는지 검증하는 사이버 보안 솔루션이다. 공격표면 관리(ASM)와 서비스형 침투테스트(PTaaS)를 하나의 서비스형 소프트웨어(SaaS) 플랫폼으로 제공한다. 도메인·IP·웹서비스는 물론 담당자가 파악하지 못한 미관리 자산인 '섀도 IT'까지...]]></description>
-		</item>
-		<item>
-			<title>[신SW상품대상 10월 수상작] 액션파워 &apos;다글로&apos;</title>
-			<link>https://www.etnews.com/20261217000476</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261217000476</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 17 Dec 2026 17:24:00 +0900</pubDate>
-			<description><![CDATA[액션파워의 '다글로(daglo)'가 신소프트웨어(SW)상품대상 일반SW 부문을 수상했다. 이 제품은 자체 개발한 인공지능(AI) 음성인식·자연어처리 기술로 음성·문서·영상 자료를 분석하고 회의록과 보고서 작성까지 지원하는 AI 노트테이커다. 2017년 음성을 문자로 바꾸는 받아쓰기 서비스로 출시된 이후 요약과 AI 채팅, 문서 작성 등으로 기능을 확대했다. 한국어를 포함한 16개 언어를 지원하며, 발화자를 구분하고 등록된 목소리의 이름을 자동으...]]></description>
 		</item>
 	</channel>
 </rss>
