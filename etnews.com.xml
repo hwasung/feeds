@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 17 Dec 2026 09:31:05 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 10:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>개인정보위, 개인정보 공공서비스 불편 해소 추진</title>
+			<link>https://www.etnews.com/20261217000081</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000081</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 10:00:00 +0900</pubDate>
+			<description><![CDATA[개인정보보호위원회가 국민 의견을 토대로 개인정보 관련 공공서비스의 불합리한 제도와 관행을 개선한다. 개인정보위는 실무자 중심의 정부혁신 전담팀(TF)을 구성하고 기존 국민제안센터를 '정부혁신 국민제안 창구'로 개편한다고 17일 밝혔다. TF는 국민 시각에서 개인정보 분야 공공서비스의 불합리한 제도와 기준을 점검한다. 인공지능(AI)·디지털 기술을 활용한 업무 효율화와 불필요한 행정절차 간소화 등 정부의 일하는 방식을 개선할 과제도 발굴한다. 국...]]></description>
+		</item>
+		<item>
+			<title>중앙대, &apos;K-컬쳐 융합센터&apos; 출범</title>
+			<link>https://www.etnews.com/20261217000082</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000082</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 09:44:01 +0900</pubDate>
+			<description><![CDATA[중앙대학교(총장 박세현)가 K-컬쳐 융합센터를 개소했다. 센터는 ▲글로벌 ▲공연예술 ▲연구 ▲미디어콘텐츠 4대 핵심 분야를 중심으로 사업을 펼칠 계획이라고 설명했다. 국제 문화예술 교류와 글로벌 경연·교육 프로그램으로 미래 인재를 발굴하고, 전공 경계를 넘는 공동 공연 제작과 음악 제작·유통을 추진할 방침이다. 박세현 총장은 “지난 73년간 이어온 예술대학 역량이 'K-컬쳐 융합센터'를 통해 세계 중심으로 도약할 것”이라며 “대학과 세계 문화예...]]></description>
+		</item>
+		<item>
+			<title>포시에스-에이치엔에스랩(HNSLAB), 조선·제조 현장 전자문서·AI·보안 협력</title>
+			<link>https://www.etnews.com/20261217000072</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000072</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 09:36:08 +0900</pubDate>
+			<description><![CDATA[포시에스와 에이치엔에스랩(HNSLAB)이 조선·제조 현장의 문서 업무를 전자화하고, 현장에 축적되는 정보를 업무에 활용할 수 있도록 인공지능(AI) 기반 지식검색·업무지원까지 연계한 공동사업을 추진한다. 양사는 전자문서와 AI 기술에 산업 현장의 시스템 통합·보안 역량을 결합하기 위한 업무협약(MOU)을 체결했다고 17일 밝혔다. 포시에스는 기업용 리포팅 솔루션과 전자문서 생성 엔진, 이폼사인 전자계약 서비스를 운영하고 있는 전자문서 전문 기업...]]></description>
+		</item>
 		<item>
 			<title>유클리드소프트, ETRI 온디바이스 AI 보안 기술 이전…모델 복제·무단 사용 방지</title>
 			<link>https://www.etnews.com/20261216000102</link>
@@ -67,33 +94,6 @@
 			<category>오피니언</category>
 			<pubDate>Thu, 17 Dec 2026 05:00:00 +0900</pubDate>
 			<description><![CDATA[내년 말까지 서버를 멈추기 어려운 공장에서 운용체계를 고른다고 하자. 후보는 중국 오픈소스 운용체계 오픈오일러(&#24320;源?拉) 24.03 장기지원판 두 종류다. 작년 12월에 나온 서비스팩 3과 올해 6월에 나온 서비스팩 4다. 어느 쪽을 설치해야 다음 정기 점검 때까지 개발자들이 오류를 고쳐줄까. 오픈오일러 공식 소프트웨어센터에 따르면 서비스팩 3의 유지보수 기한은 2027년 12월 30일, 서비스팩 4는 2027년 3월 30일이다....]]></description>
-		</item>
-		<item>
-			<title>마키나락스, LIG시스템과 국방·제조 AI 상호 협력 시동</title>
-			<link>https://www.etnews.com/20261217000002</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261217000002</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 17 Dec 2026 00:10:28 +0900</pubDate>
-			<description><![CDATA[마키나락스가 LIG시스템과 국방·제조 분야 인공지능(AI) 상호 협력을 위한 업무협약(MOU)을 체결했다. 양사는 LIG시스템 정보체계 사업 역량과 마키나락스 제조·국방 특화 AI 기술을 결합, 정보체계·AI·사물인터넷(IoT) 등 새로운 사업 기회를 함께 발굴할 계획이다. 국방·제조 현장은 보안 요건이 까다롭고 기존 정보 시스템과 연동이 필수다. 개별 AI 모델을 개발하더라도 실제 생산·운용 체계까지 들어가기 위해서는 많은 절차와 시간을 필요...]]></description>
-		</item>
-		<item>
-			<title>추덕담 EBS 수석, 신임 사장 내정…방미통위 의결 남아</title>
-			<link>https://www.etnews.com/20261217000001</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261217000001</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 17 Dec 2026 00:05:14 +0900</pubDate>
-			<description><![CDATA[한국교육방송공사(EBS) 신임 사장 최종 후보로 추덕담 EBS 협력제작부 수석이 선정됐다. EBS 이사회는 16일 제403회 이사회를 열고 EBS 사장 임명제청 대상자 선정 및 방송미디어통신위원회 임명제청 안건을 의결했다. 국민 150명 이상으로 구성된 EBS 사장후보국민추천위원회 심사와 면접을 거쳐 최종 3인의 후보가 결정된 지 18일 만이다. 앞서 열린 402회 이사회에서 후보 3명 중 상위 2인 대상 결선 투표를 통해 추 수석을 사장 임명...]]></description>
-		</item>
-		<item>
-			<title>정우마루, AI 에이전트 실행 통제 기술로 글로벌 기업용 AI 시장 공략</title>
-			<link>https://www.etnews.com/20261216000436</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000436</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 19:45:34 +0900</pubDate>
-			<description><![CDATA[기업용 인공지능(AI) 및 데이터 기술 전문기업 정우마루가 AI 에이전트의 업무 실행 권한을 검증하고 통제하는 솔루션을 앞세워 국내외 엔터프라이즈 AI 시장 공략에 나선다. 생성형 AI가 정보 검색과 답변을 넘어 기업 내부 시스템에서 실제 업무를 수행하는 단계로 발전하면서 AI의 자율성과 기업의 통제권을 동시에 확보하는 기술을 새로운 성장동력으로 삼겠다는 전략이다. 정우마루(대표 최의순)는 기존 정형 합성데이터 브랜드 '리얼데이터에코(RealD...]]></description>
 		</item>
 	</channel>
 </rss>
