@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 17 Dec 2026 18:33:41 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 19:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[2026 AI·데이터인의 밤] 웨이버스, 20년 공간정보 기술력으로 AI 시장 공략</title>
+			<link>https://www.etnews.com/20261217000499</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000499</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 18:42:01 +0900</pubDate>
+			<description><![CDATA[웨이버스는 지난 16일 서울 강남구 그랜드 머큐어 임피리얼 팰리스 호텔에서 열린 '2026 AI·데이터인의 밤'에서 한국데이터산업진흥원(K-DATA) 원장상을 수상했다. 공간정보 전문기업 웨이버스는 20여년간 국가 공간정보 시스템을 구축·운영하며 축적한 기술력을 바탕으로 공간지능 인공지능(AI) 기업으로 전환을 추진하고 있다. 2004년 설립된 웨이버스는 종이 지적도를 전산화하는 사업으로 출발했다. 한국토지정보시스템(KLIS)을 개발해 전국에...]]></description>
+		</item>
 		<item>
 			<title>AI가 허무는 직무 경계…앤트로픽 “영업직도 클로드로 컴퓨팅 업무”</title>
 			<link>https://www.etnews.com/20261217000482</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 17 Dec 2026 17:23:20 +0900</pubDate>
 			<description><![CDATA[소프트힐스의 '비즈와이드3D(VIZWide3D) V2.1'이 신소프트웨어(SW)상품대상 일반SW 부문을 수상했다. 이 제품은 초대용량 3차원(3D) 모델을 별도 프로그램 설치 없이 웹 브라우저에서 별도의 설치없이 실시간으로 확인할 수 있는 웹 기반 디지털트윈 시각화 플랫폼이다. 자체 개발한 3D 시각화 엔진 '비즈코어3D(VIZCore3D)'를 기반으로 조선·플랜트·건설·반도체 등 대형 산업 현장의 설계 데이터 활용을 지원한다. PC·태블릿·모...]]></description>
-		</item>
-		<item>
-			<title>[2026 AI·데이터인의 밤] 레몬헬스케어, 의료데이터 생태계 구축</title>
-			<link>https://www.etnews.com/20261217000459</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261217000459</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 17 Dec 2026 17:04:09 +0900</pubDate>
-			<description><![CDATA[레몬헬스케어는 16일 서울 강남구 그랜드 머큐어 임피리얼 팰리스 호텔에서 열린 '2026 AI·데이터인의 밤'에서 의료데이터 표준화와 활용 생태계 확산에 기여한 공로로 데이터 산업 발전 유공 기업으로 선정, 전자신문 사장 표창을 수상했다. 2017년 설립된 레몬헬스케어는 환자·병원·보험사·약국을 연결하는 의료데이터 플랫폼 기업이다. 병원마다 서로 다른 형태로 관리되는 의료데이터를 표준화해 다양한 산업에서 활용할 수 있도록 지원하는 것이 핵심 경...]]></description>
 		</item>
 	</channel>
 </rss>
