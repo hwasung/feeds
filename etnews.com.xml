@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 17 Dec 2026 20:30:57 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 21:31:54 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>골프존클라우드, 개인정보 유출 가능성…이름·연락처·동반자 등</title>
+			<link>https://www.etnews.com/20261217000509</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000509</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 20:13:49 +0900</pubDate>
+			<description><![CDATA[골프존그룹 계열사 골프존클라우드가 외부의 비정상적인 서버 접근으로 일부 고객의 개인정보가 유출됐을 가능성을 확인하고 관계 기관에 신고했다. 골프장 이용 내역과 동반자 정보까지 유출 가능성이 제기됐다. 17일 업계에 따르면 골프존클라우드는 지난 3일 자사 운영 서버에 외부로부터 비정상적인 접근이 발생한 사실을 지난 14일 인지하고 접근 경로를 차단했다. 이후 긴급 점검 과정에서 일부 골프장 이용 고객의 개인정보 유출 가능성을 확인했다. 유출 가능...]]></description>
+		</item>
 		<item>
 			<title>크라우드웍스, 산업부 &apos;AI 가전 데이터 구축 플랫폼&apos; 과제 수주</title>
 			<link>https://www.etnews.com/20261217000502</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 17 Dec 2026 17:24:00 +0900</pubDate>
 			<description><![CDATA[액션파워의 '다글로(daglo)'가 신소프트웨어(SW)상품대상 일반SW 부문을 수상했다. 이 제품은 자체 개발한 인공지능(AI) 음성인식·자연어처리 기술로 음성·문서·영상 자료를 분석하고 회의록과 보고서 작성까지 지원하는 AI 노트테이커다. 2017년 음성을 문자로 바꾸는 받아쓰기 서비스로 출시된 이후 요약과 AI 채팅, 문서 작성 등으로 기능을 확대했다. 한국어를 포함한 16개 언어를 지원하며, 발화자를 구분하고 등록된 목소리의 이름을 자동으...]]></description>
-		</item>
-		<item>
-			<title>[신SW상품대상 12월 수상작] 맵시 &apos;맵시 내비게이션&apos;</title>
-			<link>https://www.etnews.com/20261217000475</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261217000475</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 17 Dec 2026 17:23:42 +0900</pubDate>
-			<description><![CDATA[맵시의 '증강현실(AR) 기반 맵시 내비게이션(mapsea NAVIGATION) 3.0'이 신소프트웨어(SW)상품대상을 수상했다. 이 제품은 전 세계 선박의 실시간 선박자동식별시스템(AIS) 데이터에 인공지능(AI)과 AR 기술을 결합한 항해 지원 SW다. 주변 선박의 위치와 이동 방향, 충돌 위험을 분석해 선장·항해사·도선사의 판단을 돕는다. 스마트 기기 카메라로 비춘 실제 해상 화면 위에 주변 선박과 항해정보를 표시해 복잡한 항만이나 좁은...]]></description>
 		</item>
 	</channel>
 </rss>
