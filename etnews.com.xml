@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 17 Dec 2026 08:30:54 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 09:31:05 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>유클리드소프트, ETRI 온디바이스 AI 보안 기술 이전…모델 복제·무단 사용 방지</title>
+			<link>https://www.etnews.com/20261216000102</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000102</guid>
+			<author>서희원</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+			<description><![CDATA[㈜유클리드소프트(대표 박주한)가 한국전자통신연구원(ETRI)의 'TPM 기반 AI 모델 선택적 암호화 및 장치 바인딩 시스템' 기술을 이전받는다고 밝혔다. 이번 기술은 정보통신기획평가원(IITP)이 관리하는 연구개발(R&D) 사업인 'On-Device AI 정보 유출 방지를 위한 AI 구현 정보 은닉 기술 개발'의 주요 성과로, ETRI 사이버보안연구본부 AI보안연구실 이상수 책임연구원이 개발을 담당했다. 해당 연구과제는 기기 내부에서 실행되는...]]></description>
+		</item>
+		<item>
+			<title>유밥, 레코스와 업무협약… 기업교육 성과 디지털배지로 남긴다</title>
+			<link>https://www.etnews.com/20261217000029</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000029</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 17 Dec 2026 08:54:38 +0900</pubDate>
+			<description><![CDATA[기업교육 전문기업 유밥은(ubob)은 지난 14일 디지털배지 전문기업 레코스와 업무협약을 맺었다고 17일 밝혔다. 양사는 유밥의 스마트러닝에 1EdTech의 국제표준 오픈배지(Open Badges)를 따르는 레코스의 배지 발급 서비스를 연계하기로 했다. 오픈배지는 발급 기관과 취득 기준, 학습자가 거둔 성과를 담는 디지털 인증 수단이다. 예를 들어 데이터 분석 교육에서는 기초 개념을 익힌 단계와 업무 데이터를 분석해 개선안을 만든 단계를 서로...]]></description>
+		</item>
 		<item>
 			<title>구글, 보안 특화 AI &apos;제미나이 티타늄&apos; 공개…벤치마크 8개 부문 1위</title>
 			<link>https://www.etnews.com/20261217000014</link>
@@ -76,24 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 16 Dec 2026 19:45:34 +0900</pubDate>
 			<description><![CDATA[기업용 인공지능(AI) 및 데이터 기술 전문기업 정우마루가 AI 에이전트의 업무 실행 권한을 검증하고 통제하는 솔루션을 앞세워 국내외 엔터프라이즈 AI 시장 공략에 나선다. 생성형 AI가 정보 검색과 답변을 넘어 기업 내부 시스템에서 실제 업무를 수행하는 단계로 발전하면서 AI의 자율성과 기업의 통제권을 동시에 확보하는 기술을 새로운 성장동력으로 삼겠다는 전략이다. 정우마루(대표 최의순)는 기존 정형 합성데이터 브랜드 '리얼데이터에코(RealD...]]></description>
-		</item>
-		<item>
-			<title>서울경제진흥원 공식 유튜브 채널 &apos;스바TV&apos;, 실버버튼 획득</title>
-			<link>https://www.etnews.com/20261216000433</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000433</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 19:15:28 +0900</pubDate>
-			<description><![CDATA[서울시 중소기업 지원기관 서울경제진흥원(SBA)은 기관 공식 유튜브 채널 '스바TV'가 구독자 10만명을 돌파하며 유튜브로부터 실버버튼을 받았다고 16일 밝혔다. 2016년 개설된 '스바TV'는 중소기업 성장 지원과 청년 인재 양성, 콘텐츠 산업 활성화 등 서울경제진흥원의 다양한 사업과 성과를 영상 콘텐츠로 제작해 시민들과 소통해 온 공식 유튜브 채널이다. 10만 구독자 달성은 기관의 정책과 지원 사업을 일방적으로 전달하는 방식에서 벗어나 시민...]]></description>
-		</item>
-		<item>
-			<title>한국렌탈, 자체 개발 AI 시스템 9종 구축…전사 AX 혁신 본격화</title>
-			<link>https://www.etnews.com/20261216000426</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000426</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 16 Dec 2026 17:59:15 +0900</pubDate>
-			<description><![CDATA[종합 렌탈 전문기업 한국렌탈이 건설 현장 지원부터 법률 검토, 영업 견적 작성, 반납 자산 검수까지 주요 업무에 인공지능(AI)을 적용하며 전사 AI 전환(AX)에 속도를 내고 있다. 한국렌탈(대표 문동권)은 올해 자체 개발한 AI 업무 시스템 9종을 구축하고 업무 효율화와 고객 서비스 개선을 위한 고도화 작업을 진행하고 있다고 16일 밝혔다. 한국렌탈은 지난해부터 AI 도입을 준비해 왔으며 올해 내부 AX 추진위원회를 중심으로 3개년 AX 추...]]></description>
 		</item>
 	</channel>
 </rss>
