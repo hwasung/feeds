@@ -4,8 +4,33 @@
 		<title>파이낸셜뉴스</title>
 		<link>http://www.fnnews.com/</link>
 		<description>파이낸셜뉴스</description>
-		<lastBuildDate>Thu, 17 Dec 2026 10:31:10 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 15:31:09 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>KAI, 저가 장거리 무인기 개발 속도…내년 1월 첫 비행 목표</title>
+			<link>https://www.fnnews.com/news/202612171404203235</link>
+			<guid isPermaLink="true">https://www.fnnews.com/news/202612171404203235</guid>
+			<author>정원일</author>
+			<category>산업|대기업</category>
+			<category>산업</category>
+			<pubDate>Thu, 17 Dec 2026 14:40:21 +0900</pubDate>
+			<description><![CDATA[<h2>  저가 소모성 무인기 'KAI-LUCAS'<br/>
+	단가 절감 및 대량생산 기반 확보 추진</h2>
+<figure>
+	<picture>     <img src="https://image.fnnews.com/resource/media/image/2026/12/17/202612171405495089_l.jpg" alt="K-DEX 2026에 전시된 KAI-LUCAS. KAI 제공"/> </picture>
+	<figcaption>  K-DEX 2026에 전시된 KAI-LUCAS. KAI 제공</figcaption>
+</figure>
+<p>[파이낸셜뉴스]한국항공우주산업(KAI)이 장거리 저가 소모성 무인기 개발에 속도를 내고 있다. 그동안 유·무인기 개발 과정에서 축적한 기술력을 바탕으로 가격 경쟁력을 갖춘 무인기 제품군을 확대한다는 전략이다.</p>
+<p>KAI는 자체 개발 중인 장거리 저가 소모성 무인기 'KAI-LUCAS'의 기술검증을 위한 시험비행에 착수했다고 17일 밝혔다.</p>
+<p>KAI-LUCAS는 회수를 전제로 하지 않는 장거리 소모성 무인기다. 제작 단가를 낮추고 대량생산이 가능하도록 하는 것이 개발의 핵심이다. 고객의 운용 요구에 따라 다양한 임무 장비를 선택적으로 적용할 수 있는 모듈형 플랫폼으로 개발하고 있다.</p>
+<p>KAI는 지난 7월 개발에 착수해 오는 2027년 1월 시제기 초도비행을 목표로 사업을 추진하고 있다. 최근 제어검증기를 활용한 시험비행을 통해 기본 비행제어 성능과 비행 중 임무 수행 기능을 확인했다. 향후 검증 범위를 단계적으로 확대해 추가 기능을 확인할 방침이다.</p>
+<p>KAI는 그동안 군단급 정찰무인기 '송골매'를 시작으로 차기군단급무인기, 다목적 무인기(AAP), 공중발사무인기(ALE), 소형 다기능 모듈화 비행체(CMMAV) 등을 개발하며 무인기 체계종합 역량을 축적해 왔다. <br/>
+	특히 기존 정찰무인기 중심에서 유·무인 복합체계에 활용되는 다목적 무인기로 사업 영역을 넓혀 왔다. 여기에 장거리 저가 소모성 무인기까지 개발하며 다양한 무인기 운용 수요에 대응할 수 있는 제품군을 갖춰 나가고 있다.</p>
+<p>KAI 관계자는 "무인기는 임무에 필요한 성능을 갖추면서도 도입과 운용에 드는 비용을 낮추는 것이 중요하다"며 "그동안 유·무인기 개발 과정에서 쌓은 설계와 시험평가 경험을 바탕으로 성능과 가격 경쟁력을 함께 갖춘 플랫폼을 성공적으로 개발하겠다"고 말했다.<a href="https://www.fnnews.com/cdn-cgi/l/email-protection">[email protected]</a> 정원일 기자</p><br/>
+<div>  <a href="https://www.fnnews.com/search?search_txt=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85">#한국항공우주산업</a> <a href="https://www.fnnews.com/search?search_txt=%EC%9E%A5%EA%B1%B0%EB%A6%AC%20%EB%AC%B4%EC%9D%B8%EA%B8%B0">#장거리 무인기</a> <a href="https://www.fnnews.com/search?search_txt=KAI-LUCAS">#KAI-LUCAS</a> <a href="https://www.fnnews.com/search?search_txt=%EC%A0%80%EA%B0%80%20%EC%86%8C%EB%AA%A8%EC%84%B1">#저가 소모성</a> <a href="https://www.fnnews.com/search?search_txt=%EC%8B%9C%ED%97%98%EB%B9%84%ED%96%89">#시험비행</a></div>
+<div>※ 저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>LIG D&amp;A, 이달 8000억 수주..제재 중단 후 정상궤도</title>
 			<link>https://www.fnnews.com/news/202612171002533980</link>
@@ -225,27 +250,6 @@
 			<description><![CDATA[<p>한국항공우주산업(KAI)이 항공기 개발 항공전자 부문 국제평가에서 5회 연속 최고등급을 획득했다. 한국형 전투기 KF-21의 대외신인도가 그만큼 제고됐다는 평가가 나온다.</p>
 <p>KAI는 14일 항공기 개발 항공전자 부문 국제평가 모델 CMMI 레벨 5를 획득했다고 밝혔다. 소프트웨어와 시스템공학 분야 개발 역량을 평가하는 대표적인 국제기준으로, 2014년 처음 레벨 5를 받은 뒤 3년마다 이뤄지는 평가에서 5회 연속 최고등급을 득했다.</p>
 <p>CMMI는 미국 국방성이 우수한 소프트웨어와 시스템 개발 업체를 객관적 기준으로 선정키 위해 카네기멜런대 소프트웨어공학연구소(SEI)에 의뢰해 개발됐다. 품질과 인프라 구축·운용, 프로세스 성숙도와 수행역량 등을 종합 평가한다.</p>
-<p><a href="https://www.fnnews.com/cdn-cgi/l/email-protection">[email protected]</a> 김윤호 기자</p><br/>
-<div>※ 저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>KAI 항공전자 국제평가 5연속 최고등급..KF-21 대외신인도↑</title>
-			<link>https://www.fnnews.com/news/202612141453314624</link>
-			<guid isPermaLink="true">https://www.fnnews.com/news/202612141453314624</guid>
-			<author>김윤호</author>
-			<category>산업|대기업</category>
-			<category>산업</category>
-			<pubDate>Mon, 14 Dec 2026 14:54:15 +0900</pubDate>
-			<description><![CDATA[<figure>
-	<picture>     <img src="https://image.fnnews.com/resource/media/image/2026/11/11/202611111552316357_l.jpg" alt="비행 중인 KF-21 전투기 편대. 뉴시스"/> </picture>
-	<figcaption>  비행 중인 KF-21 전투기 편대. 뉴시스</figcaption>
-</figure>
-<p>[파이낸셜뉴스]한국항공우주산업(KAI)이 항공기 개발 항공전자 부문 국제평가에서 5회 연속 최고등급을 획득했다. 한국형 전투기 KF-21의 대외신인도가 그만큼 제고됐다는 평가가 나온다.</p>
-<p>KAI는 14일 항공기 개발 항공전자 부문 국제평가 모델 CMMI 레벨 5를 획득했다고 밝혔다. 소프트웨어와 시스템공학 분야 개발 역량을 평가하는 대표적인 국제기준으로, 2014년 처음 레벨 5를 받은 뒤 3년마다 이뤄지는 평가에서 5회 연속 최고등급을 득했다.</p>
-<p>CMMI는 미국 국방성이 우수한 소프트웨어와 시스템 개발 업체를 객관적 기준으로 선정키 위해 카네기멜런대 소프트웨어공학연구소(SEI)에 의뢰해 개발됐다. 품질과 인프라 구축·운용, 프로세스 성숙도와 수행역량 등을 종합 평가한다. 우리 정부는 2015년부터 무기체계 연구·개발(R&amp;D) 평가에서 CMMI 레벨을 반영하고 있다.</p>
-<p>브라이언 갤러거 CMMI 선임 심사원은 "KAI는 지속적인 프로세스 혁신을 통해 항공전자 분야에서 매우 견고한 체계를 구축했다"며 "특히 높은 수준의 프로세스 자동화 역량은 매우 인상적"이라고 평가했다. <br/>
-	KAI는 양산 단계로 들어간 KF-21 개발로 입증한 항공전자 개발 역량에 대외신인도 제고를 더하게 된 것이다. 이를 바탕으로 수주 확대를 추진한다는 계획이다. 김종출 KAI 대표이사는 "5회 연속 최고등급은 항공기 개발 전반에서 품질을 체계적으로 관리하고 개선해온 결과"라며 "이를 바탕으로 사업 수행의 신뢰를 높이고 글로벌 항공우주 시장에서 경쟁력을 강화할 것"이라고 말했다.</p>
 <p><a href="https://www.fnnews.com/cdn-cgi/l/email-protection">[email protected]</a> 김윤호 기자</p><br/>
 <div>※ 저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지</div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
