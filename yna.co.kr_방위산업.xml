@@ -4,8 +4,27 @@
 		<title>연합뉴스</title>
 		<link>https://www.yna.co.kr/</link>
 		<description>연합뉴스</description>
-		<lastBuildDate>Fri, 18 Dec 2026 06:00:15 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 18 Dec 2026 06:32:16 +0900</lastBuildDate>
 		<ttl>30</ttl>
+		<item>
+			<title>[코스피·코스닥 전 거래일(17일) 주요공시]</title>
+			<link>https://www.yna.co.kr/view/AKR20261217181000008</link>
+			<guid isPermaLink="true">https://www.yna.co.kr/view/AKR20261217181000008</guid>
+			<author>증권부</author>
+			<category>주요공시</category>
+			<pubDate>Fri, 18 Dec 2026 06:05:00 +0900</pubDate>
+			<description><![CDATA[<p> ▲ 폴라리스AI파마[041910], 75억유증…폴라리스오피스 등에 3자 배정</p>
+<p> ▲ 효성티앤씨[298020] "중국 계열사에 608억원 출자"</p>
+<p> ▲ NC[036570] "키프로스 계열사 주식 1천683억원에 추가취득…지분율 100%"</p>
+<p> ▲ 엘오티베큠[083310] "계열사 엘오티씨이에스 주식 210억원에 추가취득"</p>
+<p> ▲ 금호전기[001210] "21세기 주식 40억원어치 취득…지분율 7.4%"</p>
+<p> ▲ 조선내화[462520] "인도네시아 계열사 주식 199억원에 취득…지분율 70%"</p>
+<p> ▲ 한세모빌리티, 미국 자회사 주식 330억원에 추가취득</p>
+<p> ▲ LIG D&amp;A, 2천337억 아리랑위성 8호 탑재체 개발 계약</p>
+<p> (서울=연합뉴스)</p>]]></description>
+			<x-step-done>add_to_feedly_board</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>李대통령 &quot;한-페루 FTA 성과 바탕 교역확대…방산 지속협력&quot;</title>
 			<link>https://www.yna.co.kr/view/AKR20261218004000001</link>
@@ -342,34 +361,6 @@
 <p> 이 책자에는 다만 2029학년도 적용 시점 외에 단계별 세부 추진 일정이나 소요 예산, 지난달 국방부가 공개한 생도 설문 결과, 사관학교 동창회의 반대 의견 등은 언급하지 않았다.</p>
 <p> 양성태 국군사관학교창설추진단장은 머리말에서 "국군사관학교 창설은 한국전쟁 직후부터 지난 70여년간 여러 정부에서 고민하고 추진해 온 오랜 국방개혁 과제"라며 "국군사관학교 창설을 통해 국민에게 신뢰받는 강한 국군, 세계 속에서 미래를 선도하는 대한민국 국군의 새로운 역사를 열어가겠다"고 말했다.</p>
 <p> id@yna.co.kr</p>]]></description>
-			<x-step-done>add_to_feedly_board</x-step-done>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>KAI, 장거리 저가 소모성 무인기 기술검증…내년 초도비행</title>
-			<link>https://www.yna.co.kr/view/AKR20261217119400003</link>
-			<guid isPermaLink="true">https://www.yna.co.kr/view/AKR20261217119400003</guid>
-			<author>김윤구</author>
-			<category>무인기</category>
-			<category>KAI</category>
-			<pubDate>Thu, 17 Dec 2026 14:20:42 +0900</pubDate>
-			<description><![CDATA[<div>
-	<figure>
-		<div>   <em>이미지 확대</em>  <img src="https://img8.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217119400003_01_i_P4.jpg" alt="K-DEX 2026에 전시된 KAI-LUCAS"/></div>
-		<figcaption>
-			<strong>K-DEX 2026에 전시된 KAI-LUCAS</strong>
-			<p>[KAI 제공. 재판매 및 DB 금지]</p>
-		</figcaption>
-	</figure>
-</div>
-<p> (서울=연합뉴스) 김윤구 기자 = 한국항공우주산업[047810](KAI)은 장거리 저가 소모성 무인기(KAI-LUCAS) 개발을 위한 기술검증을 시작했다고 17일 밝혔다.</p>
-<p> KAI-LUCAS는 개전 초기 적 방공망에 대응하기 위한 장거리 타격 플랫폼으로, 회수를 전제로 하지 않아 제작 단가를 낮추고 대량 생산이 가능하도록 설계됐다.</p>
-<p> 장거리 비행과 표적 타격에 필요한 항법·유도 기능을 갖추며 고객의 운용 요구에 따라 다양한 임무 장비를 탑재할 수 있도록 모듈형 구조로 개발된다.</p>
-<p> KAI는 지난 7월 개발에 착수했으며 내년 1월 시제기 초도비행을 목표로 하고 있다.</p>
-<p> KAI는 시제기와 같은 크기인 전장 3ｍ, 전폭 2.6ｍ의 제어검증기를 활용해 시험비행을 하고 기본 비행제어 성능과 비행 중 임무 수행 기능을 확인했다.</p>
-<p> KAI는 군단급 정찰무인기 '송골매'를 시작으로 차기군단급무인기, 다목적 무인기(AAP), 공중발사무인기(ALE), 소형 다기능 모듈화 비행체(CMMAV)를 개발하며 무인기 체계종합 역량을 축적해 왔다.</p>
-<p> 정찰 무인기에서 유·무인 협업에 활용되는 다목적 무인기로 개발 영역을 넓혀 왔다.</p>
-<p> ykim@yna.co.kr</p>]]></description>
 			<x-step-done>add_to_feedly_board</x-step-done>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
