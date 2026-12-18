@@ -4,8 +4,24 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Fri, 18 Dec 2026 10:31:35 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 19 Dec 2026 08:31:23 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>국방혁신기술보안협회, &apos;K-RMF 실무교육&apos; 내년 첫 개설 - 지디넷코리아</title>
+			<link>https://zdnet.co.kr/view/?no=20261218200114</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261218200114</guid>
+			<category>김승주 교수</category>
+			<pubDate>Sat, 19 Dec 2026 00:32:13 +0900</pubDate>
+			<description><![CDATA[국방혁신기술<b>보안</b>협회(회장 <b>김승주</b>)가 세종대 사이버안보연구소랑 공동으로 국방 사이버<b>보안</b> 위험관리제도(K-RMF) 실무 인력 양성에 나선다. 내년 2월 &#39;K&nbsp;...]]></description>
+		</item>
+		<item>
+			<title>“AI 보안 투자, CEO가 직접 나서야”…오픈AI·KISA·고려대·삼성SDS가 짚은 사이버 방어 과제</title>
+			<link>https://www.cio.com/article/4262951/ai-%EB%B3%B4%EC%95%88-%ED%88%AC%EC%9E%90-ceo%EA%B0%80-%EC%A7%81%EC%A0%91-%EB%82%98%EC%84%9C%EC%95%BC%EC%98%A4%ED%94%88ai%C2%B7kisa%C2%B7%EA%B3%A0%EB%A0%A4%EB%8C%80%C2%B7.html</link>
+			<guid isPermaLink="true">https://www.cio.com/article/4262951/ai-%EB%B3%B4%EC%95%88-%ED%88%AC%EC%9E%90-ceo%EA%B0%80-%EC%A7%81%EC%A0%91-%EB%82%98%EC%84%9C%EC%95%BC%EC%98%A4%ED%94%88ai%C2%B7kisa%C2%B7%EA%B3%A0%EB%A0%A4%EB%8C%80%C2%B7.html</guid>
+			<category>김승주 교수</category>
+			<pubDate>Sat, 19 Dec 2026 00:19:49 +0900</pubDate>
+			<description><![CDATA[그는 “기업에서는 소스코드나 <b>보안</b> 로그를 AI <b>보안</b> 점검을 위해 외부 ... <b>김승주</b> 교수가 짚은 AI 시대 <b>보안</b>의 기본 3가지. 2026.12.02 4분. 추천 콘텐츠.]]></description>
+		</item>
 		<item>
 			<title>[오늘의 PICK!] 4대 은행 모두 뚫렸다…AI 해킹 고도화에 &apos;제로 트러스트·복원력&apos; 전환 비상</title>
 			<link>https://www.koreapost.co.kr/news/articleView.html?idxno=90766</link>
@@ -229,22 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Thu, 03 Dec 2026 01:22:05 +0900</pubDate>
 			<description><![CDATA[국내 <b>보안</b>정책, 획일적 &#39;망분리&#39; 의존 탈피하고 기초 체계 다져야. <b>김승주</b> 고려대 교수 &quot;자산 식별 자동화·데이터 분류 체계 고도화 시급&quot;. 김선희; 업데이트&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>김승주 교수 &quot;한국, 자산·데이터·위협모델링 기초 부실…미국 2002년 수준&quot; - 지디넷코리아</title>
-			<link>https://zdnet.co.kr/view/?no=20261202112956</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261202112956</guid>
-			<category>김승주 교수</category>
-			<pubDate>Thu, 03 Dec 2026 01:14:36 +0900</pubDate>
-			<description><![CDATA[정부는 올해 5월 1일 국가 사이버<b>보안</b> 기본지침을 개정해 획일적 망분리 규정을 손질했다. 김 교수는 &quot;획일적 망분리는 병원 전체를 무균실로 유지하는 것과&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>[김승주 교수 칼럼] AI가 암호를 무너뜨린다면, 우리 전자정부는 멈추지 않을 수 있나?</title>
-			<link>https://www.dailysecu.com/news/articleView.html?idxno=209896</link>
-			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=209896</guid>
-			<category>김승주 교수</category>
-			<pubDate>Wed, 02 Dec 2026 20:53:07 +0900</pubDate>
-			<description><![CDATA[NIST는 백서 『암호 민첩성 달성을 위한 고려사항』(Considerations for Achieving Crypto Agility, NIST CSWP 39-upd1)에서는 암호 민첩성을 <b>보안</b>과 서비스&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
