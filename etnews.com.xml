@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 18 Dec 2026 18:33:49 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 18 Dec 2026 19:31:02 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드</title>
+			<link>https://www.etnews.com/20261218000455</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000455</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 18 Dec 2026 18:35:41 +0900</pubDate>
+			<description><![CDATA[대국민 무료 인공지능(AI) 에이전트 서비스 '모두의 AI' 3종 일평균 활성 이용자가 63만명, 전체 이용자는 203만명을 넘어섰다. 과학기술정보통신부는 모두의 AI 일평균 전체 이용자와 활성 이용자 수는 각각 203만3000명, 63만1000명, 누적 앱 다운로드 수는 120만1000건이라고 18일 밝혔다. 출시 3일 만의 결과다. 국민들이 모바일 앱뿐만 아니라 전화·메신저·포털 등 친숙한 접점으로 이용, 서비스가 빠르게 확산되는 것으로 나...]]></description>
+		</item>
 		<item>
 			<title>&apos;AI 정부 실험실&apos; 해킹에 개발과제 69개 유출…행안부 “보안 관리 강화”</title>
 			<link>https://www.etnews.com/20261218000446</link>
@@ -85,15 +94,6 @@
 			<category>오피니언</category>
 			<pubDate>Fri, 18 Dec 2026 15:37:44 +0900</pubDate>
 			<description><![CDATA[황정태 전 KBS 이사가 지난 12월 14일 별세했다. 향년 89세. 1937년생인 황정태 PD는 연세대학교 정치외교학과를 졸업하고, 1961년 KBS TV 방송요원 공채 1기로 방송계에 입문했다. KBS TV 개국 준비에 참여해 편성·제작부 프로듀서로 활동했으며, 1964년 TBC TV 개국 준비요원으로 합류했다. 황정태 PD는 TBC의 대표 프로그램인 '쇼쇼쇼'의 기획·연출을 맡아 프로그램의 기틀을 마련하고 제작을 이끌었다. 1964년 12...]]></description>
-		</item>
-		<item>
-			<title>박채근 피클 대표 “AI 골든타임은 개월 단위…국산 모델·개방형 표준 갖춰야”</title>
-			<link>https://www.etnews.com/20261218000377</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000377</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 18 Dec 2026 15:31:06 +0900</pubDate>
-			<description><![CDATA[박채근 피클 대표가 한국이 글로벌 에이전틱 AI 시장에서 주도권을 확보하기 위해 국산 AI 모델을 비롯한 독자적인 인프라와 개방형 표준을 갖춰야 한다고 강조했다. 박 대표는 18일 서울 강서구 코엑스 마곡에서 열린 '에이전틱 AI 커넥트 2026'에서 '한국형 에이전틱 AI의 골든타임, 파운데이션 추격을 넘어 실행 주도국으로'를 주제로 특별강연에 나서 “AI 기술 발전과 비용 하락 속도가 빨라지면서 국가와 개인의 AI 도입 시기에 따른 경쟁력...]]></description>
 		</item>
 	</channel>
 </rss>
