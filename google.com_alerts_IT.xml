@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Wed, 16 Dec 2026 14:31:40 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 18 Dec 2026 10:31:35 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[오늘의 PICK!] 4대 은행 모두 뚫렸다…AI 해킹 고도화에 &apos;제로 트러스트·복원력&apos; 전환 비상</title>
+			<link>https://www.koreapost.co.kr/news/articleView.html?idxno=90766</link>
+			<guid isPermaLink="true">https://www.koreapost.co.kr/news/articleView.html?idxno=90766</guid>
+			<category>김승주 교수</category>
+			<pubDate>Fri, 18 Dec 2026 05:40:18 +0900</pubDate>
+			<description><![CDATA[10월 이후 4대 은행 및 금융<b>보안</b>원까지 연쇄 피해. 비전문가도 AI 활용 공격·제휴·부가서비스 접점 공략…2차 금융범죄·전산 마비 우려 확산. <b>김승주</b>·박춘식&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>망분리 빗장 풀렸지만…“영역 분리·컨트롤 플레인 숙제 남았다” - 아이티데일리</title>
 			<link>https://www.itdaily.kr/news/articleView.html?idxno=243692</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Wed, 02 Dec 2026 20:53:07 +0900</pubDate>
 			<description><![CDATA[NIST는 백서 『암호 민첩성 달성을 위한 고려사항』(Considerations for Achieving Crypto Agility, NIST CSWP 39-upd1)에서는 암호 민첩성을 <b>보안</b>과 서비스&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>AI 탓만 할 때 아니다…“망분리에 의존해 온 보안, 기초부터 다져야” - 동아일보</title>
-			<link>https://www.donga.com/news/amp/all/20261202/135129079/1</link>
-			<guid isPermaLink="true">https://www.donga.com/news/amp/all/20261202/135129079/1</guid>
-			<category>김승주 교수</category>
-			<pubDate>Wed, 02 Dec 2026 13:24:16 +0900</pubDate>
-			<description><![CDATA[<b>김승주</b> 고려대 정보대학원 교수 “자산 식별·데이터 분류 등 기본 <b>보안</b> 부실”. 2일 서울 강남구 삼성동 그랜드 인터콘티넨탈 서울 파르나스에서 열린 &#39;2026 AI&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
