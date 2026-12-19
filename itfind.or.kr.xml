@@ -4,8 +4,26 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Wed, 16 Dec 2026 07:02:57 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 19 Dec 2026 18:33:07 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>HBM 이후 차세대 메모리 계층, HBF 부상과 대응 방향 [ICT SPOT ISSUE(2026-12호)]</title>
+			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261218-000001</link>
+			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261218-000001</guid>
+			<author>정보통신기획평가원</author>
+			<category>정기간행물</category>
+			<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅁ AI 추론 확산으로 데이터 접근·관리 부담 증가<br/>ㅇ 생성형 AI가 계획·검색·도구 실행·검증을 반복하는 구조로 확대되면서, 연산 성능뿐 아니라 데이터 재사용과 접근 지연이 AI 인프라의 주요 병목으로 부상<br/>ㅇ 장문맥·반복 질의·검색 기반 생성이 늘어나며, 데이터의 저장 위치와 재호출 속도가 추론 성능을 좌우하는 핵심 변수로 부상<br/>ㅇ 이에 따라 AI 인프라는 단일 고성능 메모리 의존을 넘어, 데이터 특성에 따라 HBM·CXL·SSD 등 계층별 배치와 이동 경로를 최적화하는 방향으로 전환<br/><br/>ㅁ HBF, HBM과 SSD 사이의 보완 메모리 계층 후보로 부상<br/>ㅇ HBF(High Bandwidth Flash)는 NAND를 고대역폭 접근 구조로 구성해, AI 가속기에 대용량 데이터를 공급하는 차세대 메모리 기술<br/>ㅇ HBF는 HBM 대체재가 아니라, HBM의 용량 부담과 SSD의 접근 지연 사이에 남는 성능 공백을 완화할 보완 계층으로 검토<br/>ㅇ 특히 대규모 AI 모델 가중치와 반복 참조 데이터 등 HBM에 모두 적재하기 어려운 읽기 중심 데이터의 공급에 활용 가능성<br/><br/>ㅁ HBF의 산업적 의미는 NAND 고부가화와 경쟁 기준 변화에 있음<br/>ㅇ HBF 논의는 NAND가 기존 저장장치 중심 시장을 넘어 AI 추론용 메모리 계층으로 확장될 수 있음을 시사<br/>ㅇ 메모리 경쟁 기준도 기존의 저장 용량·원가를 넘어, AI 시스템의 데이터 공급 성능과 전력·비용 효율에 대한 기여도로 확대될 가능성<br/>ㅇ 국내 메모리 산업은 HBM 경쟁력 강화 기조를 유지하면서, NAND 기반 AI 메모리 포트폴리오 확장 가능성을 중장기 기술 옵션으로 점검할 필요<br/><br/>ㅁ HBF 첫 기술 규격 공개, 상용화를 위한 시스템 검증 과제 부각<br/>ㅇ SK하이닉스·샌디스크는 OCP를 통해 첫 HBF 기술 규격을 공개(’26.8)했으나, 실제 AI 서버에서의 상호운용성·성능 검증 필요<br/>ㅇ 향후 HBM·CXL·PIM·AI SSD 등 관련 기술의 연계 활용을 고려한 시스템형 R&D와 글로벌 표준화·고객 실증을 병행할 필요
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/gF__9v-9vMjWObURUJ0qpFwWqPgYoUG3q8ntFlPHPVc">file6156192135292212655-HBM 이후 차세대 메모리 계층, HBF 부상과 대응 방향 [ICT SPOT ISSUE(2026-12호)].pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
+			<x-step-done>itfind_fetch_attachment_head</x-step-done>
+		</item>
 		<item>
 			<title>양자인공지능의 정보공학적 의미와 활용 전략 [주간기술동향 2227호]</title>
 			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=TVOL_1412</link>
@@ -637,15 +655,6 @@
 			<category>정기간행물</category>
 			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[Ⅰ. 투자재원  <br/>ㅁ '26년 10월 신규 결성된 290개 조합의 총 약정금액은 7조 5,291억 원으로 전년 동기 대비 32.5% 증가했으며, 2,567개 조합(72조 2,609억 원) 운영 중  <br/>ㅁ 신규 조합의 조합원 구성비는 금융기관 25.3%, 모태펀드 17.3%, 일반 법인 14.9%, 벤처캐피탈 9.0%의 순<br/><br/>Ⅱ. 신규 투자  <br/>ㅁ '26년 10월까지 신규 투자는 2,069개사, 7조 868억 원으로 전년 동기 대비 30.2% 증가 (전년 동기: 1,923개사, 5조 4,439억 원)  <br/>ㅁ 업종별로는 ICT 서비스가 26.1%로 가장 높으며, 바이오/의료 17.3%, 전기/기계/장비 17.1%의 순  <br/>ㅁ 업력별로는 후기가 43.9%로 가장 높으며, 중기 37.1%, 초기 19.0%의 순]]></description>
-		</item>
-		<item>
-			<title>글로벌 지역 산업정책 및 국내 지역 산업 육성 정책 방향 [KIAT Strategic Report 2026-1]</title>
-			<link>https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=71&amp;contents_id=08ab92f31d0443aa9f4c6a7565d2bc0e&amp;MenuId=878cb9b6d5ec41bf914ad5c0f590ed14</link>
-			<guid isPermaLink="true">https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=71&amp;contents_id=08ab92f31d0443aa9f4c6a7565d2bc0e&amp;MenuId=878cb9b6d5ec41bf914ad5c0f590ed14</guid>
-			<author>한국인터넷진흥원</author>
-			<category>정기간행물</category>
-			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[국내 지역산업정책은 ‘5극 3특’ 권역별 성장엔진을 중심으로 정부와 기업이 함께 투자계획을 수립하는 방향으로 전환되고 있습니다. 이에 이번 보고서는 대규모 투자가 지역 협력기업의 성장과 숙련인력의 정착, 후속 투자로 이어지려면 어떤 정책적 조건이 필요한지에 주목하였습니다.<br/><br/>이를 살펴보기 위해 해외 8개 산업 클러스터를 집적을 이끈 주체와 정책·투자의 추진 순서라는 두 기준으로 비교하였습니다.<br/><br/>집적을 이끈 주체에 따라, 대규모 생산시설을 유치해 협력기업과 인력이 모이는 ‘외부 앵커기업 유치형(A형)’과 대학·공공연구기관의 연구·실증시설을 기반으로 공동연구와 창업이 확대되고 기업이 모이는 ‘공공앵커형(B형)’으로 구분하였습니다.<br/><br/>정책·투자의 추진 순서에 따라, ① 법·제도와 공모 조건을 먼저 마련해 투자를 유도하는 ‘정책 선행 중심형’, ② 기존 앵커기업이나 연구거점을 중심으로 지원정책을 정비하는 ‘앵커·거점 선행형’, ③ 산업전략을 먼저 수립하고 개별 투자에 맞춰 입법과 지원수단을 구체화하는 ‘전략 선행·수단 맞춤형’으로 나누었습니다.<br/><br/>이러한 유형별 비교를 바탕으로, 대규모 투자의 성과를 지역의 공급망·숙련인력·연구 기반 등 산업공유자산으로 축적하기 위한 정책 방향을 제시하였습니다. 특히 ‘유치–착근–축적–확장’의 각 단계에서 실제 투자 집행, 지역 협력기업의 수주와 인력의 정착, 공동연구 성과의 양산 적용, 후속 재투자를 점검할 수 있도록 지원수단과 성과지표를 제안하였습니다.]]></description>
 		</item>
 	</channel>
 </rss>
