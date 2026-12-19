@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 19 Dec 2026 08:30:57 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 19 Dec 2026 11:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>AI 모델 개방성·시장 집중도 &apos;역U자형 관계&apos;…韓 AI 기업, 생태계 선점 경쟁</title>
+			<link>https://www.etnews.com/20261219000005</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261219000005</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 19 Dec 2026 08:43:49 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 파운데이션 모델 개방 정책이 단순 기술 공유를 넘어 시장 주도권을 확보하기 위한 전략적 수단이라는 국내 연구진의 분석이 나왔다. 국내 AI 기업들도 상업적 이용과 파생 모델 개발을 허용하는 등 라이선스 정책을 앞세워 글로벌 AI 생태계 확장에 나서고 있다. 최근 사이버커뮤니케이션학회에서 공개된 'AI 플랫폼 거버넌스와 라이선스 개방성' 연구에 따르면 AI 파운데이션 모델 시장 집중도와 라이선스 개방성 사이에 '역U자형 관계'가...]]></description>
+		</item>
 		<item>
 			<title>[ET톡]로봇랜드의 &apos;17년, 그다음&apos;</title>
 			<link>https://www.etnews.com/20261218000301</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 18 Dec 2026 17:20:05 +0900</pubDate>
 			<description><![CDATA[기업교육 전문기업 유밥(대표 임준철)은 구독형 기업교육 플랫폼 '유밥 스마트러닝'이 '아이어워즈 2026'에서 'AI서비스어워드 2026' 교육 인공지능 전환(AX) 분야 대상과 '스마트앱어워드 2026' 전문교육분야 대상을 수상했다고 18일 밝혔다. 유밥은 2013년 스마트앱어워드에서 최우수상을 받은 뒤 올해까지 14년 연속 수상했다. AI서비스어워드에서는 첫 시상이 열린 2024년 AI서비스 혁신대상, 2025년 AI콘텐츠 혁신대상을 받았고...]]></description>
-		</item>
-		<item>
-			<title>김용식 쿠도커뮤니케이션 대표, &apos;HDI 인간경영대상&apos; 수상</title>
-			<link>https://www.etnews.com/20261218000431</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000431</guid>
-			<author>조호현</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 18 Dec 2026 17:14:44 +0900</pubDate>
-			<description><![CDATA[쿠도커뮤니케이션은 김용식 대표가 '제12회 HDI 인간경영대상' 시상식에서 창조혁신부문을 수상했다고 18일 밝혔다. 인간개발연구원(HDI)이 주관하는 '인간경영대상'은 인간 중심의 경영철학을 실천하는 기업 및 기관의 최고경영자를 발굴하고, 모범적인 경영 사례를 사회 전반에 확산하기 위해 제정된 상이다. 올해는 인재교육, 창조혁신, 상생지속, 사회공헌, 공로상 등 5개 부문에서 총 9명이 수상의 영예를 안았다. 김용식 대표는 2000년 쿠도커뮤니...]]></description>
 		</item>
 	</channel>
 </rss>
