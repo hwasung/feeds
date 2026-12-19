@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 19 Dec 2026 11:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 19 Dec 2026 17:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>인천시의회, &apos;글로벌 AI 허브&apos; 송도 유치 촉구 결의안 본회의서 채택</title>
+			<link>https://www.etnews.com/20261219000031</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261219000031</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 19 Dec 2026 15:03:55 +0900</pubDate>
+			<description><![CDATA[인천광역시의회가 글로벌 인공지능(AI) 허브의 송도국제도시 유치를 촉구했다. 시의회는 제314회 정례회 제5차 본회의에서 조민경 의원(더불어민주당, 연수구4)이 대표 발의한 '글로벌 AI 허브 인천 유치 촉구 결의안'을 채택하고 유치 결의대회를 열었다고 19일 밝혔다. 결의안에는 정부가 송도국제도시를 최종 입지로 선정하고, 인천시가 공모 준비와 유치 활동에 적극 나설 것을 요구하는 내용이 담겼다. 시의회도 정책적·제도적 지원을 뒷받침하기로 했다...]]></description>
+		</item>
 		<item>
 			<title>AI 모델 개방성·시장 집중도 &apos;역U자형 관계&apos;…韓 AI 기업, 생태계 선점 경쟁</title>
 			<link>https://www.etnews.com/20261219000005</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 18 Dec 2026 17:20:14 +0900</pubDate>
 			<description><![CDATA[씨에스리(대표 이춘식)는 연암공과대학교(총장 안승권)와 ICT·SW 산업 분야의 우수 인재 양성 및 산학협력 활성화를 위한 업무협약(MOU)을 체결했다고 18일 밝혔다. 씨에스리와 연암공대는 ▲ICT·SW 산업 분야 맞춤형 인재 양성 ▲ 산업 수요를 반영한 실무 중심의 교육 협력 ▲최신 기술정보 교류 및 산학협력 등에 협력하기로 했다. 특히 SAP 운영, 아키텍처 설계, AI·DX 등 산업 현장에서 수요가 높은 분야를 중심으로 대학의 교육 역량...]]></description>
-		</item>
-		<item>
-			<title>직무와 학습 이력 분석해 강의 추천…유밥, &apos;아이어워즈 2026&apos; 2관왕</title>
-			<link>https://www.etnews.com/20261218000433</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000433</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 18 Dec 2026 17:20:05 +0900</pubDate>
-			<description><![CDATA[기업교육 전문기업 유밥(대표 임준철)은 구독형 기업교육 플랫폼 '유밥 스마트러닝'이 '아이어워즈 2026'에서 'AI서비스어워드 2026' 교육 인공지능 전환(AX) 분야 대상과 '스마트앱어워드 2026' 전문교육분야 대상을 수상했다고 18일 밝혔다. 유밥은 2013년 스마트앱어워드에서 최우수상을 받은 뒤 올해까지 14년 연속 수상했다. AI서비스어워드에서는 첫 시상이 열린 2024년 AI서비스 혁신대상, 2025년 AI콘텐츠 혁신대상을 받았고...]]></description>
 		</item>
 	</channel>
 </rss>
