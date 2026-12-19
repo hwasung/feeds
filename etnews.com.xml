@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 19 Dec 2026 17:31:00 +0900</lastBuildDate>
+		<lastBuildDate>Sun, 20 Dec 2026 08:30:55 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>H1 클럽 “불법 접근으로 회원 개인정보 유출”</title>
+			<link>https://www.etnews.com/20261219000064</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261219000064</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 19 Dec 2026 20:35:45 +0900</pubDate>
+			<description><![CDATA[H1클럽 홈페이지에 불법 접근이 발생해 일부 회원의 개인정보가 유출됐다. H1클럽은 19일 홈페이지를 통해 개인정보 유출 사실을 안내하고 사고 경위와 조치 사항, 고객 유의사항 등을 공개했다. 개인정보 유출은 13일 오전 4시 18분부터 14일 오전 11시 21분까지 발생했다. 회사는 17일 사고 사실을 인지했으며, 외부에서 홈페이지 회원정보에 불법 접근한 정황을 확인했다. 현재까지 확인된 유출 항목은 회원번호다. 다만 고객별로 유출된 개인정보...]]></description>
+		</item>
 		<item>
 			<title>인천시의회, &apos;글로벌 AI 허브&apos; 송도 유치 촉구 결의안 본회의서 채택</title>
 			<link>https://www.etnews.com/20261219000031</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 18 Dec 2026 18:00:00 +0900</pubDate>
 			<description><![CDATA[지오이스트의 'ABSR V1.0'은 흩어진 침해사고 대응 과정을 하나로 잇는 AI 기반 침해사고 대응 솔루션이다. 네트워크 경계에 배치돼 방화벽, 침입방지시스템(IPS), 웹방화벽(WAF), 서비스거부(DoS) 공격 차단, 봇 탐지 기능으로 외부 유입 공격에 1차 대응한다. 가상 자원으로 의심 접근을 유도해 공격 행위를 관찰·분석하는 기만(Deception) 기술도 갖췄다. 탐지부터 차단, 정책 관리까지 한 장비에서 이뤄져 관리자는 여러 장비를...]]></description>
-		</item>
-		<item>
-			<title>씨에스리, 연암공과대학교와 산학협력…“ICT·SW 맞춤형 인재 양성”</title>
-			<link>https://www.etnews.com/20261218000434</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000434</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 18 Dec 2026 17:20:14 +0900</pubDate>
-			<description><![CDATA[씨에스리(대표 이춘식)는 연암공과대학교(총장 안승권)와 ICT·SW 산업 분야의 우수 인재 양성 및 산학협력 활성화를 위한 업무협약(MOU)을 체결했다고 18일 밝혔다. 씨에스리와 연암공대는 ▲ICT·SW 산업 분야 맞춤형 인재 양성 ▲ 산업 수요를 반영한 실무 중심의 교육 협력 ▲최신 기술정보 교류 및 산학협력 등에 협력하기로 했다. 특히 SAP 운영, 아키텍처 설계, AI·DX 등 산업 현장에서 수요가 높은 분야를 중심으로 대학의 교육 역량...]]></description>
 		</item>
 	</channel>
 </rss>
