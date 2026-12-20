@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sun, 20 Dec 2026 20:30:55 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 06:30:55 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>중국, 러시아·브라질과 AI 연합…미국은 한국·일본과 협력</title>
+			<link>https://www.etnews.com/20261220000117</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261220000117</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sun, 20 Dec 2026 20:27:43 +0900</pubDate>
+			<description><![CDATA[중국이 러시아·브라질 등 29개국과 손잡고 인공지능(AI) 협력체를 구축했다. AI 시대 미국 패권에 대응하기 위한 차원으로 풀이된다. 가 본격 가동에 들어갔다. 중국은 회원국의 독자 인공지능(AI) 모델 개발과 오픈소스 생태계 구축을 지원하고 금융·인력 지원에도 나선다. 미국과 AI 패권 경쟁을 벌이는 가운데 글로벌 사우스(신흥국·개발도상국)를 중심으로 자국 주도 AI 생태계 확대에 나선 것으로 풀이된다. 20일 신화통신 등에 따르면 중국 주...]]></description>
+		</item>
 		<item>
 			<title>&apos;예방·회복력&apos; 내건 보안대책…“투자 유인책·실행력 확보 관건”</title>
 			<link>https://www.etnews.com/20261220000090</link>
@@ -83,15 +92,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Sun, 20 Dec 2026 14:39:42 +0900</pubDate>
 			<description><![CDATA[미국 빅테크가 연말에도 인공지능(AI) 생태계 주도권 확보 경쟁을 지속하고 있다. 오픈AI는 말로 컴퓨터를 조작하는 AI 서비스 지원 범위를 확대하고, 구글은 속도와 비용 효율성을 높인 신규 AI 모델을 공개했다. 앤트로픽은 자사 AI를 활용한 외부 거대언어모델(LLM) 연구개발에 제동을 걸었다. 오픈AI는 18일(현지시간) 마이크로소프트(MS) 윈도용 챗GPT 데스크톱 앱에서 '스카이다이브' 지원을 시작했다. 애플 맥OS용 서비스를 선보인 지...]]></description>
-		</item>
-		<item>
-			<title>[이진호의 퓨처로그] 마러라고 회담과 납품단가</title>
-			<link>https://www.etnews.com/20261220000057</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261220000057</guid>
-			<author>이진호</author>
-			<category>오피니언</category>
-			<pubDate>Sun, 20 Dec 2026 14:00:00 +0900</pubDate>
-			<description><![CDATA[G20 정상회담을 마치자마자 한-페루 정상회담까지 소화하며 강행군을 펼친 이재명 대통령이 부랴부랴 미국 플로리다주 마러라고로 다시 갔다. 숨 돌릴 틈 없이 마련된 한-미 정상회담이 새해 국정운영의 밑그림을 그리고 있을 이 대통령의 어깨에 적지 않은 무게를 더 얹었다. 통상 문제를 필두로 주한미국 주둔비에 걸린 전시작전권 반환, 조선업 협력을 고리로 한 핵추진 잠수함 논의까지 어느 것 하나 가벼운 의제가 없다. 미국 측의 전방위적 압박 수위가 한...]]></description>
 		</item>
 	</channel>
 </rss>
