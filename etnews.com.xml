@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sun, 20 Dec 2026 17:30:54 +0900</lastBuildDate>
+		<lastBuildDate>Sun, 20 Dec 2026 20:30:55 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>&apos;예방·회복력&apos; 내건 보안대책…“투자 유인책·실행력 확보 관건”</title>
+			<link>https://www.etnews.com/20261220000090</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261220000090</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sun, 20 Dec 2026 17:45:17 +0900</pubDate>
+			<description><![CDATA[정부가 국가 사이버보안 정책의 무게중심을 선제적 예방과 사이버 회복력 강화로 옮긴 데 대해 보안 전문가들이 긍정적으로 평가했다. 다만 기업의 자발적 보안투자를 유도할 경제적 혜택을 확대하고 전문인력 양성과 인공지능(AI) 기반 방어체계 구축을 서둘러야 한다고 제언했다. 정부가 지난 18일 발표한 '선제적·회복력 중심 사이버보안·개인정보보호 종합대책'은 AI로 보안 위협을 사전에 제거하고 침해사고 발생 시 피해를 최소화하는 데 초점을 맞췄다. 정...]]></description>
+		</item>
 		<item>
 			<title>[전화성의 기술창업 Targeting] 〈421〉 [AC협회장 주간록131] 액셀러레이터는 왜 뮤지컬을 기획했나</title>
 			<link>https://www.etnews.com/20261218000077</link>
@@ -40,6 +49,15 @@
 			<description><![CDATA[“결국 선택은 당신의 몫이다.” '타임'이 '2026년 올해의 인물'로 꼽은 다리오 아모데이 앤트로픽 최고경영자(CEO)가 12월 미국 CBS 방송 인터뷰에서 한 말이다. 그는 중요한 결정을 앞두고 인공지능(AI)에 조언을 구하지만, AI는 찬반 논거와 놓친 점을 짚어줄 뿐이라고 했다. 최첨단 AI를 개발하는 기업의 수장조차 마지막 판단은 사람이 내린다는 뜻이다. 아모데이의 말은 오래된 질문을 다시 꺼낸다. 기술이 발전하는 만큼 사람도 발전하고...]]></description>
 		</item>
 		<item>
+			<title>AI안전연구소, 英 243명·日 100명 체제로…“韓도 인력·예산 확충해야”</title>
+			<link>https://www.etnews.com/20261218000399</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000399</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sun, 20 Dec 2026 15:00:00 +0900</pubDate>
+			<description><![CDATA[세계 각국이 인공지능(AI) 모델의 안전성 평가·검증을 위한 전문인력과 예산을 대폭 확대하고 있다. 국내에서도 프런티어 AI 모델 개발이 본격화하는 만큼 AI안전연구소(AISI) 전문인력을 확충하고 독자적인 평가 기반을 강화해야 한다는 지적이 제기된다. 영국 의회 질의와 예산안 등에 따르면 영국 AI보안연구소 인력은 올해 10월 기준 총 243명에 달한다. 영국 정부는 같은 달 발표한 예산안에서 AI보안연구소에 1억2000만파운드를 추가 배정해...]]></description>
+		</item>
+		<item>
 			<title>연구실 기술을 현장으로…고려대 멤픽스, 수요기업과 사업화 타진</title>
 			<link>https://www.etnews.com/20261220000051</link>
 			<guid isPermaLink="true">https://www.etnews.com/20261220000051</guid>
@@ -58,15 +76,6 @@
 			<description><![CDATA[인공지능(AI) 기술이 산업과 일상의 판도를 근본적으로 바꾸는 시대, AI의 '안전'과 '신뢰'는 떼려야 뗄 수 없는 동의어다. 안전이 철저히 보장돼야만 나 자신도, 우리 사회도, 나아가 전 세계도 AI 기술을 온전히 신뢰할 수 있는 단초가 마련된다는 뜻이다. 아무리 뛰어난 성능을 갖춘 프런티어 AI 모델이라 해도 안전성이 담보되지 않는다면, 그것은 혁신의 도구가 아니라 통제 불능의 리스크가 될 뿐이다. 문제는 우리나라가 자체 프런티어 AI 모...]]></description>
 		</item>
 		<item>
-			<title>AI안전연구소, 英 243명·日 100명 체제로…“韓도 인력·예산 확충해야”</title>
-			<link>https://www.etnews.com/20261218000399</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000399</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 20 Dec 2026 15:00:00 +0900</pubDate>
-			<description><![CDATA[세계 각국이 인공지능(AI) 모델의 안전성 평가·검증을 위한 전문인력과 예산을 대폭 확대하고 있다. 국내에서도 프런티어 AI 모델 개발이 본격화하는 만큼 AI안전연구소(AISI) 전문인력을 확충하고 독자적인 평가 기반을 강화해야 한다는 지적이 제기된다. 영국 의회 질의와 예산안 등에 따르면 영국 AI보안연구소 인력은 올해 10월 기준 총 243명에 달한다. 영국 정부는 같은 달 발표한 예산안에서 AI보안연구소에 1억2000만파운드를 추가 배정해...]]></description>
-		</item>
-		<item>
 			<title>빅테크 AI 경쟁 지속…오픈AI·구글, 서비스 확장·앤트로픽은 기술 공유 제한</title>
 			<link>https://www.etnews.com/20261220000081</link>
 			<guid isPermaLink="true">https://www.etnews.com/20261220000081</guid>
@@ -83,15 +92,6 @@
 			<category>오피니언</category>
 			<pubDate>Sun, 20 Dec 2026 14:00:00 +0900</pubDate>
 			<description><![CDATA[G20 정상회담을 마치자마자 한-페루 정상회담까지 소화하며 강행군을 펼친 이재명 대통령이 부랴부랴 미국 플로리다주 마러라고로 다시 갔다. 숨 돌릴 틈 없이 마련된 한-미 정상회담이 새해 국정운영의 밑그림을 그리고 있을 이 대통령의 어깨에 적지 않은 무게를 더 얹었다. 통상 문제를 필두로 주한미국 주둔비에 걸린 전시작전권 반환, 조선업 협력을 고리로 한 핵추진 잠수함 논의까지 어느 것 하나 가벼운 의제가 없다. 미국 측의 전방위적 압박 수위가 한...]]></description>
-		</item>
-		<item>
-			<title>신문협회 광고협의회 신임 회장에 노석철 국민일보 국장</title>
-			<link>https://www.etnews.com/20261220000064</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261220000064</guid>
-			<author>이경민</author>
-			<category>오피니언</category>
-			<pubDate>Sun, 20 Dec 2026 13:01:45 +0900</pubDate>
-			<description><![CDATA[한국신문협회 산하 광고협의회는 지난 18일 한국프레스센터에서 이사회를 갖고 노석철 국민일보 대외협력국장을 회장으로 선임했다고 밝혔다. 임기는 2028년 12월까지다. 노 회장은 인사말에서 “어려운 신문광고 시장 환경에서 회장을 맡게 돼 막중한 책임감을 느낀다”며 “회원들의 의견을 수시로 듣고 광고협의회의 발전과 위상 제고를 위해 최선을 다하겠다”고 말했다. 광고협의회는 한국신문협회 회원사 소속 광고 담당 임원 및 국장들의 단체다. 신문광고의 발...]]></description>
 		</item>
 	</channel>
 </rss>
