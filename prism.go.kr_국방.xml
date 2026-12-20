@@ -1,11 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 	<channel>
-		<title>정책연구관리시스템 - 국방</title>
+		<title>정책연구관리시스템</title>
 		<link>https://www.prism.go.kr/</link>
-		<description>정책연구관리시스템 - 국방</description>
-		<lastBuildDate>Sun, 29 Nov 2026 18:38:07 +0900</lastBuildDate>
+		<description>정책연구관리시스템</description>
+		<lastBuildDate>Sun, 20 Dec 2026 18:36:49 +0900</lastBuildDate>
 		<ttl>1440</ttl>
+		<item>
+			<title>우주영역인식능력 발전방향 연구</title>
+			<link>https://www.prism.go.kr/homepage/asmt/1290000-202600016</link>
+			<guid isPermaLink="true">https://www.prism.go.kr/homepage/asmt/1290000-202600016</guid>
+			<author>한국항공우주연구원</author>
+			<category>국방</category>
+			<pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+<li>관리기관: 국방부</li>
+<li>수행기관: 한국항공우주연구원</li>
+<li>연구기간: 2026-05-25 ~ 2026-12-25</li>
+</ul>
+<br/>
+<b>목차</b><br/>
+<br/>
+1 연구개요<br/>2 우주위협 환경과 우주선진국 sda 동향<br/>3 공군 sda 필요능력 체계<br/>4 시뮬레이션 자체 실증<br/>5 갭분석과 우선순위<br/>6 도입방안<br/>7 공군 sda 능력 발전방향과 로드맵<br/>8 결론 및 제언<br/>
+<br/>
+<b>초록</b><br/>
+<br/>
+공군은 지상에서 우주를 감시하는 세 가지 체계를 갖추는 중이다 <br/>전자광학위성감시체계 군 EOSS는 이미 운용하고 있고 광역감시레이더레이더 우주감시체계와 고출력레이저는 사업이 진행 중이며 지상 3축는 2030년대 후반에 모두 갖춰질 예정이다 <br/>지상 3축이 갖춰지더라도 다섯 가지 문제가 남는다 <br/>첫째 국내 부지에서만 관측하므로 한반도 밖을 볼수 없다 <br/>둘째 정지궤도GEO의 작은 물체와 물체의 형상을 알기 어렵다 <br/>셋째 물체가 전파를 내보내는지송신 활동를 알 수 없다 <br/>넷째 위기 시 동맹·상업의 외부 자료가 끊길 수 있다 <br/>다섯째 수많은 관측을 모아 판단으로 잇는 처리 체계가 없다 <br/>이 연구의 목적은 지상 3축을 확보한 이후 공군이 추가로 갖춰야 할 SDA 능력이 무엇이고 그 능력을 어떤 순서와 방법으로 확보할 것인지우선순위·도입방안·로드맵를 제시하는 것이다 ]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>학군 협약대학 군사교과 군사교과목 이론요약 연구</title>
+			<link>https://www.prism.go.kr/homepage/asmt/1290000-202600038</link>
+			<guid isPermaLink="true">https://www.prism.go.kr/homepage/asmt/1290000-202600038</guid>
+			<author>국방대학교 산학협력단</author>
+			<category>국방</category>
+			<pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+<li>관리기관: 국방부</li>
+<li>수행기관: 국방대학교 산학협력단</li>
+<li>연구기간: 2026-06-26 ~ 2026-11-25</li>
+</ul>
+<br/>
+<b>목차</b><br/>
+<br/>
+1 국가안보란 무엇인가<br/>2 국가안보의 주체와 제도<br/>3 힘과 경쟁의 논리<br/>4 협력과 위협인식의 논리<br/>5 전쟁과 평화<br/>6 국가안보전략<br/>7 현대 안보위협과 비전통 안보<br/>8 한반도 안보환경과 대한민국의 안보<br/>9 미래 안보환경과 국가안보의 변화<br/>
+<br/>
+<b>초록</b><br/>
+<br/>
+국가안보론은 국가 안보에 대한 개념 주요이념 및 사상 등 요약]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>무기체계 소프트웨어 사업 제안서 평가기준 재정립 방안 연구</title>
 			<link>https://www.prism.go.kr/homepage/asmt/1690000-202600016</link>
@@ -168,50 +212,6 @@
 			<category>국방</category>
 			<pubDate>Sat, 24 Jan 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<ul><li>과제명: 지속가능한 방산수출 기반 마련을 위한 수출품목 다변화 방안 연구</li><li>주제분류: 국방</li><li>공개구분: 공개</li><li>수행기관: 안보경영연구원</li><li>진행단계: 연구결과활용</li><li>관리기관: 방위사업청</li><li>연구기간: 2025-10-24 ~ 2026-01-24</li></ul>]]></description>
-		</item>
-		<item>
-			<title>군 복무 중 사망한 미순직자 재조사 등 방안 연구</title>
-			<link>https://www.prism.go.kr/homepage/asmt/1290000-202600005</link>
-			<guid isPermaLink="true">https://www.prism.go.kr/homepage/asmt/1290000-202600005</guid>
-			<author>(사)한국국가전략연구원</author>
-			<category>국방</category>
-			<pubDate>Wed, 14 Jan 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-<li>관리기관: 국방부</li>
-<li>수행기관: (사)한국국가전략연구원</li>
-<li>연구기간: 2025-09-17 ~ 2026-01-14</li>
-</ul>
-<br/>
-<b>목차</b><br/>
-<br/>
-제1장 서론<br/>연구 배경과 목적 연구 범위 및 방법 관련 사실 분석<br/>제2장 미순직자 조사와 관련된 정책 환경<br/>사회 인권 의식 변화와 군에 미친 영향 군의 전투력 유지와 인권 보장의 균형 미순직자 재조사의 배경과 경과 미국ㆍ대만의 군 사망자 처리 기준과 시사점<br/>제3장 군 미순직자 재조사의 당위성<br/>군 미순직자 재조사의 당위성 사회적 요구와 수용의 확장 군 주관 미순직자 재조사를 위한 정책 방향 군 주관 미순직자 재조사의 의의<br/>제4장 군 미순직자 재조사의 공신력 향상방안<br/>군 자체 조사에 대한 불신 요인 분석 공신력 확보를 위한 지휘 체계 구성 심사 및 보상 체계의 합리적 개선 전략적 홍보를 통한 조사의 신뢰성 제고<br/>제5장 미순직자 재조사 효율화 및 기간 단축 방안<br/>재조사 간 예상되는 문제점과 해소 방향 정부위원회와 군 민조단의 운영 비교 군 주도 재조사의 효율적 수행 방안 골든타임을 고려한 재조사 기간 단축 방안<br/>제6장 장단기 발전계획 수립 및 추진<br/>단기 추진 과제 중기 추진 과제 장기 추진 과제<br/>제7장 결론<br/>연구 결과 및 정책적 함의 보완 및 발전이 필요한 사항<br/>
-<br/>
-<b>초록</b><br/>
-<br/>
-본 연구는 6·25전쟁 및 관련 역사적 사건을 둘러싼 사회적 갈등과 인식 차이를 분석하고 이를 완화하기 위한 효과적인 국가 차원의 소통 전략과 정책적 대응 방안을 모색하는 것을 목적으로 한다 연구는 관련 법·제도 및 판례 분석 국내외 사례 검토 통계자료 분석 등을 통해 역사 인식 갈등의 구조적 원인과 쟁점을 도출하였다 특히 피해자 중심 원칙in dubio pro victima 진실 규명 과정에서의 공정성·투명성 확보 사회적 합의 형성의 중요성을 중점적으로 검토하였다<br/><br/>연구 결과 기존 정책은 개별 사안 중심의 단편적 접근에 머물러 갈등 완화와 사회적 신뢰 회복에 한계가 있는 것으로 나타났다 이에 본 연구는 범정부적 협력체계 구축 전담 태스크포스TF 운영 대상별 맞춤형 커뮤니케이션 전략CS 수립 원스톱 지원체계 도입 등을 핵심 정책 과제로 제시하였다 또한 역사 교육 대국민 홍보 디지털 플랫폼 활용을 통한 지속적 소통 전략의 필요성을 강조하였다<br/><br/>본 연구는 향후 역사 관련 갈등 관리 정책 수립 및 국가 차원의 소통 전략 고도화에 기초자료로 활용될 수 있을 것으로 기대된다]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>군 사이버 네트워크작전 간 AI 활용방안 연구</title>
-			<link>https://www.prism.go.kr/homepage/asmt/1290000-202500028</link>
-			<guid isPermaLink="true">https://www.prism.go.kr/homepage/asmt/1290000-202500028</guid>
-			<author>경기대학교 산학협력단</author>
-			<category>국방</category>
-			<pubDate>Wed, 31 Dec 2025 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-<li>관리기관: 국방부</li>
-<li>수행기관: 경기대학교 산학협력단</li>
-<li>연구기간: 2025-08-29 ~ 2025-12-31</li>
-</ul>
-<br/>
-<b>목차</b><br/>
-<br/>
-국내외 사이버보안 및 AI 기술동향<br/>현행 군 사이버 네트워크작전 업무 프로세스 연구<br/>AI 활용 수행 방법론 설계<br/>AI를 활용한 군 사이버 네트워크작전 업무 프로세스 개선방안 연구<br/>단계별 AI 로드맵<br/>
-<br/>
-<b>초록</b><br/>
-<br/>
-사이버위협의 지속적인 증가 및 고도화에 따라 국방 사이버자산에 대한 취약점 분석평가 및 K-RMF 등 소요가 지속증가<br/>하지만 군 정원감축 추세헤 따라 인력의 양적 증가는 제한적으로 효율적인 인력 운용을 요구<br/>이에 따라 사이버 네트워크작전 AI 활용 방안 연구 및 향후 체계 개발 도입을 위한 정책연구]]></description>
-			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
 </rss>
