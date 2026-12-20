@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 21 Dec 2026 06:30:55 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 07:30:52 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권</title>
+			<link>https://www.etnews.com/20261221000002</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000002</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 06:10:05 +0900</pubDate>
+			<description><![CDATA[미국 연방상원이 중국의 첨단 인공지능(AI) 반도체와 관련 기술 접근을 차단하기 위한 수출통제 강화 법안을 통과시켰다. 중국에 대한 반도체 규제를 강화하는 동시에 동맹국에도 미국과 같은 수준의 통제를 요구하는 내용이 포함됐다. 법안이 하원까지 통과하면 중국에 장비와 소재를 공급하는 한국 반도체 소재·부품·장비(소부장) 업계와 중국 내 생산시설을 운영하는 삼성전자·SK하이닉스에도 영향이 미칠 것으로 예상된다. 블룸버그 통신, 워싱턴포스트(WP)...]]></description>
+		</item>
+		<item>
+			<title>보안 점검용 AI 도구가 해킹 무기로…글로벌 보안업계 비상</title>
+			<link>https://www.etnews.com/20261221000001</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000001</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 06:03:06 +0900</pubDate>
+			<description><![CDATA[기업의 보안 취약점을 찾아내기 위해 개발된 인공지능(AI) 해킹 도구가 사이버 범죄의 주요 수단으로 자리 잡은 것으로 확인됐다. 오픈소스로 공개된 AI 침투 테스트 도구가 해커들 사이에서 빠르게 확산하면서 전문 해커가 아니더라도 대규모 사이버 공격을 수행할 수 있는 환경이 만들어지고 있다. 월스트리트저널(WSJ)은 20일(현지시간) 중국 사이버보안업체 스렛북 연구원이 개발한 AI 기반 침투 테스트 도구 '아르텍스'가 전 세계 사이버 공격에 활용...]]></description>
+		</item>
 		<item>
 			<title>중국, 러시아·브라질과 AI 연합…미국은 한국·일본과 협력</title>
 			<link>https://www.etnews.com/20261220000117</link>
@@ -74,24 +92,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Sun, 20 Dec 2026 15:00:00 +0900</pubDate>
 			<description><![CDATA[대학에서 10년간 축적한 원천기술을 상용화·사업화하기 위해 연구진과 수요기업이 머리를 맞댔다. 고려대 학내 창업기업 멤픽스는 이달 한국피씨피·고려대기술지주와 디스플레이·반도체 분야 수요기업 관계자 등과 미니 워크숍을 열고 지난 1년간 기술 고도화 성과와 사업화 계획을 공유했다. 전기저항 상태를 기억하는 반도체 소자 '멤리스터' 자체 개발 과정에서 직면한 기술 난제와 시장성에 대한 업계 의견을 수렴했다. 대학 연구팀이 개발한 기술을 기성 기업에...]]></description>
-		</item>
-		<item>
-			<title>[사설] AI 안전과 신뢰는 동의어다</title>
-			<link>https://www.etnews.com/20261220000056</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261220000056</guid>
-			<author>이진호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 20 Dec 2026 15:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 기술이 산업과 일상의 판도를 근본적으로 바꾸는 시대, AI의 '안전'과 '신뢰'는 떼려야 뗄 수 없는 동의어다. 안전이 철저히 보장돼야만 나 자신도, 우리 사회도, 나아가 전 세계도 AI 기술을 온전히 신뢰할 수 있는 단초가 마련된다는 뜻이다. 아무리 뛰어난 성능을 갖춘 프런티어 AI 모델이라 해도 안전성이 담보되지 않는다면, 그것은 혁신의 도구가 아니라 통제 불능의 리스크가 될 뿐이다. 문제는 우리나라가 자체 프런티어 AI 모...]]></description>
-		</item>
-		<item>
-			<title>빅테크 AI 경쟁 지속…오픈AI·구글, 서비스 확장·앤트로픽은 기술 공유 제한</title>
-			<link>https://www.etnews.com/20261220000081</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261220000081</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 20 Dec 2026 14:39:42 +0900</pubDate>
-			<description><![CDATA[미국 빅테크가 연말에도 인공지능(AI) 생태계 주도권 확보 경쟁을 지속하고 있다. 오픈AI는 말로 컴퓨터를 조작하는 AI 서비스 지원 범위를 확대하고, 구글은 속도와 비용 효율성을 높인 신규 AI 모델을 공개했다. 앤트로픽은 자사 AI를 활용한 외부 거대언어모델(LLM) 연구개발에 제동을 걸었다. 오픈AI는 18일(현지시간) 마이크로소프트(MS) 윈도용 챗GPT 데스크톱 앱에서 '스카이다이브' 지원을 시작했다. 애플 맥OS용 서비스를 선보인 지...]]></description>
 		</item>
 	</channel>
 </rss>
