@@ -4,7 +4,7 @@
 		<title>국방기술진흥연구소 발간물</title>
 		<link>https://www.krit.re.kr/krit/bbs/publication_list.do</link>
 		<description>국방기술진흥연구소 발간물</description>
-		<lastBuildDate>Wed, 16 Dec 2026 18:36:41 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 07:04:06 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>2026년 방산혁신기업 디렉토리 북</title>
@@ -39,22 +39,6 @@
 			<x-step-done>fetch_attachment_head</x-step-done>
 		</item>
 		<item>
-			<title>국방과학기술정보 134호</title>
-			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20261016104027159&amp;fileSn=0</link>
-			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20261016104027159&amp;fileSn=0</guid>
-			<category>국방과학기술정보</category>
-			<pubDate>Fri, 16 Oct 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20261016104027159&atchFileImgId=F20261016104027162&fileSn=0&noimageFileNum=publication" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-10-16</li></ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.krit.re.kr/common/download.do?atchFileId=F20261016104027159&amp;fileSn=0">국방과학기술정보_134호.pdf (3.44 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_attachment_head</x-step-done>
-		</item>
-		<item>
 			<title>[26-10] 대응파괴장치를 활용한 기갑전력의 대드론 생존성 향상 방안</title>
 			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20261021164713877&amp;fileSn=0</link>
 			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20261021164713877&amp;fileSn=0</guid>
@@ -69,6 +53,22 @@
 			<category>이슈페이퍼</category>
 			<pubDate>Fri, 16 Oct 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20261021164753861&atchFileImgId=F20261021164753861&fileSn=0&noimageFileNum=brief1" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-10-16</li></ul>]]></description>
+		</item>
+		<item>
+			<title>국방과학기술정보 134호</title>
+			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20261016104027159&amp;fileSn=0</link>
+			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20261016104027159&amp;fileSn=0</guid>
+			<category>국방과학기술정보</category>
+			<pubDate>Fri, 16 Oct 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20261016104027159&atchFileImgId=F20261016104027162&fileSn=0&noimageFileNum=publication" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-10-16</li></ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.krit.re.kr/common/download.do?atchFileId=F20261016104027159&amp;fileSn=0">국방과학기술정보_134호.pdf (3.44 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
 		</item>
 		<item>
 			<title>[26-8] 국방벤처 협약기업 보유기술 분석 및 기업지원 방향성 제언</title>
@@ -95,20 +95,20 @@
 			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20260729175822241&atchFileImgId=F20260729175822243&fileSn=0&noimageFileNum=gbgs" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-07-29</li></ul>]]></description>
 		</item>
 		<item>
-			<title>국방과학기술정보 132호</title>
-			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20260630140957450&amp;fileSn=0</link>
-			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20260630140957450&amp;fileSn=0</guid>
-			<category>국방과학기술정보</category>
-			<pubDate>Tue, 30 Jun 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20260630140957450&atchFileImgId=F20260630140957452&fileSn=0&noimageFileNum=publication" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-06-30</li></ul>]]></description>
-		</item>
-		<item>
 			<title>[25-7] 차세대 고속 중형 기동 헬기 국내 개발을 위한 제언</title>
 			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20260701185701496&amp;fileSn=0</link>
 			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20260701185701496&amp;fileSn=0</guid>
 			<category>이슈페이퍼</category>
 			<pubDate>Tue, 30 Jun 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20260701185701496&atchFileImgId=F20260630154005930&fileSn=0&noimageFileNum=brief1" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-06-30</li></ul>]]></description>
+		</item>
+		<item>
+			<title>국방과학기술정보 132호</title>
+			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20260630140957450&amp;fileSn=0</link>
+			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20260630140957450&amp;fileSn=0</guid>
+			<category>국방과학기술정보</category>
+			<pubDate>Tue, 30 Jun 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20260630140957450&atchFileImgId=F20260630140957452&fileSn=0&noimageFileNum=publication" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-06-30</li></ul>]]></description>
 		</item>
 	</channel>
 </rss>
