@@ -4,8 +4,18 @@
 		<title>구미도시공사 체육시설 통합예약</title>
 		<link>https://sports.gmuc.or.kr/fmcs/4</link>
 		<description>구미도시공사 체육시설 통합예약</description>
-		<lastBuildDate>Mon, 23 Nov 2026 12:59:47 +0900</lastBuildDate>
+		<lastBuildDate>Sun, 20 Dec 2026 18:37:38 +0900</lastBuildDate>
 		<ttl>1440</ttl>
+		<item>
+			<title>[복지관] 1월 프로그램 운영 안내</title>
+			<link>https://sports.gmuc.or.kr/fmcs/4?action=read&amp;action-value=e8c7651947b9081834dea6396c4ed23c</link>
+			<guid isPermaLink="true">https://sports.gmuc.or.kr/fmcs/4?action=read&amp;action-value=e8c7651947b9081834dea6396c4ed23c</guid>
+			<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<div>
+	<p><img src="https://sports.gmuc.or.kr/File/Download/df6679db99807581113ff82a46651cdc" alt="2027년 1월 프로그램 운영 및 회원접수 알림001.jpg"/><img src="https://sports.gmuc.or.kr/File/Download/eaf1b0833cacef00d17ea4df4124818d" alt="2027년 1월 프로그램 운영 및 회원접수 알림002.jpg"/><img src="https://sports.gmuc.or.kr/File/Download/058f40444aad11e348c537bdac9ea508" alt="2027년 1월 프로그램 운영 및 회원접수 알림003.jpg"/></p>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>[복지관] 12월 프로그램 운영 안내</title>
 			<link>https://sports.gmuc.or.kr/fmcs/4?action=read&amp;action-value=47838c9acec926bc24db1d190a845b87</link>
