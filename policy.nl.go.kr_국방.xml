@@ -4,13 +4,68 @@
 		<title>정책정보포털</title>
 		<link>https://policy.nl.go.kr/pages/trend/newest.jsp?bbsSe=5&amp;brmCode1=0005</link>
 		<description>정책정보포털</description>
-		<lastBuildDate>Wed, 16 Dec 2026 18:37:52 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 18:37:46 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>(2026-15) NEW KEIT Trendline : 항공·방산용 초고강도 탄소섬유 복합재 기술</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385993</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385993</guid>
+			<author>한국산업기술기획평가원</author>
+			<category>최신정책동향</category>
+			<category>과학기술 &gt; 과학기술연구</category>
+			<category>국방 &gt; 방위력 개선</category>
+			<pubDate>Mon, 21 Dec 2026 18:37:37 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385993&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612211056351121_0_cover.jpg&amp;orgName=" alt="(2026-15) NEW KEIT Trendline : 항공·방산용 초고강도 탄소섬유 복합재 기술 표지"/>
+<ul>
+	<li> <strong>수록잡지:</strong> NEW KEIT Trendline , vol. 2026-15</li>
+	<li> <strong>발행처:</strong> 한국산업기술기획평가원</li>
+	<li> <strong>발행연도:</strong> 2026</li>
+	<li> <strong>유형:</strong> 발간자료</li>
+	<li> <strong>분류(BRM):</strong> 과학기술 &gt; 과학기술연구, 국방 &gt; 방위력 개선</li>
+	<li> <strong>출처:</strong> <a href="https://srome.keit.re.kr/srome/biz/info/keitPub/retrieveKeitTrdInfoView.do?blltSeq=168690&amp;pageIndex=&amp;prgmId=XPG404070000&amp;searchCdtn=&amp;searchKeyword=">첨부파일 출처</a></li>
+</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385993&amp;fileSn=213441">NEW_KEIT_Trendline_10_1_항공·방산용+초고강도+탄소섬유+복합재+기술.pdf (2.17 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
+		</item>
+		<item>
+			<title>북한의 ‘남부국경화’ 군사적 조치 : 국경 화력체계와 북한식 국경모델</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385989</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385989</guid>
+			<author>홍민</author>
+			<category>최신정책동향</category>
+			<category>통일·외교 &gt; 통일</category>
+			<category>국방 &gt; 방위력 개선</category>
+			<pubDate>Mon, 21 Dec 2026 18:37:36 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260385989&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612211017565231_0_cover.jpg&amp;orgName=" alt="북한의 ‘남부국경화’ 군사적 조치 : 국경 화력체계와 북한식 국경모델 표지"/>
+<ul>
+	<li> <strong>수록잡지:</strong> KINU Insight , 26-04</li>
+	<li> <strong>발행처:</strong> 통일연구원</li>
+	<li> <strong>발행연도:</strong> 2026</li>
+	<li> <strong>유형:</strong> 발간자료</li>
+	<li> <strong>분류(BRM):</strong> 통일·외교 &gt; 통일, 국방 &gt; 방위력 개선</li>
+	<li> <strong>출처:</strong> <a href="https://www.kinu.or.kr/main/module/report/view.do?idx=132857&amp;nav_code=mai1674786608">첨부파일 출처</a></li>
+</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=385989&amp;fileSn=213437">[KINU+Insight+2026-04]+북한의+‘남부국경화’+군사적+조치_국경+화력체계와+북한식+국경모델_웹용.pdf (3.72 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
+		</item>
 		<item>
 			<title>게임체인저 지향성에너지무기(DEW) 전력화를 위한 방위사업 규제합리화 법제 연구 : 신속획득·시험평가·민군겸용 규제의 합리적 정비 방안</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385876</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385876</guid>
-			<author>박세훈</author>
 			<category>최신정책동향</category>
 			<category>국방 &gt; 방위력 개선</category>
 			<category>과학기술 &gt; 과학기술진흥</category>
@@ -217,32 +272,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=384349&amp;fileSn=212235">편집(제2119호)+채지훈.pdf (1.1 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>2026년도 군인복무기본정책 시행계획</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384343</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384343</guid>
-			<category>최신정책동향</category>
-			<category>국방 &gt; 전력유지</category>
-			<pubDate>Sat, 12 Dec 2026 11:43:31 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384343&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091019057241_0_cover.jpg&amp;orgName=" alt="2026년도 군인복무기본정책 시행계획 표지"/>
-<ul>
-	<li> <strong>발행처:</strong> 국방부</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 정책자료</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 전력유지</li>
-	<li> <strong>소개:</strong> 국방부가 2026년도 군인 복무 관련 기본정책의 세부 추진계획을 정리한 시행계획이다.</li>
-	<li> <strong>출처:</strong> <a href="https://mnd.go.kr/bbs/mnd/12201224/I_13090674/download.do">첨부파일 출처</a></li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=384343&amp;fileSn=212231">2026년+군인복무기본정책+시행계획.pdf (2.2 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
