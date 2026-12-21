@@ -4,8 +4,24 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Mon, 21 Dec 2026 06:31:21 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 06:31:30 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>AI Cyberattacks Surge 91-Fold in Four Months... Global CEOs Gripped by Fear / YTN Science</title>
+			<link>https://www.youtube.com/watch?v=8Kss8h-S68g</link>
+			<guid isPermaLink="true">https://www.youtube.com/watch?v=8Kss8h-S68g</guid>
+			<category>김승주 교수</category>
+			<pubDate>Mon, 21 Dec 2026 22:45:27 +0900</pubDate>
+			<description><![CDATA[... <b>보안</b>업체 크라우드스트라이크가 지난 11월 관측한 AI 활용 사이버 침입 건수는 7월의 91배에 달했습니다. 특히 10월부터 증가세가 급격히 가팔라졌습니다&nbsp;...]]></description>
+		</item>
+		<item>
+			<title>[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다</title>
+			<link>https://www.dailysecu.com/news/articleView.html?idxno=210386</link>
+			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=210386</guid>
+			<category>김승주 교수</category>
+			<pubDate>Mon, 21 Dec 2026 21:12:13 +0900</pubDate>
+			<description><![CDATA[최근 AI를 활용한 소프트웨어 취약점 탐색 및 공격 기술이 빠르게 발전하면서 기존 사이버<b>보안</b> 방식의 근본적인 변화가 요구되고 있다.]]></description>
+		</item>
 		<item>
 			<title>&apos;예방·회복력&apos; 내건 보안대책…“투자 유인책·실행력 확보 관건” - 전자신문</title>
 			<link>https://www.etnews.com/20261220000090</link>
@@ -229,22 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Thu, 03 Dec 2026 07:23:30 +0900</pubDate>
 			<description><![CDATA[류재철 한국인터넷진흥원(KISA) 원장 직무대행은 과기부가 사이버<b>보안</b> 특화 모델과 연계한 AI <b>보안</b> 인력 양성 방안을 구상하고 있다고 전했다. 배 부총리는&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안기 3가지 - CIO</title>
-			<link>https://www.cio.com/article/4255552/%EC%A7%80%EC%BC%9C%EC%95%BC-%ED%95%A0-%EC%9E%90%EC%82%B0%EB%B6%80%ED%84%B0-%ED%8C%8C%EC%95%85%ED%95%98%EB%9D%BC%EA%B9%80%EC%8A%B9%EC%A3%BC-%EA%B5%90%EC%88%98%EA%B0%80-%EC%A7%9A%EC%9D%80-ai.html</link>
-			<guid isPermaLink="true">https://www.cio.com/article/4255552/%EC%A7%80%EC%BC%9C%EC%95%BC-%ED%95%A0-%EC%9E%90%EC%82%B0%EB%B6%80%ED%84%B0-%ED%8C%8C%EC%95%85%ED%95%98%EB%9D%BC%EA%B9%80%EC%8A%B9%EC%A3%BC-%EA%B5%90%EC%88%98%EA%B0%80-%EC%A7%9A%EC%9D%80-ai.html</guid>
-			<category>김승주 교수</category>
-			<pubDate>Thu, 03 Dec 2026 03:49:14 +0900</pubDate>
-			<description><![CDATA[AI가 취약점을 찾고 공격하는 속도가 빨라지면서 <b>보안</b> 현장의 부담도 커지고 있다. <b>김승주</b> 고려대 디지털정보처장 겸 정보보호대학원 교수는 최근 잇따른&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>AI로 고도화되는 사이버 공격…&quot;기초 보안부터 다시 짜야&quot; - 글로벌이코노믹</title>
-			<link>https://www.g-enews.com/article/ICT/2026/12/2026120210470654043d7a510102_1</link>
-			<guid isPermaLink="true">https://www.g-enews.com/article/ICT/2026/12/2026120210470654043d7a510102_1</guid>
-			<category>김승주 교수</category>
-			<pubDate>Thu, 03 Dec 2026 02:37:19 +0900</pubDate>
-			<description><![CDATA[AI로 공격 진입장벽 낮아져…속도·규모 확대 자산 식별·데이터 분류 부실…<b>보안</b> 사각지대 여전 정부, AI 기반 방어 체계 구축·<b>보안</b> 인재 육성 지원. <b>김승주</b>&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
