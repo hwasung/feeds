@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 22 Dec 2026 07:31:01 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 08:30:59 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>인공지능법학회, 엄열 과기정통부 실장·권창환 부장판사에 공로상</title>
+			<link>https://www.etnews.com/20261222000004</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261222000004</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 22 Dec 2026 07:38:11 +0900</pubDate>
+			<description><![CDATA[한국인공지능법학회가 국내 인공지능(AI) 법·제도 발전 공로로 엄열 과학기술정보통신부 인공지능정책실장과 권창환 수원지방법원 안산지원 부장판사에 공로상을 수여했다. 엄 실장은 AI 정책과 산업의 육성, AI 안전성·신뢰성 확보를 위한 정부 정책과 사업을 총괄하며 국가 AI 경쟁력 강화에 기여한 공로를 인정받았다. 권 부장판사는 AI 시대에 발맞춰 사법부 인공지능위원회 주무위원으로 '법관을 위한 AI 가이드북' TF 팀장을 맡아 법관들이 재판 실무...]]></description>
+		</item>
 		<item>
 			<title>앤트로픽, 클로드 오퍼스·소넷 5.6 출시…코딩·공간지능 강화</title>
 			<link>https://www.etnews.com/20261222000002</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 21 Dec 2026 19:24:33 +0900</pubDate>
 			<description><![CDATA[프리윌린이 학교 맞춤형 수학 인공지능(AI) 코스웨어 '스쿨플랫' 학생 이용권을 병원학교에 무상 지원한다. 장기 치료로 학교에 다니기 어려운 학생들이 본인 학습 수준에 맞춰 배움을 이어갈 수 있게 돕기 위한 차원이다. 프리윌린은 7월부터 국민건강보험공단 일산병원 병원학교 등 전국 병원학교 4곳에 학생 이용권을 무제한 제공하고 있다. 병원학교는 장기 입원이나 통원 치료로 학교에 다니기 어려운 학생을 위해 병원 내 설치된 학급 형태 교육 공간이다....]]></description>
-		</item>
-		<item>
-			<title>[2026년 하반기 혁신상품 대상]씨디에스 &apos;WeeAI&apos;, 멀티 AI 통합 운영 플랫폼으로 공공·교육 AX 가속</title>
-			<link>https://www.etnews.com/20261220000087</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261220000087</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 18:46:00 +0900</pubDate>
-			<description><![CDATA[씨디에스(대표 유지대)는 자체 개발한 통합 인공지능(AI) 플랫폼 '위에이아이(WeeAI)'로 공공분야 직원과 학생이 일상에서 활용하는 업무 인프라로 AI를 사용할 수 있게 만들었다. WeeAI는 ChatGPT·클로드·제미나이·Perplexity·Grok 등 9종의 AI 챗봇을 포함해 총 20종 AI 모델과 70여 개 버전을 하나의 환경에서 활용하도록 설계됐다. 하나의 질문에 최대 3개 AI 챗봇 모델의 답변을 동시에 비교하고, 업무 목적에 따...]]></description>
 		</item>
 	</channel>
 </rss>
