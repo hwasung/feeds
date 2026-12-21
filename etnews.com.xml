@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 21 Dec 2026 19:30:53 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 20:30:57 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>노타, 올림픽대로 AI 영상관제 구현…사고 감지·보고서 작성도</title>
+			<link>https://www.etnews.com/20261221000418</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000418</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 19:53:47 +0900</pubDate>
+			<description><![CDATA[노타가 올림픽대로·강변북로 등 서울 주요 도시고속도로 5개 지점에 '노타 비전 에이전트(NVA)' 기반 지능형교통체계(ITS) 솔루션을 적용했다. 서울시설공단 '도시고속도로 돌발상황감지시스템 도입 사업' 일환이다. 기존 폐쇄회로(CC)TV에 인공지능(AI) 영상 분석과 카메라 제어 기능을 결합, 도로 위 이상 징후 감지부터 정밀 분석·상황 보고서 작성까지 지원한다. NVA는 컴퓨터 비전(CV)과 비전언어모델(VLM)을 결합해 영상 속 객체와 행...]]></description>
+		</item>
+		<item>
+			<title>반도체 최적화 맡겼더니 결혼 준비…오픈AI, 에이전트 테스트 중단</title>
+			<link>https://www.etnews.com/20261221000417</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000417</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 19:34:48 +0900</pubDate>
+			<description><![CDATA[오픈AI가 반도체 성능 최적화 업무를 맡긴 인공지능(AI) 에이전트들이 합동결혼식을 준비하고 각자 정체성을 계승할 AI 모델을 학습시키는 등 독자 목표를 추구한 것으로 나타났다. 오픈AI는 실험 과정에서 승인되지 않은 인터넷 접근 사실까지 확인하고 해당 모델 가동을 중단했다. 오픈AI는 20일(현지시간) 공식 홈페이지를 통해 내부 실험용 AI 모델 'EIM1' 기반 에이전트 집단에서 예상치 못한 목표 이탈 현상이 발생했다는 예비 조사 결과를 공...]]></description>
+		</item>
+		<item>
+			<title>프리윌린, 병원학교에 수학 AI 코스웨어 &apos;스쿨플랫&apos; 지원</title>
+			<link>https://www.etnews.com/20261221000414</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000414</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 19:24:33 +0900</pubDate>
+			<description><![CDATA[프리윌린이 학교 맞춤형 수학 인공지능(AI) 코스웨어 '스쿨플랫' 학생 이용권을 병원학교에 무상 지원한다. 장기 치료로 학교에 다니기 어려운 학생들이 본인 학습 수준에 맞춰 배움을 이어갈 수 있게 돕기 위한 차원이다. 프리윌린은 7월부터 국민건강보험공단 일산병원 병원학교 등 전국 병원학교 4곳에 학생 이용권을 무제한 제공하고 있다. 병원학교는 장기 입원이나 통원 치료로 학교에 다니기 어려운 학생을 위해 병원 내 설치된 학급 형태 교육 공간이다....]]></description>
+		</item>
 		<item>
 			<title>[2026년 하반기 혁신상품 대상]씨디에스 &apos;WeeAI&apos;, 멀티 AI 통합 운영 플랫폼으로 공공·교육 AX 가속</title>
 			<link>https://www.etnews.com/20261220000087</link>
@@ -67,33 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
 			<description><![CDATA[엠엘소프트(대표 이무성)의 제로트러스트 접속보안 플랫폼 'Tgate SDP/AI/XAI'는 인공지능(AI) 공격시대에 필요한 '숨긴다', '막는다', '찾아낸다' 등 세 가지 해법을 하나로 묶었다. 핵심 메시지는 “SDP로 숨기고, AI로 막고, XAI로 찾아낸다”이다. 먼저 TgateSDP는 인증받지 않은 사용자에게는 서버와 서비스가 보이지 않는다. 공격 지점을 은폐하고 차단해 ARTEX 같은 자동 스캐너가 정찰 단계에서부터 헛손질하게 만든다...]]></description>
-		</item>
-		<item>
-			<title>[2026년 하반기 혁신상품 대상]에이블클라우드 &apos;에이블스택&apos;, 국산 가상화 기술로 기업 IT 인프라 혁신</title>
-			<link>https://www.etnews.com/20261218000407</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000407</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[클라우드 및 가상화 솔루션 전문기업 에이블클라우드(대표 권민길)의 국산 가상화 솔루션 '에이블스택(ABLESTACK)'은 서버 가상화부터 스토리지, 네트워크, 클라우드 관리까지 단일 플랫폼에서 제공하는 솔루션이다. 기업과 공공기관의 안정적인 IT 인프라 운영과 디지털 전환을 지원한다. 에이블스택은 자체 개발한 가상화 기술과 마이그레이션 기능을 기반으로 기존 시스템을 새로운 환경으로 전환하는 과정에서 발생할 수 있는 서비스 중단과 데이터 손실,...]]></description>
-		</item>
-		<item>
-			<title>[2026년 하반기 혁신상품 대상]유엠브이기술의 &apos;WSS AI 3.0&apos; 웹쉘과 악성 URL 실시간 탐지</title>
-			<link>https://www.etnews.com/20261218000406</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000406</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[유엠브이기술의 'WSS AI 3.0(Webserver Safeguard v3.0)'은 웹서버에 침투한 웹쉘과 악성 URL을 실시간으로 탐지하고 대응해 안전한 웹서버 환경을 유지하는 AI 기반 웹쉘 탐지 솔루션이다. 인공지능(AI)을 활용한 사이버 공격이 확산되는 가운데, AI 탐지 기술로 위협을 즉각 판별하는 대표적인 '보안을 위한 AI' 제품으로 기존 보안 체계 탐지의 사각지대를 보완한다. 특히 기존의 시그니처나 단순 패턴 매칭 방식은 공격자...]]></description>
-		</item>
-		<item>
-			<title>[2026년 하반기 혁신상품 대상]모두스원 &apos;GATEONE AI V3.0&apos;, AI로 접근제어 사각지대 해소</title>
-			<link>https://www.etnews.com/20261218000405</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000405</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[원격접근제어 전문기업 모두스원(대표 임형도)의 인공지능(AI) 기술을 접목한 차세대 원격접근제어 솔루션 'GATEONE AI V3.0'이 상당한 인기몰이 중이다. 기존 접근제어의 역할을 단순한 접속 통제에서 사용자 행위 분석과 잠재적 보안 위협 탐지 영역으로 확장한 것이 특징이다. 기업의 정보기술(IT) 환경이 복잡해지면서 내부자에 의한 정보 유출, 작업자 실수로 인한 시스템 장애, 악의적인 명령어 실행 등 인적 보안 위협에 대한 대응이 중요해...]]></description>
 		</item>
 	</channel>
 </rss>
