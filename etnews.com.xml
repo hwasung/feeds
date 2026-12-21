@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 21 Dec 2026 12:31:01 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 13:31:15 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>지란지교시큐리티, PQC 인증시스템 출시…양자전환 사업 본격화</title>
+			<link>https://www.etnews.com/20261221000222</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000222</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 12:50:09 +0900</pubDate>
+			<description><![CDATA[지란지교시큐리티가 양자내성암호(PQC) 기반 인증서 발급·관리 솔루션을 출시하고 기업과 기관 대상 양자전환 사업을 본격화한다. 지란지교시큐리티는 지난 9월 출범한 양자안전 전환 사업 '큐브릿지 프로젝트'의 첫 제품으로 '퀀텀시프트(Q-Shift) CA'를 출시했다고 21일 밝혔다. 큐브릿지 프로젝트는 개별 보안제품에 적용하던 PQC를 기업과 기관의 암호환경 전반으로 확대하는 사업이다. 암호자산 진단과 분야별 기술 연계, 단계적 양자안전 전환을...]]></description>
+		</item>
+		<item>
+			<title>로그프레소, XDR 플랫폼 &apos;소나 5.0&apos; CC인증 획득…공공시장 공략</title>
+			<link>https://www.etnews.com/20261221000221</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000221</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 12:44:48 +0900</pubDate>
+			<description><![CDATA[로그프레소가 인공지능(AI) 기반 확장 탐지·대응(XDR) 플랫폼 '로그프레소 소나 5.0'의 공공기관 공급 기반을 마련했다. 로그프레소는 소나 5.0이 통합보안관리제품 분야에서 EAL2 등급의 국내용 공통평가기준(CC) 인증을 획득했다고 21일 밝혔다. CC인증은 정보보호제품의 보안 기능과 신뢰성을 공통평가기준에 따라 평가하는 제도다. 국가·공공기관이 정보보호제품을 도입할 때 보안성을 확인하는 주요 기준으로 쓰인다. 소나 5.0은 보안정보·이...]]></description>
+		</item>
+		<item>
+			<title>에버스핀, 병원·제약사 웹 보안 기술검증 선착순 무상 지원</title>
+			<link>https://www.etnews.com/20261221000218</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000218</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 12:42:16 +0900</pubDate>
+			<description><![CDATA[에버스핀이 대학에 이어 전국 병원과 제약사로 웹 보안 무상 기술검증(PoC) 지원 대상을 확대한다. 에버스핀은 웹 보안 솔루션 '에버세이프 웹' 무상 기술검증에 참여할 병원과 제약사를 선착순으로 모집한다고 21일 밝혔다. 병원과 제약사는 실제 운영 중인 웹서비스에 에버세이프 웹을 적용해 외부에서 유입되는 공격 현황과 기존 보안체계의 대응 수준을 점검할 수 있다. 기관별 운영 환경에 따라 △홈페이지 △온라인 진료 예약 △검사 결과 조회 △각종 증...]]></description>
+		</item>
+		<item>
+			<title>나루씨큐리티, 글로벌 팁스 선정…AI 자율방어 개발에 74억 투자</title>
+			<link>https://www.etnews.com/20261221000212</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000212</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 12:37:10 +0900</pubDate>
+			<description><![CDATA[나루씨큐리티가 4년간 74억5000만원을 투입해 인공지능(AI) 해킹에 대응하는 자율방어체계 '에이전틱 AI 보안관제' 기술을 개발한다. 나루씨큐리티는 중소벤처기업부의 투·융자 연계 기술개발사업인 '2026 글로벌 팁스' 일반형 과제에 선정됐다고 21일 밝혔다. 글로벌 팁스는 민간 투자와 정부 연구개발(R&D) 지원을 연계해 중소벤처기업의 기술 고도화와 해외 진출을 돕는 사업이다. 총사업비는 정부지원금 50억원과 기관부담금 약 24억5000만원...]]></description>
+		</item>
 		<item>
 			<title>눈으로 보는 &apos;화재 대피 안내&apos;…김세희 화성시 주무관, 행안부 장관상</title>
 			<link>https://www.etnews.com/20261221000202</link>
@@ -59,42 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 21 Dec 2026 10:49:17 +0900</pubDate>
 			<description><![CDATA[LG전자가 상업용 시스템에어컨 '멀티 브이 아이' 전 모델(22종)에 대해 인공지능(AI) 제품·서비스 정부 확인서를 취득했다. AI가 운전 데이터를 학습하고 냉난방을 제어하는 기술을 실제 제품에 적용한 사실을 인정받았다. LG전자는 과학기술정보통신부가 주관하는 '인공지능 제품·서비스 확인' 제도를 통해 멀티 브이 아이 22종에 대한 확인 절차를 완료했다고 21일 밝혔다. 이 제도는 제품이나 서비스에 AI 기술이 실제 적용됐는지 심사하는 제도다...]]></description>
-		</item>
-		<item>
-			<title>유니포스트, 포앤그린에 인사·경비·전자결재 SaaS 공급…중소 제조기업 공략</title>
-			<link>https://www.etnews.com/20261221000169</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000169</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 10:48:54 +0900</pubDate>
-			<description><![CDATA[B2B 업무관리 SaaS 전문기업 유니포스트(대표 김계원)가 소스 및 복합조미식품 전문 제조기업 포앤그린에 인사·경비·전자결재 서비스를 공급하며 중소기업 업무 디지털 전환 지원을 확대하고 있다. 포앤그린은 한식·양식·중식 소스와 분말 시즈닝 등 고객 맞춤형 가공식품을 자체 개발·생산하는 기업이다. HACCP 인증 위생 설비와 표준화된 양산 시스템을 기반으로 레시피 설계부터 본 생산까지 전 과정을 수행하고 있다. 포앤그린은 그동안 연차 관리와 경...]]></description>
-		</item>
-		<item>
-			<title>LG CNS, 韓 기업 최초 가트너 피지컬 AI 서비스 보고서 등재</title>
-			<link>https://www.etnews.com/20261221000020</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000020</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 10:00:00 +0900</pubDate>
-			<description><![CDATA[LG CNS가 글로벌 시장조사기관 가트너의 '피지컬 AI 서비스 이머징 마켓 쿼드런트' 보고서에 국내 기업 가운데 유일하게 이름을 올렸다. 성장 초기 단계의 신기술 시장에서 기업의 시장 변화 잠재력과 서비스 실행력 등을 평가하는 보고서로 지난 6월 피지컬 AI 서비스 분야 보고서를 처음 발간한 이후 국내 기업이 등재된 것은 이번이 처음이다. LG CNS는 가트너 피지컬 AI 서비스 이머징 마켓 쿼드런트 보고서에서 '스페셜리스트'로 선정됐다고 2...]]></description>
-		</item>
-		<item>
-			<title>데이톤, 비엣텔 자회사 캄푸시멘트 &apos;AI 에너지관리&apos; 지원</title>
-			<link>https://www.etnews.com/20261220000052</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261220000052</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 10:00:00 +0900</pubDate>
-			<description><![CDATA[데이톤이 베트남 최대 국영 통신·기술기업인 비엣텔 자회사 캄푸시멘트와 인공지능(AI) 기반 에너지관리시스템(AI EMS) 사업계약을 체결했다고 20일 밝혔다. 이번 계약은 데이톤과 비엣텔이 지속 추진해온 전략 사업협력 일환이다. 데이톤은 앞서 10월에 양사간 업무협약(MoU)를 체결하고 협력 어젠다를 논의해 왔다. 데이톤은 자체 개발한 에너지 기반 AI 신경망 기술을 활용해 시멘트 제조공정 에너지 사용량을 실시간 분석하고, 설비 예측제어와 운영...]]></description>
-		</item>
-		<item>
-			<title>대교, &apos;눈높이&apos; 초등·&apos;대교 써밋&apos; 중등 학습 브랜드로 특화</title>
-			<link>https://www.etnews.com/20261221000083</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000083</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 09:48:36 +0900</pubDate>
-			<description><![CDATA[대교가 학습 브랜드 '눈높이'와 '대교 써밋' 새로운 브랜드 아이덴티티(BI)와 슬로건을 21일 공개했다. 이번 BI 리뉴얼은 학습 단계별 달라지는 교육 수요와 고객의 기대에 부응하고 각 브랜드가 축적해온 교육 역량을 특화하기 위해 추진됐다. 대교는 학생과 학부모가 학습 목적에 적합한 교육 서비스를 선택할 수 있도록 눈높이를 '초등 전문 개인별 맞춤학습 브랜드'로, 대교 써밋을 '중등 전문 학습 설계 브랜드'로 정립했다. 눈높이의 새로운 슬로건...]]></description>
 		</item>
 	</channel>
 </rss>
