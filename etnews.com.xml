@@ -4,96 +4,94 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 21 Dec 2026 17:31:06 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 18:33:27 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>국정원, 보안 솔루션 취약점 AI로 검증…내년 상반기 시범사업</title>
-			<link>https://www.etnews.com/20261204000236</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261204000236</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[국가정보원이 국가·공공기관에 도입하는 정보보호 제품의 안전성 검증에 인공지능(AI)을 활용한다. 기존 시험 방식으로 발견하기 어려웠던 보안 솔루션의 잠재적 취약점까지 식별해 공공부문의 사이버보안 수준을 높일 것으로 기대된다. 21일 업계에 따르면 국정원은 보안기능확인서 발급 시험에 AI 기술을 도입하기로 하고 내년 상반기 시범사업을 실시할 계획이다. 국정원은 AI 기술 발전에 발맞춰 자체 AI 모델을 개발했으며 이를 비롯한 AI 기술을 보안제품...]]></description>
-		</item>
-		<item>
-			<title>코알랩, AI 감사 에이전트 개발…법인카드 이상 거래 찾고 HWP 의견서 쓴다</title>
-			<link>https://www.etnews.com/20261218000312</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000312</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[사무용 복합기 임차 계약의 검토 내용을 입력하자 인공지능(AI)이 기관 양식에 맞춰 HWP 형식의 한글 파일로 '일상감사 의견서'를 작성했다. 계약 기간 중 단가 조정 기준을 명시하고 소모품 공급 조건도 추가해 달라고 하자 기존 양식을 유지한 채 해당 부분을 수정했다. 삭제하거나 추가한 문장은 화면에서 색으로 구분됐다. 기업용 AI 설계·구축 기업 코알랩이 AI 감사 에이전트 '코스모스 감사도움이'를 개발하고 공공기관 내부감사 시장을 공략한다고...]]></description>
-		</item>
-		<item>
-			<title>[사설] 로보택시, 데이터주권 지켜야 한다</title>
-			<link>https://www.etnews.com/20261221000303</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000303</guid>
-			<author>논설위원실</author>
-			<category>오피니언</category>
-			<pubDate>Mon, 21 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[정부가 2028년 무인 로보택시 상용화 확대를 앞두고 각 사업자 운용서버와 데이터 저장시설 소재지를 국내로 제한키로 한 것은 합당한 조치로 보인다. 단순한 운행데이터의 국내 보관을 넘어 인프라 자체를 사업자 자격요건에 반영하겠다는 것도 우리나라 시장 원칙으로서 나쁘지 않다. 일각에서 이를 두고 해외 사업자를 겨냥한 일방적 쇄국이나 진입 장벽으로 볼 수도 있다. 그러나 자율주행차가 도로 위를 달리며 수집하는 데이터의 본질부터 직시해야 한다. 로보...]]></description>
-		</item>
-		<item>
-			<title>[테크차이나] 중국 가상발전소가 파는 것, 공장의 한 시간</title>
-			<link>https://www.etnews.com/20261216000355</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000355</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 21 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[냉동창고 한 곳은 전력 사용을 3MW 줄일 수 있다. 단 20분이 한계다. 옆 공장은 1MW를 줄인 채 한 시간을 버틸 수 있다. 둘 다 줄이는 전력량은 1MWh다. 전력망에서 한 시간 내내 1MW를 줄여 달라고 한다면 어느 쪽과 계약할 것인가. 냉동창고를 택한 사업자는 나머지 40분을 맡을 고객부터 찾아야 한다. 중국 국가발전개혁위원회(&#22269;家&#21457;展和改革委&#21592;&#20250;)와 국가에너지국(&#22269;家能源局...]]></description>
-		</item>
-		<item>
-			<title>용인시, 반려동물 등록 신청부터 놀이터 입장까지 &apos;AI·QR 행정&apos;</title>
-			<link>https://www.etnews.com/20261221000372</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000372</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 16:56:13 +0900</pubDate>
-			<description><![CDATA[경기 용인시가 인공지능(AI)과 로봇자동화 기술을 활용해 반려동물 등록부터 놀이터 출입, 행정 상담까지 디지털 행정서비스를 제공한다. 용인특례시는 종이 서류 중심의 동물등록 절차를 모바일 기반으로 전환하고, 반려가구의 행정서비스 이용 편의를 높이기 위한 AI 플랫폼을 구축했다고 21일 밝혔다. 이 사업은 지난 5월 경기도의 '2026년 AI 챌린지 프로그램' 공모에 선정돼 도비 3억원을 확보하면서 추진됐다. 시민은 스마트폰으로 QR코드를 스캔한...]]></description>
-		</item>
-		<item>
-			<title>AI가 인간을 닮아갈수록… 이터널, 생체인증 기반 보안 기술 선보여</title>
-			<link>https://www.etnews.com/20261221000369</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000369</guid>
-			<author>이원지</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 16:54:05 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 기술의 발전으로 딥페이크와 디지털 신원 도용 등 보안 위협이 다양해지는 가운데 생체인증을 활용한 사용자 확인 기술이 대안으로 거론되고 있다. 생체인증 기술 기업 이터널(대표 김영국)은 지정맥 인증과 문서보안, 랜섬웨어 대응 기능을 결합한 통합 보안 솔루션을 선보였다고 밝혔다. 해당 솔루션에는 양자내성암호 기술도 적용됐다. 이터널이 개발한 지정맥 인증은 손가락 피부 아래 혈관의 고유한 패턴을 인식해 사용자를 식별하는 방식이다. 이...]]></description>
-		</item>
-		<item>
-			<title>아태 AI 특구, 전국 6개 거점 선정…산업 AX·글로벌 교두보 육성</title>
-			<link>https://www.etnews.com/20261221000292</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000292</guid>
+			<title>온라인신문협회, AI 시대 저널리즘 위한 &apos;싱크탱크&apos; 도약 추진</title>
+			<link>https://www.etnews.com/20261221000388</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000388</guid>
 			<author>박종진</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 16:30:00 +0900</pubDate>
-			<description><![CDATA[전국 6개 지역에 아시아태평양 인공지능(AI) 특화지구가 조성된다. 지역별 중점 산업 AI 전환(AX)은 물론, 아태 국가와 협력해 글로벌 AI 혁신 거점으로 거듭날 예정이다. 21일 국회·정부 등에 따르면 아태 AI 특화지구(AHAP) 조성 지역으로 전북과 강원, 대구, 전남광주, 충북, 경남 등 6개 권역이 선정됐다. 이재명 정부 123대 국정과제 중 '아태지역 인재와 스타트업을 끌어들이는 허브로서 AI 특화지구 조성' 계획이 실현되는 것이...]]></description>
+			<pubDate>Mon, 21 Dec 2026 18:24:05 +0900</pubDate>
+			<description><![CDATA[한국온라인신문협회가 창립 30주년을 맞아 한국 디지털 저널리즘을 위한 '행동하는 싱크탱크'로 도약을 선언했다. 인공지능(AI) 시대 디지털 언론의 권익을 보다 적극적으로 보호하며 구심체 역할을 한다는 목표다. 협회는 18~19일 일본 고베에서 2026년 대표자 연례 총회 및 세미나를 열고 2027년 창립 30주년을 맞아 AI 시대 역할을 이같이 재정립하기로 결의했다. 국내외 AI 플랫폼의 저작권 침해와 기사 무단 이용에 대해 협회 차원 강력 대...]]></description>
 		</item>
 		<item>
-			<title>쿠도커뮤니케이션 &apos;헬로(HEALLO)&apos;, 신SW상품대상 과학기술정보통신부 장관상 수상</title>
-			<link>https://www.etnews.com/20261221000344</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000344</guid>
+			<title>[2026년 하반기 혁신상품 대상]지티원, 데이터 카탈로그 관리 솔루션 &apos;메타카탈로그 v3&apos;</title>
+			<link>https://www.etnews.com/20261218000419</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000419</guid>
+			<author>권상희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[생성형 AI와 AI 에이전트가 기업 업무 전반에 도입되면서, AI가 참조할 '신뢰할 수 있는 내부 데이터'를 확보하는 일이 AX(AI 전환)의 성패를 가르는 과제로 떠오르고 있다. 특히 기업 데이터의 80% 이상을 차지하는 보고서, 업무 규정, 계약서, 상담 녹취 등 비정형 데이터는 대부분 활용되지 못한 채 '다크 데이터(Dark Data)'로 남아 있어, 이를 AI가 쓸 수 있는 자산으로 전환하는 것이 핵심 과제로 꼽힌다. 지티원의 메타카탈로...]]></description>
+		</item>
+		<item>
+			<title>[2026 하반기 혁신상품 대상]투씨에스지, 올인원 엔드포인트 보안 플랫폼 &apos;BSOne&apos; 데이터 보호부터 AI 보안까지</title>
+			<link>https://www.etnews.com/20261218000415</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000415</guid>
 			<author>이경민</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 16:11:51 +0900</pubDate>
-			<description><![CDATA[쿠도커뮤니케이션(대표 김용식)은 지난 17일 정부서울청사에서 열린 '2026년 신소프트웨어(SW)상품대상' 시상식에서 자체 개발한 비접촉 AI 웰니스 솔루션 '헬로(HEALLO)'로 멀티미디어·서비스SW 부문 과학기술정보통신부 장관상을 수상했다고 밝혔다. 쿠도커뮤니케이션은 지난해 AI 기반 차세대 통합관제 플랫폼 'CUVIA'로 일반SW 부문 장관상을 수상한 바 있다. 올해 '헬로'로 2년 연속 장관상을 수상하며, 물리보안과 디지털 헬스케어 분...]]></description>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[투씨에스지의 올인원 엔드포인트 보안 플랫폼 'BSOne'은 정보유출방지(DLP)를 비롯해 화면보안, 출력물보안 등 업무용 PC의 다양한 정보 유출 경로에 대응하는 보안 기능과 AI보안 기능을 하나의 에이전트로 제공한다. 이를 통해 개별적으로 운영하던 다양한 보안 솔루션의 관리 부담을 줄이고, 일상적인 업무부터 AI서비스 활용에 이르기까지 기업의 주요 정보를 보호한다. 최근 업무 환경에서 인공지능(AI) 에이전트의 행위에 대한 보안 필요성이 높아...]]></description>
 		</item>
 		<item>
-			<title>[AI·SW마에스트로 창업 우수팀] ③Fattre, 강의 녹음만 올리면 필기 끝…AI 학습 서비스 &apos;오토노토&apos;</title>
-			<link>https://www.etnews.com/20261221000264</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000264</guid>
-			<author>최호</author>
+			<title>[2026 하반기 혁신상품 대상] 아이티원, 피지컬 AI 건설로봇 &apos;코닛 암스트롱&apos;</title>
+			<link>https://www.etnews.com/20261218000409</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000409</guid>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[과학기술정보통신부가 주최하고 정보통신기획평가원(IITP)과 한국정보산업연합회(FKII)가 주관하는 인공지능(AI)·소프트웨어(SW)마에스트로 사업이 교육생의 창업·사업화까지 지원 영역을 넓혔다. 올해 처음 도입한 창업 집중형 프로그램은 기술 인재가 창업 아이디어를 구체화해 시장에 진출하도록 기술·사업화 멘토링과 활동비를 지원한다. 우수팀으로 선정된 4개팀의 사업화 과정을 따라가며, 이 프로그램이 만들어낸 변화를 짚어봤다. 수업 중 교수 설명을...]]></description>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[아이티원이 개발한 '코닛 암스트롱(CONIT ARMstrong)'은 양팔 건설로봇이다. 무한궤도 위에 각각 8개 축으로 움직이는 유압식 로봇팔 두 개를 얹었다. 양팔로 다룰 수 있는 최대 무게는 200㎏을 목표로 설계했다. 작업자는 분진이나 낙하물에 노출될 수 있는 구역 밖에서 로봇을 원격으로 조종한다. 두 팔의 역할은 팔 끝에 장착하는 교체형 작업 도구인 '엔드이펙터'에 따라 달라진다. 한쪽 팔에 물체를 잡는 그리퍼를 장착하고, 반대편에 볼트...]]></description>
 		</item>
 		<item>
-			<title>이슬람 사원 통해 중동으로…메를로랩, EMS로 글로벌 시장 &apos;노크&apos;</title>
-			<link>https://www.etnews.com/20261221000208</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000208</guid>
-			<author>윤건일</author>
+			<title>[2026년 하반기 혁신상품 대상]엠엘소프트, &apos;Tgate SDP/AI/XAI&apos;로 SDP로 숨기고, AI로 막고, XAI로 찾아낸다</title>
+			<link>https://www.etnews.com/20261218000408</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000408</guid>
+			<author>이경민</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[대한민국 최초이자 최대 규모 이슬람 성원이 우리나라 정보통신(IT) 기술로 빛을 밝힌다. 메를로랩은 한국이슬람교 서울중앙성원에 에너지 관리 솔루션(EMS)을 구축했다고 21일 밝혔다. 11월 말부터 공사를 시작해 보름여 만에 끝냈다. 성원(聖院: 이슬람교 예배 건물)에서 사용 중이던 발광다이오드(LED) 조명을 메를로랩의 EMS로 교체했다. EMS는 조명, 냉난방 기기, 전원장치 등을 통합 관리하는 시스템으로 기기들을 네트워크에 연결, 실시간으...]]></description>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[엠엘소프트(대표 이무성)의 제로트러스트 접속보안 플랫폼 'Tgate SDP/AI/XAI'는 인공지능(AI) 공격시대에 필요한 '숨긴다', '막는다', '찾아낸다' 등 세 가지 해법을 하나로 묶었다. 핵심 메시지는 “SDP로 숨기고, AI로 막고, XAI로 찾아낸다”이다. 먼저 TgateSDP는 인증받지 않은 사용자에게는 서버와 서비스가 보이지 않는다. 공격 지점을 은폐하고 차단해 ARTEX 같은 자동 스캐너가 정찰 단계에서부터 헛손질하게 만든다...]]></description>
+		</item>
+		<item>
+			<title>[2026년 하반기 혁신상품 대상]에이블클라우드 &apos;에이블스택&apos;, 국산 가상화 기술로 기업 IT 인프라 혁신</title>
+			<link>https://www.etnews.com/20261218000407</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000407</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[클라우드 및 가상화 솔루션 전문기업 에이블클라우드(대표 권민길)의 국산 가상화 솔루션 '에이블스택(ABLESTACK)'은 서버 가상화부터 스토리지, 네트워크, 클라우드 관리까지 단일 플랫폼에서 제공하는 솔루션이다. 기업과 공공기관의 안정적인 IT 인프라 운영과 디지털 전환을 지원한다. 에이블스택은 자체 개발한 가상화 기술과 마이그레이션 기능을 기반으로 기존 시스템을 새로운 환경으로 전환하는 과정에서 발생할 수 있는 서비스 중단과 데이터 손실,...]]></description>
+		</item>
+		<item>
+			<title>[2026년 하반기 혁신상품 대상]유엠브이기술의 &apos;WSS AI 3.0&apos; 웹쉘과 악성 URL 실시간 탐지</title>
+			<link>https://www.etnews.com/20261218000406</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000406</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[유엠브이기술의 'WSS AI 3.0(Webserver Safeguard v3.0)'은 웹서버에 침투한 웹쉘과 악성 URL을 실시간으로 탐지하고 대응해 안전한 웹서버 환경을 유지하는 AI 기반 웹쉘 탐지 솔루션이다. 인공지능(AI)을 활용한 사이버 공격이 확산되는 가운데, AI 탐지 기술로 위협을 즉각 판별하는 대표적인 '보안을 위한 AI' 제품으로 기존 보안 체계 탐지의 사각지대를 보완한다. 특히 기존의 시그니처나 단순 패턴 매칭 방식은 공격자...]]></description>
+		</item>
+		<item>
+			<title>[2026년 하반기 혁신상품 대상]모두스원 &apos;GATEONE AI V3.0&apos;, AI로 접근제어 사각지대 해소</title>
+			<link>https://www.etnews.com/20261218000405</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000405</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[원격접근제어 전문기업 모두스원(대표 임형도)의 인공지능(AI) 기술을 접목한 차세대 원격접근제어 솔루션 'GATEONE AI V3.0'이 상당한 인기몰이 중이다. 기존 접근제어의 역할을 단순한 접속 통제에서 사용자 행위 분석과 잠재적 보안 위협 탐지 영역으로 확장한 것이 특징이다. 기업의 정보기술(IT) 환경이 복잡해지면서 내부자에 의한 정보 유출, 작업자 실수로 인한 시스템 장애, 악의적인 명령어 실행 등 인적 보안 위협에 대한 대응이 중요해...]]></description>
+		</item>
+		<item>
+			<title>[2026 하반기 혁신상품 대상] 알티베이스, DBMS &apos;알티베이스 v8&apos;</title>
+			<link>https://www.etnews.com/20261218000404</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000404</guid>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[알티베이스의 '알티베이스(ALTIBASE) v8'은 금융·통신·공공·제조 등 실시간 데이터 처리와 서비스 연속성이 중요한 산업에서 활용되는 고성능 데이터베이관리시스템(DBMS)이다. 최근 기업의 데이터 처리 범위는 기존 정형 데이터를 넘어 반정형 데이터와 외부 시스템 연계 데이터까지 확대되고 있다. 다양한 데이터를 효율적으로 처리하면서 안정적인 서비스 운영을 보장해야 하는 요구도 커지고 있다. 알티베이스가 이같은 환경 변화에 대응하기 위해 내놓...]]></description>
+		</item>
+		<item>
+			<title>[2026 하반기 혁신상품 대상] 크리니티, AI Work OS &apos;써팀&apos;</title>
+			<link>https://www.etnews.com/20261218000402</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000402</guid>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
+			<description><![CDATA[크리니티 AI Work OS '써팀(SirTEAM)'은 구성원이 필요한 정보를 쉽게 찾고, 동료가 쌓은 경험과 AI의 도움을 받아 업무를 수월하게 처리할 수 있도록 돕는다. 고객 문의에 답하거나 새로운 업무를 맡았을 때, 동료가 비슷한 일을 어떻게 처리했는지 알면 시행착오를 줄일 수 있다. 그러나 관련 내용이 개인의 메일함과 대화, 문서에 흩어져 있으면 필요한 자료를 찾거나 담당자에게 물어보는 데 시간이 든다. 써팀은 일상적인 소통과 협업 과정...]]></description>
 		</item>
 	</channel>
 </rss>
