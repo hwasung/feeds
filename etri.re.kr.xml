@@ -4,157 +4,163 @@
 		<title>ETRI 단행본/발표자료</title>
 		<link>https://ksp.etri.re.kr/ksp/plan-report/search</link>
 		<description>ETRI 단행본/발표자료</description>
-		<lastBuildDate>Mon, 21 Dec 2026 09:31:46 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 09:36:33 +0900</lastBuildDate>
 		<ttl>1440</ttl>
 		<item>
-			<title>ETRI TechBiz Insight Vol.9</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1577&amp;dataDivCd=02</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1577&amp;dataDivCd=02</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:28 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1577.pdf">ETRI+테크비즈+인사이트(TechBiz+Insight)_vol.9_F(20261123).pdf (23.3 MB)</a></li>
-	</ul>
-</div>]]></description>
+			<title>ETRI 표준체계 및 선도전략 2026</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1580&amp;dataDivCd=02</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1580&amp;dataDivCd=02</guid>
+			<pubDate>Mon, 21 Dec 2026 09:36:05 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/2eb7bcf5-d347-49f8-87ac-0507263a05da">이강찬</a>, <a href="https://ksp.etri.re.kr/ksp/user/67ef6677-5d18-40d3-a890-4afaaeeaa765">하수욱</a>, <a href="https://ksp.etri.re.kr/ksp/user/689478d1-aa69-44e8-838a-5cb116289142">이승윤</a>, <a href="https://ksp.etri.re.kr/ksp/user/2860c62b-48fe-4c0c-8b81-368452424eb0">인민교</a>, <a href="https://ksp.etri.re.kr/ksp/user/cc8d4f4b-4e9c-4319-a865-7d27e2032e5f">최영환</a>, <a href="https://ksp.etri.re.kr/ksp/user/6ba1dab3-3a95-4c5a-9067-31d2c92ec7e7">현성은</a>, <a href="https://ksp.etri.re.kr/ksp/user/ae716e0e-59f8-4b69-93f8-f5cf07ccdf03">윤신웅</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-12</dd> </dl>
+<dl> <dt>Type</dt> <dd>Others</dd> </dl>
+<dl> <dt>ISBN</dt> <dd>97889551933817</dd> </dl>
+<dl> <dt>Keyword</dt> <dd>표준체계, 선도전략, 표준화, 표준특허</dd> </dl>
+<dl> <dt>DOI</dt> <dd> <a href="https://dx.doi.org/10.22648/ETRI.2026.B.000013"> 10.22648/ETRI.2026.B.000013  </a> </dd> </dl>
+<dl> <dt>Abstract</dt> <dd>ETRI 수행 연구개발 및 표준화 사업 등을 통해 창출된 성과 및 활동을 대상으로, ETRI 12대 전략기술별 표준화 추진 현황을 조사하고 분석하였으며, 12대 전략기술 전 분야에 대하여 표준화 역량과 표준개발 단계에 따른 선점, 선도, 확산, 추격의 전략유형과 분야별 대응전략을 제시함</dd></dl>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>AI 글래스 확산에 따른 사회적 이슈 및 대응 동향 분석</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1574&amp;dataDivCd=01</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1574&amp;dataDivCd=01</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:27 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1574.pdf">[이슈&amp;트렌드+2026-02]+AI글래스+확산에+따른+사회적_이슈+및+대응+동향+분석(유지우).pdf (1.43 MB)</a></li>
-	</ul>
+			<title>AGI를 향한 RSI(재귀적 자기개선) 기술혁신과 미래 연구방향</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1581&amp;dataDivCd=01</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1581&amp;dataDivCd=01</guid>
+			<pubDate>Mon, 21 Dec 2026 09:36:04 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/78aff25e-55b3-48ad-8147-fd39ddeedf17">이승민</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-12</dd> </dl>
+<dl> <dt>Type</dt> <dd>ETRI Insight</dd> </dl>
+<dl> <dt>Keyword</dt> <dd>재귀적 자기개선, AI 연구개발 자동화, 지능 폭발, RSI, Recursive Self-Improvement, Automated AI R&amp;D, Intelligence Explosion</dd> </dl>
+<dl> <dt>DOI</dt> <dd> <a href="https://dx.doi.org/10.22648/ETRI.2026.B.000014"> 10.22648/ETRI.2026.B.000014  </a> </dd> </dl>
+<dl> <dt>Abstract</dt> <dd>본 보고서는 AGI 발전에서 RSI가 갖는 의미를 살펴보고, 최근 기술의 성과와 한계를 바탕으로 자기개선의 지속과 확장을 위한 핵심 난제와 미래 연구 방향을 제시한다. 1장에서는 RSI의 재부상 배경과 AGI 발전 경로를 살펴보고, 개선 범위의 개방성과 개선 과정의 자율성을 두 가지 분석 차원으로 설정한다. 2장에서는 이 두 차원을 바탕으로 자기생성 학습, 에이전트 기반 자기변형, AI 연구개발 자동화의 세 가지 기술 접근에 관한 기술혁신 동향과 주요 성과 및 한계를 분석한다. 3장에서는 앞서 분석한 기술적 한계를 평가·검증, 연구 판단, 지속학습과 안정적 자기변형, 일반화, 안전·통제의 다섯 가지 핵심 난제로 구체화하고 미래 연구방향을 제안한다.</dd> </dl>
+<div>
+	<div>  This work is distributed under the term of Korea Open Government License (KOGL)<br/>
+		(Type 4: : Type 1 + Commercial Use Prohibition+Change Prohibition)</div>
+	<a href="http://www.kogl.or.kr/info/license.do"> <img alt="Type 4:" src="https://ksp.etri.re.kr/ksp/resources/ksp/img/common/new_img_opentype04.jpg"/></a>
 </div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>Physical AI 시대, 디스플레이 역할 재조명</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1572&amp;dataDivCd=01</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1572&amp;dataDivCd=01</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:25 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1572.pdf">[ICT전략연구+2026-05]+Physical+AI+시대,+디스플레이+역할+재조명.pdf (1.37 MB)</a></li>
-	</ul>
+			<title>Quantum–AI 기술융합의 구조와 진화</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1579&amp;dataDivCd=01</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1579&amp;dataDivCd=01</guid>
+			<pubDate>Mon, 21 Dec 2026 09:36:03 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/cf6e24a5-568f-4179-8518-c481de9d3eb8">허필선</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-11</dd> </dl>
+<dl> <dt>Type</dt> <dd>ETRI Insight</dd> </dl>
+<dl> <dt>Keyword</dt> <dd>Quantum-AI 융합, 기술융합공간, 네트워크 분석, 구조적 위상, 진화 경로</dd> </dl>
+<dl> <dt>DOI</dt> <dd> <a href="https://dx.doi.org/10.22648/ETRI.2026.B.000012"> 10.22648/ETRI.2026.B.000012  </a> </dd> </dl>
+<dl> <dt>Abstract</dt> <dd>이 연구는 2015~2025년 미국 등록특허를 활용해 Quantum–AI 기술융합의 수준·구조·진화를 분석하고, 국가와 기업이 융합공간에서 차지하는 위상과 그 변화경로를 비교하였다. 이를 위해 WIPO 35개 기술분야에 AI와 Quantum을 더한 37개 기술체계를 구성하고, 공출현 규모(Raw)와 상대적 결합강도(O/E), 네트워크, 기술융합공간을 함께 분석하였다. 분석 결과 Quantum–AI 직접 융합특허는 2015년 6건에서 2025년 179건으로 늘었고, 전체 기간의 O/E는 8.73으로 높은 선택적 결합을 보였다. 시기별 O/E는 낮아졌지만 모든 기간에서 기대수준을 크게 웃돌았다. 두 기술은 Computer technology를 공통 기반으로 하면서도, AI는 정보처리·ICT 기술과, Quantum은 반도체·나노·기초통신 기술과 주로 융합하였다. 융합구조는 핵심 융합축을 유지하면서 주변 연결이 조금씩 재편되는 방식으로 진화하였다. 주체별로는 국가 수준에서 미국 중심의 집중이 강해진 반면, 기업 수준에서는 참여가 넓어지고 활동이 분산되었다. 특히 한국은 AI 관련 융합에서만 특화를 보였다. 이러한 결과는 Quantum–AI 융합 전략에서 양적 확대뿐 아니라 주요 기술접점과 주체별 위상·변화경로를 함께 고려해야 함을 보여준다.</dd> </dl>
+<div>
+	<div>  This work is distributed under the term of Korea Open Government License (KOGL)<br/>
+		(Type 4: : Type 1 + Commercial Use Prohibition+Change Prohibition)</div>
+	<a href="http://www.kogl.or.kr/info/license.do"> <img alt="Type 4:" src="https://ksp.etri.re.kr/ksp/resources/ksp/img/common/new_img_opentype04.jpg"/></a>
 </div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>[표준화 Newsletter] 제210호 (2026.07.31)</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1570&amp;dataDivCd=02</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1570&amp;dataDivCd=02</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:24 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1570.pdf">ETRI+표준화+뉴스레터+2026년+7월호.pdf (0.41 MB)</a></li>
-	</ul>
+			<title>휴머노이드 상용화 현 수준 진단 및 문제해결 방향</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1578&amp;dataDivCd=01</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1578&amp;dataDivCd=01</guid>
+			<pubDate>Mon, 21 Dec 2026 09:36:00 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/bc611b4d-0b08-4ab9-95dc-4698729820b6">원용숙</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-10</dd> </dl>
+<dl> <dt>Type</dt> <dd>ETRI Insight</dd> </dl>
+<dl> <dt>Keyword</dt> <dd>휴머노이드, 상용화 수준, 상용화 병목, 상용화 전략</dd> </dl>
+<dl> <dt>DOI</dt> <dd> <a href="https://dx.doi.org/10.22648/ETRI.2026.B.000011"> 10.22648/ETRI.2026.B.000011  </a> </dd> </dl>
+<dl> <dt>Abstract</dt> <dd>휴머노이드의 상용화 수준은 기술적 구현이나 공급 규모보다 실제 고객과의 거래, 현장에서의 반복 운영, 검증된 운영모델의 시장 확산을 중심으로 판단할 필요가 있다고 보고, ▲거래 실재성, ▲운영 반복성, ▲범위 확장성을 기준으로 상용화 단계를 ❶시연, ❷실증, ❸초기 상용, ❹본격 상용의 4단계로 구분하여, 휴머노이드의 상용화 수준과 제약 요인을 분석하였다. 분석 결과, 현재 휴머노이드 산업 전반은 실증 단계에 있으며 일부 선도기업은 초기 상용단계에 진입한 것으로 판단된다. 유상 거래와 실제 산업 현장 배치에 이어 일부 고객 현장에서는 반복 운영 실적도 확인되고 있다. 다만 안정적인 반복 운영은 산업 전반으로 확산되지 않았으며, 경제성에 기반한 운영모델의 확산 역시 입증되지 않은 상태다. 상용화 관련 병목은 기술적 요인과 경제적 요인이 있으며, 상호 영향을 미친다. 이러한 병목을 해소하면서 상용화를 확대하기 위해 현재의 제약을 고려하여 현장 적용 방식과 데이터 확보 전략, 사업모델을 조정하는 움직임이 나타나고 있다. 향후 초기 상용화 단계에서 본격적인 상용화 단계로 진입하기 위해서는 운영모델의 재현성, 시스템 수준의 운영 신뢰성, 데이터 축적·환류 및 운영성과 검증 연계 실증 체계 구축, 상용화 단계 맞춤형 정책 지원 등이 필요한 것으로 나타났다.</dd> </dl>
+<div>
+	<div>  This work is distributed under the term of Korea Open Government License (KOGL)<br/>
+		(Type 4: : Type 1 + Commercial Use Prohibition+Change Prohibition)</div>
+	<a href="http://www.kogl.or.kr/info/license.do"> <img alt="Type 4:" src="https://ksp.etri.re.kr/ksp/resources/ksp/img/common/new_img_opentype04.jpg"/></a>
 </div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>On Body Device 폼팩터별 기능 구현 수준 및 개선 가능성 분석</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1571&amp;dataDivCd=01</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1571&amp;dataDivCd=01</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:23 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1571.pdf">[ICT전략연구+2026-03]+On+Body+Device+폼팩터별+기능+구현+수준+및+개선+가능성+분석.pdf (1.55 MB)</a></li>
-	</ul>
-</div>]]></description>
+			<title>[표준화 Newsletter] 제207호 (2026.04.30)</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1567&amp;dataDivCd=02</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1567&amp;dataDivCd=02</guid>
+			<pubDate>Mon, 21 Dec 2026 09:35:51 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/67ef6677-5d18-40d3-a890-4afaaeeaa765">하수욱</a>, <a href="https://ksp.etri.re.kr/ksp/user/689478d1-aa69-44e8-838a-5cb116289142">이승윤</a>, <a href="https://ksp.etri.re.kr/ksp/user/4eaada9d-75b6-48ee-bc1d-58450e0b9e64">정상진</a>, <a href="https://ksp.etri.re.kr/ksp/user/de4cf368-a8db-45fb-8f2f-540e321d5cb5">현욱</a>, <a href="https://ksp.etri.re.kr/ksp/user/de1ec32e-a29b-4c0c-bbb3-2ef43ae42f31">차홍기</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-04</dd> </dl>
+<dl> <dt>Type</dt> <dd>Others</dd> </dl>
+<dl> <dt>DOI</dt> <dd> <a href="https://dx.doi.org/10.22648/ETRI.2026.B.000006"> 10.22648/ETRI.2026.B.000006</a></dd></dl>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>추론의 시대, AI 구조 전환과 기술패권 전망</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1562&amp;dataDivCd=01</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1562&amp;dataDivCd=01</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:22 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1562.pdf">[ICT전략연구+2026-01]+추론의+시대,+AI+구조+전환과+기술패권+전망(이승민).pdf (2.11 MB)</a></li>
-	</ul>
-</div>]]></description>
+			<title>[표준화 Newsletter] 제206호 (2026.03.31)</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1566&amp;dataDivCd=02</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1566&amp;dataDivCd=02</guid>
+			<pubDate>Mon, 21 Dec 2026 09:35:50 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/cc8d4f4b-4e9c-4319-a865-7d27e2032e5f">최영환</a>, <a href="https://ksp.etri.re.kr/ksp/user/cb2e0b6c-e551-4ae8-a0d3-2aa66ee07e10">정영우</a>, <a href="https://ksp.etri.re.kr/ksp/user/597b1b14-86ae-438d-808f-f558b10c6a70">이창규</a>, <a href="https://ksp.etri.re.kr/ksp/user/38d47899-bbd1-4a20-b8b5-13fbe59650fe">홍정하</a>, <a href="https://ksp.etri.re.kr/ksp/user/e1d3b57f-14df-4020-9490-29bd2fd30fc4">노훈동</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-03</dd> </dl>
+<dl> <dt>Type</dt> <dd>Others</dd> </dl>
+<dl> <dt>DOI</dt> <dd> <a href="https://dx.doi.org/10.22648/ETRI.2026.B.000005"> 10.22648/ETRI.2026.B.000005</a></dd></dl>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>[표준화 Newsletter] 제209호 (2026.06.30)</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1569&amp;dataDivCd=02</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1569&amp;dataDivCd=02</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:21 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1569.pdf">ETRI+표준화+뉴스레터+2026년+6월호.pdf (0.45 MB)</a></li>
-	</ul>
-</div>]]></description>
+			<title>[표준화 Newsletter] 제205호 (2026.02.28)</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1565&amp;dataDivCd=02</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1565&amp;dataDivCd=02</guid>
+			<pubDate>Mon, 21 Dec 2026 09:35:49 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/bfc5575a-3104-42e8-b5b2-f68f4f2469ae">이승익</a>, <a href="https://ksp.etri.re.kr/ksp/user/597b1b14-86ae-438d-808f-f558b10c6a70">이창규</a>, <a href="https://ksp.etri.re.kr/ksp/user/9119382c-ed5c-42cd-aa90-a276f05f82b2">심태형</a>, <a href="https://ksp.etri.re.kr/ksp/user/9707ce13-1d86-4f3b-ab75-8d2dcc9453a9">최윤철</a>, <a href="https://ksp.etri.re.kr/ksp/user/2eb7bcf5-d347-49f8-87ac-0507263a05da">이강찬</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-02</dd> </dl>
+<dl> <dt>Type</dt> <dd>Others</dd></dl>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>Quantum-AI 융합: 계산과 지능의 공진화 프레임워크</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1563&amp;dataDivCd=01</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1563&amp;dataDivCd=01</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:20 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1563.pdf">[ICT전략연구+2026-02]+Quantum-AI+융합_계산과+지능의+공진화+프레임워크.pdf (1.05 MB)</a></li>
-	</ul>
+			<title>AI 시대 미디어의 새로운 기능과 역할: Media for AI</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1557&amp;dataDivCd=01</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1557&amp;dataDivCd=01</guid>
+			<pubDate>Mon, 21 Dec 2026 09:35:48 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> 이찬규, <a href="https://ksp.etri.re.kr/ksp/user/da356742-d4b4-4747-9336-845942206176">유지우</a>, <a href="https://ksp.etri.re.kr/ksp/user/6bccfc4d-44ce-43d9-8072-12463ad3a096">안지영</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-02</dd> </dl>
+<dl> <dt>Type</dt> <dd>ETRI Insight</dd> </dl>
+<dl> <dt>Keyword</dt> <dd>AI, Media, Machine-oriented Media, AI-ready Media, Case Study</dd> </dl>
+<dl> <dt>DOI</dt> <dd> <a href="https://dx.doi.org/10.22648/ETRI.2026.B.000002"> 10.22648/ETRI.2026.B.000002  </a> </dd> </dl>
+<dl> <dt>Abstract</dt> <dd>최근 AI가 미디어의 새로운 생산·소비 주체로 부상하면서, 인간 중심으로 전개되어 온 미디어 생태계가 구조적 전환 국면에 진입하고 있다. 특히 AI는 콘텐츠 제작, 분석, 유통, 의사결정 등 전 과정에서 미디어 기능을 고도화하는 핵심 동력으로 자리 잡으며, 관련 사례를 빠르게 확산시키고 있다. 반면, 미디어가 AI의 학습과 추론을 직접적으로 지원하는 인프라로서 어떻게 설계되고 운영되어야 하는지에 대한 개념적 논의는 충분히 제시되지 못한 상황이다. 본 연구는 이러한 변화의 흐름을 반영하여, AI의 개발과 활용 전 과정을 매개하는 미디어 구조를 ‘Media for AI’로 정의하고, 산업별 실증 사례 분석을 통해 구체화한다. 나아가 이러한 탐색 과정을 통해 AI를 실질적으로 지원하는 미디어 기술 요소를 식별하고, 향후 AI 경쟁력을 좌우할 미디어의 발전 방향과 전략적 함의를 제시한다.</dd> </dl>
+<div>
+	<div>  This work is distributed under the term of Korea Open Government License (KOGL)<br/>
+		(Type 4: : Type 1 + Commercial Use Prohibition+Change Prohibition)</div>
+	<a href="http://www.kogl.or.kr/info/license.do"> <img alt="Type 4:" src="https://ksp.etri.re.kr/ksp/resources/ksp/img/common/new_img_opentype04.jpg"/></a>
 </div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>ETRI TechBiz Insight Vol.8</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1561&amp;dataDivCd=02</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1561&amp;dataDivCd=02</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:19 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1561.pdf">ETRI+테크비즈+인사이트(TechBiz+Insight)_vol.8(m).pdf (24.41 MB)</a></li>
-	</ul>
+			<title>디지털 콘텐츠 생태계 선순환 구조 검토: 네트워크 투자 유인 중심으로</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1556&amp;dataDivCd=01</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1556&amp;dataDivCd=01</guid>
+			<pubDate>Mon, 21 Dec 2026 09:35:47 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/af65d107-24cc-43c0-a0f1-022e9ef8f42e">유현수</a>, <a href="https://ksp.etri.re.kr/ksp/user/0c10ab61-9800-4805-9e8a-0aea7b48d943">남상준</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-01</dd> </dl>
+<dl> <dt>Type</dt> <dd>ETRI Insight</dd> </dl>
+<dl> <dt>Keyword</dt> <dd>OTT 미디어, 네트워크 투자, 디지털 콘텐츠 생태계, QoE</dd> </dl>
+<dl> <dt>DOI</dt> <dd> <a href="https://dx.doi.org/10.22648/ETRI.2026.B.000001"> 10.22648/ETRI.2026.B.000001  </a> </dd> </dl>
+<dl> <dt>Abstract</dt> <dd>디지털 전환 시대 통신망 투자의 중요성은 높아지고 있으나, 시장 환경 변화로 통신사업자의 투자 유인은 약화되고 있는 상황이다. 본 보고서는 소비자 관점에서 디지털 콘텐츠 생태계의 순환 구조를 살펴보고, 이를 기반으로 통신사업자 투자 유인 제고를 위한 시사점을 도출하고자 하였다. 이를 위해, 설문조사 데이터를 기반으로 ① 네트워크 품질과 연결된 개별 QoE 요소의 보장이 OTT 미디어 이용자 가치로 이어지는지 여부와, ② OTT 미디어에 따른 데이터 추가 수요가 이동통신서비스 요금제 선택에 영향을 미치는지 여부를 실증 분석하였다. 분석 결과, 네트워크 품질과 연관된 OTT 미디어 시청의 QoE 요소가 이용자 가치로 이어지는 것을 확인하였으나, OTT 미디어 시청으로 인한 데이터 추가 수요가 요금제 변경을 통한 수익 증대로 연결되는 효과는 제한적인 것으로 나타났다. 따라서, 지속가능한 네트워크 투자 유인을 제고하기 위해서는 현재의 선순환 구조에서의 구조적 제약을 완화할 수 있는 다양한 이해관계자 간의 협력 등 대안적 접근의 모색이 필요할 것으로 보인다.</dd> </dl>
+<div>
+	<div>  This work is distributed under the term of Korea Open Government License (KOGL)<br/>
+		(Type 4: : Type 1 + Commercial Use Prohibition+Change Prohibition)</div>
+	<a href="http://www.kogl.or.kr/info/license.do"> <img alt="Type 4:" src="https://ksp.etri.re.kr/ksp/resources/ksp/img/common/new_img_opentype04.jpg"/></a>
 </div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
-			<title>[표준화 Newsletter] 제208호 (2026.05.31)</title>
-			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1568&amp;dataDivCd=02</link>
-			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1568&amp;dataDivCd=02</guid>
-			<pubDate>Mon, 21 Dec 2026 09:31:18 +0900</pubDate>
-			<description><![CDATA[
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://ksp.etri.re.kr/ksp/plan-report/file/1568.pdf">ETRI+표준화+뉴스레터+2026년+5월호.pdf (0.39 MB)</a></li>
-	</ul>
-</div>]]></description>
+			<title>[표준화 Newsletter] 제204호 (2026.01.30)</title>
+			<link>https://ksp.etri.re.kr/ksp/plan-report/read?id=1564&amp;dataDivCd=02</link>
+			<guid isPermaLink="true">https://ksp.etri.re.kr/ksp/plan-report/read?id=1564&amp;dataDivCd=02</guid>
+			<pubDate>Mon, 21 Dec 2026 09:35:46 +0900</pubDate>
+			<description><![CDATA[<dl>  <dt>Authors</dt> <dd> <a href="https://ksp.etri.re.kr/ksp/user/1ca65d43-0664-4721-a72e-21b3dac7d2c5">유상근</a>, <a href="https://ksp.etri.re.kr/ksp/user/bfc5575a-3104-42e8-b5b2-f68f4f2469ae">이승익</a>, <a href="https://ksp.etri.re.kr/ksp/user/75c561e7-b641-4e79-bef4-5c669c8d30e7">박정수</a>, <a href="https://ksp.etri.re.kr/ksp/user/40353186-1b4a-4798-b6ea-be28ef7c747d">김성혜</a>, <a href="https://ksp.etri.re.kr/ksp/user/de1ec32e-a29b-4c0c-bbb3-2ef43ae42f31">차홍기</a></dd></dl>
+<dl> <dt>Issue Date</dt> <dd>2026-01</dd> </dl>
+<dl> <dt>Type</dt> <dd>Others</dd></dl>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
+			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
 </rss>
