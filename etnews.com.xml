@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 22 Dec 2026 06:31:02 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 07:31:01 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>앤트로픽, 클로드 오퍼스·소넷 5.6 출시…코딩·공간지능 강화</title>
+			<link>https://www.etnews.com/20261222000002</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261222000002</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 22 Dec 2026 07:02:00 +0900</pubDate>
+			<description><![CDATA[앤트로픽이 코딩과 데이터 분석, 설계 능력을 강화한 인공지능(AI) 모델 '클로드 오퍼스 5.6'과 '클로드 소넷 5.6'을 동시에 출시했다. 앤트로픽은 21일(현지시간) 클로드 5.6 모델 2종을 출시하고 소넷 5.6을 클로드 무료 요금제 기본 모델로 채택했다고 밝혔다. 토큰당 이용료를 동결하고 전문 업무 수행 능력을 높이면서 생물학과 암호학 등 고위험 분야 안전장치를 강화했다. 오퍼스 5.6은 기존 오퍼스 5.5보다 자료를 심층 분석하고 작...]]></description>
+		</item>
+		<item>
+			<title>오픈AI, 차세대 AI &apos;에이다&apos; 공개…반도체 설계·GPU 최적화</title>
+			<link>https://www.etnews.com/20261222000001</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261222000001</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 22 Dec 2026 06:46:55 +0900</pubDate>
+			<description><![CDATA[오픈AI가 반도체 설계부터 그래픽처리장치(GPU) 성능 최적화까지 수행하는 차세대 인공지능(AI) 모델 'GPT-에이다'를 공개했다. 기업과 연구기관에 현재 개발 중인 최첨단 AI 기술을 우선 제공하는 협력 프로그램도 신설했다. 오픈AI는 21일(현지시간) 기업·연구기관과 산업·과학 분야 난제를 해결하기 위한 신규 프로그램 '오픈AI 보이저'를 발표하고 첫 번째 적용 모델로 GPT-에이다를 선보였다. 신규 프런티어 AI 모델 'GPT-6.3 아...]]></description>
+		</item>
 		<item>
 			<title>아비만로보틱스, &apos;AI 제조 자동화&apos; 확대…양팔 로봇·빈피킹 사업화 추진</title>
 			<link>https://www.etnews.com/20261221000161</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 21 Dec 2026 18:46:00 +0900</pubDate>
 			<description><![CDATA[씨디에스(대표 유지대)는 자체 개발한 통합 인공지능(AI) 플랫폼 '위에이아이(WeeAI)'로 공공분야 직원과 학생이 일상에서 활용하는 업무 인프라로 AI를 사용할 수 있게 만들었다. WeeAI는 ChatGPT·클로드·제미나이·Perplexity·Grok 등 9종의 AI 챗봇을 포함해 총 20종 AI 모델과 70여 개 버전을 하나의 환경에서 활용하도록 설계됐다. 하나의 질문에 최대 3개 AI 챗봇 모델의 답변을 동시에 비교하고, 업무 목적에 따...]]></description>
-		</item>
-		<item>
-			<title>이스트소프트, 시청각 기술 결합한 대화형 AI 아바타 공개</title>
-			<link>https://www.etnews.com/20261221000392</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000392</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 18:40:18 +0900</pubDate>
-			<description><![CDATA[이스트소프트가 사용자 표정과 행동, 주변 환경을 인식해 실시간으로 소통하는 인공지능(AI) 아바타를 선보였다. 기존 음성 기반 대화형 AI 아바타에 시각 인식 기술을 결합해 교육·상담·엔터테인먼트 등으로 사업 영역을 확대한다. 이스트소프트는 시청각 인식 기술을 기반으로 사용자와 실시간 상호작용하는 인공지능(AI) 아바타 서비스 '페르소 라이브아바타 듀플렉스' 데모 버전을 공개했다고 21일 밝혔다. 페르소 라이브아바타 듀플렉스는 사용자 표정과 행...]]></description>
-		</item>
-		<item>
-			<title>온라인신문협회, AI 시대 저널리즘 위한 &apos;싱크탱크&apos; 도약 추진</title>
-			<link>https://www.etnews.com/20261221000388</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000388</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 18:24:05 +0900</pubDate>
-			<description><![CDATA[한국온라인신문협회가 창립 30주년을 맞아 한국 디지털 저널리즘을 위한 '행동하는 싱크탱크'로 도약을 선언했다. 인공지능(AI) 시대 디지털 언론의 권익을 보다 적극적으로 보호하며 구심체 역할을 한다는 목표다. 협회는 18~19일 일본 고베에서 2026년 대표자 연례 총회 및 세미나를 열고 2027년 창립 30주년을 맞아 AI 시대 역할을 이같이 재정립하기로 결의했다. 국내외 AI 플랫폼의 저작권 침해와 기사 무단 이용에 대해 협회 차원 강력 대...]]></description>
 		</item>
 	</channel>
 </rss>
