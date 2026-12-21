@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 21 Dec 2026 10:31:03 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 11:31:04 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>인터엑스, 대기업서 검증된 &apos;풀스택 AI 자율제조&apos;로 코스닥 입성…“글로벌 시장 선도할 것”</title>
+			<link>https://www.etnews.com/20261220000048</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261220000048</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 11:00:00 +0900</pubDate>
+			<description><![CDATA[풀스택 인공지능(AI) 기반 자율제조 전문기업 인터엑스(INTERX·대표 박정윤)가 21일 코스닥 시장에 상장했다. 인터엑스는 이날 오전 서울 여의도 한국거래소에서 상장기념식을 열고 첫 거래를 시작했다. 수요예측을 마친 기업들이 잇따라 공모를 철회한 연말 시장에서, 공모가 눈높이를 낮추고 예정된 일정을 지킨 결과다. 회사는 이번 상장을 대기업 생산현장에서 검증한 자율제조 기술을 산업 전체와 글로벌 시장으로 넓히는 출발점으로 삼는다는 구상이다....]]></description>
+		</item>
+		<item>
+			<title>[ET톡]본질을 흐리는 AI 인프라 공포</title>
+			<link>https://www.etnews.com/20261221000176</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000176</guid>
+			<author>권동준</author>
+			<category>오피니언</category>
+			<pubDate>Mon, 21 Dec 2026 10:56:13 +0900</pubDate>
+			<description><![CDATA[지난 3월 구글이 인공지능(AI) 압축 알고리즘 '터보퀀트'를 공개했다. 거대언어모델(LLM) 추론에 쓰는 KV캐시를 압축해 메모리 사용량을 대폭 줄이는게 골자다. 시장에서는 당장 메모리 쓸모가 줄어들 것이라고 판단했다. 다음날 삼성전자·SK하이닉스·마이크론 주가가 곤두박질쳤다. 터보퀀트 우려는 오래가지 않았다. 메모리 기업 주가는 곧 반등했고, 6월 연중 최고가까지 올랐다. 터보퀀트 상용화에는 시간이 걸리고, 이것만으로 메모리 수요가 위축될...]]></description>
+		</item>
+		<item>
+			<title>LG전자 상업용 시스템에어컨 &apos;멀티 브이 아이&apos; 22종, 정부 AI 제품 확인서 취득</title>
+			<link>https://www.etnews.com/20261221000171</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000171</guid>
+			<author>이호길</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 10:49:17 +0900</pubDate>
+			<description><![CDATA[LG전자가 상업용 시스템에어컨 '멀티 브이 아이' 전 모델(22종)에 대해 인공지능(AI) 제품·서비스 정부 확인서를 취득했다. AI가 운전 데이터를 학습하고 냉난방을 제어하는 기술을 실제 제품에 적용한 사실을 인정받았다. LG전자는 과학기술정보통신부가 주관하는 '인공지능 제품·서비스 확인' 제도를 통해 멀티 브이 아이 22종에 대한 확인 절차를 완료했다고 21일 밝혔다. 이 제도는 제품이나 서비스에 AI 기술이 실제 적용됐는지 심사하는 제도다...]]></description>
+		</item>
+		<item>
+			<title>유니포스트, 포앤그린에 인사·경비·전자결재 SaaS 공급…중소 제조기업 공략</title>
+			<link>https://www.etnews.com/20261221000169</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000169</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 10:48:54 +0900</pubDate>
+			<description><![CDATA[B2B 업무관리 SaaS 전문기업 유니포스트(대표 김계원)가 소스 및 복합조미식품 전문 제조기업 포앤그린에 인사·경비·전자결재 서비스를 공급하며 중소기업 업무 디지털 전환 지원을 확대하고 있다. 포앤그린은 한식·양식·중식 소스와 분말 시즈닝 등 고객 맞춤형 가공식품을 자체 개발·생산하는 기업이다. HACCP 인증 위생 설비와 표준화된 양산 시스템을 기반으로 레시피 설계부터 본 생산까지 전 과정을 수행하고 있다. 포앤그린은 그동안 연차 관리와 경...]]></description>
+		</item>
 		<item>
 			<title>LG CNS, 韓 기업 최초 가트너 피지컬 AI 서비스 보고서 등재</title>
 			<link>https://www.etnews.com/20261221000020</link>
@@ -58,42 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 21 Dec 2026 09:19:33 +0900</pubDate>
 			<description><![CDATA[메가존클라우드가 이온 트랩 방식의 양자컴퓨팅 기술을 개발하는 이스라엘 기업 퀀텀아트와 협력해 국내 기업·연구기관에 양자컴퓨팅 서비스를 공급하고 실제 업무와 연구에 양자컴퓨팅 기술을 적용할 수 있도록 지원한다. 양사는 18일 서울 역삼동 메가존클라우드 연락사무소에서 '양자컴퓨팅 서비스 공급 및 활용 확대를 위한 업무협약'을 체결했다. 협약식에는 김동호 메가존클라우드 최고 양자기술 책임자(CQO)와 탈 데이비드 퀀텀아트 공동창업자 겸 최고경영자(C...]]></description>
-		</item>
-		<item>
-			<title>다쏘시스템·한화오션, 조선 산업 특화 AI 기술 공동 R&amp;D 추진</title>
-			<link>https://www.etnews.com/20261221000027</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000027</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 09:10:05 +0900</pubDate>
-			<description><![CDATA[다쏘시스템과 한화오션이 조선 산업 특화 인공지능(AI) 기술 개발에 나선다. 산업용 AI와 버추얼 트윈 기술을 기반으로 조선 AI 전환(AX)을 가속화한다는 목표다. 다쏘시스템, 한화오션은 부산 동구 다쏘시스템 부산 테크노센터에서 미래 조선 산업의 인공지능(AI) 기술 발전과 혁신을 위한 전략적 업무협약(MOU)을 체결했다고 21일 밝혔다. 이번 협약은 지난 7월 성사된 한화오션의 차세대 CAD·PLM·DM 통합 플랫폼 구축 협력을 AI 분야로...]]></description>
-		</item>
-		<item>
-			<title>엑스게이트, QKD 연동 양자보안 VPN 실증… TTA 시험성적서 발급</title>
-			<link>https://www.etnews.com/20261221000025</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000025</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 09:08:12 +0900</pubDate>
-			<description><![CDATA[네트워크 보안 전문기업 엑스게이트(대표 주갑수)는 개방형 양자 테스트베드 시험망에서 자사 양자 가상사설망(VPN)과 양자키분배(QKD) 인프라를 연동한 통신 시험을 완료했다고 21일 밝혔다. 이번 시험은 기존 제품에 적용된 양자내성암호(PQC)와 양자난수생성기(QRNG)에 QKD 연동 기술을 결합한 것이다. 한국정보통신기술협회(TTA)가 시험을 진행했다. TTA는 시험 결과에 대한 시험성적서(TTA-26-04142)를 발급했다. 이번 시험은 과...]]></description>
-		</item>
-		<item>
-			<title>인스웨이브, PC 이어 모바일까지…국세청 &apos;홈택스 앱&apos; 개편 솔루션 공급</title>
-			<link>https://www.etnews.com/20261221000014</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000014</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 08:54:40 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)·디지털 전환(DX) 전문기업 인스웨이브(대표 어세룡)는 국세청이 지난 10일 정식 개통한 홈택스 앱 모바일 개편에 사용자 인터페이스(UI/사용자 경험(UX) 개발 플랫폼 웹스퀘어 AI(WebSquare AI)와 모바일 플랫폼 W-하이브리드(W-Hybrid)를 공급하며 안정적인 개통에 힘을 보탰다고 21일 밝혔다. 지난해 PC 홈택스 고도화 1단계에 이어 모바일 홈택스까지 인스웨이브의 웹 표준 플랫폼이 맡게 됐다. 국세청에 따르면...]]></description>
-		</item>
-		<item>
-			<title>해상풍력 입찰 산업 마중물 되나…유니슨 대형 터빈 국산화 도전</title>
-			<link>https://www.etnews.com/20261218000266</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000266</guid>
-			<author>윤건일</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 08:30:00 +0900</pubDate>
-			<description><![CDATA[정부가 추진 중인 2026년 하반기 해상풍력 경쟁입찰이 국산 터빈 기술 발전 등 국내 산업 생태계를 강화하는 발판이 될 지 주목된다. 국내 기업이 개발한 10메가와트(MW)급 대형 풍력터빈이 입찰에 포함됐다. 업계에 따르면 정부가 추진한 하반기 해상풍력 고정가격계약 경쟁입찰이 지난 10일 접수를 마감했다. 이번 입찰은 지난 6월 발표한 '해상풍력 중장기 입찰 로드맵'에 따른 첫 입찰이다. 물량은 총 2.2기가와트(GW) 규모로 공고됐다. 해상풍...]]></description>
 		</item>
 	</channel>
 </rss>
