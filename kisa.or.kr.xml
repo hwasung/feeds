@@ -4,7 +4,7 @@
 		<title>KISA 한국인터넷진흥원</title>
 		<link>https://www.kisa.or.kr/</link>
 		<description>KISA 한국인터넷진흥원</description>
-		<lastBuildDate>Fri, 18 Dec 2026 18:36:29 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 18:35:35 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>한국인터넷진흥원 비상임감사 모집 공고</title>
@@ -243,6 +243,41 @@
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
+			<title>한국인터넷진흥원, ‘인공지능 기반 사이버 보안관제 자동화’ 기술로 국가연구개발 우수성과 100선 선정</title>
+			<link>https://www.kisa.or.kr/402/form?postSeq=2670&amp;page=1</link>
+			<guid isPermaLink="true">https://www.kisa.or.kr/402/form?postSeq=2670&amp;page=1</guid>
+			<category>보도자료</category>
+			<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<div><strong>한국인터넷진흥원, ‘인공지능 기반 사이버 보안관제 자동화’ 기술로 국가연구개발 우수성과 100선 선정</strong><br/>
+	– 기술 이전 37건·130억 원 규모 사업화 성과 인정 –</div>
+<div> 한국인터넷진흥원(KISA, 원장 이상중)은 인공지능 기반 사이버 보안관제 자동화* 원천기술 개발과 사업화 성과가 과학기술정보통신부의 「2026년 국가연구개발 우수성과 100선」(이하 ‘우수성과 100선’) 정보·전자 분야에 최종 선정됐다고 2026. 12. 21.(월) 밝혔다.<br/>
+	* 사이버 보안관제 자동화(SOAR, Security Orchestration Automation and Response): 사이버 위협의 탐지·분석·대응 등 보안관제 업무를 자동화하는 기술<br/>
+	<br/>
+	우수성과 100선(’06년~)은 정부 연구개발 대표 성과를 선정하는 제도다. 올해는 지난해 창출된 14만 건 이상의 정부 연구개발 성과 중 각 부·처·청이 추천한 1,062건을 대상으로 전문가 평가와 대국민 공개 검증을 거쳐 최종 100건(정보·전자 분야 24건)이 선정됐다.<br/>
+	<br/>
+	이번에 선정된 성과는 한국인터넷진흥원 김태은 수석연구원이 과학기술정보통신부의 정보보호 핵심 원천기술 개발사업을 통해 수행한 인공지능 기반 사이버 보안관제 자동화 기술 연구개발의 결과다.<br/>
+	<br/>
+	기존의 사이버 보안관제 자동화 기술은 보안관제 요원이 미리 설정한 대응 절차를 시스템이 자동으로 실행하는 방식으로, 사전에 예상하지 못한 위협에는 신속한 대응이 어려웠다. <br/>
+	<br/>
+	이에 한국인터넷진흥원은 연구개발을 통해 ▲위협 탐지·분석 자동화 기술 ▲보안 관제요원의 대응 이력을 학습한 대응 절차(플레이북) 자동 생성·실행 기술 등 인공지능 기반 사이버 보안관제 자동화 원천기술을 확보했다.<br/>
+	<br/>
+	또한 ㈜시큐레이어 등 보안관제 기업을 대상으로 핵심기술 37건을 이전하고 제품 상용화 등을 지원하며, 국내외에서 약 130억 원 규모의 사업화 성과를 창출했다. <br/>
+	<br/>
+	해당 기술은 앞으로도 보안관제 요원의 반복적인 업무 부담을 줄이고 새로운 사이버 위협에 대한 대응 시간 단축에 기여할 것으로 기대된다.<br/>
+	<br/>
+	한국인터넷진흥원 이상중 원장은 “이번 우수성과 100선 선정은 한국인터넷진흥원의 정보보호 연구개발 역량과 사업화 가능성을 대내외에 입증하는 성과”라며 “고도화되는 사이버 위협으로부터 국민과 기업을 보호하고, 안전하고 신뢰할 수 있는 디지털 안심 국가를 실현하기 위해 현장 중심의 보안 연구개발을 지속 강화하겠다”고 말했다.<br/>
+	<br/>
+	한편, 한국인터넷진흥원은 2022년 5세대(5G) 코어망 침입방지시스템(IPS) 기술, 2024년 가상자산거래소 식별 기술에 이어 올해도 우수성과 100선에 이름을 올리며 정보보호 분야 연구개발 역량을 꾸준히 인정받고 있다.</div>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2670&amp;attachSeq=1&amp;lang_type=KO">261221-KISA-보도자료.pdf (131KB) (0.13 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
 			<title>한국인터넷진흥원, 8개 산업 현장에 소프트웨어 공급망 보안 이식</title>
 			<link>https://www.kisa.or.kr/402/form?postSeq=2669&amp;page=1</link>
 			<guid isPermaLink="true">https://www.kisa.or.kr/402/form?postSeq=2669&amp;page=1</guid>
@@ -436,33 +471,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=2060305&amp;postSeq=15&amp;attachSeq=1&amp;lang_type=KO">민간 양자내성암호 전환 가이드.pdf (3 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>2027년 사이버보안 특화 AI 모델 연계 사업설명회 개최(&apos;26.12.15. 한국프레스센터)</title>
-			<link>https://www.kisa.or.kr/401/form?postSeq=3815&amp;page=1</link>
-			<guid isPermaLink="true">https://www.kisa.or.kr/401/form?postSeq=3815&amp;page=1</guid>
-			<category>공지사항</category>
-			<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>과학기술정보통신부와 한국인터넷진흥원(KISA)에서는<strong> “사이버보안 특화 AI 모델 연계 사업설명회”</strong>를 개최합니다.<br/>
-	<br/>
-	정부는 국내 독자 AI 기술을 기반으로 사이버보안 특화 AI 모델의 성공적인 개발과 기술 경쟁력 확보, 산업 현장 확산을 추진하고 있습니다.<br/>
-	<br/>
-	이에 2027년부터 본격 추진되는 연계 사업의 추진 방향을 공유하고 산·학·연의 다양한 의견을 수렴하고자, 사업설명회를 개최하오니 많은 관심과 참여 바랍니다.</p>
-<p>  ◆ 일시 : 2027년 12월 15일(화) 14:00 ~ 15:30<br/>
-	◆ 장소 : 한국프레스센터 국제회의장(20층)<br/>
-	◆ 사전등록 기간 : <strong>12월 14일(월) 오전 10시까지</strong> (등록비 : 무료)<br/>
-	◆ 사전등록 URL : <a href="https://form.naver.com/response/LgpHuYyamEh">https://form.naver.com/response/LgpHuYyamEh</a><br/>
-	◆ 문의처 : 한국인터넷진흥원 AI보안산업진흥팀(ais@kisa.or.kr)<br/>
-	<br/>
-	<img src="https://www.kisa.or.kr/ckeditor/imageDownload.do?img=/ckeditor/202606/20261208_190010_295.png"/></p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=401&amp;postSeq=3815&amp;attachSeq=2&amp;lang_type=KO">2027년 사이버보안 특화 AI모델 연계 사업설명회 포스터.png (5 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
