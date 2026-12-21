@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 21 Dec 2026 18:33:27 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 19:30:53 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[2026년 하반기 혁신상품 대상]씨디에스 &apos;WeeAI&apos;, 멀티 AI 통합 운영 플랫폼으로 공공·교육 AX 가속</title>
+			<link>https://www.etnews.com/20261220000087</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261220000087</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 18:46:00 +0900</pubDate>
+			<description><![CDATA[씨디에스(대표 유지대)는 자체 개발한 통합 인공지능(AI) 플랫폼 '위에이아이(WeeAI)'로 공공분야 직원과 학생이 일상에서 활용하는 업무 인프라로 AI를 사용할 수 있게 만들었다. WeeAI는 ChatGPT·클로드·제미나이·Perplexity·Grok 등 9종의 AI 챗봇을 포함해 총 20종 AI 모델과 70여 개 버전을 하나의 환경에서 활용하도록 설계됐다. 하나의 질문에 최대 3개 AI 챗봇 모델의 답변을 동시에 비교하고, 업무 목적에 따...]]></description>
+		</item>
+		<item>
+			<title>이스트소프트, 시청각 기술 결합한 대화형 AI 아바타 공개</title>
+			<link>https://www.etnews.com/20261221000392</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000392</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 18:40:18 +0900</pubDate>
+			<description><![CDATA[이스트소프트가 사용자 표정과 행동, 주변 환경을 인식해 실시간으로 소통하는 인공지능(AI) 아바타를 선보였다. 기존 음성 기반 대화형 AI 아바타에 시각 인식 기술을 결합해 교육·상담·엔터테인먼트 등으로 사업 영역을 확대한다. 이스트소프트는 시청각 인식 기술을 기반으로 사용자와 실시간 상호작용하는 인공지능(AI) 아바타 서비스 '페르소 라이브아바타 듀플렉스' 데모 버전을 공개했다고 21일 밝혔다. 페르소 라이브아바타 듀플렉스는 사용자 표정과 행...]]></description>
+		</item>
 		<item>
 			<title>온라인신문협회, AI 시대 저널리즘 위한 &apos;싱크탱크&apos; 도약 추진</title>
 			<link>https://www.etnews.com/20261221000388</link>
@@ -76,22 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
 			<description><![CDATA[원격접근제어 전문기업 모두스원(대표 임형도)의 인공지능(AI) 기술을 접목한 차세대 원격접근제어 솔루션 'GATEONE AI V3.0'이 상당한 인기몰이 중이다. 기존 접근제어의 역할을 단순한 접속 통제에서 사용자 행위 분석과 잠재적 보안 위협 탐지 영역으로 확장한 것이 특징이다. 기업의 정보기술(IT) 환경이 복잡해지면서 내부자에 의한 정보 유출, 작업자 실수로 인한 시스템 장애, 악의적인 명령어 실행 등 인적 보안 위협에 대한 대응이 중요해...]]></description>
-		</item>
-		<item>
-			<title>[2026 하반기 혁신상품 대상] 알티베이스, DBMS &apos;알티베이스 v8&apos;</title>
-			<link>https://www.etnews.com/20261218000404</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000404</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[알티베이스의 '알티베이스(ALTIBASE) v8'은 금융·통신·공공·제조 등 실시간 데이터 처리와 서비스 연속성이 중요한 산업에서 활용되는 고성능 데이터베이관리시스템(DBMS)이다. 최근 기업의 데이터 처리 범위는 기존 정형 데이터를 넘어 반정형 데이터와 외부 시스템 연계 데이터까지 확대되고 있다. 다양한 데이터를 효율적으로 처리하면서 안정적인 서비스 운영을 보장해야 하는 요구도 커지고 있다. 알티베이스가 이같은 환경 변화에 대응하기 위해 내놓...]]></description>
-		</item>
-		<item>
-			<title>[2026 하반기 혁신상품 대상] 크리니티, AI Work OS &apos;써팀&apos;</title>
-			<link>https://www.etnews.com/20261218000402</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261218000402</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[크리니티 AI Work OS '써팀(SirTEAM)'은 구성원이 필요한 정보를 쉽게 찾고, 동료가 쌓은 경험과 AI의 도움을 받아 업무를 수월하게 처리할 수 있도록 돕는다. 고객 문의에 답하거나 새로운 업무를 맡았을 때, 동료가 비슷한 일을 어떻게 처리했는지 알면 시행착오를 줄일 수 있다. 그러나 관련 내용이 개인의 메일함과 대화, 문서에 흩어져 있으면 필요한 자료를 찾거나 담당자에게 물어보는 데 시간이 든다. 써팀은 일상적인 소통과 협업 과정...]]></description>
 		</item>
 	</channel>
 </rss>
