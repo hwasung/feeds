@@ -4,8 +4,79 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 21 Dec 2026 16:31:01 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 17:31:06 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>국정원, 보안 솔루션 취약점 AI로 검증…내년 상반기 시범사업</title>
+			<link>https://www.etnews.com/20261204000236</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261204000236</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[국가정보원이 국가·공공기관에 도입하는 정보보호 제품의 안전성 검증에 인공지능(AI)을 활용한다. 기존 시험 방식으로 발견하기 어려웠던 보안 솔루션의 잠재적 취약점까지 식별해 공공부문의 사이버보안 수준을 높일 것으로 기대된다. 21일 업계에 따르면 국정원은 보안기능확인서 발급 시험에 AI 기술을 도입하기로 하고 내년 상반기 시범사업을 실시할 계획이다. 국정원은 AI 기술 발전에 발맞춰 자체 AI 모델을 개발했으며 이를 비롯한 AI 기술을 보안제품...]]></description>
+		</item>
+		<item>
+			<title>코알랩, AI 감사 에이전트 개발…법인카드 이상 거래 찾고 HWP 의견서 쓴다</title>
+			<link>https://www.etnews.com/20261218000312</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261218000312</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[사무용 복합기 임차 계약의 검토 내용을 입력하자 인공지능(AI)이 기관 양식에 맞춰 HWP 형식의 한글 파일로 '일상감사 의견서'를 작성했다. 계약 기간 중 단가 조정 기준을 명시하고 소모품 공급 조건도 추가해 달라고 하자 기존 양식을 유지한 채 해당 부분을 수정했다. 삭제하거나 추가한 문장은 화면에서 색으로 구분됐다. 기업용 AI 설계·구축 기업 코알랩이 AI 감사 에이전트 '코스모스 감사도움이'를 개발하고 공공기관 내부감사 시장을 공략한다고...]]></description>
+		</item>
+		<item>
+			<title>[사설] 로보택시, 데이터주권 지켜야 한다</title>
+			<link>https://www.etnews.com/20261221000303</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000303</guid>
+			<author>논설위원실</author>
+			<category>오피니언</category>
+			<pubDate>Mon, 21 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[정부가 2028년 무인 로보택시 상용화 확대를 앞두고 각 사업자 운용서버와 데이터 저장시설 소재지를 국내로 제한키로 한 것은 합당한 조치로 보인다. 단순한 운행데이터의 국내 보관을 넘어 인프라 자체를 사업자 자격요건에 반영하겠다는 것도 우리나라 시장 원칙으로서 나쁘지 않다. 일각에서 이를 두고 해외 사업자를 겨냥한 일방적 쇄국이나 진입 장벽으로 볼 수도 있다. 그러나 자율주행차가 도로 위를 달리며 수집하는 데이터의 본질부터 직시해야 한다. 로보...]]></description>
+		</item>
+		<item>
+			<title>[테크차이나] 중국 가상발전소가 파는 것, 공장의 한 시간</title>
+			<link>https://www.etnews.com/20261216000355</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000355</guid>
+			<category>오피니언</category>
+			<pubDate>Mon, 21 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[냉동창고 한 곳은 전력 사용을 3MW 줄일 수 있다. 단 20분이 한계다. 옆 공장은 1MW를 줄인 채 한 시간을 버틸 수 있다. 둘 다 줄이는 전력량은 1MWh다. 전력망에서 한 시간 내내 1MW를 줄여 달라고 한다면 어느 쪽과 계약할 것인가. 냉동창고를 택한 사업자는 나머지 40분을 맡을 고객부터 찾아야 한다. 중국 국가발전개혁위원회(&#22269;家&#21457;展和改革委&#21592;&#20250;)와 국가에너지국(&#22269;家能源局...]]></description>
+		</item>
+		<item>
+			<title>용인시, 반려동물 등록 신청부터 놀이터 입장까지 &apos;AI·QR 행정&apos;</title>
+			<link>https://www.etnews.com/20261221000372</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000372</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 16:56:13 +0900</pubDate>
+			<description><![CDATA[경기 용인시가 인공지능(AI)과 로봇자동화 기술을 활용해 반려동물 등록부터 놀이터 출입, 행정 상담까지 디지털 행정서비스를 제공한다. 용인특례시는 종이 서류 중심의 동물등록 절차를 모바일 기반으로 전환하고, 반려가구의 행정서비스 이용 편의를 높이기 위한 AI 플랫폼을 구축했다고 21일 밝혔다. 이 사업은 지난 5월 경기도의 '2026년 AI 챌린지 프로그램' 공모에 선정돼 도비 3억원을 확보하면서 추진됐다. 시민은 스마트폰으로 QR코드를 스캔한...]]></description>
+		</item>
+		<item>
+			<title>AI가 인간을 닮아갈수록… 이터널, 생체인증 기반 보안 기술 선보여</title>
+			<link>https://www.etnews.com/20261221000369</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000369</guid>
+			<author>이원지</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 16:54:05 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 기술의 발전으로 딥페이크와 디지털 신원 도용 등 보안 위협이 다양해지는 가운데 생체인증을 활용한 사용자 확인 기술이 대안으로 거론되고 있다. 생체인증 기술 기업 이터널(대표 김영국)은 지정맥 인증과 문서보안, 랜섬웨어 대응 기능을 결합한 통합 보안 솔루션을 선보였다고 밝혔다. 해당 솔루션에는 양자내성암호 기술도 적용됐다. 이터널이 개발한 지정맥 인증은 손가락 피부 아래 혈관의 고유한 패턴을 인식해 사용자를 식별하는 방식이다. 이...]]></description>
+		</item>
+		<item>
+			<title>아태 AI 특구, 전국 6개 거점 선정…산업 AX·글로벌 교두보 육성</title>
+			<link>https://www.etnews.com/20261221000292</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000292</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 16:30:00 +0900</pubDate>
+			<description><![CDATA[전국 6개 지역에 아시아태평양 인공지능(AI) 특화지구가 조성된다. 지역별 중점 산업 AI 전환(AX)은 물론, 아태 국가와 협력해 글로벌 AI 혁신 거점으로 거듭날 예정이다. 21일 국회·정부 등에 따르면 아태 AI 특화지구(AHAP) 조성 지역으로 전북과 강원, 대구, 전남광주, 충북, 경남 등 6개 권역이 선정됐다. 이재명 정부 123대 국정과제 중 '아태지역 인재와 스타트업을 끌어들이는 허브로서 AI 특화지구 조성' 계획이 실현되는 것이...]]></description>
+		</item>
+		<item>
+			<title>쿠도커뮤니케이션 &apos;헬로(HEALLO)&apos;, 신SW상품대상 과학기술정보통신부 장관상 수상</title>
+			<link>https://www.etnews.com/20261221000344</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261221000344</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 21 Dec 2026 16:11:51 +0900</pubDate>
+			<description><![CDATA[쿠도커뮤니케이션(대표 김용식)은 지난 17일 정부서울청사에서 열린 '2026년 신소프트웨어(SW)상품대상' 시상식에서 자체 개발한 비접촉 AI 웰니스 솔루션 '헬로(HEALLO)'로 멀티미디어·서비스SW 부문 과학기술정보통신부 장관상을 수상했다고 밝혔다. 쿠도커뮤니케이션은 지난해 AI 기반 차세대 통합관제 플랫폼 'CUVIA'로 일반SW 부문 장관상을 수상한 바 있다. 올해 '헬로'로 2년 연속 장관상을 수상하며, 물리보안과 디지털 헬스케어 분...]]></description>
+		</item>
 		<item>
 			<title>[AI·SW마에스트로 창업 우수팀] ③Fattre, 강의 녹음만 올리면 필기 끝…AI 학습 서비스 &apos;오토노토&apos;</title>
 			<link>https://www.etnews.com/20261221000264</link>
@@ -23,74 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
 			<description><![CDATA[대한민국 최초이자 최대 규모 이슬람 성원이 우리나라 정보통신(IT) 기술로 빛을 밝힌다. 메를로랩은 한국이슬람교 서울중앙성원에 에너지 관리 솔루션(EMS)을 구축했다고 21일 밝혔다. 11월 말부터 공사를 시작해 보름여 만에 끝냈다. 성원(聖院: 이슬람교 예배 건물)에서 사용 중이던 발광다이오드(LED) 조명을 메를로랩의 EMS로 교체했다. EMS는 조명, 냉난방 기기, 전원장치 등을 통합 관리하는 시스템으로 기기들을 네트워크에 연결, 실시간으...]]></description>
-		</item>
-		<item>
-			<title>[ET단상] 신무기 AI 해킹, 이제 기술보다 &apos;대응 체계&apos;를 바꿔야</title>
-			<link>https://www.etnews.com/20261221000167</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000167</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[AI 공격의 본질은 속도와 규모다. 과거에는 알려진 패턴 외의 취약점을 놓치기 일쑤였지만, 이제는 AI 에이전트가 시스템을 샅샅이 뒤져 숨은 결함을 찾아내고 여러 조직을 동시에 노린다. 패치되지 않은 서버와 방치된 사이트가 속수무책으로 뚫리는 이유다. 그러나 우리의 대응은 여전히 사고 후 보안 솔루션을 사들이는 땜질식 처방에 머물러 있다. 더 큰 문제는 무엇을 목표로, 누가, 어떻게 싸울지 정해져 있지 않아 사고 때마다 우왕좌왕한다는 점이다....]]></description>
-		</item>
-		<item>
-			<title>[ET시론]AI 시대, HPC의 새로운 진화 : 개방형 이기종 컴퓨팅이 여는 미래</title>
-			<link>https://www.etnews.com/20261221000147</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000147</guid>
-			<author>권동준</author>
-			<category>오피니언</category>
-			<pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 발전을 지켜보면서 한 가지 분명해진 것이 있다. 이제 컴퓨팅 경쟁력은 '하나의 프로세서가 얼마나 빠른가'만으로 설명하기 어렵다는 점이다. AI가 과학과 산업의 거의 모든 영역으로 확산되면서 고성능컴퓨팅(HPC) 역시 빠르게 변화하고 있다. 과거 HPC가 기상 예측, 신약 개발, 우주 탐사 등 복잡한 과학적 난제를 해결하기 위한 대규모 연산 능력에 집중했다면, 이제는 AI와 결합하며 컴퓨팅 환경 자체가 새로운 전환점을 맞고 있다....]]></description>
-		</item>
-		<item>
-			<title>[조현래의 콘텐츠 脈] 〈25〉콘텐츠 성공과 콘텐츠기업 성장</title>
-			<link>https://www.etnews.com/20261221000042</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000042</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[한국 콘텐츠산업은 꾸준한 성장세를 보여준다. 한국콘텐츠진흥원의 '콘텐츠산업 2026 결산 2027 전망' 세미나에 의하면 2026년 콘텐츠산업 매출액은 174조4000억 원, 수출액은 155억5000만달러에 달할 것으로 추정된다. 2022년과 비교하면 각각 15.4%, 17.4%가 증가한 규모다. K콘텐츠는 세계인의 사랑을 받으면서 그 자체의 경제적 효과와 더불어 사회·문화적 파급효과, 뷰티와 같은 연관산업 견인효과도 있다. 우리 경제의 성장동...]]></description>
-		</item>
-		<item>
-			<title>[기고] 반도체 개발과 생산, 현장에 맞는 근로시간이 필요하다</title>
-			<link>https://www.etnews.com/20261221000256</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000256</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[지난 9월 20일 중국 창신메모리(CXMT)는 허페이에서 열린 세계제조업대회에서 자체 5세대(G5) D램 공정의 양산 진입을 발표했다. 회로 간격을 11.95나노미터까지 줄였고, 웨이퍼 한 장에서 얻는 칩 수도 이전 세대보다 50% 이상 늘렸다고 밝혔다. 세계 D램 매출 점유율은 1년 만에 4%에서 10%로 뛰었다. 중국의 추격이 빨라지는 가운데 세계 빅테크 기업들은 각자의 인공지능(AI) 가속기에 맞는 메모리를 요구하고 있다. 한국이 앞서려면...]]></description>
-		</item>
-		<item>
-			<title>[디지털문서 인사이트] 국경과 시스템은 달라도 신뢰는 이어져야 한다</title>
-			<link>https://www.etnews.com/20261221000060</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000060</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[지난 11일 유럽연합(EU) 이사회와 유럽의회가 기업용 전자지갑 도입에 잠정 합의했다. 유럽 디지털 신원 체계(EUDI)를 기반으로 법인이 국경을 넘어 공공기관 및 다른 기업과 업무를 처리할 때 신원과 자격, 대리 권한을 증명할 수 있도록 한다는 취지다. 국경 간 디지털 교류를 위한 제도적 논의도 이어지고 있다. 한·EU 디지털통상협정(DTA)은 양측의 규제 권한을 존중하면서 전자적 형태라는 이유만으로 문서와 서명의 법적 효력이나 증거능력을 부...]]></description>
-		</item>
-		<item>
-			<title>타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 모색</title>
-			<link>https://www.etnews.com/20261221000331</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000331</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 15:53:15 +0900</pubDate>
-			<description><![CDATA[타임X AI가 혈액 기반 퇴행성 뇌질환 진단 기술에 인공지능(AI)과 데이터센터 인프라를 접목해 치매 위험 예측 및 예방적 건강관리 분야로 사업 영역 확장을 모색한다. 타임X AI(종목코드 304840)는 지난 24년간 축적한 혈액 기반 퇴행성 뇌질환 진단 기술과 데이터를 AI 및 도심형 데이터센터 인프라와 연계해 중장기적으로 'AI 기반 치매 예방 플랫폼' 사업을 추진하는 방안을 검토하고 있다고 21일 밝혔다. 2002년 설립된 타임X AI는...]]></description>
-		</item>
-		<item>
-			<title>서울시, AX 이어 &apos;QX&apos; 시동…2030년까지 양자산업에 631억원 투입</title>
-			<link>https://www.etnews.com/20261221000278</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000278</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 15:00:00 +0900</pubDate>
-			<description><![CDATA[서울시가 2030년까지 631억원을 투입해 바이오·금융·인공지능(AI) 등 주력 산업의 양자전환(QX)을 본격화한다. 신약 후보물질 탐색부터 의료영상 판독, 반도체 공정 설계까지 기존 컴퓨터로 풀기 어려운 산업 난제 해결에 양자기술을 적용한다. 또 2030년까지 양자산업·전환 전문인력 500명을 양성하고 양자 핵심기업 10개사와 양자기술 활용기업 200개사를 육성한다. 또 글로벌 투자 5000억원을 유치해 서울을 '아시아 양자전환 허브'로 키운...]]></description>
-		</item>
-		<item>
-			<title>이찬진 금감원장 “해킹 반복 금융사 제재 검토…AI 민원엔 AI로 대응”</title>
-			<link>https://www.etnews.com/20261221000211</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000211</guid>
-			<author>박진혁</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 15:00:00 +0900</pubDate>
-			<description><![CDATA[이찬진 금융감독원장이 기본적인 보안 관리 소홀로 해킹 등 침해사고가 반복되는 금융사에 대해 제재를 검토하고 있다고 밝혔다. 인공지능(AI)을 활용한 금융민원 급증에 대응하기 위해 금감원도 민원 처리 업무에 AI를 시범 도입했다. 이 원장은 21일 송년 기자간담회에서 최근 이어지고 있는 금융권 해킹 사고와 관련해 “기본적인 통제가 안 돼 침해사고가 두 번, 세 번씩 반복되는 경우에 대해서는 제재를 검토하고 있다”고 전했다. 이 원장은 금융지주를...]]></description>
 		</item>
 	</channel>
 </rss>
