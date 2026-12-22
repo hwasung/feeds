@@ -4,8 +4,33 @@
 		<title>국방과학연구소 제안서 공모</title>
 		<link>https://www.add.re.kr/kps/publicNtis/ntisList?menuId=MENU02201</link>
 		<description>국방과학연구소 제안서 공모</description>
-		<lastBuildDate>Wed, 16 Dec 2026 18:30:07 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 18:30:04 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>[공모] 2027년 착수 민·군겸용기술개발사업 주관연구개발기관 선정을 위한 연구개발계획서 공모</title>
+			<link>https://www.add.re.kr/kps/publicNtis/ntisView?pageNum=1&amp;rowCnt=10&amp;titleId=1783&amp;menuId=MENU02201&amp;titleId=0</link>
+			<guid isPermaLink="true">https://www.add.re.kr/kps/publicNtis/ntisView?pageNum=1&amp;rowCnt=10&amp;titleId=1783&amp;menuId=MENU02201&amp;titleId=0</guid>
+			<category>공모안내</category>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p><strong> <u>2026년 착수 민·군겸용기술개발사업 주관연구개발기관 선정을 위한 연구개발계획서 공모</u></strong><br/>
+	<strong>민·군기술협력사업 촉진법에 따라 민·군기술협력사업 중 민과 군에서 공통적으로 활용할 수 있는 소재, 부품, 공정 및 소프트웨어 등의 기술개발사업인 민·군겸용기술개발사업의 2027년도 착수대상 과제에 대한 주관연구개발기관을 선정을 실시하오니, 관심 있는 기관의 많은 참여를 바랍니다.</strong></p>
+<p><strong>1. 지원과제<br/> - 대대급 엣지클라우드 기반 통합 COP 전술 지휘통제 플랫폼 기술 개발</strong></p>
+<p><strong>- 대대급 실시간 방호(방공 및 화생방) 의사결정지원 기술 개발</strong></p>
+<p><strong>- 고도자율 AI 기반 다목적 수송용 군집드론 시스템 개발</strong></p>
+<p><strong>- 통신 드론 및 정찰 드론 적용 국산 SoC 기반 차세대 FCC 및 통신모뎀 개발<br/> ※ 사업기간 및 예산 : 붙임파일 참조</strong></p>
+<p><strong> 2. 신청방법<br/> □ 등록절차 <br/> 1) 민군협력진흥원 홈페이지(<a href="http://www.icmtc.re.kr">www.icmtc.re.kr</a>) 접속<br/> 2) 민군협력진흥원 포털배너 클릭<br/> 3) 회원가입<br/> 4) 민군기술개발과제 과제신청<br/> □ 기한 : 2026년 12월 22일(화) ~ 2027년 1월 28일(목) 12:00까지</strong></p>
+<p><strong>  □ 연구개발계획요구서(RFP) 설명회 : 2027년 1월 6일(수) 13:30 대전컨벤션센터 1층(DCC)</strong></p>
+<p><strong>  ※ 자세한 사항은 민군협력진흥원 홈페이지(www.icmtc.re.kr)에 추후 공지 예정<br/> □ 등록서류 : 제안서 공고문 참고<br/> □ 서류접수 : 제안서 공고문 참고<br/> ※ 기한 내에 전산등록과 서류접수 모두 신청이 완료되어야 함<br/> <br/> ※ 자세한 내용 및 연구개발계획서(RFP) 다운로드는 아래 민군협력진흥원 홈페이지를 참조하시길 바랍니다.</strong></p>
+<p><strong><a href="https://www.icmtc.re.kr/board?menuId=MENU00333&amp;siteId=null">☞자세한 내용 보기(민군협력진흥원 홈페이지 공지사항)☜</a></strong></p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.add.re.kr/fileDownloadDev?titleId=1783&amp;fileId=1&amp;fileDownType=ntis&amp;paramMenuId=MENU02201">붙임. 2027년 착수 민군겸용기술개발사업 주관연구개발기관 선정 공고문.zip (2.84 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>[선정결과] 위탁연구기관 선정결과 공고(과제명 : 스텔스 전투기 기체용 복합소재)</title>
 			<link>https://www.add.re.kr/kps/publicNtis/ntisView?pageNum=1&amp;rowCnt=10&amp;titleId=1782&amp;menuId=MENU02200&amp;titleId=0</link>
@@ -237,27 +262,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.add.re.kr/fileDownloadDev?titleId=1780&amp;fileId=1&amp;fileDownType=ntis&amp;paramMenuId=MENU02200">붙임 2_2. 위탁연구기관 선정결과 공고문 (가상화 기반 바이너리).hwp(70.5KB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[선정결과] 위탁연구기관 선정결과 공고(위탁연구명 : 바이너리 실행파일 역어셈블리 오류 유발 기법 연구)</title>
-			<link>https://www.add.re.kr/kps/publicNtis/ntisView?pageNum=1&amp;rowCnt=10&amp;titleId=1779&amp;menuId=MENU02200&amp;titleId=0</link>
-			<guid isPermaLink="true">https://www.add.re.kr/kps/publicNtis/ntisView?pageNum=1&amp;rowCnt=10&amp;titleId=1779&amp;menuId=MENU02200&amp;titleId=0</guid>
-			<category>결과안내</category>
-			<pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>위탁연구기관 선정결과</p>
-<p>    방위사업관리규정 및 국방과학연구소 위탁연구 관리방침에 의거 '26년 착수 핵심기술(국방선행) ⌜무기체계 적용 공통 안티탬퍼링 기술⌟ 과제의 위탁연구에 대한 수행기관 선정 결과를 아래와 같이 공고합니다.</p>
-<div>
-	<p><strong>■ 위탁연구</strong>명</p>
-	<div>  - 바이너리 실행파일 역어셈블리 오류 유발 기법 연구</div>
-</div>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.add.re.kr/fileDownloadDev?titleId=1779&amp;fileId=1&amp;fileDownType=ntis&amp;paramMenuId=MENU02200">붙임 1-2. 위탁연구기관 선정결과 공고문 (바이너리 실행파일 역어셈블리).hwp(36KB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
