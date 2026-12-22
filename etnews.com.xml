@@ -4,8 +4,25 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 22 Dec 2026 21:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 23 Dec 2026 06:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[테크차이나] 중국 위성인터넷, 브라질은 왜 첫 요금표를 기다리나</title>
+			<link>https://www.etnews.com/20261216000364</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000364</guid>
+			<category>오피니언</category>
+			<pubDate>Wed, 23 Dec 2026 05:00:00 +0900</pubDate>
+			<description><![CDATA[무게 4㎏, 두께 4㎝, 최대 내려받기 속도 초당 400메가비트. 브라질에서 인증받은 중국 위성인터넷 단말은 인증 번호까지 공개됐다. 정작 이 기기를 학교에 들여놓을 사람이 궁금한 두 가지는 공개된 자료에 없다. 언제부터 인터넷을 쓸 수 있고 한 달에 얼마를 내야 할까. 12월 11일 블룸버그가 전한 브라질 국영 통신사 텔레브라스의 설명은 뜻밖이었다. 중국 스페이스세일(上海垣信&#21355;星科技有限公司)과 협력해 이르면 올해 말 시작할 것으로...]]></description>
+		</item>
+		<item>
+			<title>파일러, ICLR에 영상 이해 AI 기술 관련 논문 3편 채택</title>
+			<link>https://www.etnews.com/20261223000001</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000001</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 23 Dec 2026 00:51:30 +0900</pubDate>
+			<description><![CDATA[파일러는 영상 이해 인공지능(AI) 기술을 다룬 논문 3편이 국제 AI 학회 국제표현학습학회(ICLR)에 채택됐다고 22일 밝혔다. 이달 신경정보처리시스템학회(NeurIPS)에 논문 2편이 채택된 데 이은 성과다. ICLR은 NeurIPS, 국제머신러닝학회(ICML)와 함께 세계 3대 AI 학회로 꼽힌다. 논문은 내년 4월 열리는 학회에서 발표된다. 영상 생성 속도를 높이는 '스파스디플래시', 특정 장면 탐지 정확도를 개선하는 '수처', AI가...]]></description>
+		</item>
 		<item>
 			<title>화성시, &apos;AI 정부 실험실&apos; 공모 기초 최우수…특교세 2억원 확보</title>
 			<link>https://www.etnews.com/20261222000518</link>
@@ -77,23 +94,6 @@
 			<category>오피니언</category>
 			<pubDate>Tue, 22 Dec 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[정부가 22일 국무회의에서 2027년도 경제정책 방향을 확정했다. 일자리·서민금융·주거 등 '3대 민생 프로젝트'에 올해보다 16조원 늘어난 50조원 규모 재정을 투입해 'K자형 양극화'를 해소한다는 구상이다. 공공·민간을 아울러 239만명 이상에게 일자리와 훈련 기회를 제공하고, 서민금융 31조원 공급 및 공적주택 예산 30조5000억원 확대가 골자다. 아울러 국내 주식 장기투자 세제 인센티브, 기업성장집합투자기구(BDC) 배당소득 분리과세...]]></description>
-		</item>
-		<item>
-			<title>[테크차이나] 드론이 못 뜨는 날, 배달비는 누가 내나</title>
-			<link>https://www.etnews.com/20261216000358</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000358</guid>
-			<category>오피니언</category>
-			<pubDate>Tue, 22 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[중국 배달 플랫폼 메이퇀(美&#22242;)의 드론은 상하이(上海)와 광저우(&#24191;州), 홍콩(香港), 두바이에서도 뜬다. 올해 9월 말까지 세계 각지에서 처리한 주문은 누적 110만건을 넘어섰다. 선전(深&#22323;) 한 도시의 비중이 80%를 넘는다. 지난 8일 선전시 기상국(深&#22323;市&#27668;象局)이 공개한 자료에서 필자의 눈길을 끈 대목이다. 왜 주문이 선전에 몰렸을까. 선전은 2021년 초 메이퇀이 실제 고객...]]></description>
-		</item>
-		<item>
-			<title>“AI 해커는 휴가 없다”…연말연시 보안 공백 비상</title>
-			<link>https://www.etnews.com/20261222000365</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261222000365</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 22 Dec 2026 16:30:00 +0900</pubDate>
-			<description><![CDATA[연말연시 보안 인력 공백을 틈타 대규모 인공지능(AI) 기반 사이버공격이 발생할 수 있다는 우려가 나온다. 공격은 자동화·상시화하는 반면 방어 대응은 인력과 의사결정에 좌우되면서 대응 격차가 벌어지고 있다. 실제 최근 유럽 주요 은행을 겨냥한 사이버공격이 잇따르고 대규모 금전 피해까지 발생하면서 이 같은 우려가 현실로 이어질 조짐을 보이고 있다. 22일 보안업계에 따르면 미국, 유럽연합(EU) 등 주요국 정부와 보안 전문기관은 연말연시 장기 휴...]]></description>
 		</item>
 	</channel>
 </rss>
