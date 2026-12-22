@@ -4,8 +4,24 @@
 		<title>국방기술진흥연구소 발간물</title>
 		<link>https://www.krit.re.kr/krit/bbs/publication_list.do</link>
 		<description>국방기술진흥연구소 발간물</description>
-		<lastBuildDate>Mon, 21 Dec 2026 18:36:28 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 18:36:30 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>[26-12] K-MOSA 정책 실효성 확보를 위한 3대 실행체계 제안</title>
+			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20261222135731582&amp;fileSn=0</link>
+			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20261222135731582&amp;fileSn=0</guid>
+			<category>이슈페이퍼</category>
+			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20261222135731582&atchFileImgId=F20261222135731584&fileSn=0&noimageFileNum=brief1" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-12-07</li></ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.krit.re.kr/common/download.do?atchFileId=F20261222135731582&amp;fileSn=0">국방기술진흥연구소 - KRIT 이슈페이퍼 36호.pdf (6 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
 		<item>
 			<title>2026년 방산혁신기업 디렉토리 북</title>
 			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20261214171450374&amp;fileSn=0</link>
@@ -101,14 +117,6 @@
 			<category>국방과학기술정보</category>
 			<pubDate>Tue, 30 Jun 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20260630140957450&atchFileImgId=F20260630140957452&fileSn=0&noimageFileNum=publication" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-06-30</li></ul>]]></description>
-		</item>
-		<item>
-			<title>[25-7] 차세대 고속 중형 기동 헬기 국내 개발을 위한 제언</title>
-			<link>https://www.krit.re.kr/common/download.do?atchFileId=F20260701185701496&amp;fileSn=0</link>
-			<guid isPermaLink="true">https://www.krit.re.kr/common/download.do?atchFileId=F20260701185701496&amp;fileSn=0</guid>
-			<category>이슈페이퍼</category>
-			<pubDate>Tue, 30 Jun 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<img src="https://www.krit.re.kr/common/getImage.do?atchFileId=F20260701185701496&atchFileImgId=F20260630154005930&fileSn=0&noimageFileNum=brief1" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-06-30</li></ul>]]></description>
 		</item>
 	</channel>
 </rss>
