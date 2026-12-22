@@ -4,8 +4,32 @@
 		<title>지디넷코리아</title>
 		<link>http://zdnet.co.kr/</link>
 		<description>지디넷코리아</description>
-		<lastBuildDate>Tue, 22 Dec 2026 21:32:41 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 23 Dec 2026 06:32:38 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>남부발전, AI 자율운전·피지컬 AI 현장실증 성공</title>
+			<link>https://zdnet.co.kr/view/?no=20261222222116</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261222222116</guid>
+			<author>주문정 기자</author>
+			<category>남부발전</category>
+			<category>AI</category>
+			<category>4족보행</category>
+			<category>발전소</category>
+			<category>AX</category>
+			<category>발전설비</category>
+			<category>AX발전소</category>
+			<category>IT 일반</category>
+			<pubDate>Tue, 22 Dec 2026 22:21:16 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<p>남부발전이 인공지능(AI) 자율운전과 피지컬 AI 현장실증에 성공했다.</p>
+<p>한국남부발전(사장 김준동)은 22일 강원특별자치도 영월군 영월빛드림본부에서 '영월 AX 발전소 혁신기술 시연회'를 열고 AI 기반 발전소 자율운전과 피지컬 AI 기술 현장실증을 했다고 밝혔다.</p>
+<p>남부발전은 이날 시연회에서 ‘AI 퍼스트’ 경영방침에 따라 추진해 온 ▲AI 기반 발전소 자율운전 기술개발 ▲4족보행 로봇을 활용한 발전설비 점검 기술개발 등 연구개발 과제 성과를 공유하고 현장 적용 가능성을 검증했다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/22/a78dc14433e28f7b530691222352e36d.jpg" alt="김경호 한국남부발전 영월빛드림본부장(왼쪽 네 번째)이 22일 영월빛드림본부에서 열린 '영월 AX 발전소 혁신기술 시연회'에서 참석자들과 함께 기념촬영을 하고 있다.">
+<p>AI 자율운전(AI-POWER)은 발전소의 방대한 운전 데이터를 학습한 AI가 실시간으로 설비 상태와 운전 조건을 분석하고 최적의 운전 방법을 판단·제어하는 기술이다. 실제 발전설비를 대상으로 한 실증시험에서는 운전원의 조작 횟수를 81% 줄였고, 기동 소요시간 단축에서도 연구개발 목표를 웃도는 성과를 달성했다.</p>
+<p>남부발전은 이 기술이 운전원의 업무 부담을 덜고 인적 오류를 예방해 발전설비의 안정적 운영에 기여할 것으로 기대했다.</p>
+<p>피지컬 AI 기술을 적용한 4족보행 로봇(AI-DOG)은 발전소 내 주요 설비를 자율적으로 순찰하며 현장점검 업무를 수행한다. 순찰 중 각종 계측기 정보를 수집·분석하고, 이상 징후를 실시간으로 보고한다. 실증 과정에서는 총 50회에 걸친 점검에 모두 성공했다.</p>
+<p>계측기 이미지 저장 성공률 98%, 이미지 인식 정확도 96%를 기록했다. 남부발전은 작업자의 위험 환경 노출을 최소화하고 설비점검 효율성을 높일 수 있을 것으로 기대했다.</p>
+<p>김경호 남부발전 영월빛드림본부장은 “AI 기술의 가치는 발전 현장에서 실질적인 변화를 만들어내는 데 있다”며 “앞으로도 현장 중심의 기술혁신을 통해 더욱 안전하고 효율적인 발전소 운영환경을 조성하고, 발전산업의 AI 전환을 선도해 나가겠다”고 밝혔다.</p>]]></description>
+		</item>
 		<item>
 			<title>인스페이스-어댑션 MOU…&quot;산업 특화 AI 솔루션 공동 개발&quot;</title>
 			<link>https://zdnet.co.kr/view/?no=20261222205610</link>
@@ -32,7 +56,7 @@
 <img src="https://image.zdnet.co.kr/2026/12/02/0e45e2b167b87c76c34d4cf82ad8ad2e.png" alt="인스페이스의 '세종4호'(사진=인스페이스)">]]></description>
 		</item>
 		<item>
-			<title>캐나다 기업, LG이노텍에 美특허소송...&quot;애플 공급 LED, 특허 침해&quot;</title>
+			<title>LG이노텍, 美특허침해 피소...&quot;애플 공급 LED, 특허침해&quot;</title>
 			<link>https://zdnet.co.kr/view/?no=20261222204652</link>
 			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261222204652</guid>
 			<author>이기종 기자</author>
@@ -870,26 +894,6 @@
 <p>중국은 2026년 휴머노이드 로봇을 대상으로 한 올림픽 형식의 스포츠 대회와 로봇 하프 마라톤을 개최해 주목을 끌기도 했다.</p>
 <p>외신은 위룽 원과 세계 챔피언의 대결이 스포츠 이벤트가 로봇 개발자들에게 기술력을 시험하고 아직 해결하지 못한 한계를 파악하는 새로운 기회를 제공한다는 점을 보여준다고 전했다.</p>
 <iframe width="720" src="https://www.youtube.com/embed/Y9H4aEsmylo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>]]></description>
-		</item>
-		<item>
-			<title>삼현, 방위사업청과 46억원 규모 레이저대공무기 MRO 공급계약 체결</title>
-			<link>https://zdnet.co.kr/view/?no=20261222145811</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261222145811</guid>
-			<author>진운용 기자</author>
-			<category>삼현</category>
-			<category>방산</category>
-			<category>피지컬 AI</category>
-			<category>전원공급조립체</category>
-			<category>레이저</category>
-			<category>IT 일반</category>
-			<pubDate>Tue, 22 Dec 2026 14:58:57 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<p>모션컨트롤 기업 삼현은 방위사업청과 46억원 규모의 레이저대공무기(Block-Ⅰ)용 전원공급조립체 공급계약을 체결했다고 22일 밝혔다.</p>
-<p>삼현은 모터, 제어기, 감속기를 통합한 '3-in-1' 모션컨트롤 기술을 바탕으로 감시정찰체계, 유무인전투체계, 미사일방어체계 등에 들어가는 핵심 구동 모듈을 개발·공급하고 있다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/22/65ab27dda9f357f7bfd653fd033c62cd.jpg" alt="삼현의 방산용 보조전원 공급장치. (사진=삼현 사이트 캡처)">
-<p><span style="letter-spacing: 0.8px;">이번 계약은 군에서 운용 중인 무기체계의 안정적 유지와 추가 도입을 지원하는 유지·보수·정비(MRO) 사업의 일환이다.</span></p>
-<p>삼현이 공급하는 전원공급조립체는 전력화된 레이저 무기체계에 전원을 안정적으로 공급하는 장비다. 납품은 2027년부터 2029년까지 순차적으로 진행한다.</p>
-<p>방산 MRO 분야는 무기체계 전력화 이후에도 부품 교체와 정비 수요가 꾸준히 발생한다. 기존 개발·양산 사업과 함께 중장기 매출 기반을 확보할 수 있는 영역이다. 삼현의 올해 3분기 누적 방산 매출은 별도 기준 전년 동기 대비 약 21% 증가했다.</p>
-<p>박기원 삼현 대표는 "기존 방산사업 경쟁력이 MRO 분야 성과로 이어지고 있다"며 "다양한 무기체계의 MRO 수요에 대응해 공급 품목과 적용 분야를 확대하겠다"고 말했다.</p>]]></description>
 		</item>
 	</channel>
 </rss>
