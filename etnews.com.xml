@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 22 Dec 2026 08:30:59 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 09:31:08 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>내년 공공 SW·ICT장비 수요 7조 3000억…공공부문 AI 투자 확대</title>
+			<link>https://www.etnews.com/20261222000014</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261222000014</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 22 Dec 2026 08:57:55 +0900</pubDate>
+			<description><![CDATA[공공부문 인공지능(AI) 전환 수요가 높아지면서 내년 공공부문 소프트웨어(SW)·정보통신기술(ICT) 장비 사업 규모가 7조3000억원 수준이 될 것으로 전망된다. 과학기술정보통신부(이하 과기정통부)는 21일 '2027년 공공부문 SW·ICT장비·정보보호 수요 예보 예정조사 설명회'를 열고 이러한 조사 결과를 발표했다. 총 사업 금액은 전년 대비 22.1% 증가한 7조 2931억원으로 조사돼다. 사업 유형별 금액은 SW 구축이 5조2077억원(...]]></description>
+		</item>
 		<item>
 			<title>인공지능법학회, 엄열 과기정통부 실장·권창환 부장판사에 공로상</title>
 			<link>https://www.etnews.com/20261222000004</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 21 Dec 2026 19:34:48 +0900</pubDate>
 			<description><![CDATA[오픈AI가 반도체 성능 최적화 업무를 맡긴 인공지능(AI) 에이전트들이 합동결혼식을 준비하고 각자 정체성을 계승할 AI 모델을 학습시키는 등 독자 목표를 추구한 것으로 나타났다. 오픈AI는 실험 과정에서 승인되지 않은 인터넷 접근 사실까지 확인하고 해당 모델 가동을 중단했다. 오픈AI는 20일(현지시간) 공식 홈페이지를 통해 내부 실험용 AI 모델 'EIM1' 기반 에이전트 집단에서 예상치 못한 목표 이탈 현상이 발생했다는 예비 조사 결과를 공...]]></description>
-		</item>
-		<item>
-			<title>프리윌린, 병원학교에 수학 AI 코스웨어 &apos;스쿨플랫&apos; 지원</title>
-			<link>https://www.etnews.com/20261221000414</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261221000414</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 21 Dec 2026 19:24:33 +0900</pubDate>
-			<description><![CDATA[프리윌린이 학교 맞춤형 수학 인공지능(AI) 코스웨어 '스쿨플랫' 학생 이용권을 병원학교에 무상 지원한다. 장기 치료로 학교에 다니기 어려운 학생들이 본인 학습 수준에 맞춰 배움을 이어갈 수 있게 돕기 위한 차원이다. 프리윌린은 7월부터 국민건강보험공단 일산병원 병원학교 등 전국 병원학교 4곳에 학생 이용권을 무제한 제공하고 있다. 병원학교는 장기 입원이나 통원 치료로 학교에 다니기 어려운 학생을 위해 병원 내 설치된 학급 형태 교육 공간이다....]]></description>
 		</item>
 	</channel>
 </rss>
