@@ -4,8 +4,24 @@
 		<title>KISA 보호나라</title>
 		<link>https://www.boho.or.kr/</link>
 		<description>KISA 보호나라</description>
-		<lastBuildDate>Mon, 21 Dec 2026 18:30:52 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 18:30:57 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>2026년 사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수사례집</title>
+			<link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000127&amp;searchWrd=&amp;menuNo=205021&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73341</link>
+			<guid isPermaLink="true">https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000127&amp;searchWrd=&amp;menuNo=205021&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73341</guid>
+			<category>보고서/가이드</category>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>□ 2026년 사이버 위협 정보 분석·공유 시스템(C-TAS) 이용 기업을 대상으로 심층 인터뷰와 활용 수기 공모를 진행하였으며 위협 정보 활용 효과성, 성과 우수성, 산업 분야별 대표성 등을 종합적으로 검토하여 C-TAS 활용 우수사례집을 발간하게 되었습니다. 이에 사례집을 게시하오니 많은 참고 바랍니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.boho.or.kr/common/cmm/fms/FileDown.do?atchFileId=oRW1jQ9iSW1AIQtLJ0Yx04zZ5loMs7uYR4L066OjVSI&amp;fileSn=1&amp;bbsId=B0000127">2026 C-TAS 활용 우수사례집.pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>Obsoft 랜섬웨어 분석 보고서</title>
 			<link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000127&amp;searchWrd=&amp;menuNo=205021&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73338</link>
@@ -415,93 +431,6 @@
 	<p>□ 기여자<br/>
 		o 해당 취약점은 한국인터넷진흥원(KISA)를 통해 성세경님께서 신고해주셨습니다.</p>
 	<p>□ 작성: 디지털위협대응본부 취약점관리센터</p>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>CVE-2026-76142 | 지니언스 Genian NAC/ZTNA 내부 인터페이스 접근통제 미흡</title>
-			<link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000302&amp;searchWrd=&amp;menuNo=205023&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72274</link>
-			<guid isPermaLink="true">https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000302&amp;searchWrd=&amp;menuNo=205023&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72274</guid>
-			<category>취약점 정보</category>
-			<pubDate>Wed, 04 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<div>
-	<p>□ 개요<br/>
-		o 지니언스社의 Genian NAC/ZTNA 정책서버에서 발생하는 내부 인터페이스 접근통제 미흡 취약점</p>
-	<p>□ 설명<br/>
-		o 지니언스 Genian NAC/ZTNA 정책서버의 내부 전용 IPC 엔드포인트에 대한 인증 및 접근통제 미흡으로 공격자가 인증 없이 내부 기능을 호출할 수 있는 취약점</p>
-	<div>
-		<table>
-			<thead>
-				<tr>
-					<th>CVE</th>
-					<th>CVSS</th>
-					<th>심각도</th>
-					<th>CWE</th>
-					<th>영향</th>
-				</tr>
-			</thead>
-			<tbody>
-				<tr>
-					<td>CVE-2026-76142</td>
-					<td>9.3</td>
-					<td>Critical</td>
-					<td>CWE-284,CWE-306</td>
-					<td>CAPEC-115</td>
-				</tr>
-			</tbody>
-		</table>
-	</div>
-	<p>□ 영향을 받는 제품 및 해결 방안</p>
-	<div>
-		<table>
-			<thead>
-				<tr>
-					<th>제품</th>
-					<th>영향받는 버전</th>
-					<th>해결 버전</th>
-				</tr>
-			</thead>
-			<tbody>
-				<tr>
-					<td>Genian NAC 5.0.75 LTS Release</td>
-					<td>135823 이상 ~ 148667 미만</td>
-					<td>148667 이상</td>
-				</tr>
-				<tr>
-					<td>Genian NAC 5.0.85 Release Stable</td>
-					<td>147181 이상 ~ 148666 미만</td>
-					<td>148666 이상</td>
-				</tr>
-				<tr>
-					<td>Genian NAC 5.0.86 Release</td>
-					<td>148018 이상 ~ 148665 미만</td>
-					<td>148665 이상</td>
-				</tr>
-				<tr>
-					<td>Genian ZTNA 6.0.35 LTS Release</td>
-					<td>135814 이상 ~ 148672 미만</td>
-					<td>148672 이상</td>
-				</tr>
-				<tr>
-					<td>Genian ZTNA 6.0.45 Release Stable</td>
-					<td>147169 이상 ~ 148671 미만</td>
-					<td>148671 이상</td>
-				</tr>
-				<tr>
-					<td>Genian ZTNA 6.0.46 Release</td>
-					<td>148028 이상 ~ 148670 미만</td>
-					<td>148670 이상</td>
-				</tr>
-			</tbody>
-		</table>
-	</div>
-	<p>※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]</p>
-	<p>□ 참고사이트<br/>
-		[1] <a href="https://docs.genians.com/release/ko/advisories/GN-SA-2026-002.html">https://docs.genians.com/release/ko/advisories/GN-SA-2026-002.html</a><br/>
-		[2] <a href="https://github.com/genians/security-research/security/advisories/GHSA-qf3p-2jpg-3h95">https://github.com/genians/security-research/security/advisories/GHSA-qf3p-2jpg-3h95</a></p>
-	<p>□ 기여자<br/>
-		o 해당 취약점은 지니언스를 통해 김종혁님께서 신고해주셨습니다.</p>
-	<p>□ 작성 : 디지털위협대응본부 취약점관리센터</p>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
