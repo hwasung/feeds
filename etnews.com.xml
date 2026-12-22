@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 22 Dec 2026 20:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 21:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>화성시, &apos;AI 정부 실험실&apos; 공모 기초 최우수…특교세 2억원 확보</title>
+			<link>https://www.etnews.com/20261222000518</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261222000518</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 22 Dec 2026 20:28:48 +0900</pubDate>
+			<description><![CDATA[경기 화성특례시가 공무원의 인공지능(AI) 활용을 지원한 성과로 특별교부세 2억원을 확보했다. 시는 행정안전부의 'AI 정부 실험실 활용 우수 지방정부 공모'에서 경남 김해시와 함께 기초 지방정부 부문 최우수 기관으로 선정됐다고 22일 밝혔다. AI 정부 실험실은 공무원이 업무에 필요한 AI 도구를 직접 개발·시험하고 다른 공무원과 공유할 수 있는 개발 환경이다. 이번 공모에는 광역 지방정부 3곳과 기초 지방정부 13곳이 참여했으며, 서면심사와...]]></description>
+		</item>
 		<item>
 			<title>류재철 LG전자 대표 “제조 현장 데이터로 피지컬 AI 상용화 가속”</title>
 			<link>https://www.etnews.com/20261222000487</link>
@@ -85,15 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 22 Dec 2026 16:30:00 +0900</pubDate>
 			<description><![CDATA[연말연시 보안 인력 공백을 틈타 대규모 인공지능(AI) 기반 사이버공격이 발생할 수 있다는 우려가 나온다. 공격은 자동화·상시화하는 반면 방어 대응은 인력과 의사결정에 좌우되면서 대응 격차가 벌어지고 있다. 실제 최근 유럽 주요 은행을 겨냥한 사이버공격이 잇따르고 대규모 금전 피해까지 발생하면서 이 같은 우려가 현실로 이어질 조짐을 보이고 있다. 22일 보안업계에 따르면 미국, 유럽연합(EU) 등 주요국 정부와 보안 전문기관은 연말연시 장기 휴...]]></description>
-		</item>
-		<item>
-			<title>시큐아이 “머신 스피드 공격·AI 에이전트 하이재킹·비욘드 제로” 등 2027년 보안 트렌드 제시</title>
-			<link>https://www.etnews.com/20261222000404</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261222000404</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 22 Dec 2026 16:23:29 +0900</pubDate>
-			<description><![CDATA[시큐아이(대표 정삼용)는 보안 책임자와 기업 관계자 400여 명의 설문 응답을 바탕으로 작성한 '2027년 보안 트렌드 전망 리포트'를 21일 홈페이지에 공개했다. 리포트는 AI가 사이버 공격을 가속하는 동시에 기업에서 업무를 수행하는 AI 에이전트도 공격 표적이 되고 있다고 했다. 새해 4대 보안트렌드로는 △머신 스피드 공격 △인공지능(AI) 에이전트 하이재킹 △비욘드 제로 △자율형 보안 운영을 제시했다. 먼저 AI 기반 사이버 공격이 사람의...]]></description>
 		</item>
 	</channel>
 </rss>
