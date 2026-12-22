@@ -4,13 +4,39 @@
 		<title>정책정보포털</title>
 		<link>https://policy.nl.go.kr/pages/trend/newest.jsp?bbsSe=5&amp;brmCode1=0005</link>
 		<description>정책정보포털</description>
-		<lastBuildDate>Mon, 21 Dec 2026 18:37:46 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 18:37:42 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>방위사업 감독 조직 및 역할 고도화 연구</title>
+			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260386039</link>
+			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260386039</guid>
+			<author>안보경영연구원</author>
+			<category>최신정책동향</category>
+			<category>국방 &gt; 방위력 개선</category>
+			<pubDate>Tue, 22 Dec 2026 18:37:31 +0900</pubDate>
+			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260386039&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612211109050071_0_cover.jpg&amp;orgName=" alt="방위사업 감독 조직 및 역할 고도화 연구 표지"/>
+<ul>
+	<li> <strong>발행처:</strong> 방위사업청</li>
+	<li> <strong>발행연도:</strong> 2026</li>
+	<li> <strong>유형:</strong> 보고서</li>
+	<li> <strong>분류(BRM):</strong> 국방 &gt; 방위력 개선</li>
+	<li> <strong>소개:</strong> 방위사업청 방위사업감독관의 업무 현황과 내외부 인식을 검토해 기능·역할·조직의 개선 방향을 제시한 연구보고서이다. K-방산 수출 확대에 따른 국제계약·기술유출 등 위험요인에 대응해 검증·법무지원 기능을 고도화하고 수출 리스크 관리까지 역할을 넓히는 방안을 담았다.</li>
+	<li> <strong>출처:</strong> <a href="https://www.prism.go.kr/homepage/asmt/1690000-202600018">첨부파일 출처</a></li>
+</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=386039&amp;fileSn=213511">최종보고서+책자_방위사업+감독+조직+및+역할+고도화+연구+(1).pdf (2.82 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_policy_attachment</x-step-done>
+		</item>
 		<item>
 			<title>(2026-15) NEW KEIT Trendline : 항공·방산용 초고강도 탄소섬유 복합재 기술</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385993</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385993</guid>
-			<author>한국산업기술기획평가원</author>
 			<category>최신정책동향</category>
 			<category>과학기술 &gt; 과학기술연구</category>
 			<category>국방 &gt; 방위력 개선</category>
@@ -38,7 +64,6 @@
 			<title>북한의 ‘남부국경화’ 군사적 조치 : 국경 화력체계와 북한식 국경모델</title>
 			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385989</link>
 			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260385989</guid>
-			<author>홍민</author>
 			<category>최신정책동향</category>
 			<category>통일·외교 &gt; 통일</category>
 			<category>국방 &gt; 방위력 개선</category>
@@ -245,33 +270,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=384357&amp;fileSn=212242">편집(제2117호)+황인빈+남기헌.pdf (0.47 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-			<x-step-done>fetch_policy_attachment</x-step-done>
-		</item>
-		<item>
-			<title>현대 전장에서의 AI 활용 실태와 안보적 시사점 : LLM 기반 에이전트의 위험성과 안전한 운용 방안</title>
-			<link>https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384349</link>
-			<guid isPermaLink="true">https://policy.nl.go.kr/search/newSearchDetail.do?rec_key=SH2_PLC20260384349</guid>
-			<category>최신정책동향</category>
-			<category>국방 &gt; 방위력 개선</category>
-			<category>국방 &gt; 병력운영</category>
-			<pubDate>Sat, 12 Dec 2026 11:43:32 +0900</pubDate>
-			<description><![CDATA[<img src="https://policy.nl.go.kr/cmmn/displayCoverImg_new.do?contentsId=PLC20260384349&amp;dirName=img_policy/PCY_202612&amp;fileName=PCY_202612091028404291_0_cover.jpg&amp;orgName=" alt="현대 전장에서의 AI 활용 실태와 안보적 시사점 : LLM 기반 에이전트의 위험성과 안전한 운용 방안 표지"/>
-<ul>
-	<li> <strong>수록잡지:</strong> 국방논단, 제2119호</li>
-	<li> <strong>발행처:</strong> 한국국방연구원</li>
-	<li> <strong>발행연도:</strong> 2026</li>
-	<li> <strong>유형:</strong> 보고서</li>
-	<li> <strong>분류(BRM):</strong> 국방 &gt; 방위력 개선, 국방 &gt; 병력운영</li>
-	<li> <strong>출처:</strong> <a href="https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?param=c2lkeD0zODImaWR4PTIxODUmZGVwdGg9MyZsYW5nPWty">첨부파일 출처</a></li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://policy.nl.go.kr/cmmn/FileDown.do?atchFileId=384349&amp;fileSn=212235">편집(제2119호)+채지훈.pdf (1.1 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
