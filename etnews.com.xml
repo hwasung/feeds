@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 22 Dec 2026 18:33:29 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 20:30:56 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>류재철 LG전자 대표 “제조 현장 데이터로 피지컬 AI 상용화 가속”</title>
+			<link>https://www.etnews.com/20261222000487</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261222000487</guid>
+			<author>이호길</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 22 Dec 2026 19:04:29 +0900</pubDate>
+			<description><![CDATA[류재철 LG전자 대표가 제조 현장에서 축적한 경험과 데이터를 기반으로 피지컬 인공지능(AI) 상용화를 앞당기겠다는 의지를 밝혔다. LG전자는 미국 공장에서 휴머노이드 로봇 실증에 나서는 한편 로봇 학습 데이터 확보를 위해 글로벌 빅테크와 협력하고 있다. 류 대표는 21일(현지시간) 미국 경제 매체 포브스 기고문을 통해 “피지컬 AI 성공 여부는 실제 고객 문제를 얼마나 안정적으로 해결할 수 있느냐에 달려 있다”고 말했다. 그러면서 통제된 환경에...]]></description>
+		</item>
 		<item>
 			<title>K-AI 파트너십, 올해 협력 성과 192건…내년 풀스택 AI 수출 본격화</title>
 			<link>https://www.etnews.com/20261222000467</link>
@@ -85,15 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 22 Dec 2026 16:23:29 +0900</pubDate>
 			<description><![CDATA[시큐아이(대표 정삼용)는 보안 책임자와 기업 관계자 400여 명의 설문 응답을 바탕으로 작성한 '2027년 보안 트렌드 전망 리포트'를 21일 홈페이지에 공개했다. 리포트는 AI가 사이버 공격을 가속하는 동시에 기업에서 업무를 수행하는 AI 에이전트도 공격 표적이 되고 있다고 했다. 새해 4대 보안트렌드로는 △머신 스피드 공격 △인공지능(AI) 에이전트 하이재킹 △비욘드 제로 △자율형 보안 운영을 제시했다. 먼저 AI 기반 사이버 공격이 사람의...]]></description>
-		</item>
-		<item>
-			<title>[테크차이나] 콘베리, 세계 첫 피지컬 AI 데이터 스토어 개장…실제 산업 데이터 거래 시대 연다</title>
-			<link>https://www.etnews.com/20261222000403</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261222000403</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 22 Dec 2026 16:16:02 +0900</pubDate>
-			<description><![CDATA[중국이 인공지능(AI) 산업 경쟁력 강화를 위해 데이터 인프라 구축과 고품질 데이터 유통에 속도를 내는 가운데, 실제 산업 현장에서 수집한 데이터를 거래하고 AI 모델 학습에 활용하는 새로운 사업 모델이 등장했다. 데이터 확보부터 가공, 모델 훈련, 산업 현장 적용까지 연결하는 피지컬 AI(Physical AI) 데이터 생태계가 본격화하고 있다. 콘베리(Konvery Data, &#24698;望&#25968;据)는 지난 18일 중국 베이징 경제...]]></description>
 		</item>
 	</channel>
 </rss>
