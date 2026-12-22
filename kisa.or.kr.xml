@@ -4,8 +4,60 @@
 		<title>KISA 한국인터넷진흥원</title>
 		<link>https://www.kisa.or.kr/</link>
 		<description>KISA 한국인터넷진흥원</description>
-		<lastBuildDate>Mon, 21 Dec 2026 18:35:35 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 18:35:40 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>국인터넷진흥원, 사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수 사례집 첫 발간</title>
+			<link>https://www.kisa.or.kr/402/form?postSeq=2671&amp;page=1</link>
+			<guid isPermaLink="true">https://www.kisa.or.kr/402/form?postSeq=2671&amp;page=1</guid>
+			<category>보도자료</category>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<div><strong>한국인터넷진흥원, 사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수 사례집 첫 발간</strong><br/>
+	– 보안·제조·디지털 헬스케어 4개사 사례 수록…보안 업무시간 단축, 위협 차단 자동화 등 현장 성과 소개 –<br/>
+	[관련 국정과제] 23. 국민의 안전과 보편적 삶의 질 제고 위한 ‘인공지능(AI) 기본사회’ 실현</div>
+<div> 한국인터넷진흥원(KISA, 원장 이상중)은 사이버 위협 정보 분석·공유 시스템(C-TAS) 우수 활용 사례를 선정해, 시스템 운영 이후 처음으로 사례집을 발간했다고 2026. 12. 22(화) 밝혔다.<br/>
+	<br/>
+	사이버 위협 정보 분석·공유 시스템(C-TAS)은 한국인터넷진흥원과 기업이 사이버 위협 정보를 공유하는 시스템이다. 현재 약 6,200개 기업이 참여하고 있다.<br/>
+	<br/>
+	한국인터넷진흥원은 위협 정보가 단순 공유에 그치지 않고 기업의 실제 보안 업무에 효과적으로 적용될 수 있도록 이번 사례집 발간을 추진했다. 다양한 산업 분야의 우수 활용 사례를 발굴·전파해 기업이 자사 보안 환경에 맞는 위협 정보 활용 방안을 마련하도록 돕고, 민간 분야의 위협 정보 공유·활용을 확대한다는 취지다.<br/>
+	<br/>
+	이에 한국인터넷진흥원은 지난 10월부터 2026년 하반기 사이버 위협 정보 분석·공유 시스템(C-TAS) 이용 기업을 대상으로 심층 인터뷰와 활용 수기 공모를 진행하고, 위협 정보 활용 효과성, 성과 우수성, 산업 분야별 대표성 등을 종합적으로 검토해 4개 기업(리트러스트, 엘앤에프, 해성디에스, 휴이노)을 대표 우수 사례로 선정했다.<br/>
+	<br/>
+	이들 기업은 공유받은 위협 정보를 바탕으로 ▲공격 흔적 확인 시간 단축(리트러스트, 12시간→3분) ▲위협 정보 확인 시간 단축(엘앤에프, 30분→1분) ▲보안 장비 연계를 통한 위협 차단 자동화(해성디에스, 월평균 10건) ▲고위험 보안 취약점 선제 대응(휴이노, 3건) 등의 성과를 거뒀다.<br/>
+	<br/>
+	사례집 전문은 사이버 위협 정보 분석·공유 시스템(C-TAS) 누리집(ctas.krcert.or.kr)과 보호나라 누리집(www.boho.or.kr)에서 확인할 수 있다.<br/>
+	<br/>
+	한국인터넷진흥원 박용규 디지털위협대응본부장은 "사이버 위협이 고도화되면서 개별 기업의 대응을 넘어 기업 간 위협 정보 공유와 협력이 중요해지고 있다"며 "앞으로도 기업들이 사이버 위협 정보를 활용해 보안 역량을 강화할 수 있도록 지원하고, 민간 중심의 위협 정보 공유 생태계를 확대해 나가겠다"고 말했다.</div>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2671&amp;attachSeq=1&amp;lang_type=KO">261222-KISA-보도자료 활용 우수 사례집 첫 발간).pdf (228KB) (0.22 MB)</a></li>
+		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2671&amp;attachSeq=2&amp;lang_type=KO">261222-KISA-참고자료(사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수 사례집).pdf (2MB) (2 MB)</a></li>
+		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2671&amp;attachSeq=3&amp;lang_type=KO">261222-KISA-참고자료(사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수 사례집 표지).png (916KB) (0.89 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>AI 보안 이슈 리포트(AGI 시대 도래 선언과 AI 보안 이슈)</title>
+			<link>https://www.kisa.or.kr/20302/form?postSeq=605&amp;page=1</link>
+			<guid isPermaLink="true">https://www.kisa.or.kr/20302/form?postSeq=605&amp;page=1</guid>
+			<category>정기간행물</category>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>안녕하세요.<br/>
+	<br/>
+	'AI 보안 이슈 리포트(AGI 시대 도래 선언과 AI 보안 이슈)'를 공지합니다.<br/>
+	※ AGI 시대 개막 선언과 급부상하는 AI 보안 이슈, 주요국 정부 정책 및 주요 기업 동향, 인사이트 및 전망 분석 등</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=20302&amp;postSeq=605&amp;attachSeq=1&amp;lang_type=KO">AI 보안 이슈 리포트.pdf (1MB) (1 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>한국인터넷진흥원 비상임감사 모집 공고</title>
 			<link>https://www.kisa.or.kr/401/form?postSeq=3820&amp;page=1</link>
@@ -418,59 +470,6 @@
 	<ul>
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2667&amp;attachSeq=1&amp;lang_type=KO">261210-KISA-보도자료.pdf (117KB) (0.11 MB)</a></li>
 		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2667&amp;attachSeq=2&amp;lang_type=KO">261210-KISA-보도사진.jpg (336KB) (0.33 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>“사이버보안 특화 인공지능(AI) 모델, 본격적인 경쟁력 확보 나선다”</title>
-			<link>https://www.kisa.or.kr/402/form?postSeq=2666&amp;page=1</link>
-			<guid isPermaLink="true">https://www.kisa.or.kr/402/form?postSeq=2666&amp;page=1</guid>
-			<category>보도자료</category>
-			<pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<div><strong>“사이버보안 특화 인공지능(AI) 모델, 본격적인 경쟁력 확보 나선다”</strong><br/>
-	– 2027년 사이버보안 특화 인공지능(AI) 모델 연계 사업 설명회 개최…데이터 공급· 평가·고도화·실증·확산까지 총 1,200억 원 투입 –<br/>
-	[관련 국정과제] 21. 세계에서 인공지능을 가장 잘 쓰는 나라 구현,<br/>
-	23. 국민의 안전과 보편적 삶의 질 제고를 위한 ‘인공지능 기본사회’ 실현</div>
-<div> 한국인터넷진흥원(KISA, 원장 이상중)은 과학기술정보통신부와 함께 1,200억 원 규모의 ‘사이버보안 특화 인공지능(AI) 모델 연계 사업’ 추진을 앞두고 오는 12월 15일(화) 오후 2시 서울 한국프레스센터에서 사업 설명회를 개최한다고 2026. 12. 10.(목) 밝혔다.<br/>
-	<br/>
-	최근 인공지능을 악용한 사이버 위협이 고도화되면서, 정부는 자체 인공지능 보안 기술 역량을 확보하고 사이버보안 산업의 인공지능 전환을 촉진하기 위해 지난 9월 ‘사이버보안 특화 파운데이션 모델(이하 특파모)’ 개발 사업에 착수했다. <br/>
-	<br/>
-	이번 연계 사업은 특파모의 성공적인 개발과 기술 경쟁력 확보를 지원하고, 이를 산업 현장으로 확산하기 위해 추진된다. 사업 분야는 ▲사이버보안 데이터 확보·공급(450억 원) ▲사이버보안 분야 인공지능 모델 평가 체계 구축(50억 원) ▲사이버보안 특화 인공지능 모델 고도화 및 실증 지원(200억 원) ▲국내 인공지능·클라우드 기반 서비스형 보안(AI-SECaaS) 보급(500억 원) 등 총 4개다.<br/>
-	<br/>
-	한국인터넷진흥원은 이번 설명회에서 2027년 본격적으로 추진되는 4개 연계 사업의 추진 방향과 주요 내용을 안내해 산학연 등 이해관계자의 사업 참여를 유도하고, 현장 의견을 수렴해 사업 추진에 반영할 계획이다.<br/>
-	<br/>
-	설명회는 인공지능 및 정보보호 분야 기업, 대학·연구 기관 관계자 등 사업 참여에 관심 있는 국민 누구나 참여할 수 있다. 사전 신청은 오는 12월 14일(월) 오전 10시까지 한국인터넷진흥원 대표 누리집(kisa.or.kr)에서 가능하다.<br/>
-	<br/>
-	한국인터넷진흥원 오진영 인공지능(AI)보안산업본부장은 “특파모 개발만큼이나 중요한 것은 개발된 모델이 실제 사이버보안 현장에서 활용되고 지속 발전할 수 있는 생태계를 조성하는 것”이라며 “이번 연계 사업이 인공지능과 사이버보안 산업의 동반 성장을 이끌고 우리나라의 인공지능 기반 사이버보안 경쟁력을 높이는 계기가 될 수 있도록 역량 있는 기업과 기관의 적극적인 관심과 참여를 바란다”고 말했다.</div>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2666&amp;attachSeq=1&amp;lang_type=KO">261210-KISA-보도자료 모델, 본격적인 경쟁력 확보 나선다).pdf (425KB) (0.42 MB)</a></li>
-		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=402&amp;postSeq=2666&amp;attachSeq=2&amp;lang_type=KO">261210-KISA-참고자료 모델, 본격적인 경쟁력 확보 나선다).png (5MB) (5 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>민간 양자내성암호 전환 가이드(초안)</title>
-			<link>https://www.kisa.or.kr/2060305/form?postSeq=15&amp;page=1</link>
-			<guid isPermaLink="true">https://www.kisa.or.kr/2060305/form?postSeq=15&amp;page=1</guid>
-			<category>안내서</category>
-			<pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>과학기술정보통신부와 한국인터넷진흥원(KISA)은 민간이 양자내성암호 전환을 준비하는데 참고할수 있도록 「민간 양자내성암호 전환 가이드」 초안을 마련하였습니다.<br/>
-	내용<br/>
-	- PQC 전환 필요성 이해<br/>
-	- PQC 전환 대상 선정<br/>
-	- PQC 전환 실행계획 수립<br/>
-	- PQC 기술 적용 및 검증<br/>
-	- 부록 등</p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.kisa.or.kr/post/fileDownload?menuSeq=2060305&amp;postSeq=15&amp;attachSeq=1&amp;lang_type=KO">민간 양자내성암호 전환 가이드.pdf (3 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
