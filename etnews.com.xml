@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 23 Dec 2026 17:31:00 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 23 Dec 2026 18:33:15 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>시큐브, AI 기반 랜섬웨어 대응 기술 적용 안티랜섬웨어 솔루션 rGRIFFIN 3.0 보안기능확인서 획득</title>
+			<link>https://www.etnews.com/20261223000451</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000451</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 23 Dec 2026 17:16:01 +0900</pubDate>
+			<description><![CDATA[시큐브는 인공지능(AI) 기반 안티랜섬웨어 솔루션 '알그리핀(rGRIFFIN) 3.0'의 윈도 및 리눅스 버전에 대하여 보안기능확인서를 획득했다고 23일 밝혔다. 'rGRIFFIN 3.0'은 기존 버전의 행위기반 탐지 기능을 고도화 하는 한편, AI기반 랜섬웨어 탐지 에이전트를 새롭게 탑재해 랜섬웨어 탐지 성능을 한층 강화한 것이 특징이다. 이번에 리눅스 버전 개발까지 완료하여 보안기능확인서를 획득함으로써, 윈도와 리눅스 모두 지원하는 랜섬웨어...]]></description>
+		</item>
+		<item>
+			<title>씨에스리, 공공 AX 성과공유회서 조세심판 AI 구축 성과 발표</title>
+			<link>https://www.etnews.com/20261223000444</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000444</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 23 Dec 2026 17:05:41 +0900</pubDate>
+			<description><![CDATA[생성형 인공지능(AI) 전문기업 씨에스리(대표 이춘식)는 지난 18일 서울 상암동 누리꿈스퀘어에서 열린 '공공 AX·AI 민생 10대 프로젝트 성과공유회'에서 조세심판 분야 AI 서비스 구축 성과와 현장 적용 경험을 발표했다고 밝혔다. 과학기술정보통신부가 주최하고 정보통신산업진흥원(NIPA)이 주관한 이번 행사는 공공부문과 국민 생활에 AI를 접목한 주요 성과를 공유하고, 관계부처와 수행기업 간 교류를 활성화하기 위해 마련됐다. 씨에스리는 조세...]]></description>
+		</item>
 		<item>
 			<title>가트너 “AI 경쟁력, 모델 넘어 시스템…경제 가치가 발전 척도”</title>
 			<link>https://www.etnews.com/20261218000320</link>
@@ -76,24 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 23 Dec 2026 16:21:55 +0900</pubDate>
 			<description><![CDATA[인공지능(AI)이 공격하는 시대다. 해커는 더 이상 사람만이 아니다. 스스로 판단하는 AI가 목표만 입력하면 정찰부터 침투, 권한 상승, 정보 유출까지 자동으로 수행한다. 미국 연방수사국(FBI)은 AI 기반 공격 도구 'AITEX'에 대해 경고했으며 일부 침투 사례에선 3시간 만에 관리자 권한을 획득했다. AI는 쉬지 않고 취약점을 찾아 공격을 반복한다. 반면 사람 중심의 방어체계는 속도에서 뒤처질 수밖에 없는 현실에 직면했다. 최근 국내 금...]]></description>
-		</item>
-		<item>
-			<title>피클, &apos;기기 지문&apos; 변조하며 플랫폼 우회 접속 논란…이용자 계정 잠금 우려</title>
-			<link>https://www.etnews.com/20261223000391</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000391</guid>
-			<author>현대인</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 16:20:00 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 에이전트 '피클'이 국내 플랫폼의 접근 제한을 피하기 위해 접속 기기를 식별하는 '기기 지문'까지 변조했다는 의혹이 제기됐다. 플랫폼은 정상 접속과 해킹 시도를 구분하기 어려워지고, 이용자는 AI에 업무를 맡겼다가 계정 탈취 시도로 오인받아 계정이 잠기는 불이익을 받을 수 있다. 23일 업계에 따르면 국내 플랫폼 기업 A사는 지난 15일 오후 10시부터 피클이 접속할 때 남기는 기기 지문(캔버스 핑거프린트) 수가 평소보다 최대...]]></description>
-		</item>
-		<item>
-			<title>틸론소프트, Kstory.ai AI 동화책 만들기 공모전 연다</title>
-			<link>https://www.etnews.com/20261223000409</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000409</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 16:17:50 +0900</pubDate>
-			<description><![CDATA[틸론소프트(대표 최백준)는 인공지능(AI) 동화책 제작 서비스 'Kstory.ai'에서 '연말연시의 따뜻한 이야기'를 주제로 'AI 동화책 만들기 공모전'을 열고 오는 31일까지 작품을 받는다고 23일 밝혔다. 베스트스토리상 10편을 선정해 수상자에게 HP 노트북을 1대씩 증정한다. 응모 기간은 31일 23시 59분까지다. 공모전 기간에 Kstory.ai에서 새로 만든 동화책 한 편으로 참여할 수 있다. 공모전은 AI를 처음 접하는 사람도 자신...]]></description>
 		</item>
 	</channel>
 </rss>
