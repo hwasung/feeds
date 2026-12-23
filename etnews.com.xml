@@ -4,8 +4,25 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 23 Dec 2026 20:30:53 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 06:30:59 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급</title>
+			<link>https://www.etnews.com/20261223000326</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000326</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 05:01:00 +0900</pubDate>
+			<description><![CDATA[미국과 대만이 공공부문을 중심으로 보안 취약점 위험도별 조치 기한을 명문화했다. 일본·영국은 민간기업의 보안 수준을 평가하는 과정에서 패치 기한 준수 여부를 확인하기로 했다. 인공지능(AI) 발달로 취약점 발견부터 실제 해킹까지 걸리는 시간이 짧아지면서다. 우리나라도 취약점 위험도별로 구체적인 조치 기한을 마련하고, 소프트웨어(SW) 제조사와 이용 기업의 책임을 명확히 해야 한다는 지적이 나온다. 보안업계에 따르면 국내 정보보호 및 개인정보보호...]]></description>
+		</item>
+		<item>
+			<title>[테크차이나] 임상시험 계약까지 한 달…상하이 병원은 어디서 시간을 아꼈나</title>
+			<link>https://www.etnews.com/20261216000370</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261216000370</guid>
+			<category>오피니언</category>
+			<pubDate>Thu, 24 Dec 2026 05:00:00 +0900</pubDate>
+			<description><![CDATA[중국 상하이 동방병원(上海市&#19996;方&#21307;院)은 다국적 제약사 베링거인겔하임이 의뢰한 폐암 임상시험에서 전 세계 참여 기관 가운데 가장 먼저 환자를 등록했다. 28개국의 병원 약 200곳이 참여하는 연구였다. 지난해 9월 임상시험 신청 절차를 시작해 올해 1월 첫 참여자를 무작위로 배정하기까지 넉 달 반이 걸렸다. 그중 병원이 과제를 검토하고 윤리 심사를 거쳐 계약서에 서명하는 데 쓴 시간은 한 달 이내였다. 상하이시가 12월...]]></description>
+		</item>
 		<item>
 			<title>씨에스리, 경찰 특화 AI 에이전트 개발 성과로 과기정통부 장관 표창</title>
 			<link>https://www.etnews.com/20261223000487</link>
@@ -77,24 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 23 Dec 2026 17:00:00 +0900</pubDate>
 			<description><![CDATA[인공지능(AI) 산업의 경쟁우위가 모델 자체의 성능보다 이를 둘러싼 시스템 설계 역량에 따라 갈릴 것이라는 전망이 나왔다. AI가 창출하는 경제적 가치가 기술 발전의 진정한 척도가 돼야 하며, 사업 가치 검증을 앞지르는 인프라 투자나 AI 발전 속도를 따라가지 못하는 인간 통제 역량은 위험 요인으로 분석됐다. 아룬 찬드라세카란 가트너 수석부사장급 애널리스트는 최근 전자신문과 인터뷰에서 “프런티어 AI의 진정한 차별화 요소는 지속적인 피드백과 학...]]></description>
-		</item>
-		<item>
-			<title>시도새올 1527억원 본사업 발주 임박…SI 업계 &apos;누구와 손잡나&apos;</title>
-			<link>https://www.etnews.com/20261223000313</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000313</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[2857억원 규모 차세대 지방행정공통시스템(시도새올) 구축 사업이 본격적인 수주전에 들어간다. 이르면 다음 주 본사업이 발주될 예정으로 대형 시스템통합(SI) 기업 간 컨소시엄 구성 경쟁이 달아오를 전망이다. 23일 업계에 따르면 조달청은 최근 차세대 지방행정공통시스템 구축 사업 사전규격을 공개하고 지난 22일까지 의견을 수렴했다. 이를 토대로 제안요청서(RFP)를 확정해 이르면 다음 주 본사업을 공고할 예정이다. 이번 입찰공고 대상은 전체 사...]]></description>
-		</item>
-		<item>
-			<title>[사설] 공공기관 이전, 산업활력·국민편익 높여야</title>
-			<link>https://www.etnews.com/20261223000367</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000367</guid>
-			<author>논설위원실</author>
-			<category>오피니언</category>
-			<pubDate>Wed, 23 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[정부가 23일 수도권 소재 174개 공공기관의 지방이전을 골자로 한 '제2차 공공기관 지방이전 계획'을 확정, 발표했다. 2005년 1차 이전 계획 발표 이후 21년 만에 단행하는 대규모 재배치다. 이로써 지역 발전을 통한 국가 균형성장은 현 정부를 상징하는 대표 정책으로 굳어지게 됐다. 물론 대규모 이전에 따른 개별 기관 구성원들의 일정 혼란과 직무상 불편, 정주 여건 변화에 대한 부담은 피할 수 없을 것이다. 그러나 공공기관은 본래 국가 전...]]></description>
 		</item>
 	</channel>
 </rss>
