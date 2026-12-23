@@ -4,7 +4,7 @@
 		<title>국방기술진흥연구소 열린정보마당</title>
 		<link>https://dtims.krit.re.kr/vps/OINF_main.do</link>
 		<description>국방기술진흥연구소 열린정보마당</description>
-		<lastBuildDate>Wed, 23 Dec 2026 18:36:11 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 23 Dec 2026 21:26:52 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>국방과학기술정보 134호 (2026-05호)</title>
@@ -12,7 +12,14 @@
 			<guid isPermaLink="true">https://dtims.krit.re.kr/vps/vpsFileDownload.do?wiselog=VPS_BOOK|BKC000220261016110138674&amp;attcIden=BKC000220261016110138674&amp;attcOrdr=2&amp;tabsGubn=VPS_BOOK</guid>
 			<category>국방분야 정기 간행물</category>
 			<pubDate>Fri, 16 Oct 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<img src="https://dtims.krit.re.kr/vps/upload/BKC0002/202610/VPSFILE20261016110138681.jpg" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-10-16</li></ul>]]></description>
+			<description><![CDATA[<img src="https://dtims.krit.re.kr/vps/upload/BKC0002/202610/VPSFILE20261016110138681.jpg" style="max-height: 300px"><ul><li>발행기관: 국방기술진흥연구소</li><li>발행일자: 2026-10-16</li></ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://dtims.krit.re.kr/vps/vpsFileDownload.do?wiselog=VPS_BOOK|BKC000220261016110138674&amp;attcIden=BKC000220261016110138674&amp;attcOrdr=2&amp;tabsGubn=VPS_BOOK">국방과학기술정보_134호.pdf (3.44 MB)</a></li>
+	</ul>
+</div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
 		</item>
 		<item>
