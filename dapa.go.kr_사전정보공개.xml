@@ -4,8 +4,25 @@
 		<title>방위사업청 사전정보공개</title>
 		<link>https://www.dapa.go.kr/dapa/na/co/priorInfo.do?bbsSeq=243&amp;menuSeq=3049</link>
 		<description>방위사업청 사전정보공개</description>
-		<lastBuildDate>Tue, 22 Dec 2026 09:30:47 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 23 Dec 2026 09:30:46 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>초소형위성체계 사업현황</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59686&amp;menuSeq=3802&amp;bbsSeq=362</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59686&amp;menuSeq=3802&amp;bbsSeq=362</guid>
+			<author>이장근</author>
+			<category>사업정보</category>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>초소형위성체계 사업현황 입니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59686&amp;fileNum=1">사전정보공개(초소형위성체계 사업현황).hwpx (0.06 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>절충교역 지침 개정(2026.12.17.)</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59679&amp;menuSeq=3784&amp;bbsSeq=243</link>
@@ -282,23 +299,6 @@
 		</tr>
 	</tbody>
 </table>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>방위사업청 청사신축 하도급공사 계약자료(&apos;26. 12. 3. 기준)</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59590&amp;menuSeq=3829&amp;bbsSeq=244</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59590&amp;menuSeq=3829&amp;bbsSeq=244</guid>
-			<author>김재상</author>
-			<category>계약정보</category>
-			<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>방위사업청 청사신축 하도급공사 계약자료('26. 12. 3. 기준) 입니다.</p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59590&amp;fileNum=1">청사신축 하도급공사 계약자료.xlsx (0.02 MB)</a></li>
-	</ul>
-</div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
