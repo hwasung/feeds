@@ -4,8 +4,30 @@
 		<title>국방전자조달시스템 용역 입찰공고</title>
 		<link>https://www.d2b.go.kr/</link>
 		<description>국방전자조달시스템 용역 입찰공고</description>
-		<lastBuildDate>Mon, 21 Dec 2026 09:30:12 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 07:30:11 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[긴급공고] 안전.보건관리 및 현장점검 위탁용역</title>
+			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=B&amp;anmt_numb=MCD0085&amp;rqst_degr=1&amp;dcsn_numb=57284&amp;rqst_year=2026&amp;pageDivs=S1</link>
+			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=B&amp;anmt_numb=MCD0085&amp;rqst_degr=1&amp;dcsn_numb=57284&amp;rqst_year=2026&amp;pageDivs=S1</guid>
+			<author>국방부(운영지원과)</author>
+			<category>긴급공고</category>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<ul>
+	<li>공고번호: 긴급공고 MCD0085</li>
+	<li>발주기관: 국방부(운영지원과)</li>
+	<li>마감일시: 2027-01-05 10:00</li>
+	<li>개찰일시: 2027-01-05 17:00</li>
+</ul>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024808784">제안요청서(재난안전) (1).hwpx</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>[-] 2027년 방위사업교육원 환경미화(청소) 용역</title>
 			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MHD&amp;anmt_divs=-&amp;anmt_numb=MHD0091&amp;rqst_degr=1&amp;dcsn_numb=56286&amp;rqst_year=2026&amp;pageDivs=S1</link>
@@ -193,28 +215,6 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024663835">제안요청서(삼정검) (1).hwp</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[긴급공고] 물자동원 실효성 확보를 위한 정책 발전 연구</title>
-			<link>https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=B&amp;anmt_numb=MCD0081&amp;rqst_degr=1&amp;dcsn_numb=49615&amp;rqst_year=2026&amp;pageDivs=S1</link>
-			<guid isPermaLink="true">https://www.d2b.go.kr/pdb/bid/bidAnnounceView.do?dprt_code=MCD&amp;anmt_divs=B&amp;anmt_numb=MCD0081&amp;rqst_degr=1&amp;dcsn_numb=49615&amp;rqst_year=2026&amp;pageDivs=S1</guid>
-			<author>국방부(운영지원과)</author>
-			<category>긴급공고</category>
-			<pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul>
-	<li>공고번호: 긴급공고 MCD0081</li>
-	<li>발주기관: 국방부(운영지원과)</li>
-	<li>마감일시: 2026-12-08 10:00</li>
-	<li>개찰일시: 2026-12-08 17:00</li>
-</ul>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.d2b.go.kr/common/downloadSes.do?fileIdxx=UP20260024657928">제안요청서(물자동원) (1).hwpx</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
