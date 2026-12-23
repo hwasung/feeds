@@ -4,8 +4,53 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 23 Dec 2026 09:31:08 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 23 Dec 2026 10:31:07 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>위시켓, 450여 명 지원한 FDE 해커톤 성료…현직자 중심 AI 혁신 아이디어 발굴</title>
+			<link>https://www.etnews.com/20261223000109</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000109</guid>
+			<author>서희원</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 23 Dec 2026 09:47:09 +0900</pubDate>
+			<description><![CDATA[위시켓(대표 박우범)은 지난 12일 서울 세종대학교 광개토관 컨벤션센터에서 FDE 해커톤 '포워드톤 2026'을 성황리에 마쳤다고 밝혔다. 참가자들은 기업의 인공지능 전환(AX)을 이끄는 현장 배치 엔지니어(FDE·Forward Deployed Engineer)의 역할을 맡아 고객사의 업무를 분석하고 AI 도입 방안을 제안했다. FDE는 고객사 직원들과 함께 일하며 업무가 어디서 막히는지 파악하고, 이를 해결할 기술을 개발해 현장에 적용하는 엔...]]></description>
+		</item>
+		<item>
+			<title>아우토크립트, 양자내성암호(PQC) 적용 차량용 HSM 출시</title>
+			<link>https://www.etnews.com/20261223000101</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000101</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 23 Dec 2026 09:40:43 +0900</pubDate>
+			<description><![CDATA[피지컬 인공지능(AI) 보안 전문기업 아우토크립트(대표 김덕수·이석우)는 양자내성암호(PQC)를 적용한 차량용 보안 소프트웨어 'AutoCrypt HSM' 신규 버전을 출시했다고 23일 밝혔다. 양자컴퓨터의 발전으로 기존 암호체계의 보안 취약성이 제기되는 가운데 차량 소프트웨어의 무결성과 인증 체계를 강화하기 위한 조치다. 출시한 제품은 AutoCrypt HSM 3세대에 PQC 기술을 적용한 버전이다. 미국 국립표준기술연구소(NIST)가 표준화...]]></description>
+		</item>
+		<item>
+			<title>“내 공간의 공기데이터 팔아서 부업합니다” 웰비안 날씨데이터 측정기로 공기데이터 모으면 매일 보상</title>
+			<link>https://www.etnews.com/20261223000089</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000089</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 23 Dec 2026 09:33:39 +0900</pubDate>
+			<description><![CDATA[이제는 내 공간의 날씨·공기데이터를 측정하는 것만으로도 부업의 길이 열렸다. 가게나 집, 사무실에 측정기 하나를 두면 그 공간에서 만들어지는 공기데이터가 매일 보상으로 돌아오는 방식이다. 대표적인 서비스가 웰비안랩스의 공기데이터 보상 플랫폼 '웰비안(Wellbian)'이다. 생활공간에 측정기를 설치해 공기데이터를 모으면 그 대가를 보상한다. 이달 초 기준 전국 약 3420대의 측정기가 데이터를 보내고 있으며, 참여 공간도 빠르게 늘고 있다. 여...]]></description>
+		</item>
+		<item>
+			<title>고려대 22대 총장에 유병현 법학전문대학원 교수</title>
+			<link>https://www.etnews.com/20261223000074</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000074</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 23 Dec 2026 09:22:53 +0900</pubDate>
+			<description><![CDATA[고려대 차기 총장으로 유병현 고려대 법학전문대학원 교수가 선임됐다. 학교법인 고려중앙학원은 22일 서울 성북구 고려대 인촌기념관에서 이사회를 열고 유 교수를 제22대 총장으로 선임했다. 유 교수는 1986년 고려대 법학과를 졸업하고 같은 대학에서 민사소송법 박사학위를 받았다. 2001년 고려대 법학과 교수로 부임한 유 교수는 기획예산처장, 대외협력처장 겸 기금기획본부장 등을 지냈다. 한국민사소송법학회 부회장 등을 역임했고 현재는 한국조정학회장도...]]></description>
+		</item>
+		<item>
+			<title>유니와이드-SCS, AI 데이터센터 통합 인프라 구축 &apos;맞손&apos;</title>
+			<link>https://www.etnews.com/20261223000068</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261223000068</guid>
+			<author>조호현</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 23 Dec 2026 09:15:38 +0900</pubDate>
+			<description><![CDATA[유니와이드(대표 조성완)가 에스씨에스(SCS·대표 진형규)와 인공지능(AI) 데이터센터 통합 인프라 구축을 위한 전략적 업무협약(MOU)을 체결했다고 23일 밝혔다. 이번 협약은 AI와 클라우드 확산에 따른 고밀도 데이터센터 구축 수요에 대응하기 위해 마련됐다. 양사는 SCS의 고효율 데이터센터 시설·설비 엔지니어링 역량과 유니와이드의 고성능 IT 인프라 구축 및 솔루션 제안 역량을 기반으로 모듈러 데이터센터 사업을 공동 추진한다. IT 부하...]]></description>
+		</item>
 		<item>
 			<title>펜타시큐리티·크립토랩, 양자내성암호 사업 협력…서울·도쿄에 전환센터 개소</title>
 			<link>https://www.etnews.com/20261223000048</link>
@@ -50,50 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 23 Dec 2026 08:40:24 +0900</pubDate>
 			<description><![CDATA[데이터 품질인증기관 와이즈스톤이 인공지능(AI)·사물인터넷 융합(AIoT) 전문기업 펀진의 AI 시뮬레이션 데이터에 데이터 품질인증(DQ인증) 최고 등급인 '클래스 A'를 부여했다. 와이즈스톤(대표 이영석)은 22일 서울 성동구 펀진 회의실에서 'KWM-Simforge(WTA 시뮬레이터) 생성 데이터'에 대한 데이터 품질인증 수여식을 개최했다. 이번 인증 대상은 펀진이 자체 시뮬레이터를 활용해 올해 생성한 비정형 AI 학습용 데이터다. 총 15...]]></description>
-		</item>
-		<item>
-			<title>[테크차이나] 중국 위성인터넷, 브라질은 왜 첫 요금표를 기다리나</title>
-			<link>https://www.etnews.com/20261216000364</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000364</guid>
-			<category>오피니언</category>
-			<pubDate>Wed, 23 Dec 2026 05:00:00 +0900</pubDate>
-			<description><![CDATA[무게 4㎏, 두께 4㎝, 최대 내려받기 속도 초당 400메가비트. 브라질에서 인증받은 중국 위성인터넷 단말은 인증 번호까지 공개됐다. 정작 이 기기를 학교에 들여놓을 사람이 궁금한 두 가지는 공개된 자료에 없다. 언제부터 인터넷을 쓸 수 있고 한 달에 얼마를 내야 할까. 12월 11일 블룸버그가 전한 브라질 국영 통신사 텔레브라스의 설명은 뜻밖이었다. 중국 스페이스세일(上海垣信&#21355;星科技有限公司)과 협력해 이르면 올해 말 시작할 것으로...]]></description>
-		</item>
-		<item>
-			<title>파일러, ICLR에 영상 이해 AI 기술 관련 논문 3편 채택</title>
-			<link>https://www.etnews.com/20261223000001</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000001</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 00:51:30 +0900</pubDate>
-			<description><![CDATA[파일러는 영상 이해 인공지능(AI) 기술을 다룬 논문 3편이 국제 AI 학회 국제표현학습학회(ICLR)에 채택됐다고 22일 밝혔다. 이달 신경정보처리시스템학회(NeurIPS)에 논문 2편이 채택된 데 이은 성과다. ICLR은 NeurIPS, 국제머신러닝학회(ICML)와 함께 세계 3대 AI 학회로 꼽힌다. 논문은 내년 4월 열리는 학회에서 발표된다. 영상 생성 속도를 높이는 '스파스디플래시', 특정 장면 탐지 정확도를 개선하는 '수처', AI가...]]></description>
-		</item>
-		<item>
-			<title>화성시, &apos;AI 정부 실험실&apos; 공모 기초 최우수…특교세 2억원 확보</title>
-			<link>https://www.etnews.com/20261222000518</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261222000518</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 22 Dec 2026 20:28:48 +0900</pubDate>
-			<description><![CDATA[경기 화성특례시가 공무원의 인공지능(AI) 활용을 지원한 성과로 특별교부세 2억원을 확보했다. 시는 행정안전부의 'AI 정부 실험실 활용 우수 지방정부 공모'에서 경남 김해시와 함께 기초 지방정부 부문 최우수 기관으로 선정됐다고 22일 밝혔다. AI 정부 실험실은 공무원이 업무에 필요한 AI 도구를 직접 개발·시험하고 다른 공무원과 공유할 수 있는 개발 환경이다. 이번 공모에는 광역 지방정부 3곳과 기초 지방정부 13곳이 참여했으며, 서면심사와...]]></description>
-		</item>
-		<item>
-			<title>류재철 LG전자 대표 “제조 현장 데이터로 피지컬 AI 상용화 가속”</title>
-			<link>https://www.etnews.com/20261222000487</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261222000487</guid>
-			<author>이호길</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 22 Dec 2026 19:04:29 +0900</pubDate>
-			<description><![CDATA[류재철 LG전자 대표가 제조 현장에서 축적한 경험과 데이터를 기반으로 피지컬 인공지능(AI) 상용화를 앞당기겠다는 의지를 밝혔다. LG전자는 미국 공장에서 휴머노이드 로봇 실증에 나서는 한편 로봇 학습 데이터 확보를 위해 글로벌 빅테크와 협력하고 있다. 류 대표는 21일(현지시간) 미국 경제 매체 포브스 기고문을 통해 “피지컬 AI 성공 여부는 실제 고객 문제를 얼마나 안정적으로 해결할 수 있느냐에 달려 있다”고 말했다. 그러면서 통제된 환경에...]]></description>
-		</item>
-		<item>
-			<title>K-AI 파트너십, 올해 협력 성과 192건…내년 풀스택 AI 수출 본격화</title>
-			<link>https://www.etnews.com/20261222000467</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261222000467</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 22 Dec 2026 18:20:47 +0900</pubDate>
-			<description><![CDATA[국내 인공지능(AI) 산업계 대표 민간 연합체인 'K-AI 파트너십'이 출범 8개월 만에 기술검증(PoC), 해외 진출 등 192건의 협력 성과를 거뒀다. 내년에는 국산 AI 반도체부터 인프라, AI 모델, 응용서비스까지 아우르는 풀스택 AI 수출 성과 창출에 주력한다. 과학기술정보통신부는 22일 서울 서초구 JW메리어트호텔 서울에서 'K-AI 파트너십 성과공유회'를 열고 올해 주요 성과와 내년도 운영 계획을 공유했다. K-AI 파트너십은 기업...]]></description>
 		</item>
 	</channel>
 </rss>
