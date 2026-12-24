@@ -4,8 +4,35 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Thu, 24 Dec 2026 09:39:37 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 09:44:29 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>(CES 2027 Preview) AI의 다음 단계, 산업 적용과 성과 증명</title>
+			<link>https://www.deloitte.com/kr/ko/our-thinking/deloitte-at-ces.html</link>
+			<guid isPermaLink="true">https://www.deloitte.com/kr/ko/our-thinking/deloitte-at-ces.html</guid>
+			<author>Deloitte</author>
+			<category>분석리포트</category>
+			<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[CES 2027이 1월 6일부터 9일까지 미국라스베이거스에서 열립니다. 올해로 60주년을 맞는 CES의 슬로건은 'Next Starts Here'입니다. 이 슬로건에는 AI가 가능성을 보여<br/>주던 단계가 끝나고 실제 성과를 증명해야하는 단계가 시작됐다는 뜻이 담겨 있습니다. AI는 이제 대부분의 제품에 기본으로 들어갑니다. 곧 AI 기반(AI-based)이라는 말은 사라질 것입니다. ‘AI를 탑재했다’는 사실만으로는차별점이되지 않기 때문입니다. 기업들은 CES 2027을 앞두고 AI로 어떤 가치를 만들지, 무엇을 보고 다음 사업 전략에 어떻게 반영할지 고민하고있을 것입니다. <br/><br/>딜로이트는이 고민에답하기 위해 CES 2027의 7대 관전 포인트를정리했습니다. 꼭 봐야 할 전시와 장소별 동선을 담은 참관 가이드도 함께 준비했습니다. 이 관전 포인트는 CES 2027 이후 한 해 동안산업이 어디로움직일지판단하는 데 기준이될 것입니다. 딜로이트는 올해도 CES에 공식 참가해, 고객 여러분이 쉬어 가실 수 있는 공간을 마련하고, 전문가 세션과 네트워킹행사를운영합니다. 행사 기간과 그 이후에도 딜로이트인사이트 앱과 카카오톡 채널을 통해 CES의 핵심을 담은 리포트와 영상을전해 드리겠습니다. CES 2027, 딜로이트와함께하시기바랍니다.
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2026/ces-2027-preview.pdf">ces-2027-preview.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2026/ces2027-preview-c.pdf">ces2027-preview-c.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/ces2026-debrief-r.pdf">ces2026-debrief-r.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2025/ces-2026-preview-r.pdf">ces-2026-preview-r.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2025/ces-2026-preview-c.pdf">ces-2026-preview-c.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/ces-2026-day1-r.pdf">ces-2026-day1-r.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/deloitte-at-ces-2026-day1-c.pdf">deloitte-at-ces-2026-day1-c.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/ces-2026-day2-r.pdf">ces-2026-day2-r.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/deloitte-at-ces-2026-day2-c.pdf">deloitte-at-ces-2026-day2-c.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/ces-2026-day3-r.pdf">ces-2026-day3-r.pdf</a></li>
+		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/deloitte-at-ces-2026-day3-c.pdf">deloitte-at-ces-2026-day3-c.pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>중국 AI 반도체 자립화 전략과 기술·산업 경쟁 구도 변화 [ICT SPOT ISSUE(2026-13호)]</title>
 			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261223-000001</link>
@@ -23,34 +50,6 @@
 </div>]]></description>
 			<x-step-done>itfind_resolve_redirect</x-step-done>
 			<x-step-done>itfind_fetch_attachment_head</x-step-done>
-		</item>
-		<item>
-			<title>(CES 2027 Preview) AI의 다음 단계, 산업 적용과 성과 증명</title>
-			<link>https://www.deloitte.com/kr/ko/our-thinking/deloitte-at-ces.html</link>
-			<guid isPermaLink="true">https://www.deloitte.com/kr/ko/our-thinking/deloitte-at-ces.html</guid>
-			<author>Deloitte</author>
-			<category>분석리포트</category>
-			<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[CES 2027이 1월 6일부터 9일까지 미국라스베이거스에서 열립니다. 올해로 60주년을 맞는 CES의 슬로건은 'Next Starts Here'입니다. 이 슬로건에는 AI가 가능성을 보여<br/>주던 단계가 끝나고 실제 성과를 증명해야하는 단계가 시작됐다는 뜻이 담겨 있습니다. AI는 이제 대부분의 제품에 기본으로 들어갑니다. 곧 AI 기반(AI-based)이라는 말은 사라질 것입니다. ‘AI를 탑재했다’는 사실만으로는차별점이되지 않기 때문입니다. 기업들은 CES 2027을 앞두고 AI로 어떤 가치를 만들지, 무엇을 보고 다음 사업 전략에 어떻게 반영할지 고민하고있을 것입니다. <br/><br/>딜로이트는이 고민에답하기 위해 CES 2027의 7대 관전 포인트를정리했습니다. 꼭 봐야 할 전시와 장소별 동선을 담은 참관 가이드도 함께 준비했습니다. 이 관전 포인트는 CES 2027 이후 한 해 동안산업이 어디로움직일지판단하는 데 기준이될 것입니다. 딜로이트는 올해도 CES에 공식 참가해, 고객 여러분이 쉬어 가실 수 있는 공간을 마련하고, 전문가 세션과 네트워킹행사를운영합니다. 행사 기간과 그 이후에도 딜로이트인사이트 앱과 카카오톡 채널을 통해 CES의 핵심을 담은 리포트와 영상을전해 드리겠습니다. CES 2027, 딜로이트와함께하시기바랍니다.
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2026/ces-2027-preview.pdf">ces-2027-preview.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2026/ces2027-preview-c.pdf">ces2027-preview-c.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2026/ces-2027-preview.pdf">ces-2027-preview.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/ces2026-debrief-r.pdf">ces2026-debrief-r.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2025/ces-2026-preview-r.pdf">ces-2026-preview-r.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2025/ces-2026-preview-c.pdf">ces-2026-preview-c.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/ces-2026-day1-r.pdf">ces-2026-day1-r.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/deloitte-at-ces-2026-day1-c.pdf">deloitte-at-ces-2026-day1-c.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/ces-2026-day2-r.pdf">ces-2026-day2-r.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/deloitte-at-ces-2026-day2-c.pdf">deloitte-at-ces-2026-day2-c.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/ces-2026-day3-r.pdf">ces-2026-day3-r.pdf</a></li>
-		<li><a href="https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/insights/2026/deloitte-at-ces-2026-day3-c.pdf">deloitte-at-ces-2026-day3-c.pdf</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
 			<title>HBM 이후 차세대 메모리 계층, HBF 부상과 대응 방향 [ICT SPOT ISSUE(2026-12호)]</title>
@@ -241,6 +240,15 @@
 			<description><![CDATA[반도체 수출 호조로 성장률 전망이 큰 폭으로 상향되고 설비투자도 빠르게 늘고 있으나, 민간소비와 고용, 가계소득 등 체감경기와 밀접한 내수 지표는 뚜렷한 개선을 보이지 못하고 있다. 이는 수출 호조의 효과가 투자에 먼저 나타나고 소비와 고용으로는 시차를 두고 파급되는 데 일부 기인하나, 반도체 산업과 설비투자의 낮은 고용 유발효과 등 구조적 요인도 함께 작용하고 있다는 점에 주목할 필요가 있다. 성장의 성과가 일자리와 가계로 고르게 확산될 수 있도록 고용 파급 경로를 보완할 필요성이 제기되고 있다.]]></description>
 		</item>
 		<item>
+			<title>2027년 국내 경제·일반산업 전망</title>
+			<link>https://www.deloitte.com/kr/ko/issues/work/global-economic-outlook-2027.html</link>
+			<guid isPermaLink="true">https://www.deloitte.com/kr/ko/issues/work/global-economic-outlook-2027.html</guid>
+			<author>Deloitte</author>
+			<category>분석리포트</category>
+			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[2027년 한국 경제에 대한 기대가 높아지고 있습니다. 최근 주요 기관들이 올해 한국 경제 성장률 전망을 상향 조정하면서, 내년 경제에 대한 기대도 높아지고 있습니다.<br/><br/>2027년 성장률이 4%를 상회할 것이라는 전망이 나오고 있으며, 반도체·AI가 성장을 주도하는 가운데 산업별 성장 양상이 다르게 나타날 것으로 분석되고 있습니다. 산업별 기회와 위험 요인을 면밀히 살피고 사업 방향과 투자 우선순위를 점검해야 할 시점입니다.<br/><br/>한국 딜로이트 그룹은 경영진이 국내외 주요 경제·산업 전망의 핵심을 한눈에 파악하고 이를 경영 의사결정에 활용할 수 있도록 『2027년 국내경제·일반산업 전망』을  발간했습니다.<br/><br/>본 보고서는 국내외 공신력 있는 기관들의 통계와 전망 자료를 종합하여 국내 경제와 5개 산업군, 22개 산업의 업황과 전망 내용을 정리한 자료입니다. 산업별 성장 전망뿐 아니라 주요 영향 요인과 기업의 경영 과제를 함께 제시하여 기업의  전략적 의사결정을 지원하고자 하였습니다.<br/><br/>딜로이트는 산업별 전문성과 회계감사, 세무·재무자문, 컨설팅 역량을 결합해 고객의 의사결정을 지원하고 있습니다.<br/><br/>딜로이트가 발간한 이번 보고서가 귀사의 2027년 사업계획을 점검하고, 성장 영역에 자원을 집중하며, 변화가 필요한 사업을 한발 앞서 재편하는 판단 근거가 되기를 바랍니다.]]></description>
+		</item>
+		<item>
 			<title>중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]</title>
 			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261207-000001</link>
 			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261207-000001</guid>
@@ -257,15 +265,6 @@
 </div>]]></description>
 			<x-step-done>itfind_resolve_redirect</x-step-done>
 			<x-step-done>itfind_fetch_attachment_head</x-step-done>
-		</item>
-		<item>
-			<title>2027년 국내 경제·일반산업 전망</title>
-			<link>https://www.deloitte.com/kr/ko/issues/work/global-economic-outlook-2027.html</link>
-			<guid isPermaLink="true">https://www.deloitte.com/kr/ko/issues/work/global-economic-outlook-2027.html</guid>
-			<author>Deloitte</author>
-			<category>분석리포트</category>
-			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[2027년 한국 경제에 대한 기대가 높아지고 있습니다. 최근 주요 기관들이 올해 한국 경제 성장률 전망을 상향 조정하면서, 내년 경제에 대한 기대도 높아지고 있습니다.<br/><br/>2027년 성장률이 4%를 상회할 것이라는 전망이 나오고 있으며, 반도체·AI가 성장을 주도하는 가운데 산업별 성장 양상이 다르게 나타날 것으로 분석되고 있습니다. 산업별 기회와 위험 요인을 면밀히 살피고 사업 방향과 투자 우선순위를 점검해야 할 시점입니다.<br/><br/>한국 딜로이트 그룹은 경영진이 국내외 주요 경제·산업 전망의 핵심을 한눈에 파악하고 이를 경영 의사결정에 활용할 수 있도록 『2027년 국내경제·일반산업 전망』을  발간했습니다.<br/><br/>본 보고서는 국내외 공신력 있는 기관들의 통계와 전망 자료를 종합하여 국내 경제와 5개 산업군, 22개 산업의 업황과 전망 내용을 정리한 자료입니다. 산업별 성장 전망뿐 아니라 주요 영향 요인과 기업의 경영 과제를 함께 제시하여 기업의  전략적 의사결정을 지원하고자 하였습니다.<br/><br/>딜로이트는 산업별 전문성과 회계감사, 세무·재무자문, 컨설팅 역량을 결합해 고객의 의사결정을 지원하고 있습니다.<br/><br/>딜로이트가 발간한 이번 보고서가 귀사의 2027년 사업계획을 점검하고, 성장 영역에 자원을 집중하며, 변화가 필요한 사업을 한발 앞서 재편하는 판단 근거가 되기를 바랍니다.]]></description>
 		</item>
 		<item>
 			<title>CES 2027 프리뷰: 미리 보는 CES 트렌드</title>
