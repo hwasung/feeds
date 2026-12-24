@@ -4,10 +4,19 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 24 Dec 2026 18:33:18 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 25 Dec 2026 08:31:38 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>AI·문화예술 융합 &apos;AI콘 서울&apos; 31일 개막…42 소사이어티 출범</title>
+			<title>[AI 선정 2026 국내 10대 뉴스]&apos;수출 1조달러&apos;·&apos;AI發 해킹&apos; 등</title>
+			<link>https://www.etnews.com/20261224000254</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000254</guid>
+			<author>김지선</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+			<description><![CDATA[〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 국내 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해 AI가 기술적 가능성을 넘어 국가 경제와 산업 경쟁력을 좌우하는 핵심 변수로 자리 잡았고, 다가오는 2027년은 AI를 실제 산업 생산성과 새로운 시장으로 연결하는 해가 될 가능성이 크다고 분석했다. ◆반도체 수출 사상 첫 전체 과반 돌파, '연간 수출...]]></description>
+		</item>
+		<item>
+			<title>AI·문화예술 융합 &apos;AI콘 서울&apos; 31일 개최…42 소사이어티 출범</title>
 			<link>https://www.etnews.com/20261224000220</link>
 			<guid isPermaLink="true">https://www.etnews.com/20261224000220</guid>
 			<author>박종진</author>
@@ -84,15 +93,6 @@
 			<category>오피니언</category>
 			<pubDate>Thu, 24 Dec 2026 16:00:00 +0900</pubDate>
 			<description><![CDATA[2026년은 전 세계가 오랜 시간 쌓아 올린 디지털 신뢰가 송두리째 흔들린 한 해로 기록될 것이다. 철옹성이라 믿었던 금융과 공공 서비스가 국경을 가리지 않고 연달아 뚫렸다. 국내에서는 시중은행과 제2금융권은 물론, 금융권 보안을 책임지는 금융보안원까지 침해 사고를 피하지 못했다. 해외 상황은 더 심각했다. 10월 말 세계 최대 가상자산거래소 바이낸스에서는 가짜 채용 면접 등을 이용한 공격으로 약 63억달러가 빠져나가 역대 최대 규모의 탈취 사...]]></description>
-		</item>
-		<item>
-			<title>신성씨앤에스, 기업 AX 인프라 전략 제시…AI PC부터 서버·보안까지 총망라</title>
-			<link>https://www.etnews.com/20261224000164</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000164</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 15:09:34 +0900</pubDate>
-			<description><![CDATA[기업의 인공지능 전환(AX)이 본격화하면서 PC와 서버, 회의실, 보안을 아우르는 통합 IT 인프라 구축의 중요성이 커지고 있다. B2B IT 전문기업 신성씨앤에스(대표사)는 지난 17일 서울 콘래드 서울에서 고객사 IT·인프라 담당자를 대상으로 제12회 세미나 'AX Ready 2027: 실패 없는 AI 전환 인프라 전략'을 개최했다. 이번 행사는 기업들이 2027년 AI 전환을 추진하는 과정에서 필요한 IT 인프라 구축 방향과 장비별 도입...]]></description>
 		</item>
 	</channel>
 </rss>
