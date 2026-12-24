@@ -1,11 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 	<channel>
-		<title>국방기술품질원 발간물·단행본</title>
-		<link>https://www.dtaq.re.kr/ko/doc/report.jsp</link>
-		<description>국방기술품질원 발간물·단행본</description>
-		<lastBuildDate>Wed, 18 Nov 2026 13:04:39 +0900</lastBuildDate>
-		<ttl>1440</ttl>
+		<title>국방기술품질원 발간물</title>
+		<link>https://www.dtaq.re.kr/ko/contents/doc2-2.do</link>
+		<description>국방기술품질원 발간물</description>
+		<lastBuildDate>Thu, 24 Dec 2026 09:22:55 +0900</lastBuildDate>
+		<ttl>240</ttl>
+		<item>
+			<title>획득사업 RAM 업무 수행 매뉴얼(2025)</title>
+			<link>https://www.dtaq.re.kr/afile/fileDownload/kkpmn</link>
+			<guid isPermaLink="true">https://www.dtaq.re.kr/afile/fileDownload/kkpmn</guid>
+			<pubDate>Mon, 24 Aug 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.dtaq.re.kr/comm/download.do?f=H3SXIJlkKwN8%2F82dDL20GfQSh7ULq5rYGVec1kKyM%2BC%2FR%2FsFe3b4HErzpG7IZToAOo9w6m%2BjosTvQcZ8NuABFE9YrfWts6M9BS8Vq6yQDMKXfOn9kI78trYEvE6XnCYUqP2D69Yjp98ShuOFAn%2FXAg%3D%3D" alt="획득사업 RAM 업무 수행 매뉴얼(2025)" data-fallback="/ncmsrsc/common/img/noimage.gif" onerror="publicationThumbnailFallback(this);">
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dtaq.re.kr/afile/fileDownload/kkpmn">「획득사업 RAM 업무 수행 매뉴얼」(2025).pdf (13.69 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
 		<item>
 			<title>획득사업 RAM 업무 수행 매뉴얼(2025)</title>
 			<link>https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=203064</link>
@@ -15,6 +30,21 @@
 <hr/><div class="feed-attachments"><strong>첨부파일</strong><ul>
 <li><a href="https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=203064">획득사업 RAM 업무 수행 매뉴얼(2025).pdf (13.69 MB)</a></li>
 </ul></div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
+		<item>
+			<title>2026년 국방기술품질원 통계연감</title>
+			<link>https://www.dtaq.re.kr/afile/fileDownload/akpmn</link>
+			<guid isPermaLink="true">https://www.dtaq.re.kr/afile/fileDownload/akpmn</guid>
+			<pubDate>Fri, 07 Aug 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.dtaq.re.kr/comm/download.do?f=4gFO%2BYx3E7nmJw5fmgVzp59n1rDkJ86wAy91U4XVlnbkk7MVgVqO4ArWXfzvVsQX%2F5Xkt2Lht7d7Q8bF8hDonOXefJBiynW4gf7Ztqz91f%2BCI8qAKDDBFOJfvj8GN9KyoY9ei3g64Ab%2Fz8316LWZmA%3D%3D" alt="2026년 국방기술품질원 통계연감" data-fallback="/ncmsrsc/common/img/noimage.gif" onerror="publicationThumbnailFallback(this);">
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dtaq.re.kr/afile/fileDownload/akpmn">2026년 국방기술품질원 통계연감(수정).pdf (42.4 MB)</a></li>
+	</ul>
+</div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
 		</item>
 		<item>
@@ -30,6 +60,21 @@
 		</item>
 		<item>
 			<title>2023 국방기술통제목록</title>
+			<link>https://www.dtaq.re.kr/afile/fileDownload/15pmn</link>
+			<guid isPermaLink="true">https://www.dtaq.re.kr/afile/fileDownload/15pmn</guid>
+			<pubDate>Wed, 14 Jan 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.dtaq.re.kr/comm/download.do?f=U3LuGYaDISgqdvEdvZucBNPx1lcE%2FSM7LuJ4cMAwX3cwLvyXpXasdOHJDk0I062aRYlTehayvVsIdobj4TNLHfVpQd5io56VYoVRYnYbnEJwhnjKFntb2ixH00ORGA%2BG3HPyk%2FJGkFAgiEvKr28xRg%3D%3D" alt="2023 국방기술통제목록" data-fallback="/ncmsrsc/common/img/noimage.gif" onerror="publicationThumbnailFallback(this);">
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dtaq.re.kr/afile/fileDownload/15pmn">2023 국방기술통제목록.pdf (1.74 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
+		<item>
+			<title>2023 국방기술통제목록</title>
 			<link>https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=202352</link>
 			<guid isPermaLink="true">https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=202352</guid>
 			<pubDate>Wed, 14 Jan 2026 00:00:00 +0900</pubDate>
@@ -41,6 +86,21 @@
 		</item>
 		<item>
 			<title>수요군을 위한 대군기술지원업무 가이드북(2026년)</title>
+			<link>https://www.dtaq.re.kr/afile/fileDownload/xtpmn</link>
+			<guid isPermaLink="true">https://www.dtaq.re.kr/afile/fileDownload/xtpmn</guid>
+			<pubDate>Mon, 22 Dec 2025 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.dtaq.re.kr/comm/download.do?f=Xx%2B1dV3Ujna24vpyRswF1pcoKQHtxcQKSiHKpxGzTI%2Fj4kPz4x1pUNPjGBKQU7HBuZwDNFnTm5mCk%2FZWFjgLOsj1CVBti28su4qVD2UaCm8fJ2NTjSXVNi%2BiLsiyg3RJhPaZafwPZCYX2MXY%2B8x9lQ%3D%3D" alt="수요군을 위한 대군기술지원업무 가이드북(2026년)" data-fallback="/ncmsrsc/common/img/noimage.gif" onerror="publicationThumbnailFallback(this);">
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dtaq.re.kr/afile/fileDownload/xtpmn">수요군을 위한 대군기술지원업무 가이드북(2026년).pdf (7.58 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
+		<item>
+			<title>수요군을 위한 대군기술지원업무 가이드북(2026년)</title>
 			<link>https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=202311</link>
 			<guid isPermaLink="true">https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=202311</guid>
 			<pubDate>Mon, 22 Dec 2025 00:00:00 +0900</pubDate>
@@ -48,6 +108,21 @@
 <hr/><div class="feed-attachments"><strong>첨부파일</strong><ul>
 <li><a href="https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=202311">수요군을 위한 대군기술지원업무 가이드북(2026년).pdf (7.58 MB)</a></li>
 </ul></div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
+		<item>
+			<title>2025년 국방기술품질원 통계연감</title>
+			<link>https://www.dtaq.re.kr/afile/fileDownload/4qpmn</link>
+			<guid isPermaLink="true">https://www.dtaq.re.kr/afile/fileDownload/4qpmn</guid>
+			<pubDate>Mon, 18 Aug 2025 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.dtaq.re.kr/comm/download.do?f=WPBkWZ29h%2BoI6XVmU2rvSBImSEhK0Behoj2oLAKQZsKs6OjvnyjRYC3XyIjEERdThw43xeLEg24tIQrYkZAXJ%2BxCK5zSXd2PbwgCfb08Ys1J6GU%2BpSnqtUUpZLuaOjGQ8pyl8UjVImkbkLfOACk%2BKw%3D%3D" alt="2025년 국방기술품질원 통계연감" data-fallback="/ncmsrsc/common/img/noimage.gif" onerror="publicationThumbnailFallback(this);">
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dtaq.re.kr/afile/fileDownload/4qpmn">2025년 국방기술품질원 통계연감.pdf (8.26 MB)</a></li>
+	</ul>
+</div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
 		</item>
 		<item>
