@@ -4,8 +4,26 @@
 		<title>ITFIND</title>
 		<link>https://www.itfind.or.kr/</link>
 		<description>ITFIND</description>
-		<lastBuildDate>Thu, 24 Dec 2026 09:23:22 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 09:39:37 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>중국 AI 반도체 자립화 전략과 기술·산업 경쟁 구도 변화 [ICT SPOT ISSUE(2026-13호)]</title>
+			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261223-000001</link>
+			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261223-000001</guid>
+			<author>정보통신기획평가원</author>
+			<category>정기간행물</category>
+			<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅁ 미·중 AI 반도체 경쟁 현황<br/> ㅇ 미국은 첨단 AI 칩·제조장비·HBM 통제에 이어 해외 원격 연산 이용까지 규제 범위를 확대<br/> ㅇ 중국 기업의 내수 AI 가속기 출하 비중은 ’26년 상반기 63.9%로 상승하고 빅테크도 ’27년 조달 예산의 일부를 자국산으로 전환 추진<br/> <br/>ㅁ 중국 AI 반도체 자립화 전략<br/> ㅇ 중국은 제조 기반 확충과 자국산 칩의 실증·활용을 병행하고 설계·공정·시스템·SW 기술로 첨단 칩 확보 제약 보완 추진<br/> ㅇ 종합 ICT 기업은 칩·SW·서비스를 연계하고 반도체 전문기업은 고객별 요구에 맞춘 제품과 시스템 공급으로 판로 확보 추진<br/><br/>ㅁ 중국 AI 반도체 자립화 성과와 한계<br/> ㅇ 중국산 칩의 실서비스 적용과 SW 최적화 성과에도 첨단 칩 성능·공급 격차 및 시스템 운영·SW 전환 부담 지속<br/> ㅇ 공급 역량과 추론 경제성 개선을 추진하며 용도별 특화 칩의 경쟁 기회와 AI 인프라·서비스의 해외 확장 가능성 모색<br/><br/>ㅁ 시사점 및 대응 방향<br/> ㅇ 서버 추론·엣지별 요구에 맞춘 국산 AI 반도체 개발과 수요기업 참여형 R&D·실증·구매 검토 연계 필요<br/> ㅇ AI 모델·칩·SW 통합설계와 이기종 개방형 컴퓨팅 기술을 고도화하여 서비스 처리 효율 및 국산 칩의 상호운용성 확보 필요
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/-Cx1kXYZoruQnr6jY1WMzGn8QW-sQswUPZVLWPO7KWs">file7648657506497770456-ICT SPOT ISSUE(2026-13호) 중국 AI 반도체 자립화 전략과 기술·산업 경쟁 구도 변화.pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
+			<x-step-done>itfind_fetch_attachment_head</x-step-done>
+		</item>
 		<item>
 			<title>(CES 2027 Preview) AI의 다음 단계, 산업 적용과 성과 증명</title>
 			<link>https://www.deloitte.com/kr/ko/our-thinking/deloitte-at-ces.html</link>
@@ -33,24 +51,6 @@
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>중국 AI 반도체 자립화 전략과 기술·산업 경쟁 구도 변화 [ICT SPOT ISSUE(2026-13호)]</title>
-			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261223-000001</link>
-			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261223-000001</guid>
-			<author>정보통신기획평가원</author>
-			<category>정기간행물</category>
-			<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[ㅁ 미·중 AI 반도체 경쟁 현황<br/> ㅇ 미국은 첨단 AI 칩·제조장비·HBM 통제에 이어 해외 원격 연산 이용까지 규제 범위를 확대<br/> ㅇ 중국 기업의 내수 AI 가속기 출하 비중은 ’26년 상반기 63.9%로 상승하고 빅테크도 ’27년 조달 예산의 일부를 자국산으로 전환 추진<br/> <br/>ㅁ 중국 AI 반도체 자립화 전략<br/> ㅇ 중국은 제조 기반 확충과 자국산 칩의 실증·활용을 병행하고 설계·공정·시스템·SW 기술로 첨단 칩 확보 제약 보완 추진<br/> ㅇ 종합 ICT 기업은 칩·SW·서비스를 연계하고 반도체 전문기업은 고객별 요구에 맞춘 제품과 시스템 공급으로 판로 확보 추진<br/><br/>ㅁ 중국 AI 반도체 자립화 성과와 한계<br/> ㅇ 중국산 칩의 실서비스 적용과 SW 최적화 성과에도 첨단 칩 성능·공급 격차 및 시스템 운영·SW 전환 부담 지속<br/> ㅇ 공급 역량과 추론 경제성 개선을 추진하며 용도별 특화 칩의 경쟁 기회와 AI 인프라·서비스의 해외 확장 가능성 모색<br/><br/>ㅁ 시사점 및 대응 방향<br/> ㅇ 서버 추론·엣지별 요구에 맞춘 국산 AI 반도체 개발과 수요기업 참여형 R&D·실증·구매 검토 연계 필요<br/> ㅇ AI 모델·칩·SW 통합설계와 이기종 개방형 컴퓨팅 기술을 고도화하여 서비스 처리 효율 및 국산 칩의 상호운용성 확보 필요
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/-Cx1kXYZoruQnr6jY1WMzGn8QW-sQswUPZVLWPO7KWs">file7648657506497770456-ICT SPOT ISSUE(2026-13호) 중국 AI 반도체 자립화 전략과 기술·산업 경쟁 구도 변화.pdf</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>itfind_resolve_redirect</x-step-done>
-			<x-step-done>itfind_fetch_attachment_head</x-step-done>
 		</item>
 		<item>
 			<title>HBM 이후 차세대 메모리 계층, HBF 부상과 대응 방향 [ICT SPOT ISSUE(2026-12호)]</title>
@@ -143,24 +143,6 @@
 			<description><![CDATA[01 창작 분야<br/>저작권등록(2025년 기준)<br/>ㅁ 저작권 등록 건수<br/>ㅇ 저작권 등록건수는 2025년 67,007건으로 전년 대비 6.3% 증가하며 반등했으나, 2023년 최고치(70,020건)에는 미치지 못하는 수준<br/>ㅁ 저작물 종류별 등록 건수<br/>ㅇ 2025년 저작물 종류별 총계는 65,658건으로 미술(29.3%)과 컴퓨터프로그램(27.4%)이 전체의 56.7%<br/>ㅁ 등록신청 주체별 등록 건수<br/>ㅇ 전년 대비 개인 16.3%, 법인 2.0% 증가한 반면, 기타는 9.0% 감소함. 개인 등록은 최근 5년간 처음으로 법인 등록을 추월함<br/> - (개인) 연도별 등락을 반복했으나, 2025년 29,738건으로 5개년 최고치 기록<br/> - (법인) 2022년 32,204건으로 정점을 기록한 이후 감소세를 보이다 2025년 소폭 반등<br/> - (기타) 2023년 10,660건을 정점으로 2년 연속 감소하며, 2025년 5개년 최저치 기록<br/>ㅁ 온·오프라인 등록비중<br/>ㅇ 온라인 신청은 2025년 전체의 94.6%를 차지하며 5개년 최고 비중을 기록한 반면, 오프라인 신청은 2022년 이후 3년 연속 감소<br/><br/>02 제작·유통 분야<br/>신탁관리단체운영(2025년 기준)<br/>ㅁ 신탁관리단체 전체 관리 저작(인접)물 수<br/>ㅇ 전체 관리 저작(인접)물 수는 약 1억 7,964만 건으로 전년 대비 18.1% 증가하였으며, 2021년 대비 약 1.9배 수준으로 확대됨<br/>ㅁ 저작권 신탁관리단체 분야별 저작(인접)물 수<br/>ㅇ 분야별 관리 저작(인접)물 수는 어문(47.2%), 뉴스(42.4%), 음악(10.5%) 순으로 많으며, 어문과 뉴스 분야가 전체의 89.6%를 차지함<br/>ㅇ 최근 5년간 전체 건수는 2021년 9,616만 건에서 2025년 1억 7,964만 건으로 86.8% 증가하며 지속적인 증가세 기록<br/>ㅁ 전체 신탁관리단체 개인 회원수<br/>ㅇ 개인회원 수는 15만 2,304명으로, 음악(81.2%), 방송(11.3%), 어문(7.5%) 순으로 높은 비중을 차지함<br/>ㅇ 전년 대비 음악, 방송, 어문 분야의 회원 수는 각각 8.2%, 5.6%, 4.4% 증가함<br/>ㅁ 전체 신탁관리단체 법인 회원수<br/>ㅇ 법인회원 수는 2,012개로, 음악(49.9%), 어문(43.3%), 뉴스(6.1%) 순으로 높은 비중을 차지함<br/>ㅇ 전년 대비 음악과 뉴스 분야의 회원 수는 각각 5.8%, 3.4% 증가한 반면, 어문 분야는 0.1% 감소함<br/><br/>03 보호 분야<br/>저작권 침해에 대한 사법처리(2024년 기준)<br/>ㅁ 저작권 침해 사범에 대한 검찰 처분 현황<br/>ㅇ 기소: 1,043명으로 전년 대비 12.8% 감소함<br/>ㅇ 불기소: 8,740명으로 전년 대비 134.1% 증가하며 최근 5년간 최고치를 기록함<br/>ㅇ 기타 처분: 45명으로 전년 대비 55.0% 감소하며 2년 연속 감소세를 보임<br/>ㅁ 침해사범 연령 현황<br/>ㅇ 연령별 저작권 침해 사범은 41~50세가 12,522명(42.4%)으로 가장 많으며, 51~60세(23.8%), 31~40세(21.0%) 순으로 높은 비중을 차지함<br/>ㅇ 전년 대비 20세 이하를 제외한 모든 연령대에서 증가하였으며, 특히 41~50세와 51~60세는 각각 209.3%, 185.3% 증가함<br/>ㅁ 침해사범 성별현황<br/>ㅇ 성별 저작권 침해 사범은 남성 25,975명(87.9%), 여성 3,589명(12.1%)으로 남성이 높은 비중을 차지함<br/>ㅇ 전년 대비 남성과 여성 모두 증가하였으며, 남성은 168.9%, 여성은 82.9% 증가하여 남성의 증가세가 더욱 두드러짐<br/><br/>04 산업 분야<br/>저작권 산업 매출(2024년 기준)<br/>ㅁ 전체 저작권 산업 명목 매출액 추이<br/>ㅇ 전체 저작권산업 명목 매출액은 약 466.1조 원으로 전년 대비 12.6% 감소함<br/>ㅇ 핵심 저작권산업 명목 매출액은 약 295.8조 원으로 전년 대비 6.1% 감소하며 증가세에서 감소세로 전환됨<br/>ㅁ 저작권산업 명목 매출액<br/>ㅇ 핵심 저작권산업은 전체 저작권산업 명목 매출액의 63.5%를 차지하며, 전년 대비 비중이 4.4%p 증가함<br/>ㅇ 핵심 저작권산업의 부문별 매출액 비중은 소프트웨어 및 데이터베이스(55.0%), 음악·연극 및 기타 공연예술(11.6%), 출판 및 문학(10.4%) 순으로 높게 나타남<br/><br/>05 기타 분야<br/>공유창조 자원(2025년 기준)<br/>ㅁ 공유저작물 DB 이용현황<br/>ㅇ 전체 공유저작물 DB 이용 건수는 약 7,094만 건으로 전년 대비 19.2% 증가하며 3년 연속 증가세를 보임<br/>ㅇ 저작물 유형별로는 사진(42.9%), 어문(23.6%), 미술(15.2%) 순으로 높으며, 세 분야가 전체의 약 81.7%를 차지함]]></description>
 		</item>
 		<item>
-			<title>산업 AI, 기술을 넘어 현장으로 : 2026 산업 AI EXPO에서 읽은 산업 AX의 변화</title>
-			<link>https://www.pwc.com/kr/ko/insights/industry-focus/samilpwc_industrial-ai-expo2026-report.pdf</link>
-			<guid isPermaLink="true">https://www.pwc.com/kr/ko/insights/industry-focus/samilpwc_industrial-ai-expo2026-report.pdf</guid>
-			<author>삼일PwC</author>
-			<category>분석리포트</category>
-			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[ㅁ AI EXPO 현장에서 확인한 변화<br/><br/>o 행사 개요 Pain Point 중심의 구성 기술 탐색에서 업무 변화로 한국산업지능화협회가 주최한 2026 산업AI EXPO는 10월 21일부터 23일까지 일산 킨텍스에서 개최됐으며, 201개 기업이 430개 부스로 참가하고 26,629명의 참관객이 현장을 찾았습니다. 전시는 AI 인프라와 플랫폼에서 Embodied AI, Agentic AI, AI Orchestration에 이르기까지 산업AI 구현에 필요한 기술을 폭넓게 다뤘습니다. 함께 운영된 수출상담에서는 455건의 상담을 통해 상담금액 USD 184.4 million, 계약 추진액 USD 22.1 million이 집계되어, 기술 전시를 넘어 실제 사업 접점으로 확장되는 모습도 확인됐습니다]]></description>
-		</item>
-		<item>
-			<title>글로벌 AI 인프라 확보 경쟁 : 주요국 핵심 사업 이행 현황 분석[The LENS 2026-14]</title>
-			<link>https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&amp;bcIdx=30268&amp;parentSeq=30268</link>
-			<guid isPermaLink="true">https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&amp;bcIdx=30268&amp;parentSeq=30268</guid>
-			<author>한국지능정보사회진흥원</author>
-			<category>분석리포트</category>
-			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[[분석 목적]<br/> - ’24~’25년 주요국은 AI 경쟁의 축을 모델에서 인프라로 옮겨가며 컴퓨팅·전력·반도체를 아우르는 대형 정책과 사업을 잇달아 발표<br/> - 본 보고서는 ’24~’25년 주요국 AI 핵심 인프라 정책·사업의 이행 현황을 추적하고, 발표 당시 목표와 실제 이행 실적 등을 비교하여 정책적 시사점 도출<br/><br/>[분석 체계]<br/> - ①컴퓨팅 자원 확충·활용, ②부지·전력 기반 조성, ③핵심 기술·공급망으로 유형화하여 분야별로 비교·분석하고, 영역 전반의 정부·민간 역할 분담 방식 등을 검토<br/><br/>[분석 대상]<br/> - ①컴퓨팅 자원 확충·활용: (인도)IndiaAI 컴퓨팅 포털, (영국)AI 연구자원 확충, (미국)스타게이트 프로젝트, (프랑스)AI 캠퍼스, (아랍에미리트)스타게이트 UAE, (EU)AI 기가팩토리, (미국)국가 AI 컴퓨팅 인프라 민관협력 구축<br/> - ②부지·전력 기반 조성: (중국)동수서산·컴퓨팅-전력 협동 정책, (중국)컴퓨팅파워 상호연결 행동계획, (영국)AI 성장 거점, (미국)에너지부 부지 활용 AI 인프라 개발<br/> - ③핵심기술·공급망: (중국)반도체 자립 정책, (일본)Rapidus 2nm 생산·공적 지원<br/><br/>[분석 결과]<br/> - 주요국은 정부 직접투자와 민관협력을 병행하며, 컴퓨팅 자원 확충부터 부지·전력 기반 조성, 핵심 반도체 육성에 이르기까지 AI 인프라 전반의 확보를 추진<br/> · 컴퓨팅 자원: 신규 시설 구축과 민간 자원 활용으로 공급은 확대되었으나, 확보한 자원을 실제 이용과 활용 효율 개선으로 연결하는 것이 과제<br/> · 부지·전력: 데이터센터와 발전·송전 기반의 연계 개발이 확대되는 가운데, 전력 공급 시점과 비용이 시설 가동 규모와 속도를 좌우<br/> · 핵심 공급망: 첨단 제조 역량·양산 경쟁력 확보는 여전히 과제이나, 중국과 일본은 공적 투자 집중으로 국산화와 시범 생산에서 진전<br/> · 정부 역할: 직접투자, 민관 공동투자, 공공자산 제공 등을 사업 목적에 맞게 활용하여, 재정 부담과 사업 위험을 분담<br/><br/>[정책적 시사점]<br/> - 컴퓨팅 자원: 수요 특성에 따라 직접 구축과 민간 임차를 나누어 공급하고, 민관 협력 시 공공 이용 권한을 계약으로 확보하며, 실제 사용률 중심의 성과 관리 체계 마련<br/> - 부지·전력 기반: 기존 송전망과 유휴 부지를 우선 활용하고, 실제 전력망 연결 시점과 비용을 기준으로 시설 규모를 결정하며, 지역 이익공유를 사업 조건으로 반영<br/> - 핵심 기술·공급망: 성능이 검증된 영역부터 공공 수요를 국산 반도체에 단계적으로 연계하고, 고객사 확보와 민간 자본 참여를 공적 지원의 조건으로 설계<br/> - 정부 역할: 단계별 사업 위험을 기준으로 지원 수단을 선택하고, 거점 지정·투자 발표보다 전력 연결·정책금융·인허가 등 실행 지원에 정부 역할 집중]]></description>
-		</item>
-		<item>
 			<title>행동하는 AI 시대, 새로운 통제 기술의 부상 [ICT SPOT ISSUE(2026-11호)]</title>
 			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261211-000001</link>
 			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261211-000001</guid>
@@ -177,6 +159,24 @@
 </div>]]></description>
 			<x-step-done>itfind_resolve_redirect</x-step-done>
 			<x-step-done>itfind_fetch_attachment_head</x-step-done>
+		</item>
+		<item>
+			<title>산업 AI, 기술을 넘어 현장으로 : 2026 산업 AI EXPO에서 읽은 산업 AX의 변화</title>
+			<link>https://www.pwc.com/kr/ko/insights/industry-focus/samilpwc_industrial-ai-expo2026-report.pdf</link>
+			<guid isPermaLink="true">https://www.pwc.com/kr/ko/insights/industry-focus/samilpwc_industrial-ai-expo2026-report.pdf</guid>
+			<author>삼일PwC</author>
+			<category>분석리포트</category>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅁ AI EXPO 현장에서 확인한 변화<br/><br/>o 행사 개요 Pain Point 중심의 구성 기술 탐색에서 업무 변화로 한국산업지능화협회가 주최한 2026 산업AI EXPO는 10월 21일부터 23일까지 일산 킨텍스에서 개최됐으며, 201개 기업이 430개 부스로 참가하고 26,629명의 참관객이 현장을 찾았습니다. 전시는 AI 인프라와 플랫폼에서 Embodied AI, Agentic AI, AI Orchestration에 이르기까지 산업AI 구현에 필요한 기술을 폭넓게 다뤘습니다. 함께 운영된 수출상담에서는 455건의 상담을 통해 상담금액 USD 184.4 million, 계약 추진액 USD 22.1 million이 집계되어, 기술 전시를 넘어 실제 사업 접점으로 확장되는 모습도 확인됐습니다]]></description>
+		</item>
+		<item>
+			<title>글로벌 AI 인프라 확보 경쟁 : 주요국 핵심 사업 이행 현황 분석[The LENS 2026-14]</title>
+			<link>https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&amp;bcIdx=30268&amp;parentSeq=30268</link>
+			<guid isPermaLink="true">https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&amp;bcIdx=30268&amp;parentSeq=30268</guid>
+			<author>한국지능정보사회진흥원</author>
+			<category>분석리포트</category>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[[분석 목적]<br/> - ’24~’25년 주요국은 AI 경쟁의 축을 모델에서 인프라로 옮겨가며 컴퓨팅·전력·반도체를 아우르는 대형 정책과 사업을 잇달아 발표<br/> - 본 보고서는 ’24~’25년 주요국 AI 핵심 인프라 정책·사업의 이행 현황을 추적하고, 발표 당시 목표와 실제 이행 실적 등을 비교하여 정책적 시사점 도출<br/><br/>[분석 체계]<br/> - ①컴퓨팅 자원 확충·활용, ②부지·전력 기반 조성, ③핵심 기술·공급망으로 유형화하여 분야별로 비교·분석하고, 영역 전반의 정부·민간 역할 분담 방식 등을 검토<br/><br/>[분석 대상]<br/> - ①컴퓨팅 자원 확충·활용: (인도)IndiaAI 컴퓨팅 포털, (영국)AI 연구자원 확충, (미국)스타게이트 프로젝트, (프랑스)AI 캠퍼스, (아랍에미리트)스타게이트 UAE, (EU)AI 기가팩토리, (미국)국가 AI 컴퓨팅 인프라 민관협력 구축<br/> - ②부지·전력 기반 조성: (중국)동수서산·컴퓨팅-전력 협동 정책, (중국)컴퓨팅파워 상호연결 행동계획, (영국)AI 성장 거점, (미국)에너지부 부지 활용 AI 인프라 개발<br/> - ③핵심기술·공급망: (중국)반도체 자립 정책, (일본)Rapidus 2nm 생산·공적 지원<br/><br/>[분석 결과]<br/> - 주요국은 정부 직접투자와 민관협력을 병행하며, 컴퓨팅 자원 확충부터 부지·전력 기반 조성, 핵심 반도체 육성에 이르기까지 AI 인프라 전반의 확보를 추진<br/> · 컴퓨팅 자원: 신규 시설 구축과 민간 자원 활용으로 공급은 확대되었으나, 확보한 자원을 실제 이용과 활용 효율 개선으로 연결하는 것이 과제<br/> · 부지·전력: 데이터센터와 발전·송전 기반의 연계 개발이 확대되는 가운데, 전력 공급 시점과 비용이 시설 가동 규모와 속도를 좌우<br/> · 핵심 공급망: 첨단 제조 역량·양산 경쟁력 확보는 여전히 과제이나, 중국과 일본은 공적 투자 집중으로 국산화와 시범 생산에서 진전<br/> · 정부 역할: 직접투자, 민관 공동투자, 공공자산 제공 등을 사업 목적에 맞게 활용하여, 재정 부담과 사업 위험을 분담<br/><br/>[정책적 시사점]<br/> - 컴퓨팅 자원: 수요 특성에 따라 직접 구축과 민간 임차를 나누어 공급하고, 민관 협력 시 공공 이용 권한을 계약으로 확보하며, 실제 사용률 중심의 성과 관리 체계 마련<br/> - 부지·전력 기반: 기존 송전망과 유휴 부지를 우선 활용하고, 실제 전력망 연결 시점과 비용을 기준으로 시설 규모를 결정하며, 지역 이익공유를 사업 조건으로 반영<br/> - 핵심 기술·공급망: 성능이 검증된 영역부터 공공 수요를 국산 반도체에 단계적으로 연계하고, 고객사 확보와 민간 자본 참여를 공적 지원의 조건으로 설계<br/> - 정부 역할: 단계별 사업 위험을 기준으로 지원 수단을 선택하고, 거점 지정·투자 발표보다 전력 연결·정책금융·인허가 등 실행 지원에 정부 역할 집중]]></description>
 		</item>
 		<item>
 			<title>2026년 국가별 ICT 진출환경 보고서_말레이시아</title>
@@ -241,6 +241,24 @@
 			<description><![CDATA[반도체 수출 호조로 성장률 전망이 큰 폭으로 상향되고 설비투자도 빠르게 늘고 있으나, 민간소비와 고용, 가계소득 등 체감경기와 밀접한 내수 지표는 뚜렷한 개선을 보이지 못하고 있다. 이는 수출 호조의 효과가 투자에 먼저 나타나고 소비와 고용으로는 시차를 두고 파급되는 데 일부 기인하나, 반도체 산업과 설비투자의 낮은 고용 유발효과 등 구조적 요인도 함께 작용하고 있다는 점에 주목할 필요가 있다. 성장의 성과가 일자리와 가계로 고르게 확산될 수 있도록 고용 파급 경로를 보완할 필요성이 제기되고 있다.]]></description>
 		</item>
 		<item>
+			<title>중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]</title>
+			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261207-000001</link>
+			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261207-000001</guid>
+			<author>정보통신기획평가원</author>
+			<category>정기간행물</category>
+			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[ㅁ 세계 휴머노이드 초기 시장을 석권한 중국, 개별 기업이 아닌 산업 생태계가 경쟁력의 원천<br/>ㅇ 2026년 상반기 세계 휴머노이드 출하량의 95%를 중국 기업이 차지하면서, 중국은 글로벌 휴머노이드 기술·시장·자본의 핵심 거점으로 부상<br/>ㅇ 중국의 경쟁력은 정부주도형 산업 육성, 3대 지역 산업 클러스터, 기존 제조업 공급망, 공동혁신 인프라, 풍부한 내수시장이 유기적으로 결합된 결과<br/><br/>ㅁ 핵심 부품 국산화와 소프트웨어 내재화를 통해 공급망 경쟁력을 빠르게 강화하는 중국<br/>ㅇ 전기차·전자제품·산업용로봇 등 기존 산업 공급망을 활용해 핵심 부품 국산화율을 높이고, 제조원가 절감과 신속한 제품 개발·양산 경쟁력을 확보<br/>ㅇ VLA·월드모델, 액추에이터 제어기 등 핵심 기술은 자체개발하고, 모터·감속기·배터리 등 전문 하드웨어 부품은 외부 조달하는 경향<br/><br/>ㅁ 중국의 산업 생태계 경쟁력이 가장 우수하나, 향후 범용 AI 기술 발전에 따라 글로벌 산업 경쟁 구도 변화 전망<br/>ㅇ 국가 휴머노이드 산업 경쟁력 평가 지수(NHCI)를 설계해 한미중일 4개국을 비교한 결과, 중국(89.3점), 미국(80.6점), 한국(71.6점), 일본(71.2점) 순으로 평가<br/>ㅇ 중국은 산업 생태계, 미국은 AI 기술혁신, 일본은 핵심 부품 공급망에서 차별화된 강점을 보유한 반면, 우리나라는 뚜렷한 경쟁우위 확보가 미흡<br/>ㅇ 향후 범용 VLA·월드모델의 성숙과 HW·SW 모듈화·표준화에 따라 OEM 주도의 수직통합형(애플형)에서 AI 전문기업·플랫폼 중심의 수평분업형(안드로이드형)으로 산업 구조가 점진적으로 변화할 전망<br/><br/>ㅁ 앞으로 3~5년이 K-휴머노이드의 골든 타임, 기술개발과 활용 혁신(RX)을 병행하는 국가 전략 추진 필요<br/>ㅇ 국내 주력 산업의 경쟁력을 결집하고, 지역별 산업 특성을 반영한 민관협력형 독자 휴머노이드 산업 생태계 구축<br/>ㅇ 기술적 차별성과 지정학적 수혜 가능성을 고려해 피지컬 AI 전용 메모리(PAM), 제조업 특화 VLA·월드모델, 고성능·고신뢰성·지능형 통합 모듈 등 전략품목 R&D 추진<br/>ㅇ 경제성·안전성·관리용이성을 갖춘 개방형 휴머노이드 개발과 조기 도입·활용 확산을 통한 RX(Robot Transformation) 추진<br/>ㅇ 궁극적으로 「세계에서 경쟁력 있는 휴머노이드를 만드는 국가」와 「세계에서 휴머노이드를 가장 잘 쓰는 국가 라는 2대 국가 전략 추진을 통해 글로벌 휴머노이드 3강으로 도약
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/9ZKOPHTvq7ILpZBkTRkuBcofzj-XujazpuM8phxlPlA">중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>itfind_resolve_redirect</x-step-done>
+			<x-step-done>itfind_fetch_attachment_head</x-step-done>
+		</item>
+		<item>
 			<title>2027년 국내 경제·일반산업 전망</title>
 			<link>https://www.deloitte.com/kr/ko/issues/work/global-economic-outlook-2027.html</link>
 			<guid isPermaLink="true">https://www.deloitte.com/kr/ko/issues/work/global-economic-outlook-2027.html</guid>
@@ -303,24 +321,6 @@
 			<description><![CDATA[Ⅰ. 지능형 홈 표준 인증 동향<br/><br/>o CSA, Suzi Product Certification is Now Open(2026. 09. 02)<br/><br/>- (CSA, Connectivity Standards Alliance) Zigbee 4.0 Sub-GHz Suzi 과 새로운 기반 연결 솔루션인 를<br/>발표한 데 이어 제품 인증 프로그램의 개시를 발표 , Suzi<br/>- 이번 인증 프로그램 개시는 검증된 생태계를 기반으로 장거리 저전력 상호운용성을 갖춘 표준 Zigbee · ·<br/>기반 제품을 시장에 출시할 수 있도록 지원한다는 점에서 중요한 진전을 의미]]></description>
 		</item>
 		<item>
-			<title>중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]</title>
-			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261207-000001</link>
-			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261207-000001</guid>
-			<author>정보통신기획평가원</author>
-			<category>정기간행물</category>
-			<pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[ㅁ 세계 휴머노이드 초기 시장을 석권한 중국, 개별 기업이 아닌 산업 생태계가 경쟁력의 원천<br/>ㅇ 2026년 상반기 세계 휴머노이드 출하량의 95%를 중국 기업이 차지하면서, 중국은 글로벌 휴머노이드 기술·시장·자본의 핵심 거점으로 부상<br/>ㅇ 중국의 경쟁력은 정부주도형 산업 육성, 3대 지역 산업 클러스터, 기존 제조업 공급망, 공동혁신 인프라, 풍부한 내수시장이 유기적으로 결합된 결과<br/><br/>ㅁ 핵심 부품 국산화와 소프트웨어 내재화를 통해 공급망 경쟁력을 빠르게 강화하는 중국<br/>ㅇ 전기차·전자제품·산업용로봇 등 기존 산업 공급망을 활용해 핵심 부품 국산화율을 높이고, 제조원가 절감과 신속한 제품 개발·양산 경쟁력을 확보<br/>ㅇ VLA·월드모델, 액추에이터 제어기 등 핵심 기술은 자체개발하고, 모터·감속기·배터리 등 전문 하드웨어 부품은 외부 조달하는 경향<br/><br/>ㅁ 중국의 산업 생태계 경쟁력이 가장 우수하나, 향후 범용 AI 기술 발전에 따라 글로벌 산업 경쟁 구도 변화 전망<br/>ㅇ 국가 휴머노이드 산업 경쟁력 평가 지수(NHCI)를 설계해 한미중일 4개국을 비교한 결과, 중국(89.3점), 미국(80.6점), 한국(71.6점), 일본(71.2점) 순으로 평가<br/>ㅇ 중국은 산업 생태계, 미국은 AI 기술혁신, 일본은 핵심 부품 공급망에서 차별화된 강점을 보유한 반면, 우리나라는 뚜렷한 경쟁우위 확보가 미흡<br/>ㅇ 향후 범용 VLA·월드모델의 성숙과 HW·SW 모듈화·표준화에 따라 OEM 주도의 수직통합형(애플형)에서 AI 전문기업·플랫폼 중심의 수평분업형(안드로이드형)으로 산업 구조가 점진적으로 변화할 전망<br/><br/>ㅁ 앞으로 3~5년이 K-휴머노이드의 골든 타임, 기술개발과 활용 혁신(RX)을 병행하는 국가 전략 추진 필요<br/>ㅇ 국내 주력 산업의 경쟁력을 결집하고, 지역별 산업 특성을 반영한 민관협력형 독자 휴머노이드 산업 생태계 구축<br/>ㅇ 기술적 차별성과 지정학적 수혜 가능성을 고려해 피지컬 AI 전용 메모리(PAM), 제조업 특화 VLA·월드모델, 고성능·고신뢰성·지능형 통합 모듈 등 전략품목 R&D 추진<br/>ㅇ 경제성·안전성·관리용이성을 갖춘 개방형 휴머노이드 개발과 조기 도입·활용 확산을 통한 RX(Robot Transformation) 추진<br/>ㅇ 궁극적으로 「세계에서 경쟁력 있는 휴머노이드를 만드는 국가」와 「세계에서 휴머노이드를 가장 잘 쓰는 국가 라는 2대 국가 전략 추진을 통해 글로벌 휴머노이드 3강으로 도약
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/9ZKOPHTvq7ILpZBkTRkuBcofzj-XujazpuM8phxlPlA">중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>itfind_resolve_redirect</x-step-done>
-			<x-step-done>itfind_fetch_attachment_head</x-step-done>
-		</item>
-		<item>
 			<title>BCI 일상 도구화, 궤도 데이터센터 승인, EU 규제 간소화 [AI·ICT Brief 2026-42호]</title>
 			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261204-000001</link>
 			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-001-261204-000001</guid>
@@ -331,15 +331,6 @@
 			<x-step-done>itfind_resolve_redirect</x-step-done>
 		</item>
 		<item>
-			<title>물의 소리로 누수를 찾는 기술, 말레이시아 수도 시장에 도전하다 [상담 서비스 우수사례]</title>
-			<link>https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146040</link>
-			<guid isPermaLink="true">https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146040</guid>
-			<author>정보통신산업진흥원</author>
-			<category>IT동향정보</category>
-			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[국내 AI 기반 누수 탐지 및 관망 관리 솔루션 전문기업 G사는 배관에 설치된 센서를 통해 음향 신호를 수집하고, AI 기반 분석으로 누수 여부와 위치를 파악하는 솔루션을 제공하고 있습니다. 국내 지자체 및 산업 현장 공급 실적을 바탕으로 말레이시아 시장 진출을 추진하는 가운데, 현지 시장 현황과 유통·영업 파트너 확보 방안을 모색하고자 글로벌ICT포털(GIP) 현지 전문가 상담을 진행하였으며, 상담을 통해 주요 고객군과 경쟁사 분석, 현지 파트너 후보 발굴 및 유상 파일럿과 비독점 계약을 중심으로 한 단계적 시장 진입 전략을 구체화하였습니다.]]></description>
-		</item>
-		<item>
 			<title>글로벌 양자산업 생태계 및 공급망 구축 동향 [주간기술동향 2226호]</title>
 			<link>https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-004-261203-000001</link>
 			<guid isPermaLink="true">https://www.itfind.or.kr/admin/getStreamDocsRegi.htm?identifier=02-004-261203-000001</guid>
@@ -348,6 +339,32 @@
 			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[중첩, 얽힘, 양자 터널링 등 미시 원자 세계의 물리 현상을 설명하는 양자역학을 기반으로 반도체, 광학, 원자시계 등의 기술 혁신을 이룬 1차 양자혁명 이후, 양자 상태 자체를 정밀 제어하여 양자컴퓨팅, 통신, 센싱 기술을 다루는 2차 양자혁명과 응용이 크게 발전하고 있다. 최근 2차 양자혁명 기술이 국가 미래산업 경쟁력과 경제안보를 좌우할 수 있는 전략기술로 부상하면서, 글로벌 양자 정책의 초점 또한 변화하고 있다. 그 동안 연구소 또는 산업계에서의 기술적인 성능 향상에 초점을 맞추었다면, 지난 3~4년의 기간은 미국, EU 등 주요국을 중심으로 인력양성, 글로벌 공급망 참여, 상용화, 스타트업 육성을 포괄하는 양자산업 생태계 구축으로 중심이 이동되는 추세이다. 본 고에서는 이러한 양자산업의 패러다임 전환 시기에 국가별 양자전략과 정책적 변화와 함께 산업생태계 구축 관련 주요 정책과제를 살펴보고, 이러한 분석을 통해 향후 글로벌 양자 기술 경쟁의 핵심이 개별 기술의 우위에서 연구ㆍ인프라ㆍ공급망ㆍ시장창출ㆍ인력양성 분야를 통합적으로 연결하고 확장할 수 있는 정책 방향을 설정할 수 있다.]]></description>
 			<x-step-done>itfind_resolve_redirect</x-step-done>
+		</item>
+		<item>
+			<title>2027 AI·ICT 10대 이슈</title>
+			<link>https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8</link>
+			<guid isPermaLink="true">https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8</guid>
+			<author>정보통신기획평가원</author>
+			<category>정기간행물</category>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[인사말<br/><br/>PART Ⅰ 2026년 돌아보기<br/><br/>PART Ⅱ 2027 이슈 발굴 절차<br/><br/>2027 AI·ICT 10대 이슈<br/>ISSUE 01 실행을 넘어 자율 완수, 에이전틱 이코노미<br/>ISSUE 02 경험 데이터 축적, 피지컬 AI 범용화 도전<br/>ISSUE 03 AI가 만드는 AI, AGI 경쟁의 분수령<br/>ISSUE 04 추론의 시대, AI 반도체 최적화<br/>ISSUE 05 AI 혁신의 Key, AIDC 속도 · 성능 이중 경쟁<br/>ISSUE 06 Task Cost 절감이 관건, 토큰 효율성 극대화<br/>ISSUE 07 AX의 새로운 인터페이스, 공간컴퓨팅, AX를 여는 窓<br/>ISSUE 08 AI 실행 인프라로 확장, Al Native 6G<br/>ISSUE 09 자율 다층 방어 체계, 사이버쉴드돔<br/>ISSUE 10 AI 주권 경쟁 전선의 확장, 풀스택 소버린 AI<br/><br/>나가며
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8">file5821458400640728595-2027 AI·ICT 10대 이슈.pdf</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>itfind_fetch_attachment_head</x-step-done>
+		</item>
+		<item>
+			<title>물의 소리로 누수를 찾는 기술, 말레이시아 수도 시장에 도전하다 [상담 서비스 우수사례]</title>
+			<link>https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146040</link>
+			<guid isPermaLink="true">https://www.globalict.kr/news/interview/successStory.do?menuCode=030300&amp;knwldNo=146040</guid>
+			<author>정보통신산업진흥원</author>
+			<category>IT동향정보</category>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[국내 AI 기반 누수 탐지 및 관망 관리 솔루션 전문기업 G사는 배관에 설치된 센서를 통해 음향 신호를 수집하고, AI 기반 분석으로 누수 여부와 위치를 파악하는 솔루션을 제공하고 있습니다. 국내 지자체 및 산업 현장 공급 실적을 바탕으로 말레이시아 시장 진출을 추진하는 가운데, 현지 시장 현황과 유통·영업 파트너 확보 방안을 모색하고자 글로벌ICT포털(GIP) 현지 전문가 상담을 진행하였으며, 상담을 통해 주요 고객군과 경쟁사 분석, 현지 파트너 후보 발굴 및 유상 파일럿과 비독점 계약을 중심으로 한 단계적 시장 진입 전략을 구체화하였습니다.]]></description>
 		</item>
 		<item>
 			<title>불법스팸 방지를 위한 정보통신망법 안내서(제8차 개정본)</title>
@@ -504,23 +521,6 @@
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>2027 AI·ICT 10대 이슈</title>
-			<link>https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8</link>
-			<guid isPermaLink="true">https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8</guid>
-			<author>정보통신기획평가원</author>
-			<category>정기간행물</category>
-			<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[인사말<br/><br/>PART Ⅰ 2026년 돌아보기<br/><br/>PART Ⅱ 2027 이슈 발굴 절차<br/><br/>2027 AI·ICT 10대 이슈<br/>ISSUE 01 실행을 넘어 자율 완수, 에이전틱 이코노미<br/>ISSUE 02 경험 데이터 축적, 피지컬 AI 범용화 도전<br/>ISSUE 03 AI가 만드는 AI, AGI 경쟁의 분수령<br/>ISSUE 04 추론의 시대, AI 반도체 최적화<br/>ISSUE 05 AI 혁신의 Key, AIDC 속도 · 성능 이중 경쟁<br/>ISSUE 06 Task Cost 절감이 관건, 토큰 효율성 극대화<br/>ISSUE 07 AX의 새로운 인터페이스, 공간컴퓨팅, AX를 여는 窓<br/>ISSUE 08 AI 실행 인프라로 확장, Al Native 6G<br/>ISSUE 09 자율 다층 방어 체계, 사이버쉴드돔<br/>ISSUE 10 AI 주권 경쟁 전선의 확장, 풀스택 소버린 AI<br/><br/>나가며
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.itfind.or.kr/streamdocs/v4/documents/MyGaGx1kDuPy4Q0LovBrPw5OHD3DwwTWYg9Z9pJgpq8">file5821458400640728595-2027 AI·ICT 10대 이슈.pdf</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>itfind_fetch_attachment_head</x-step-done>
 		</item>
 		<item>
 			<title>녹색건축물 블록체인 연구 동향과 도입 과제 外 [글로벌 블록체인 기술·정책·산업 동향분석(2026년 10월 5주차)]</title>
