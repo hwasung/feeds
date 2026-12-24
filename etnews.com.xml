@@ -4,8 +4,80 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 24 Dec 2026 09:31:09 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 10:31:06 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>롯데이노베이트 칼리버스, 롯데면세점 실감형 3D 미디어 공간 구현</title>
+			<link>https://www.etnews.com/20261224000032</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000032</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 10:00:46 +0900</pubDate>
+			<description><![CDATA[롯데이노베이트 자회사 칼리버스가 롯데면세점에 실감형 3차원(3D) 영상 미디어 공간을 선보인다. 가상공간을 중심으로 축적한 3D 콘텐츠 제작 역량을 오프라인 상업시설로 확대한다. 칼리버스는 롯데면세점과 손잡고 월드타워점으로 이어지는 롯데월드몰 지하 1층 연결 통로에 몰입형 미디어 공간을 구현했다. 몰입형 콘텐츠 사업의 한 축인 공간 미디어를 실제 상업시설에 적용한 사례다. 전체 공간은 방문객 이동 동선에 따라 세 구역으로 구성했다. 조형물이 설...]]></description>
+		</item>
+		<item>
+			<title>이노그리드, 연구기관 디지털 트윈 시뮬레이션용 GPU 인프라 구축한다</title>
+			<link>https://www.etnews.com/20261224000028</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000028</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 09:54:35 +0900</pubDate>
+			<description><![CDATA[이노그리드가 국내 연구기관 디지털 트윈 시뮬레이션용 그래픽처리장치(GPU) 인프라 구축사업을 수주했다. 디지털 트윈 모델을 구동하고 다양한 조건에서 시뮬레이션을 수행하는 데 필요한 연산 환경을 마련하기 위해 추진됐다. 이노그리드는 H200 GPU 기반 고성능 컴퓨팅 인프라를 제공해 연구진이 시뮬레이션을 반복 실행하고 조건별 결과를 비교할 수 있도록 지원한다. 필요한 연산량은 모델의 복잡도와 검증 조건의 수에 따라 달라진다. 개별 설비의 동작을...]]></description>
+		</item>
+		<item>
+			<title>셀렉트스타, &apos;AI 가드레일 연구 논문&apos; 국제학회 메인트랙 채택</title>
+			<link>https://www.etnews.com/20261224000024</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000024</guid>
+			<author>박종진</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 09:46:54 +0900</pubDate>
+			<description><![CDATA[셀렉트스타가 기업별 보안 정책에 따라 인공지능(AI)의 요청 허용·차단 여부를 판단하는 정확도를 높이는 기술을 개발했다. 내년 1분기 연구 성과를 적용한 기업 맞춤형 AI 가드레일 솔루션을 출시한다. 셀렉트스타는 한양대 LRNING 연구실과 공동 수행한 AI 가드레일 연구 논문이 세계 3대 AI 학회로 꼽히는 'ICLR 2027' 메인 리서치 트랙에 최종 채택됐다고 24일 밝혔다. ICLR은 뉴립스(NeurIPS), 국제머신러닝학회(ICML)와...]]></description>
+		</item>
+		<item>
+			<title>청년취업사관학교 동문 한자리에…SBA, &apos;새싹 동문인의 날&apos; 개최</title>
+			<link>https://www.etnews.com/20261224000021</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000021</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 09:41:20 +0900</pubDate>
+			<description><![CDATA[서울시와 서울경제진흥원(SBA)은 청년취업사관학교 새싹(SeSAC, Seoul Software Academy)이 새싹동문회를 위한 네트워킹 행사 '2026 새싹 동문인의 날'을 개최했다고 24일 밝혔다. 청년취업사관학교 새싹은 청년 구직자들에게 디지털 신기술 분야 실무교육부터 멘토링, 취·창업 연계까지 전 과정을 지원하는 청년 디지털 인재 양성 기관이다. 2021년 영등포캠퍼스를 시작으로 25개 전 자치구에 캠퍼스를 구축했으며, AI 실무인재...]]></description>
+		</item>
+		<item>
+			<title>포스텍, 대칭 물체 방향성 한 번에 예측하는 AI &apos;DORE&apos; 개발</title>
+			<link>https://www.etnews.com/20261224000020</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000020</guid>
+			<author>정재훈</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 09:39:38 +0900</pubDate>
+			<description><![CDATA[포스텍(POSTECH)은 조민수 컴퓨터공학과·인공지능대학원 교수, 인공지능대학원 박충현 박사, 수학과 김민준 학부연구생 연구팀이 최근 3차원 물체의 대칭성을 고려해서 임의의 물체가 가지는 방향성을 모두 정밀하게 예측하는 AI 기술 'DORE'를 개발했다고 밝혔다. 의자든 컵이든 같은 종류라면 생김새가 조금씩 달라도 사람에겐 '바로 놓인 자세'라는 공통 기준이 있다. 카메라나 3D 센서로 본 물체가 이 기준에서 얼마나 돌아가 있는지 알아내는 일은...]]></description>
+		</item>
+		<item>
+			<title>&apos;IT 자산 처리 안전하게&apos; 아이태드협회, 중앙대 보안대학원과 협력</title>
+			<link>https://www.etnews.com/20261224000017</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000017</guid>
+			<author>윤건일</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 09:19:55 +0900</pubDate>
+			<description><![CDATA[한국아이태드산업협회(회장 김재찬)는 IT 자산의 안전한 처리와 추적성 확보, 산업 투명성 제고를 위해 중앙대학교 보안대학원과 업무협약(MOU)을 체결했다고 24일 밝혔다. 협회는 '아이태드(ITAD: IT Asset Disposition·IT 자산 처리)' 산업 현장의 경험과 학계 전문성을 연계, 국내 ITAD 산업의 체계적인 발전을 도모하고, 산업보안 및 정보보호 분야의 연구와 산학협력을 활성화하기 위해 마련됐다고 설명했다. 디지털 전환과 인...]]></description>
+		</item>
+		<item>
+			<title>배터와이, 팀 협업형 AI 비서 &apos;마루온AI&apos;로 기업 AX 시장 공략</title>
+			<link>https://www.etnews.com/20261224000016</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000016</guid>
+			<author>이준희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 09:19:47 +0900</pubDate>
+			<description><![CDATA[국내 인공지능(AI) 기업 배터와이가 개인 중심의 생성형 AI 활용을 조직 단위 인공지능 전환(AX)으로 확장한다. 임직원과 AI가 공동으로 업무를 수행하고 기업 내부 지식과 의사결정 과정을 자산화하는 협업 플랫폼으로 기업용 AI 시장을 공략한다. 배터와이(대표 한세경)는 팀 협업형 AI 비서 '마루온AI(MARUON AI)'를 앞세워 중소기업과 소상공인, 대학 연구소, 기관 등의 AX를 지원한다. 한국 기업 특유의 보고 체계와 문서 양식, 내...]]></description>
+		</item>
+		<item>
+			<title>어드밴텍 에너지 저장용 엣지 시스템 AFE-E630, 국제 보안표준 적합성 획득</title>
+			<link>https://www.etnews.com/20261224000010</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000010</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 09:15:14 +0900</pubDate>
+			<description><![CDATA[엣지 컴퓨팅 및 산업용 인공지능(AI) 분야의 글로벌 선도기업 어드밴텍은 에너지 저장용 엣지 시스템 AFE-E630이 글로벌 시험·검사·인증 기관 DEKRA의 독립적인 보안 평가에서 적합성 확인서(AoC)를 획득했다고 24일 밝혔다. 이번 평가에서 AFE-E630의 보안 기능은 평가 범위 내에서 IEC 62443-4-2:2019 보안 수준 2(Security Level 2, SL2) 요구사항을 충족하는 것으로 확인됐다. 이를 통해 어드밴텍은 산...]]></description>
+		</item>
 		<item>
 			<title>씨에스리, 공공AX 프로젝트 우수사례 선정…조세불복 AI 서비스 성과 입증</title>
 			<link>https://www.etnews.com/20261223000447</link>
@@ -23,77 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 24 Dec 2026 08:36:13 +0900</pubDate>
 			<description><![CDATA[IT 보안·네트워크 전문기업 지오이스트(대표 이병찬)는 23일 서울 용산구 전쟁기념관 내 국방정보통신협회 사무실에서 국방정보통신협회(회장 신인섭)와 '국방 AI 기반 침해사고 대응 기술 실증 및 확산을 위한 업무협약(MOU)'을 체결했다. 이번 협약은 AI를 활용한 사이버 공격이 고도화되는 가운데 국방 정보통신망의 자동화된 위협 탐지와 대응 역량을 강화하기 위해 마련됐다. 양측은 지오이스트가 자체 개발한 침해사고 대응 솔루션 'ABSR V1.0...]]></description>
-		</item>
-		<item>
-			<title>인터엑스, 위아공작기계와 &apos;공작기계 피지컬AI&apos; 현장 적용 추진…완전자율제조 앞당긴다</title>
-			<link>https://www.etnews.com/20261223000496</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000496</guid>
-			<author>이경민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 08:30:00 +0900</pubDate>
-			<description><![CDATA[공장이 스스로 판단하고 제품을 만드는 완전자율제조는 기계 한 대의 변화에서 시작된다. 풀스택 인공지능(AI) 기반 자율제조 전문기업 인터엑스(INTERX·대표 박정윤)가 지난 4월 세계 최초로 선보인 '완전자율머신'을 실제 제조현장에 적용하기 위해 위아공작기계와 후속 개발에 속도를 내고 있다. 완전자율머신은 최근 산업계의 화두인 피지컬AI를 공작기계에 구현한 것으로, 쉽게 말해 '공작기계 피지컬 AI'다. 피지컬AI는 AI가 로봇과 기계 같은...]]></description>
-		</item>
-		<item>
-			<title>AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급</title>
-			<link>https://www.etnews.com/20261223000326</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000326</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 05:01:00 +0900</pubDate>
-			<description><![CDATA[미국과 대만이 공공부문을 중심으로 보안 취약점 위험도별 조치 기한을 명문화했다. 일본·영국은 민간기업의 보안 수준을 평가하는 과정에서 패치 기한 준수 여부를 확인하기로 했다. 인공지능(AI) 발달로 취약점 발견부터 실제 해킹까지 걸리는 시간이 짧아지면서다. 우리나라도 취약점 위험도별로 구체적인 조치 기한을 마련하고, 소프트웨어(SW) 제조사와 이용 기업의 책임을 명확히 해야 한다는 지적이 나온다. 보안업계에 따르면 국내 정보보호 및 개인정보보호...]]></description>
-		</item>
-		<item>
-			<title>[테크차이나] 임상시험 계약까지 한 달…상하이 병원은 어디서 시간을 아꼈나</title>
-			<link>https://www.etnews.com/20261216000370</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261216000370</guid>
-			<category>오피니언</category>
-			<pubDate>Thu, 24 Dec 2026 05:00:00 +0900</pubDate>
-			<description><![CDATA[중국 상하이 동방병원(上海市&#19996;方&#21307;院)은 다국적 제약사 베링거인겔하임이 의뢰한 폐암 임상시험에서 전 세계 참여 기관 가운데 가장 먼저 환자를 등록했다. 28개국의 병원 약 200곳이 참여하는 연구였다. 지난해 9월 임상시험 신청 절차를 시작해 올해 1월 첫 참여자를 무작위로 배정하기까지 넉 달 반이 걸렸다. 그중 병원이 과제를 검토하고 윤리 심사를 거쳐 계약서에 서명하는 데 쓴 시간은 한 달 이내였다. 상하이시가 12월...]]></description>
-		</item>
-		<item>
-			<title>씨에스리, 경찰 특화 AI 에이전트 개발 성과로 과기정통부 장관 표창</title>
-			<link>https://www.etnews.com/20261223000487</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000487</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 19:32:14 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 전문기업 씨에스리가 경찰청과 공동 추진한 치안 특화 AI 에이전트 개발 성과를 인정받아 부총리 겸 과학기술정보통신부 장관 표창을 받았다. 씨에스리는 지난 18일 서울 마포구 누리꿈스퀘어에서 열린 '공공AX 및 AI민생 10대 프로젝트 성과공유회'에서 장관 표창을 수상했다고 밝혔다. 과학기술정보통신부와 정보통신산업진흥원(NIPA)이 주최한 이번 행사는 2026년 공공부문 AI 전환(AX) 사업의 주요 성과를 공유하기 위해 마련됐다...]]></description>
-		</item>
-		<item>
-			<title>위세아이텍, 에스컬레이터 AI 예지보전 국책과제 성공적 마무리</title>
-			<link>https://www.etnews.com/20261223000486</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000486</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 19:27:07 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)·데이터 플랫폼 전문기업 위세아이텍(대표 김다산·이제동)은 주관기관으로 수행한 '역주행 사고 방지를 위한 에스컬레이터 및 예지보전 시스템 개발' 국가 연구개발사업의 3차년도 공인 성능시험에서 평가 항목 5개 모두 목표치를 초과 달성했다고 23일 밝혔다. 이번 과제는 산업통상자원부와 한국산업기술기획평가원(KEIT)이 추진하는 기계장비산업기술개발사업이다. 2024년 4월부터 2026년 12월까지 33개월간 약 45억원 규모로 진행됐다...]]></description>
-		</item>
-		<item>
-			<title>제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것”</title>
-			<link>https://www.etnews.com/20261223000481</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000481</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 19:13:29 +0900</pubDate>
-			<description><![CDATA[고석태 제논 대표는 23일 서울 서초구 양재 엘타워에서 'AI 익스피리언스 데이'를 열고 기업 인공지능(AI) 시장의 3대 키워드로 멀티 에이전트, 퍼스널 에이전트, 에이전트 마켓플레이스를 제시했다. 고 대표는 AI 도입 여부가 아닌 AI를 활용해 어떤 성과를 창출하느냐가 기업 경쟁력을 좌우할 것으로 전망했다. 개별 업무에 AI 에이전트를 도입하는 것을 넘어 기업 데이터와 업무 시스템을 유기적으로 연결하고 조직 전반의 업무 방식을 재편해야 한다...]]></description>
-		</item>
-		<item>
-			<title>일레븐랩스, 회의 기록·음성 인식 AI 앱 &apos;일레븐AI&apos; 공개</title>
-			<link>https://www.etnews.com/20261223000480</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000480</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 19:12:24 +0900</pubDate>
-			<description><![CDATA[일레븐랩스는 회의 기록과 음성 인식 기능을 통합한 인공지능(AI) 데스크톱 앱 '일레븐AI'를 공개했다고 23일 밝혔다. 일레븐AI는 맥용 얼리 액세스 버전으로 출시됐다. 일레븐AI는 회의 내용을 AI 도구를 활용해 문서로 기록하도록 지원한다. 온라인·대면 회의 내용을 기록하고 회의록, 요약본, 업무 목록, 이메일 초안 등을 생성한다. 일레븐랩스의 음성 인식 모델 '스크라이브'를 적용했다. 화자를 구분해 음성을 인식하고 인물 이름이나 기업 내부...]]></description>
-		</item>
-		<item>
-			<title>인핸스 “AI 이용자 67%, 조직 AI 활용은 개인·동료 수준”</title>
-			<link>https://www.etnews.com/20261223000479</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261223000479</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 23 Dec 2026 19:11:58 +0900</pubDate>
-			<description><![CDATA[인핸스는 국내 기업의 인공지능(AI) 활용 실태를 담은 보고서 '기업 AI 현황'을 23일 발간했다. 국내 기업·기관 종사자 1035명을 설문 조사하고 AI 프로젝트 경험자 166명을 심층 조사했다. 전체 응답자의 85.6%는 매일 또는 거의 모든 업무에서 AI를 사용한다고 답했다. 이들 중 66.7%는 소속 조직의 AI 활용이 개인적 사용이나 동료 간 활용법 공유 수준에 머물러 있다고 응답했다. 부서의 표준 업무 절차나 업무 시스템을 통해 A...]]></description>
 		</item>
 	</channel>
 </rss>
