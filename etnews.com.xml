@@ -4,8 +4,42 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 24 Dec 2026 15:31:02 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 16:31:11 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[GEF 스타트업 이야기] 〈110〉현금영수증은 쉬운데, 기부금영수증은 왜 어려운가?</title>
+			<link>https://www.etnews.com/20261224000081</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000081</guid>
+			<category>오피니언</category>
+			<pubDate>Thu, 24 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[정부는 기부문화 활성화를 강조한다. 시민의 참여를 확대하려면 기부를 뒷받침하는 행정도 달라져야 한다. 그러나 전자기부금영수증 발급제도를 보면 행정의 디지털 전환은 여전히 현장의 요구를 충분히 따라가지 못하고 있다. 국세청은 기부금 관리의 투명성과 기부자의 편의를 높이기 위해 전자기부금영수증 제도를 도입했다. 2025년부터는 직전 사업연도에 받은 기부금의 영수증 발급 합계액이 3억 원을 초과하는 기부금단체에 전자발급 의무가 적용되고 있다. 가장...]]></description>
+		</item>
+		<item>
+			<title>[김장현의 테크와 사람] 〈116〉2027년은 AI 정보보안 인력 양성의 해로</title>
+			<link>https://www.etnews.com/20261222000075</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261222000075</guid>
+			<category>오피니언</category>
+			<pubDate>Thu, 24 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[2026년은 전 세계가 오랜 시간 쌓아 올린 디지털 신뢰가 송두리째 흔들린 한 해로 기록될 것이다. 철옹성이라 믿었던 금융과 공공 서비스가 국경을 가리지 않고 연달아 뚫렸다. 국내에서는 시중은행과 제2금융권은 물론, 금융권 보안을 책임지는 금융보안원까지 침해 사고를 피하지 못했다. 해외 상황은 더 심각했다. 10월 말 세계 최대 가상자산거래소 바이낸스에서는 가짜 채용 면접 등을 이용한 공격으로 약 63억달러가 빠져나가 역대 최대 규모의 탈취 사...]]></description>
+		</item>
+		<item>
+			<title>신성씨앤에스, 기업 AX 인프라 전략 제시…AI PC부터 서버·보안까지 총망라</title>
+			<link>https://www.etnews.com/20261224000164</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000164</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 15:09:34 +0900</pubDate>
+			<description><![CDATA[기업의 인공지능 전환(AX)이 본격화하면서 PC와 서버, 회의실, 보안을 아우르는 통합 IT 인프라 구축의 중요성이 커지고 있다. B2B IT 전문기업 신성씨앤에스(대표사)는 지난 17일 서울 콘래드 서울에서 고객사 IT·인프라 담당자를 대상으로 제12회 세미나 'AX Ready 2027: 실패 없는 AI 전환 인프라 전략'을 개최했다. 이번 행사는 기업들이 2027년 AI 전환을 추진하는 과정에서 필요한 IT 인프라 구축 방향과 장비별 도입...]]></description>
+		</item>
+		<item>
+			<title>HDC랩스, 독자적인 AI 홈 에이전트 모델로 공동주택 AX경쟁력 강화</title>
+			<link>https://www.etnews.com/20261224000163</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000163</guid>
+			<author>서희원</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 24 Dec 2026 15:08:44 +0900</pubDate>
+			<description><![CDATA[AX Solution 기업 HDC랩스(대표이사 이준형)가 입주민의 상황과 의도를 이해하고 필요한 서비스를 먼저 제안하는 AI 홈 에이전트(AI Home Agent)로 주거 분야 AX(AI 전환)에 앞장서고 있다. HDC랩스는 누적 37만여 세대의 스마트홈 공급 실적과 제조부터 시공·운영·유지보수까지 이어지는 원스톱 서비스 체계를 갖추고 있다. 축적된 홈네트워크 기술에 독자적인 AI 에이전트 기술을 적용해 지능형 홈 서비스 상용화에 속도를 내고...]]></description>
+		</item>
 		<item>
 			<title>[꿈을 향한 교육] 전자신문, 한양과학기술고 취업 준비 교육 실시</title>
 			<link>https://www.etnews.com/20261224000160</link>
@@ -58,42 +92,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 24 Dec 2026 12:13:12 +0900</pubDate>
 			<description><![CDATA[디사일로는 자사 연구진이 세계 최초의 완전동형암호(FHE) 국제표준 제정에 참여했다고 24일 밝혔다. 국제표준화기구(ISO)와 국제전기기술위원회(IEC)는 지난 14일 완전동형암호 국제표준 'ISO/IEC 28033-4:2026'을 공식 발간했다. 완전동형암호는 데이터를 복호화하지 않고 암호화한 상태에서 연산할 수 있는 기술이다. 개인정보나 기업 기밀 등 민감한 데이터를 외부에 노출하지 않고 AI 연산과 데이터 분석 등을 수행할 수 있다. 디사...]]></description>
-		</item>
-		<item>
-			<title>KISIA·KAMPA, 제조 특화 보안 솔루션 개발·실증 맞손</title>
-			<link>https://www.etnews.com/20261224000094</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000094</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 12:08:53 +0900</pubDate>
-			<description><![CDATA[한국정보보호산업협회(KISIA)와 한국자율제조플랫폼협회(KAMPA)가 제조 현장에 특화한 보안 솔루션 개발과 실증, 사업화에 나선다. KISIA는 KAMPA와 제조산업 보안 강화와 보안 솔루션 보급 확대를 위한 업무협약(MOU)을 체결했다고 24일 밝혔다. 양 기관은 인공지능(AI) 기반 자율제조 확산에 따른 사이버 위협에 대응하기 위해 제조산업 정보보안과 운영기술(OT) 보안 기술을 공동 개발한다. OT는 생산설비 등 물리적 장치를 감시·제어...]]></description>
-		</item>
-		<item>
-			<title>올트먼 오픈AI CEO “AI 지능 제한해야”…美 연방 감독기구 제안</title>
-			<link>https://www.etnews.com/20261224000076</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000076</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 11:24:15 +0900</pubDate>
-			<description><![CDATA[샘 올트먼 오픈AI 최고경영자(CEO)가 인간이 미래에 대한 통제권을 유지하려면 인공지능(AI) 지능 수준에 상한선을 설정해야 한다고 제언했다. AI가 일부 영역에서는 이미 인간의 지능을 뛰어넘었다며 미국 연방정부 차원에서 AI 기술·모델·서비스를 관리·감독할 AI 감독기관 신설을 제안했다. 올트먼 CEO는 23일(현지시간) 소셜서비스(SNS)에 “지금은 AI에 있어 시급한 시점. AI 모델은 이미 몇몇 중요한 측면에서 인간보다 똑똑해졌으며 이...]]></description>
-		</item>
-		<item>
-			<title>개인정보위, 델인터내셔널 과징금 6억 부과…개인정보 보호 소홀</title>
-			<link>https://www.etnews.com/20261224000075</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000075</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 11:14:55 +0900</pubDate>
-			<description><![CDATA[델인터내셔널이 개인정보 보호 법규 위반으로 과징금 6억3400만원을 부과 받았다. 개인정보보호위원회는 23일 제25회 전체회의를 열고 개인정보 보호 법규를 위반한 델인터내셔널에 과징금과 함께 공표명령 부과를 의결했다. 개인정보위가 델인터내셔널 개인정보 유출 신고에 따라 조사한 결과, 개인정보 보호법에 따른 안전조치 의무를 소홀히 한 사항을 확인했다. 2024년 2월경 신원 미상의 해커는 델인터내셔널이 운영하는 제품 보증·고객 업무를 지원하는 포...]]></description>
-		</item>
-		<item>
-			<title>[K-AWARDS] 한국디지털에이전시협회, DIGITAL EXCELLENCE AWARDS 2026 성료</title>
-			<link>https://www.etnews.com/20261224000069</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000069</guid>
-			<author>서희원</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 11:09:00 +0900</pubDate>
-			<description><![CDATA[한국디지털에이전시협회(회장 박버금)는 12월 22일 서울 강남구 포스코타워 역삼에서 '2026 K-AWARDS' 시상식을 개최했다. 협회가 주최·주관하고 과학기술정보통신부, 오산대학교, NICE정보통신이 후원했다. 2007년 시작해 올해 제18회를 맞은 K-AWARDS는 국내 디지털 산업의 경쟁력을 높이고 우수한 디지털 서비스를 발굴·시상하는 행사다. 웹사이트 구축과 디지털 콘텐츠 제작을 중심으로 출발해 인공지능(AI), 디지털 마케팅, 커머스...]]></description>
 		</item>
 	</channel>
 </rss>
