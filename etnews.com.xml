@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 25 Dec 2026 14:30:54 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 25 Dec 2026 17:30:55 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>추미애 경기도정 출범 6개월…42조원 예산 확정·첨단산업 기반 확충</title>
+			<link>https://www.etnews.com/20261225000059</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261225000059</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 25 Dec 2026 16:39:25 +0900</pubDate>
+			<description><![CDATA[민선 9기 경기도가 재정위기 속에서 첨단산업 육성과 광역교통망 확충에 나섰다. 25일 경기도에 따르면 지난 7월 추미애 지사 취임 이후 6개월간 지방세제 개편을 추진하고, 8개 시를 연결하는 반도체 산업벨트 조성 전략을 마련했다. 경기남부광역철도 등 29개 철도사업이 국가계획안에 반영됐으며, 내년도 본예산은 42조2562억원으로 확정됐다. 주거·돌봄·안전 분야에서도 인공지능(AI)을 활용한 행정서비스와 새로운 복지정책을 도입하는 등 도민 생활과...]]></description>
+		</item>
 		<item>
 			<title>美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다</title>
 			<link>https://www.etnews.com/20261225000046</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 24 Dec 2026 17:01:21 +0900</pubDate>
 			<description><![CDATA[코난테크놀로지는 인공지능(AI) 동시통역 솔루션 '링고엑스 컨퍼런스'를 국방·안보 행사에 잇달아 선보였다고 24일 밝혔다. '링고엑스 컨퍼런스'는 지난달 육군사관학교에서 열린 '2026 한일군사문화학회 학술대회'에서 한국어·일본어·영어 번역을 제공했다. 이어 지난 17일 육군사관학교 산학협력단이 주최한 '2026 화랑대 국방연구 포럼'에서는 발표와 토론을 한국어·영어로 실시간 통역해 현장 화면에 자막으로 제공했다. 두 행사는 일본의 국방개혁과...]]></description>
-		</item>
-		<item>
-			<title>[르포] AI가 &apos;풍덩&apos; 소리 감지하고 드론 출동…한강에 뜬 피지컬 AI 구조대</title>
-			<link>https://www.etnews.com/20261224000199</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000199</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 16:55:31 +0900</pubDate>
-			<description><![CDATA[사람의 무게로 구현된 더미(마네킹)가 반포대교 위에서 한강으로 떨어졌다. 수면에 물보라가 일자 교량에 설치된 인공지능(AI) 음향센서가 입수 소리를 감지했다. 곧이어 '익수자 발생'이라는 문자메시지가 관계자들의 휴대폰으로 전송됐다. 메시지에는 사고 발생 시각과 위치가 표시됐다. 동시에 반포대교 남단 드론 스테이션에서는 드론이 이륙했다. 사고 지점으로 날아간 드론은 카메라로 물에 떠 있는 더미 위치를 확인한 뒤 수면 가까이 하강해 구명튜브를 투하...]]></description>
 		</item>
 	</channel>
 </rss>
