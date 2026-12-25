@@ -4,8 +4,58 @@
 		<title>지디넷코리아</title>
 		<link>http://zdnet.co.kr/</link>
 		<description>지디넷코리아</description>
-		<lastBuildDate>Fri, 25 Dec 2026 19:33:39 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 25 Dec 2026 21:32:25 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란</title>
+			<link>https://zdnet.co.kr/view/?no=20261225205751</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261225205751</guid>
+			<author>손희연 기자</author>
+			<category>금융</category>
+			<category>네이버클라우드</category>
+			<category>nhn클라우드</category>
+			<category>해킹</category>
+			<category>정보유출</category>
+			<category>개인정보</category>
+			<category>IT 일반</category>
+			<pubDate>Fri, 25 Dec 2026 21:12:30 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<p>국내 주요 클라우드 서비스 사업자(CSP)인 네이버클라우드에서 침해사고가 발생하면서 금융권이 의존하는 CSP 건전성·안전성 평가 체계의 실효성이 논란이 되고 있다. </p>
+<p>사고는 공공기관용 영역에서 발생했지만, 금융회사의 수탁사 리스크 관리가 ‘서류상 분리’를 넘어 실제 관리·운영 계층 취약점까지 제때 포착할 수 있느냐가 쟁점이다.</p>
+<p>네이버클라우드는 지난 23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상 접근을 인지해 24일 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했다고 25일 보도됐다. 이번 사고로 일부 고객사 관리자 계정의 이메일 주소와 전화번호 일부가 유출된 것으로 파악됐다.</p>
+<img src="https://image.zdnet.co.kr/2026/04/06/94afac86a5f08d39f554f46e17ae67e2.jpg" alt="(사진=클립아트코리아)">
+<p>공공용 클라우드는 정부·공공기관만 이용하도록 일반 기업용·금융용 환경과 물리적으로 분리해 둔 전용 구역을 뜻하며, 쿠버네티스는 여러 서버에 나뉘어 돌아가는 프로그램(컨테이너)을 자동으로 켜고 끄고 장애 시 복구·확장해 주는 운영 소프트웨어이다. 즉,  NKS는 이를 고객사가 직접 다루지 않도록 네이버클라우드가 대신 관리해 주는 서비스를 의미한다.</p>
+<p>네이버클라우드는 “사고 인지 즉시 외부 접근을 차단하고 관리자 인증 수단을 파기하는 등 긴급 보안 조치를 완료했다”며 “정확한 사고 원인과 침해 경로, 정보 유출 규모 등은 관계 기관과 조사 중”이라고 밝혔다.</p>
+<p>이번 사고를 계기로 금융권이 적용받는 CSP 평가·보고 체계의 한계도 다시 논란이 되고 있다. 현행 전자금융감독규정 제14조의2(2026년 7월 15일 시행 기준)에 따르면 금융회사·전자금융업자는 클라우드 이용 시 ▲업무 중요도 평가 ▲CSP 건전성·안전성 평가 ▲업무연속성 계획 및 안전성 확보조치를 이행하고 정보보호위원회 심의·의결을 거쳐야 한다. 안전성 평가는 금융회사가 직접 수행하거나 침해사고대응기관(금융보안원)의 평가 결과를 활용할 수 있다.</p>
+<p>규정상 안전성 평가 기준에는 영역 간 네트워크 분리 운영 외에 ▲클라우드 포탈·콘솔·API 등 가상자원 관리 시스템 보호대책 ▲정보처리시스템 관리자 통제장치 ▲침해사고 발생 시 이용자 신속 통지 ▲보안감사 증적 보호 등이 담겨 있다.</p>
+<p>제14조의2제4항제4호는 안전성 평가 결과나 안전성 확보조치에 ‘중대한 변경사항’이 발생한 경우 3개월 이내 금융감독원장에게 보고하도록 규정한다. 제6항은 보고 서류가 누락되거나 안전성 확보조치가 충분하지 않다고 판단될 경우 금융감독원장이 개선·보완을 요구할 수 있도록 했다.</p>
+<p>문제는 평가와 보고가 ‘신규 계약·업무 변경 시점’과 ‘정기 인증 유지’ 중심으로 작동한다는 점이다. 국내외 클라우드 보안인증을 취득·유지하면 별표 2의2의 대체 항목 평가를 생략할 수 있는 구조여서, 비금융·공공 구역에서 발생한 사고라도 동일 CSP가 공통으로 쓰는 관리 도구·인증·컨테이너 운영 계층 취약점이라면 금융사가 선제적으로 영향도를 파악하기 어렵다.</p>
+<p>국산 CSP는 금융보안원 안전성 평가 대응과 물리적 금융 전용 존 운영을 강점으로 금융권 고객을 넓혀 왔다. 네이버클라우드 공식 고객사 사례에 따르면 한국은행·IBK기업은행·NH농협은행·신한은행·한화생명·동양생명·삼성생명·현대해상·흥국화재·롯데카드·삼성카드·미래에셋캐피탈 등이다.</p>
+<p>앞서 이달 6일 침해사고 사실을 공개하고 19일 수정 공지로 일부 고객사 개인정보 유출을 확인한 NHN클라우드 역시 다수 금융사에 서비스를 공급해 왔다. NHN클라우드 공식 뉴스룸과 브로슈어에 따르면 KB금융그룹(KB국민은행·KB증권·KB손해보험·KB국민카드·KB캐피탈·KB저축은행 등 계열사 전용 클라우드), 신한투자증권(차세대 ICT 시스템), 신한EZ손해보험(차세대 IT 시스템), 상상인저축은행, 수협 등이 대표 사례다. NHN클라우드 사고는 광주 리전에서 엔비디아(NVIDIA) GPU 드라이버 취약점을 악용해 여러 가상머신을 구동·관리하는 ‘하이퍼바이저’와 컨테이너 영역이 침해된 건으로, 두 회사 사고 간 기술적 연관성은 확인되지 않았다.</p>
+<p>다만 위에 언급된 금융사 고객 목록은 양사의 공식 레퍼런스이며, 이들 금융사가 이번 공공용 NKS 사고 등의 직접 피해 대상이라는 의미는 아니다. 국내 주요 사업자 두 곳에서 한 달 새 연달아 컨테이너 기반 환경의 침해사고가 확인된 만큼, KISA 조사 결과에 따라 금융당국과 금융보안원이 ‘금융 존 밖의 사고’까지 CSP 수시 점검과 보고 대상으로 확대할지 여부가 관건으로 남았다.</p>]]></description>
+		</item>
+		<item>
+			<title>네이버클라우드, 일부 고객사 관리자 연락처 유출…전 고객 긴급 보안 조치</title>
+			<link>https://zdnet.co.kr/view/?no=20261225210458</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261225210458</guid>
+			<author>남혁우 기자</author>
+			<category>네이버클라우드</category>
+			<category>유출</category>
+			<category>해킹</category>
+			<category>사이버위협</category>
+			<category>쿠버네티스</category>
+			<category>컴퓨팅</category>
+			<pubDate>Fri, 25 Dec 2026 21:12:23 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<p>네이버클라우드의 공공기관용 클라우드 서비스에서 외부 공격으로 고객사 관리자 연락처가 유출됐다. </p>
+<p><span style="letter-spacing: 0.8px;">이에 네이버클라우드는 </span><span style="letter-spacing: 0.8px;">민간·금융을 포함한 전체 클라우드 고객을 대상으로 긴급 보안 조치에 나섰다.</span></p>
+<p>25일 네이버클라우드는 지난 22일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상적인 접근 시도를 포착해 개인정보보호위원회와 한국인터넷진흥원(KISA) 등에 신고했다고 밝혔다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/25/564ffcf8af5bdadf86521cbd9e270351.png" alt="네이버클라우드">
+<p>쿠버네티스는 애플리케이션과 실행 환경을 하나로 묶은 패키지인 컨테이너를 여러 서버에 배포하고 관리하는 오픈소스 기술이다. NKS는 네이버클라우드가 고객사를 대신해 쿠버네티스 운영과 관리를 맡는 서비스다.</p>
+<p>이번에 유출된 정보는 일부 고객사가 NKS 환경을 구성할 때 관리자 계정에 등록한 이메일 주소와 전화번호다. 해당 공공기관이 운영하는 서비스의 일반 이용자에게는 피해가 없었다고 회사 측은 설명했다.</p>
+<p>네이버클라우드는 이날 전체 클라우드 고객을 대상으로 계정 보호를 위한 추가 보안 조치를 공지했다.</p>
+<p>우선 클라우드 자원에 일정 시간 접근할 수 있도록 발급한 임시 인증 키를 모두 비활성화하고 재발급을 안내했다. 외부 프로그램을 통한 접근 키 발급과 하위 계정 생성·수정, 비밀번호 재설정도 일시적으로 제한했다.</p>
+<p>다만 웹 관리 화면에서는 해당 기능을 계속 이용할 수 있다. 기존 일반 접근 키도 별도 보안 조치 대상이 아니면 그대로 사용할 수 있다.</p>
+<p>네이버클라우드 관계자는 "사고 인지 즉시 외부 접근을 차단하고 관리자 인증 수단을 파기하는 등 긴급 보안 조치를 완료했다"며 "정확한 사고 원인과 침해 경로, 정보 유출 규모 등은 관계 기관과 조사 중"이라고 말했다.</p>]]></description>
+		</item>
 		<item>
 			<title>&quot;사람 상담원 연결해 주세요&quot;…美 캘리포니아, AI 고객센터에 제동</title>
 			<link>https://zdnet.co.kr/view/?no=20261225143351</link>
@@ -834,47 +884,6 @@
 <p>미트박스는 지난 4월 일부 회원을 대상으로 해당 서비스를 시범 운영한 바 있다. 이번 공개 베타 서비스를 통해 비로그인 고객에게도 상품 검색과 추천, 시세 확인, 영수증 비교 등 일부 기능을 제공한다.</p>
 <p>향후 고객 의견을 반영해 메뉴 기획과 매장 운영 지원 등으로 서비스 범위를 확대하고 음성인식 기술 도입도 검토할 계획이다.</p>
 <p>이재성 미트박스 AX플랫폼 그룹장은 “미트박스가 10년 이상 축적해온 상품과 시세 정보들을 대화로 연결해 고객의 구매 과정을 한층 편리하게 만들 것”이라고 말했다.</p>]]></description>
-		</item>
-		<item>
-			<title>리디, 하루 거래액 59억원 역대 최대…팬덤 소비 효과</title>
-			<link>https://zdnet.co.kr/view/?no=20261224170017</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261224170017</guid>
-			<author>안희정 기자</author>
-			<category>IP</category>
-			<category>리디</category>
-			<category>독점</category>
-			<category>인터넷</category>
-			<pubDate>Thu, 24 Dec 2026 17:00:17 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<p><span style="letter-spacing: 0.8px;">리디가 인기 지식재산권(IP)과 독점 콘텐츠를 앞세워 하루 거래액 최고 기록을 새로 썼다. 애니메이션 흥행이 원작 만화 구매로 이어지고 특정 작가의 작품을 연이어 소비하는 팬덤이 형성되면서 거래액 증가를 이끌었다.</span></p>
-<p>리디는 지난 18일 하루 거래액이 약 59억원으로 서비스 시작 이후 최대치를 기록했다고 24일 밝혔다.</p>
-<p>리디는 올해 글로벌 인기 IP와 유명 작가의 독점 작품을 확보하는 데 주력했다. 좋아하는 작품을 소장하거나 한꺼번에 몰아보는 독자들의 소비 성향에 맞춰 프로모션도 확대했다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/24/78fc477e5410438035c34086863be8bb.png" alt="리디, 일 거래액 최고치 경신…내실경영 효과 확대">
-<p>지난 5월에는 '만화는 리디' 캠페인을 진행해 만화 부문 월간 매출 최고 기록을 세웠다.</p>
-<p>콘텐츠 간 연계 효과도 나타났다. '황천의 츠가이', '고깔모자의 아틀리에' 등 애니메이션이 인기를 끌면서 원작 만화 판매량도 늘었다.</p>
-<p>판타지 독점작에서는 같은 작가의 다른 작품까지 구매한 독자 비중이 약 45%에 달했다.</p>
-<p>수익성도 개선됐다. 리디는 지난 8월 월간 기준 손익분기점(BEP)을 달성했다.</p>
-<p>리디 관계자는 “올해 차별화된 IP 경쟁력을 바탕으로 팬들이 좋아하는 작품을 더욱 깊이 즐길 수 있는 환경을 만드는 데 집중했다”며 “앞으로도 IP의 가치를 극대화해 지속 가능한 성장을 이어갈 것”이라고 말했다.</p>]]></description>
-		</item>
-		<item>
-			<title>배정효 ESS산업진흥회장 &quot;ESS 연계 재생에너지 입찰제 시행돼야&quot;</title>
-			<link>https://zdnet.co.kr/view/?no=20261224163716</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261224163716</guid>
-			<author>김윤희 기자</author>
-			<category>ESS</category>
-			<category>재생에너지</category>
-			<category>AI</category>
-			<category>VPP.</category>
-			<category>ESS산업진흥회</category>
-			<category>IT 일반</category>
-			<pubDate>Thu, 24 Dec 2026 16:57:22 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<p>배정효 ESS산업진흥회장이 ESS 연계 재생에너지 입찰제 시행이 늦어지고 있다며, 조속한 시행을 촉구했다. </p>
-<p>배 회장은 24일 신년사에서 "<span style="letter-spacing: 0.8px;">현재 국내에는 </span><span style="letter-spacing: 0.8px;">40GW의 재생에너지가 운영되고 있는데, 2030년까지 단 4년 동안 신규</span><span style="letter-spacing: 0.8px;"> 60GW의 재생에너지 설치를 목표로 하고 </span><span style="letter-spacing: 0.8px;">있다"며 "</span><span style="letter-spacing: 0.8px;">2040년까지 석탄과 가스 발전량 3분의 2</span><span style="letter-spacing: 0.8px;">를 줄여야 하기 때문"이라고 언급했다.</span></p>
-<p><span style="letter-spacing: 0.8px;">이어 "줄어드는 발전량을 대체하기 위해서 재</span><span style="letter-spacing: 0.8px;">생에너지를 비롯한 무탄소 발전원을 대폭 확보해야 한다"며 "</span><span style="letter-spacing: 0.8px;">그 </span><span style="letter-spacing: 0.8px;">중에서도 설치 기간이 수개월밖에 되지 않는 태양광 발전을 집중적으로 보</span><span style="letter-spacing: 0.8px;">급하게 될 것"이라고 전망했다.</span></p>
-<img src="https://image.zdnet.co.kr/2026/12/24/9549517da0b876c43a96983e63c93260.jpg" alt="배정효 ESS산업진흥회장">
-<p><span style="letter-spacing: 0.8px;">이에 </span><span style="letter-spacing: 0.8px;">따라 전국적으로 ‘햇빛 소득 마을’이 선도적인 역할을 하고, 대규모 풍력단지</span><span style="letter-spacing: 0.8px;">에 비해 상대적으로 작은 ‘바람 소득 마을’도 </span><span style="letter-spacing: 0.8px;">대폭적인 보급이 이뤄질 </span><span style="letter-spacing: 0.8px;">것으로 예상했다.</span></p>
-<p><span style="letter-spacing: 0.8px;">배 회장은 "재생에너지의 간헐성은 그동안 경험하지 못한 정도로 </span><span style="letter-spacing: 0.8px;">증폭될 수밖에 없다"며 </span><span style="letter-spacing: 0.8px;">다행히 ESS가 화재 위험성에서 벗어났고, 간헐성과 </span><span style="letter-spacing: 0.8px;">신규 전력 선로의 부족을 AI 기반 가상발전소(VPP) 기술을 이용한 ESS의 실시간 최적 </span><span style="letter-spacing: 0.8px;">운영으로 해결하게 됐다"고 평가했다.</span></p>
-<p><span style="letter-spacing: 0.8px;">그러나 ESS를 연계한 재생에너지 입찰제가 당초에 정부가 예고한 시행 </span><span style="letter-spacing: 0.8px;">일정보다 늦어지고 있어 투자에 전념한 ESS 업계에 부담이 되고 있</span><span style="letter-spacing: 0.8px;">다고 강조했다.</span></p>
-<p>배 회장은 "정부가 조속한 시행을 통해 재생에너지 100GW, ESS 300GWh의 시대를 <span style="letter-spacing: 0.8px;">맞이하고, 축적된 AI 기반 VPP 기술로 해외 ESS 시장을 석권하는 K-ESS</span><span style="letter-spacing: 0.8px;">의 면모를 보여줄 수 있기를 고대한다"고 밝혔다.</span></p>]]></description>
 		</item>
 	</channel>
 </rss>
