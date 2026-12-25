@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 25 Dec 2026 11:30:53 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 25 Dec 2026 14:30:54 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다</title>
+			<link>https://www.etnews.com/20261225000046</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261225000046</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 25 Dec 2026 13:40:51 +0900</pubDate>
+			<description><![CDATA[미국 전쟁부(국방부)가 민간기업에 군사 사이버 작전을 발주하는 새로운 조달체계 도입을 추진한다. 군에 보안 기술과 전문인력을 공급하던 민간기업의 역할을 적대 세력의 사이버 활동을 무력화하는 공세적 작전 수행까지 확대한다. 미 전쟁부는 24일(현지시간) 이 같은 내용을 담은 '2026 사이버 전략' 비기밀 요약본을 공개했다. 이는 2023년 9월 이후 약 3년 만의 전략 개편이다. 핵심은 민간기업으로부터 특정 사이버 작전의 성과를 구매하는 '서비...]]></description>
+		</item>
 		<item>
 			<title>“아마존 CEO, 오픈AI 비판 영화 &apos;아티피셜&apos; 배급포기 지시”</title>
 			<link>https://www.etnews.com/20261225000026</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 24 Dec 2026 16:55:31 +0900</pubDate>
 			<description><![CDATA[사람의 무게로 구현된 더미(마네킹)가 반포대교 위에서 한강으로 떨어졌다. 수면에 물보라가 일자 교량에 설치된 인공지능(AI) 음향센서가 입수 소리를 감지했다. 곧이어 '익수자 발생'이라는 문자메시지가 관계자들의 휴대폰으로 전송됐다. 메시지에는 사고 발생 시각과 위치가 표시됐다. 동시에 반포대교 남단 드론 스테이션에서는 드론이 이륙했다. 사고 지점으로 날아간 드론은 카메라로 물에 떠 있는 더미 위치를 확인한 뒤 수면 가까이 하강해 구명튜브를 투하...]]></description>
-		</item>
-		<item>
-			<title>숭실대 박찬준 교수, AI 최우수 국제학술대회 3곳에 논문 4편 채택</title>
-			<link>https://www.etnews.com/20261224000195</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000195</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 16:40:49 +0900</pubDate>
-			<description><![CDATA[숭실대학교 소프트웨어학부 박찬준 교수의 논문 4편이 인공지능(AI) 분야 최우수 국제학술대회 3곳에 채택됐다. 숭실대학교(총장 이윤재)는 박찬준 교수의 연구 논문이 국제표현학습학회(ICLR 2027) 1편, 국제인공지능학회(AAAI 2027) 1편, 국제웹검색데이터마이닝학회(WSDM 2027) 2편 등 총 4편 채택됐다고 밝혔다. 세 학술대회는 한국정보과학회(KIISE)의 국제학술대회 평가에서 최우수인 S등급을 받은 곳으로, 각각 머신러닝·딥러...]]></description>
 		</item>
 	</channel>
 </rss>
