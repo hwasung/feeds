@@ -4,8 +4,44 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 25 Dec 2026 17:30:55 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 26 Dec 2026 08:32:31 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[AI 선정 2026 해외 10대 뉴스] &apos;미중 패권 경쟁&apos; 부터 &apos;앤트로픽 역대급 IPO&apos;까지</title>
+			<link>https://www.etnews.com/20261225000158</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261225000158</guid>
+			<author>김지선</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
+			<description><![CDATA[〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 해외 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 세계적으로 AI가 기술 경쟁에서 자본시장·안보·지정학의 핵심 변수로 올라선 해였다고 평가했다. 2027년은 AI가 시장에서 성과로 검증받는 해가 될 가능성이 클 것으로 내다봤다. ◆미국·이스라엘의 이란 공격과 중동 전쟁 확산(챗GPT·제미나이·클로드)...]]></description>
+		</item>
+		<item>
+			<title>[ET톡]출연연 지방 이전, 연구 차질 없어야</title>
+			<link>https://www.etnews.com/20261224000008</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000008</guid>
+			<author>김영준</author>
+			<category>오피니언</category>
+			<pubDate>Sat, 26 Dec 2026 07:01:00 +0900</pubDate>
+			<description><![CDATA[“여러 현실적인 어려움이 닥쳐올 것이다.” 지난 23일 정부가 '제2차 공공기관 지방 이전 계획'을 발표한 가운데, 대상이 된 한 과학기술 정부출연연구기관(출연연) 인사가 조심스럽게 꺼낸 서두다. 출연연의 경우 서울·수도권에 위치한 한국과학기술연구원(KIST)과 산하 국가녹색기술연구소, 한국건설기술연구원, 한국철도기술연구원 등의 지방 이전이 결정됐다. 여타 과학기술 기관 이전도 함께 결정됐다. 연락이 닿은 이전 대상 출연연 인사들은 정부 결정에...]]></description>
+		</item>
+		<item>
+			<title>네이버클라우드 해킹 피해…공공기관 관리자 이메일·전화번호 유출</title>
+			<link>https://www.etnews.com/20261226000001</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261226000001</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 26 Dec 2026 00:06:55 +0900</pubDate>
+			<description><![CDATA[네이버클라우드가 운영하는 공공기관용 클라우드 서비스가 해킹 공격을 받아 일부 고객사 관리자의 이메일 주소와 전화번호가 유출됐다. 25일 네이버클라우드에 따르면 회사는 지난 23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상적인 접근 시도를 포착해 개인정보보호위원회와 한국인터넷진흥원(KISA) 등에 신고했다. 쿠버네티스는 애플리케이션과 실행 환경을 하나로 묶은 '컨테이너'를 여러 서버에 배포·관리하는 오픈소스...]]></description>
+		</item>
+		<item>
+			<title>휴가 없는 AI 해커에…호주, 연말연시 정부 온라인서비스 중단</title>
+			<link>https://www.etnews.com/20261225000143</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261225000143</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 25 Dec 2026 21:05:53 +0900</pubDate>
+			<description><![CDATA[호주 정부가 연말연시 보안 인력 공백을 노린 사이버공격에 대비해 일부 온라인 행정서비스 운영을 중단했다. 인공지능(AI)을 활용한 해킹으로 사이버 위협이 커지자 국민 불편을 감수하고 선제적으로 공격 대상 자체를 줄이기로 했다. 25일 호주 정부와 외신 등을 종합하면 호주 재무부와 고용노사관계부, 증권투자위원회(ASIC), 국세청 등은 지난 23일부터 순차적으로 일부 온라인 서비스 운영을 중단했다. 연말연시 연휴가 끝나는 내년 1월 4일 서비스를...]]></description>
+		</item>
 		<item>
 			<title>추미애 경기도정 출범 6개월…42조원 예산 확정·첨단산업 기반 확충</title>
 			<link>https://www.etnews.com/20261225000059</link>
@@ -59,42 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
 			<description><![CDATA[〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 국내 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해 AI가 기술적 가능성을 넘어 국가 경제와 산업 경쟁력을 좌우하는 핵심 변수로 자리 잡았고, 다가오는 2027년은 AI를 실제 산업 생산성과 새로운 시장으로 연결하는 해가 될 가능성이 크다고 분석했다. ◆반도체 수출 사상 첫 전체 과반 돌파, '연간 수출...]]></description>
-		</item>
-		<item>
-			<title>AI·문화예술 융합 &apos;AI콘 서울&apos; 31일 개최…42 소사이어티 출범</title>
-			<link>https://www.etnews.com/20261224000220</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000220</guid>
-			<author>박종진</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 18:21:35 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)과 패션·영화·미술·공연 등 문화예술 분야를 융합한 전시와 공연이 서울 도심에서 열린다. 세계 각국 AI 예술가와 창작자가 교류하고 공동 창작과 사업 협력 기회를 모색하는 글로벌 협의체도 출범한다. 글로벌 인플루언서 박람회 '2026 서울콘'의 AI 특화 프로그램 'AI콘 서울'이 31일 오전 11시 30분부터 오후 3시까지 서울 동대문디자인플라자(DDP) 컨퍼런스홀에서 열린다. 올해 행사 주제는 '42 소사이어티·AI를 넘어 인...]]></description>
-		</item>
-		<item>
-			<title>동국대 법무대학원, 디지털자산·딥페이크 예방 최고위과정 3기 42명 수료</title>
-			<link>https://www.etnews.com/20261224000206</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000206</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 17:08:15 +0900</pubDate>
-			<description><![CDATA[동국대 법무대학원(원장 임규철)이 디지털자산과 인공지능(AI) 딥페이크 예방 분야의 전문 인재 양성에 속도를 내고 있다. 동국대 법무대학원은 지난 23일 법무대학원 2층 대강의실에서 '디지털자산·딥페이크 예방 법무정책 최고위과정' 제3기 수료식을 개최하고 42명의 수료생을 배출했다고 밝혔다. 이번 3기 원우들은 지난 10월 24일 개강 이후 총 45시간의 교육과정을 이수했다. 1기 21명, 2기 40명을 포함하면 전체 수료생은 103명으로 늘었...]]></description>
-		</item>
-		<item>
-			<title>한국디지털자산학회, 학술지 &apos;디지털자산연구&apos; 창간…AI시대 디지털자산 미래 모색</title>
-			<link>https://www.etnews.com/20261224000204</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000204</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 17:03:14 +0900</pubDate>
-			<description><![CDATA[한국디지털자산학회(회장 권세준)가 디지털자산 분야 전문 학술지인 '디지털자산연구(Journal of Digital Assets)'를 창간하고 인공지능(AI) 시대 디지털자산의 미래와 제도적 발전 방향을 모색했다. 한국디지털자산학회는 23일 동국대 법학관 대강의실에서 학술지 창간을 기념해 'AI시대 디지털자산의 미래와 전망:제도화의 쟁점과 신뢰 기반 구축을 위한 법·정책적 과제'를 주제로 2026년 제2회 학술세미나를 개최했다. 동국대 비교법문화...]]></description>
-		</item>
-		<item>
-			<title>코난테크놀로지, AI 동시통역 &apos;링고엑스&apos; 국방·안보 분야로 확대</title>
-			<link>https://www.etnews.com/20261224000202</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000202</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 24 Dec 2026 17:01:21 +0900</pubDate>
-			<description><![CDATA[코난테크놀로지는 인공지능(AI) 동시통역 솔루션 '링고엑스 컨퍼런스'를 국방·안보 행사에 잇달아 선보였다고 24일 밝혔다. '링고엑스 컨퍼런스'는 지난달 육군사관학교에서 열린 '2026 한일군사문화학회 학술대회'에서 한국어·일본어·영어 번역을 제공했다. 이어 지난 17일 육군사관학교 산학협력단이 주최한 '2026 화랑대 국방연구 포럼'에서는 발표와 토론을 한국어·영어로 실시간 통역해 현장 화면에 자막으로 제공했다. 두 행사는 일본의 국방개혁과...]]></description>
 		</item>
 	</channel>
 </rss>
