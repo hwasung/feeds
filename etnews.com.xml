@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 26 Dec 2026 17:30:57 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 26 Dec 2026 20:30:55 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>데이터도 품질이 경쟁력…수원시, &apos;공공데이터 품질관리&apos; 행안부 장관상</title>
+			<link>https://www.etnews.com/20261226000053</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261226000053</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 26 Dec 2026 17:45:42 +0900</pubDate>
+			<description><![CDATA[경기 수원특례시가 공공데이터 품질관리 우수기관으로 선정돼 행정안전부 장관상을 받았다. 26일 수원시에 따르면 시는 행정안전부가 중앙행정기관과 지방자치단체, 공공기관 등 696개 기관을 대상으로 실시한 '2026년 공공데이터 제공 실태평가'의 품질관리 수준 진단 부문에서 우수기관으로 선정됐다. 공공데이터 품질관리 수준 진단은 공공기관이 보유한 데이터의 정확성과 신뢰성을 확보하기 위해 기관별 관리체계와 개선 활동 등을 종합적으로 평가하는 제도다....]]></description>
+		</item>
 		<item>
 			<title>北 해커, 제미나이·챗GPT 등 美 AI로 암호화폐 탈취</title>
 			<link>https://www.etnews.com/20261226000043</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 25 Dec 2026 13:40:51 +0900</pubDate>
 			<description><![CDATA[미국 전쟁부(국방부)가 민간기업에 군사 사이버 작전을 발주하는 새로운 조달체계 도입을 추진한다. 군에 보안 기술과 전문인력을 공급하던 민간기업의 역할을 적대 세력의 사이버 활동을 무력화하는 공세적 작전 수행까지 확대한다. 미 전쟁부는 24일(현지시간) 이 같은 내용을 담은 '2026 사이버 전략' 비기밀 요약본을 공개했다. 이는 2023년 9월 이후 약 3년 만의 전략 개편이다. 핵심은 민간기업으로부터 특정 사이버 작전의 성과를 구매하는 '서비...]]></description>
-		</item>
-		<item>
-			<title>“아마존 CEO, 오픈AI 비판 영화 &apos;아티피셜&apos; 배급포기 지시”</title>
-			<link>https://www.etnews.com/20261225000026</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261225000026</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 25 Dec 2026 10:40:38 +0900</pubDate>
-			<description><![CDATA[샘 올트먼 오픈AI 최고경영자(CEO)를 신랄하게 묘사한 영화 '아티피셜'을 두고 제작사 아마존이 이례적으로 배급을 포기하게 된 데는 최고경영자(CEO)의 지시가 있었던 것으로 드러났다. 24일(현지시간) 미국 일간 월스트리트저널(WSJ)에 따르면 앤디 재시 아마존 CEO는 '아티피셜'을 관람한 뒤 직접 마이크 홉킨스 아마존 MGM 스튜디오 총괄에게 배급 포기를 지시했다. 이후 홉킨스 총괄은 올해 6월 제작진에 새로운 배급사를 찾을 것을 통보했...]]></description>
 		</item>
 	</channel>
 </rss>
