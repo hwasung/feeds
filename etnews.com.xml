@@ -4,16 +4,34 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sun, 27 Dec 2026 17:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Sun, 27 Dec 2026 20:30:53 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>[사설] AIDC 냉각설비 주도권 확보해야</title>
-			<link>https://www.etnews.com/20261227000078</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261227000078</guid>
-			<author>이진호</author>
-			<category>오피니언</category>
+			<title>오세훈 “대법원장 탄핵에 대통령 침묵은 무책임…국민에 답해야”</title>
+			<link>https://www.etnews.com/20261227000139</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261227000139</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sun, 27 Dec 2026 17:25:03 +0900</pubDate>
+			<description><![CDATA[오세훈 서울시장은 27일 조희대 대법원장 탄핵을 둘러싸고 논란이 지속되는데도 이재명 대통령이 해당 이슈에 침묵하고 있다고 비판했다. 오 시장은 이날 오후 서울 광화문광장에서 '국민 무시 마라'가 적힌 피켓을 들고 1인 시위를 진행했다. 오 시장은 “대통령의 침묵은 무책임”이라며 “국민들이 헌법정신을 이야기하는데 대통령은 말 한마디 없다”고 밝혔다. 이어 “이 일이 대통령의 범죄행위와 재판과 관련이 있다는 사실을 온 국민이 알고 있다”며 “그래서...]]></description>
+		</item>
+		<item>
+			<title>&apos;모두의 AI&apos; 서비스 개선 속도…답변 정확도 높이고 KTX 예매 지원</title>
+			<link>https://www.etnews.com/20261227000134</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261227000134</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sun, 27 Dec 2026 17:03:27 +0900</pubDate>
+			<description><![CDATA[전 국민 인공지능(AI) 서비스 '모두의 AI'가 출시 2주 만에 서비스 개선에 속도를 내고 있다. SK텔레콤·카카오·KT 등 3개 컨소시엄은 이용자 의견을 반영해 AI 답변의 정확도를 높이고 전화 대행과 대중교통 길찾기, 열차 예매 등 생활 밀착형 기능을 강화한다. 28일 과학기술정보통신부는 모두의 AI(모두아이) 출시 이후 3개 컨소시엄은 이용자가 제기한 불편 사항을 반영해 서비스를 개선하고 있다. 우선 질문의 맥락을 제대로 파악하지 못하거...]]></description>
+		</item>
+		<item>
+			<title>中가전, 韓 데이터센터 냉각시장 침투</title>
+			<link>https://www.etnews.com/20261224000111</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261224000111</guid>
+			<author>이호길</author>
+			<category>AI·SW·보안</category>
 			<pubDate>Sun, 27 Dec 2026 17:00:00 +0900</pubDate>
-			<description><![CDATA[중국 가전기업 마이디어가 한국철도공사(코레일)가 구축 중인 국가철도 IT센터의 핵심 냉각설비인 칠러(냉동기)를 수주했다고 한다. 중국 기업의 우리 공기관 운용 데이터센터 냉각기 첫 채택 사례란 점에서 결코 가볍게 넘길 사안이 아니다. 이제는 고도의 안정성과 신뢰성이 생명인 고부가가치 기업-공기관(B2G) 거래 시장까지 중국이 깊숙이 파고들었음을 의미한다. 주목해야 할 대목은 이번 수주가 노후 설비를 단순히 대·개체하는 수준이 아니라는 점이다....]]></description>
+			<description><![CDATA[중국 가전 기업 마이디어가 국내 철도 데이터센터에 냉각 설비를 공급한다. 중국 기업이 TV와 로봇청소기 등 가전을 넘어 한국 데이터센터 냉각 시장까지 진입한다. 마이디어는 국내 철도 데이터센터에 설치되는 냉각 설비 수주에 성공했다. 데이터센터 용도로는 중국의 첫 공급 사례로 알려졌다. 마이디어는 반기보고서를 통해 “한국 국가철도 IT센터 데이터센터 사업에서 고효율 자기부상 원심식 냉동기(칠러) 솔루션으로 고밀도 전산실 방열 문제를 해결, 핵심...]]></description>
 		</item>
 		<item>
 			<title>[전화성의 기술창업 Targeting] 〈422〉 [AC협회장 주간록132] 막이 내린 뒤 무엇이 남는가</title>
@@ -24,13 +42,30 @@
 			<description><![CDATA[뮤지컬 마지막 공연이 끝났다. 관객이 떠나고 배우가 분장을 지우면 무대 철거가 시작된다. 이때 제작사 자산으로 무엇이 남을까. 대본과 악보, 다시 공연할 수 있는 권리, 함께 호흡을 맞춘 제작진 경험이 남는다. 그렇다면 수개월에 걸쳐 공들여 만든 무대는 얼마나 남을까. 창업기획자(AC)가 투자 대상을 찾을 때 자주 활용하는 방법이 산업 밸류체인 분석이다. 원재료가 제품이 돼 최종 소비자에게 전달되기까지 어느 단계에서 부가가치가 만들어지고 누가...]]></description>
 		</item>
 		<item>
-			<title>中가전, 韓 데이터센터 냉각시장 침투</title>
-			<link>https://www.etnews.com/20261224000111</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261224000111</guid>
-			<author>이호길</author>
+			<title>[사설] AIDC 냉각설비 주도권 확보해야</title>
+			<link>https://www.etnews.com/20261227000078</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261227000078</guid>
+			<author>이진호</author>
+			<category>오피니언</category>
+			<pubDate>Sun, 27 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[중국 가전기업 마이디어가 한국철도공사(코레일)가 구축 중인 국가철도 IT센터의 핵심 냉각설비인 칠러(냉동기)를 수주했다고 한다. 중국 기업의 우리 공기관 운용 데이터센터 냉각기 첫 채택 사례란 점에서 결코 가볍게 넘길 사안이 아니다. 이제는 고도의 안정성과 신뢰성이 생명인 고부가가치 기업-공기관(B2G) 거래 시장까지 중국이 깊숙이 파고들었음을 의미한다. 주목해야 할 대목은 이번 수주가 노후 설비를 단순히 대·개체하는 수준이 아니라는 점이다....]]></description>
+		</item>
+		<item>
+			<title>전 세계 AI 해킹 에이전트 &apos;8000개&apos; 육박…한국 내 IP는 7번째로 많아</title>
+			<link>https://www.etnews.com/20261227000054</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261227000054</guid>
+			<author>박진형</author>
 			<category>AI·SW·보안</category>
+			<pubDate>Sun, 27 Dec 2026 16:45:00 +0900</pubDate>
+			<description><![CDATA[크리스마스 휴일을 포함해 최근 일주일 사이 국내외에서 8000개에 가까운 인공지능(AI) 해킹 에이전트가 활동한 것으로 나타났다. 해킹 조직의 AI 활용 확대로 에이전트 수는 더욱 가파르게 증가해 전 세계에서 사이버 위협을 키울 것으로 전망된다. 27일 공격형 인공지능(AI) 에이전트 추적 플랫폼 오펜시브에이전시에 따르면 지난 20일부터 26일까지 AI 해킹 에이전트가 가동된 인터넷주소(IP) 7650개가 포착됐다. 국가·지역별로는 미국이 19...]]></description>
+		</item>
+		<item>
+			<title>[ET시론]산업안보 시대, 정부 원팀 전략 시급</title>
+			<link>https://www.etnews.com/20261227000030</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261227000030</guid>
+			<category>오피니언</category>
 			<pubDate>Sun, 27 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[중국 가전 기업 마이디어가 국내 철도 데이터센터에 냉각 설비를 공급한다. 중국 기업이 TV와 로봇청소기 등 가전을 넘어 한국 데이터센터 냉각 시장까지 진입한다. 마이디어는 국내 철도 데이터센터에 설치되는 냉각 설비 수주에 성공했다. 데이터센터 용도로는 중국의 첫 공급 사례로 알려졌다. 마이디어는 반기보고서를 통해 “한국 국가철도 IT센터 데이터센터 사업에서 고효율 자기부상 원심식 냉동기(칠러) 솔루션으로 고밀도 전산실 방열 문제를 해결, 핵심...]]></description>
+			<description><![CDATA[미국 마이애미에서 열린 2026 G20 정상회의는 글로벌 정책 의제의 무게추가 어디로 이동했는지를 선명하게 보여줬다. 기존의 포괄적 기후·개발 논의 대신 규제 완화, 에너지 풍요, 초지능(SI) 기술 혁신이라는 '경제 본연의 임무'가 전면에 섰다. 다자주의 규범이 약화하는 틈을 타 미국은 자국 제조업 부흥과 우방국 중심의 공급망 재편을 새 규칙으로 못 박았고, 중국은 무역 휴전 연장과 기술 배제 차단에 총력을 기울였다. 산업안보의 갈림길에 선...]]></description>
 		</item>
 		<item>
 			<title>[정유신의 핀테크스토리]비트코인을 위협하는 기술, 비트코인을 진화시키나</title>
@@ -49,14 +84,6 @@
 			<description><![CDATA['유럽연합(EU) 포장 및 포장폐기물 규정(PPWR)'이 시행되면서 포장재의 규제 적합성이 EU 시장 진입의 중요한 조건이 됐다. 그 가운데 기업의 대응 역량이 가장 크게 드러날 분야가 재생원료다. PPWR은 2030년(관련 이행법령 발효 3년 후가 더 늦으면 그 시점)부터 플라스틱 포장에 재생원료 최소 함량을 요구한다. 식품접촉용 페트(PET) 포장과 일회용 플라스틱 음료병은 제조시설별 연평균 30%, 음료병은 2040년 65%다. 재활용성...]]></description>
 		</item>
 		<item>
-			<title>[ET시론]산업안보 시대, 정부 원팀 전략 시급</title>
-			<link>https://www.etnews.com/20261227000030</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261227000030</guid>
-			<category>오피니언</category>
-			<pubDate>Sun, 27 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[미국 마이애미에서 열린 2026 G20 정상회의는 글로벌 정책 의제의 무게추가 어디로 이동했는지를 선명하게 보여줬다. 기존의 포괄적 기후·개발 논의 대신 규제 완화, 에너지 풍요, 초지능(SI) 기술 혁신이라는 '경제 본연의 임무'가 전면에 섰다. 다자주의 규범이 약화하는 틈을 타 미국은 자국 제조업 부흥과 우방국 중심의 공급망 재편을 새 규칙으로 못 박았고, 중국은 무역 휴전 연장과 기술 배제 차단에 총력을 기울였다. 산업안보의 갈림길에 선...]]></description>
-		</item>
-		<item>
 			<title>2174억 &apos;K-에듀파인&apos; 사업 협상 결렬…아이티센, “재협상 요구”</title>
 			<link>https://www.etnews.com/20261227000128</link>
 			<guid isPermaLink="true">https://www.etnews.com/20261227000128</guid>
@@ -64,33 +91,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Sun, 27 Dec 2026 14:50:10 +0900</pubDate>
 			<description><![CDATA[2174억원 규모의 공공 소프트웨어(SW) 사업인 'K-에듀파인 운영환경 고도화 및 재해복구 체계 구축' 사업이 우선협상대상자와의 협상 결렬로 다시 갈림길에 섰다. 27일 업계에 따르면 한국교육학술정보원(KERIS)은 해당 사업의 우선협상대상자인 아이티센엔텍 컨소시엄과의 협상이 결렬됐다고 최근 조달청에 통보했다. K-에듀파인은 전국 17개 시·도교육청과 81만 교직원이 사용하는 '대한민국 전자정부 3대 재정시스템' 중 하나다. 이번 사업은 20...]]></description>
-		</item>
-		<item>
-			<title>행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지</title>
-			<link>https://www.etnews.com/20261227000064</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261227000064</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
-			<description><![CDATA[행정안전부는 실제 폐쇄회로 텔레비전(CCTV) 영상으로 만든 학습데이터와 인공지능(AI) 위험 탐지모델 2종(침수 및 어린이 약취·유인)을 개방하는 'AICCTV포털'을 12월 28일 개통한다고 27일 밝혔다. 행안부는 2025년 3월 '재난 및 안전관리 기본법 시행령'을 개정했다. 지방정부 CCTV 영상을 재난안전 목적의 학습 데이터로 생산할 수 있는 체계를 구축한 것이다. 데이터 확보 곤란 등으로 민간에서 직접 개발하기 어려운 탐지모델 2종...]]></description>
-		</item>
-		<item>
-			<title>행안부, 공공기관 민간 SaaS 도입 속도…28일 설명회 개최</title>
-			<link>https://www.etnews.com/20261227000051</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261227000051</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
-			<description><![CDATA[행정안전부가 행정·공공기관의 민간 서비스형 소프트웨어(SaaS) 도입 지원에 본격 나선다. 행정안전부는 28일 명동 포스트타워에서 '민간 SaaS 연계공통기반 이용지원 설명회'를 개최한다고 27일 밝혔다. 이번 설명회에는 행정·공공기관 및 교육기관 담당자와 민간 SaaS 기업 관계자 등 300여 명이 참석할 예정이다. 현재 행정안전부가 운영하는 '민간 SaaS 연계공통기반' 시스템은 행정·공공기관이 민간 SaaS를 도입·이용할 때 필요한 조직정...]]></description>
-		</item>
-		<item>
-			<title>&apos;모두의 AI&apos;에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽</title>
-			<link>https://www.etnews.com/20261227000004</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261227000004</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Sun, 27 Dec 2026 12:00:00 +0900</pubDate>
-			<description><![CDATA[정부가 전 국민 대상 인공지능(AI) 서비스 '모두의 AI'를 중심으로 공공·민간 AI 에이전트 생태계 확장에 나선다. 부처별로 개발한 국민 생활밀착형 AI 서비스를 순차적으로 연계하고 민간 기업이 개발한 AI 에이전트의 유통 창구를 넓힌다. 27일 AI 업계와 유관기관에 따르면 정부는 내년 초 모두의 AI와 연계한 AI 에이전트 서비스 실증과 유통 지원을 본격화한다. 내년 초 사업 공고에 앞서 1월 말께 사업설명회를 열고 신규 AI 에이전트...]]></description>
 		</item>
 	</channel>
 </rss>
