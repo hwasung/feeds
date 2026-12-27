@@ -4,8 +4,18 @@
 		<title>구미도시공사 체육시설 통합예약</title>
 		<link>https://sports.gmuc.or.kr/fmcs/4</link>
 		<description>구미도시공사 체육시설 통합예약</description>
-		<lastBuildDate>Sun, 20 Dec 2026 18:37:38 +0900</lastBuildDate>
+		<lastBuildDate>Sun, 27 Dec 2026 18:36:40 +0900</lastBuildDate>
 		<ttl>1440</ttl>
+		<item>
+			<title>[복지관]2027년 어린이 겨울방학 수영특강 안내</title>
+			<link>https://sports.gmuc.or.kr/fmcs/4?action=read&amp;action-value=c3c8056d7ddc7fc3325c26dc3df0d5a7</link>
+			<guid isPermaLink="true">https://sports.gmuc.or.kr/fmcs/4?action=read&amp;action-value=c3c8056d7ddc7fc3325c26dc3df0d5a7</guid>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<div>
+	<p><img src="https://sports.gmuc.or.kr/File/Download/060da034b3c9606e632498b7adff6562" alt="2. 겨울방학 수영교실 운영 안내문002.jpg"/></p>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>[복지관] 1월 프로그램 운영 안내</title>
 			<link>https://sports.gmuc.or.kr/fmcs/4?action=read&amp;action-value=e8c7651947b9081834dea6396c4ed23c</link>
@@ -83,16 +93,6 @@
 	<p>본 시설은 구조 및 공간 제약으로 인해</p>
 	<p><strong>장애인 및 가족 전용 샤워실이 설치되어 있지 않습니다.</strong></p>
 	<p>이용에 참고하시기 바랍니다.</p>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[복지관] 문화비소득공제 안내</title>
-			<link>https://sports.gmuc.or.kr/fmcs/4?action=read&amp;action-value=6f121457f52e4b50d0b92c147e362228</link>
-			<guid isPermaLink="true">https://sports.gmuc.or.kr/fmcs/4?action=read&amp;action-value=6f121457f52e4b50d0b92c147e362228</guid>
-			<pubDate>Fri, 06 Mar 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<div>
-	<p><img src="https://sports.gmuc.or.kr/File/Download/658b715cb0c240526a771b4c0d92a880" alt="문화비 (1).png"/></p>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
