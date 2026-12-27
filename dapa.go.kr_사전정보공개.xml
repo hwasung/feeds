@@ -4,8 +4,25 @@
 		<title>방위사업청 사전정보공개</title>
 		<link>https://www.dapa.go.kr/dapa/na/co/priorInfo.do?bbsSeq=243&amp;menuSeq=3049</link>
 		<description>방위사업청 사전정보공개</description>
-		<lastBuildDate>Wed, 23 Dec 2026 15:30:46 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 08:30:44 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>2026년 국외 부품류 입찰결과(최종)(EHG-0012-2)</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59725&amp;menuSeq=3829&amp;bbsSeq=244</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59725&amp;menuSeq=3829&amp;bbsSeq=244</guid>
+			<author>김성민</author>
+			<category>계약정보</category>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>2026년 국외 부품류 입찰결과(EHG-0012-2) 입니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59725&amp;fileNum=1">EHG-0012-2 입찰결과(최종).xlsx (0.01 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>패트리어트 성능개량 2차</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59693&amp;menuSeq=3802&amp;bbsSeq=362</link>
@@ -19,6 +36,23 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59693&amp;fileNum=1">패트리어트 성능개량 2차(26년).hwpx (0.06 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>우주기상예경보체계 사업추진현황</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59726&amp;menuSeq=3802&amp;bbsSeq=362</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59726&amp;menuSeq=3802&amp;bbsSeq=362</guid>
+			<author>김병혁</author>
+			<category>사업정보</category>
+			<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>우주기상예경보체계 사업추진현황입니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59726&amp;fileNum=1">우주기상예경보체계 사업추진현황(사전정보공개).hwpx (0.04 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
@@ -205,91 +239,6 @@
 		</tr>
 	</tbody>
 </table>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>보병용중거리유도무기(현궁) 사업추진 현황</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59603&amp;menuSeq=3802&amp;bbsSeq=362</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59603&amp;menuSeq=3802&amp;bbsSeq=362</guid>
-			<author>신주은</author>
-			<category>사업정보</category>
-			<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>보병용중거리유도무기(현궁) 사업추진 현황</p>
-<table>
-	<tbody>
-		<tr>
-			<td><p>담당부서</p></td>
-			<td><p>지상유도무기사업팀</p></td>
-		</tr>
-		<tr>
-			<td><p>공개대상정보</p></td>
-			<td><p>지상유도무기사업 추진현황</p></td>
-		</tr>
-		<tr>
-			<td><p>연락처</p></td>
-			<td><p>02-2079-5719</p></td>
-		</tr>
-		<tr>
-			<td><p>팀장</p></td>
-			<td><p>이지은</p></td>
-		</tr>
-		<tr>
-			<td><p>작성자</p></td>
-			<td><p>신주은</p></td>
-		</tr>
-	</tbody>
-</table>
-<p>○ 정책실명제 등록번호: 2016-04</p>
-<p>○ 정책명(사업명) : 보병용중거리유도무기(현궁)</p>
-<p>○ 담당부서 : 유도무기사업부 지상유도무기사업팀</p>
-<p>○ 담당/팀장 : 김형택(02-2079-5711), 김우종(02-2079-5718) / 이지은(02-2079-5710)</p>
-<p>○ 사업개요</p>
-<p> ’16~’29년간 노후화된 00/000밀리 0000 및 00를 대체하는 보병대대급 운용용 중거리 대전차유도무기를 확보하는 사업</p>
-<p>○ 사업추진 방식 : 양산</p>
-<p>○ 추진기간 : ’16~’29년</p>
-<p>○ 추진경과</p>
-<p> - ’02.03. : 소요결정</p>
-<p> - ’07.10. ~ ’09. 9. : 탐색개발</p>
-<p> - ’10.07. : 체계개발 사업착수</p>
-<p> - '15.07. : 개발시험평가(판정결과:기준충족)</p>
-<p> - '15.08. : 운용시험평가 결과판정(판정기준:전투용적합)</p>
-<p> - '15.08. : 국방규격 제정 / 체계개발 종료</p>
-<p> - '15.08.~ 09. : 제조성숙도 평가</p>
-<p> - '16.04. : 초도생산 계획(안) 심의·의결(방위사업추진위원회)</p>
-<p> - '16.12. : 초도양산 계약</p>
-<p> - '17.05. : 품질인증사격시험</p>
-<p> - '17.06. ~ 08. : 야전운용시험</p>
-<p> - '17.12. : 2차양산 계약(주장비)</p>
-<p> - '18.12. : 2차양산 계약(주장비 전력화지원요소)</p>
-<p> - '19.02. : 3차양산 계약(주장비)</p>
-<p> - '20.04. ~ 05 : 전력화평가</p>
-<p> - '20.09. : 3차양산 계약(주장비 전력화지원요소)</p>
-<p> - '20.10. : 창정비요소개발 방침(안) 확정</p>
-<p> - '21.11. : 창정비요소개발 계약</p>
-<p> - ’22. 1. : 전력화평가 후속조치 완료</p>
-<p> - ’24.12. : 4차 양산계약</p>
-<p> - ’25.04. : 4차 양산 발사장비용 전력화지원요소 계약</p>
-<p> - ’26. 12. : 4-2차 양산 주장비 계약</p>
-<p>○ 추진계획</p>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>자율기구 국방반도체인공지능과 운영 성과보고서</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59602&amp;menuSeq=3847&amp;bbsSeq=246</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59602&amp;menuSeq=3847&amp;bbsSeq=246</guid>
-			<author>최여진</author>
-			<category>기타 공개정보</category>
-			<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<div>
-	<p>자율기구 국방반도체인공지능과 운영 성과보고서를 첨부와 같이 공시합니다.</p>
-</div>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59602&amp;fileNum=1">자율기구 운영 성과보고서.pdf (0.17 MB)</a></li>
-	</ul>
-</div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
