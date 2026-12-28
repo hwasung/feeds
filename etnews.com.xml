@@ -4,96 +4,92 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 28 Dec 2026 15:31:01 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 16:30:57 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>조준희 KOSA 회장, 2027 한국공학한림원 정회원 선정…민관 AI 협력 견인</title>
-			<link>https://www.etnews.com/20261228000333</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000333</guid>
-			<author>강성전</author>
+			<title>[기고] 쓰나미처럼 밀려오는 AI 해킹, NSC 차원 대응 검토해야</title>
+			<link>https://www.etnews.com/20261228000223</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000223</guid>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 15:00:22 +0900</pubDate>
-			<description><![CDATA[한국인공지능·소프트웨어산업협회(KOSA)는 조준희 협회장(유라클 대표)이 2027년도 한국공학한림원 신입 정회원에 선정됐다고 28일 밝혔다. 한국공학한림원은 국내 공학기술 분야 최고 권위의 학술단체로, 기업과 대학, 연구기관에서 우수한 연구 성과와 기술개발로 국가 발전에 기여한 전문가를 회원으로 선정하고 있다. 조 회장은 2001년 모바일·AI 플랫폼 기업 유라클을 창업해 25년간 이끌어 온 인공지능(AI)·소프트웨어(SW) 기업인이다. 지난...]]></description>
+			<pubDate>Mon, 28 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[사이버 보안 현장을 20년 이상 지켜온 전문가로서, 지금처럼 우리의 사이버 영토가 거세게 위협받는 상황은 처음이다. 오늘 당장 전 세계를 뒤흔들 초대형 해킹이 일어나도 이상할 게 없는 일촉즉발의 위기다. 최근 국내 대형 제조기업의 글로벌 생산시설 가동이 중단되고 공공기관 전자조달 시스템이 뚫리는 등 충격적인 사고가 잇따랐다. 이달 1일부터 15일까지 접수된 대기업 침해사고 신고만 68건으로, 지난해 같은 기간(7건)보다 9.7배 폭증했다. 전체...]]></description>
 		</item>
 		<item>
-			<title>[뉴스줌인] &apos;모두의 AI&apos; 40·50대 이용자가 절반…에이전트 경쟁력 확보 과제</title>
-			<link>https://www.etnews.com/20261228000332</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000332</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 14:56:40 +0900</pubDate>
-			<description><![CDATA[전 국민 무료 인공지능(AI) 서비스 '모두의 AI'의 모바일 애플리케이션(이하 앱) 이용자 중 40·50대 비중이 절반을 넘어섰다. 출시 이후 이용자 의견을 반영한 기능 개선과 외부 서비스 연계도 속도를 내고 있다. 전화와 문자, 메신저 등 친숙한 수단으로 AI 접근성을 높인 데 이어 국민의 지속적인 이용을 이끌어낼 기능 고도화와 신뢰성 확보가 과제로 떠올랐다. 민간 기업의 지속적인 기술 투자와 서비스 혁신을 유도하고 재정 투입 효과를 높일...]]></description>
-		</item>
-		<item>
-			<title>클로봇, 보스턴다이내믹스 시스템 통합 파트너 2년 연속 인증</title>
-			<link>https://www.etnews.com/20261228000286</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000286</guid>
-			<author>김명희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 14:21:16 +0900</pubDate>
-			<description><![CDATA[클로봇이 보스턴다이내믹스의 사족보행 로봇 '스팟(Spot)'에 대한 공인 시스템 통합 파트너(Certified Integrator) 자격을 2년 연속 획득했다. 양사는 2021년부터 협력해 왔으며 2024년 전략적 파트너십을 체결했다. 클로봇은 같은 해 보스턴다이내믹스 글로벌 파트너 프로그램 최고 등급인 플래티넘을 획득하고 국내 최초로 공식 인증 수리를 수행했다. 클로봇의 스팟 관련 연간 수행 프로젝트는 2024년 약 30건에서 지난해 약 60...]]></description>
-		</item>
-		<item>
-			<title>&apos;모두의 AI&apos; 출시 2주…에이닷올 하루 30만명·이음큐브 6만명 이용</title>
-			<link>https://www.etnews.com/20261228000276</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000276</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 14:10:00 +0900</pubDate>
-			<description><![CDATA[정부 지원으로 탄생한 전 국민 무료 이용 서비스 '모두의 AI'가 정식 출시 2주를 맞았다. SK텔레콤 '에이닷올'의 일평균 활성 이용자 수는 출시 전의 3.7배 수준으로 늘었으며 KT '이음큐브'는 출시 초기 이용자 감소세를 보이다 최근 반등했다. 피클과 메타 뮤즈 등 해외 인공지능(AI) 에이전트도 이용자 규모를 확대하면서 국내 AI 에이전트 시장 경쟁이 본격화하고 있다. 28일 전자신문이 아이지에이웍스의 데이터 분석 솔루션 모바일인덱스에...]]></description>
-		</item>
-		<item>
-			<title>개인정보위, AI 에이전트 개인정보 처리기준 마련…사업자 책임 명확화</title>
-			<link>https://www.etnews.com/20261228000266</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000266</guid>
+			<title>[기획] 기업도 모르는 &apos;섀도 IT&apos;…해커 시선으로 보안 사각지대 찾는다</title>
+			<link>https://www.etnews.com/20261228000172</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000172</guid>
 			<author>박진형</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 14:02:18 +0900</pubDate>
-			<description><![CDATA[개인정보보호위원회가 인공지능(AI) 에이전트의 개인정보 처리에 따른 기업의 법적 불확실성을 해소하기 위해 가이드라인을 마련했다. AI 에이전트의 자율적인 개인정보 처리에 대한 사업자 책임을 명확히 하고 개인정보 수집·이용과 외부 제공에 관한 법적 판단기준을 구체화했다. 개인정보위는 28일 '에이전틱 AI 개인정보 처리 안내서'를 발간하고 'AI 프라이버시 리스크 관리 모델'을 에이전틱 AI 환경에 맞춰 개정했다. AI 에이전트가 사람을 대신해...]]></description>
+			<pubDate>Mon, 28 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[직원이 승인 없이 개설한 클라우드 계정과 개발팀이 임시로 외부에 개방한 응용프로그램인터페이스(API), 해외 법인과 협력사에 산재한 미관리 도메인이 기업 보안의 사각지대로 떠올랐다. 보안 담당자가 존재조차 파악하지 못한 정보기술(IT) 자산이 해커의 침투 경로로 악용될 수 있기 때문이다. 이처럼 기업 IT 부서의 관리·통제 범위를 벗어난 IT 자산을 '섀도 IT'라고 한다. 최근에는 직원이 비인가 인공지능(AI) 도구를 업무에 활용하거나 개발팀...]]></description>
 		</item>
 		<item>
-			<title>[ET톡]디스플레이, 달라진 셈법</title>
-			<link>https://www.etnews.com/20261228000264</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000264</guid>
-			<author>김영호</author>
+			<title>[기획] 강진하 베스핀글로벌 보안운영실장 “AI 시대, 관제도 AI 중심 전환해야”</title>
+			<link>https://www.etnews.com/20261228000164</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000164</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[“공격도 인공지능(AI)이 하는 시대에 방어도 AI로 해야 합니다. 그것이 AI 기반 보안운영센터(AI-SOC)의 본질입니다.” 강진하 베스핀글로벌 보안운영(SecOps) 실장(이사)은 AI를 활용한 사이버공격에 맞서 보안관제 자동화가 필요하다고 강조했다. 수많은 보안 경보 가운데 실제 공격을 가려내고 피해 확산을 막기 위한 초동 조치까지 AI 에이전트에 맡겨야 한다는 것이다. 강 실장이 AI를 활용해 줄이려는 보안관제 인력의 업무 부담 가운데...]]></description>
+		</item>
+		<item>
+			<title>[기획] AI로 커진 보안 사각…베스핀글로벌, 4단계 통합 방어체계로 승부</title>
+			<link>https://www.etnews.com/20261228000159</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000159</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[베스핀글로벌이 클라우드 인프라 운영 경험과 자체 개발한 인공지능(AI) 에이전트 기술을 앞세워 통합 보안 사업을 확대한다. 핵심은 AI 모델과 데이터 보호부터 취약점 검증, 실시간 위협 차단, 24시간 보안관제까지 아우르는 4단계 통합 방어체계다. 베스핀글로벌은 이를 기반으로 금융·제조·공공 등 산업별 특성에 맞춘 AI 보안 시장을 공략한다. ◇모의해킹 결과, 실시간 방어에 반영 생성형 AI와 스스로 판단해 업무를 수행하는 AI 에이전트가 기업...]]></description>
+		</item>
+		<item>
+			<title>[ET단상] AI 에이전트 보안 &apos;의사결정 경계&apos;에 달렸다</title>
+			<link>https://www.etnews.com/20261228000132</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000132</guid>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[지난 9월 말부터 은행권을 중심으로 시작된 인공지능(AI) 기반 사이버공격이 보험, 증권, 가상자산 업계까지 이어지면서 산업 전반에 우려가 깊어지고 있다. 10월 중순 금융당국 집계에 따르면 16개 금융기관에서 약 10만건의 정보가 유출됐고, 공격 과정에서 자율형 AI 도구의 흔적까지 발견됐다. AI가 취약점을 찾아 공격 계획을 세우고 결과에 따라 전략까지 수정하는 일이 더 이상 가정이 아닌 현실이 된 것이다. AI 에이전트 도입에 속도를 내온...]]></description>
+		</item>
+		<item>
+			<title>[ET시론] 빠른 기술 발전 속도가 이끄는 패러다임 변화와 우리의 마인드</title>
+			<link>https://www.etnews.com/20261228000193</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000193</guid>
 			<category>오피니언</category>
-			<pubDate>Mon, 28 Dec 2026 13:59:24 +0900</pubDate>
-			<description><![CDATA[“파인메탈마스크(FMM) 없이 유기발광다이오드(OLED)가 쉽게 나오겠어요?” 불과 몇 년 전까지만 해도 국내 디스플레이 업계에서 종종 들리던 반문이다. FMM은 디스플레이 증착 공정 핵심 부품이다. 스마트폰을 중심으로 OLED 활용이 확대되면서 FMM 중요성은 더욱 높아졌다. 문제는 FMM 수급을 전량 해외에 의존하고 있다는 점이다. 대체 기술인 비(非) FMM 기술은 번번이 '수율이 안 나오는 대안'으로 치부되곤 했다. 최근 공기가 확 바뀌...]]></description>
+			<pubDate>Mon, 28 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 기술 발전은 우리 사회 패러다임을 빠르게 변화시키고 있다. 단순히 질문에 답했던 것이 얼마 되지 않은 것 같은데 이제 스스로 계획, 연결, 업무 등을 수행하는 역할까지 하고 있다. 'AI 에이전트(Agent)'가 등장했다. AI 기술 발전 속도는 지금 우리 사회에서 그 어떤 것보다도 큰 변수가 됐다고 해도 과언이 아니다. 압도적인 수준이다. 과거 PC나 인터넷이 우리 삶에 들어왔을 때와 비교하면 생성형 AI는 그보다 훨씬 단기간...]]></description>
 		</item>
 		<item>
-			<title>[ET단상] OT 보안, 보이지 않는 위험</title>
-			<link>https://www.etnews.com/20261228000257</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000257</guid>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 13:50:19 +0900</pubDate>
-			<description><![CDATA[2026년 12월 6일, LG에너지솔루션이 사이버공격 피해 확산을 막으려 네트워크를 차단하자 6개국 15개 생산시설이 일제히 멈췄다. 이튿날 미국 내 7개 공장이 먼저 생산을 재개했고, 가동 중단 약 87시간 만에 중국 난징 2공장까지 다시 가동됐다. 당시 회사의 자체 조사에서 공장 제어권을 상실한 정황은 확인되지 않았다. 필자가 주목한 대목은 생산 재개에 앞서 사업장별로 보안 검증과 안전성 점검을 거쳤다는 점이다. 생산설비와 공정을 감시·제어...]]></description>
+			<title>[송민택 교수의 D-엣지] 아듀 2026, 디지털금융의 기대와 숙제</title>
+			<link>https://www.etnews.com/20261228000072</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000072</guid>
+			<category>오피니언</category>
+			<pubDate>Mon, 28 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[기대 속에 출발했던 2026년 디지털금융도 저물어간다. 인공지능(AI)이 현장의 업무 방식을 바꾸고, 디지털자산의 제도화가 새로운 시장을 열어줄 것으로 기대했다. 금융회사와 핀테크는 성장의 돌파구를 찾고, 소비자는 그 변화의 혜택을 체감할 수 있기를 바랐다. 한 해의 끝자락에서 그 기대는 얼마나 현실이 됐을까. 변화는 있었지만, 속도와 성과는 엇갈렸다. AI 활용은 직원의 업무와 고객 상담으로 넓어졌고, 토큰증권은 내년 제도 시행을 앞두게 됐다...]]></description>
 		</item>
 		<item>
-			<title>생각하는 인간, 행동하는 AI…AI 시대 혁신의 본질을 다시 묻다</title>
-			<link>https://www.etnews.com/20261228000251</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000251</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 13:36:57 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)이 단순히 답을 제시하는 도구를 넘어 스스로 판단하고 과업을 수행하는 에이전틱 AI 시대로 진화하고 있다. AI 실행능력이 인간 영역까지 확장되는 가운데 인간 고유 역할과 경쟁력을 새롭게 정의한 책이 출간됐다. 김태형 단국대 정보융합기술·창업대학원장은 신간 'AX 디자인씽킹:생각하는 인간, 행동하는 AI'를 통해 AI 시대에 필요한 인간 중심 혁신 철학과 실천 방법론을 제시했다. 이 책은 산업혁명부터 AI 혁명에 이르기까지 인간과...]]></description>
+			<title>[이상직 변호사의 생성과 소멸] 〈35〉AI시대의 평범함(상):비범함의 가치폭락</title>
+			<link>https://www.etnews.com/20261228000049</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000049</guid>
+			<category>오피니언</category>
+			<pubDate>Mon, 28 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)이 순식간에 유려한 글을 뽑아내고, 미술관에 걸어도 손색없는 그림을 그리며, 복잡한 코드를 토해낸다. 어지간히 잘 만든 결과물도 이젠 희귀하지 않다. 오랜 수련과 특별한 재능을 가진 사람만 도달했던 결과를 AI를 활용하면 누구나 만들어내는 세상이다. AI가 모든 분야에서 인간을 앞선 건 아니지만 적어도 지적 작업의 생산비용과 시간을 급격히 낮추고 있다. 경제학 원리는 간단하다. 공급이 넘쳐나면 가격은 곤두박질친다. 지금 가치가 하...]]></description>
 		</item>
 		<item>
-			<title>김동윤 에스엠티비전 대표, 제조업 인력난 해법으로 &apos;다크팩토리&apos; 제시</title>
-			<link>https://www.etnews.com/20261228000225</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000225</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 12:27:17 +0900</pubDate>
-			<description><![CDATA[국내 제조업이 생산인력 부족과 숙련인력의 고령화, 인건비 상승 등 복합적인 경영환경 변화에 직면한 가운데, 인공지능(AI)과 로봇을 기반으로 한 '다크팩토리(Dark Factory)'가 제조업의 새로운 경쟁력 확보 방안으로 주목받고 있다. 지난달 한국다크팩토리AI사업협동조합 초대 이사장으로 선출된 김동윤 에스엠티비전 대표는 국내 제조업의 지속 가능한 성장을 위해 기존 스마트공장을 넘어 AI 기반 제조자동화 체계로 전환이 필요하다고 강조했다. 조...]]></description>
-		</item>
-		<item>
-			<title>SPRi “공공SW 사업도 AI 사용량·성과 기반 대가 지급 필요”</title>
-			<link>https://www.etnews.com/20261228000222</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000222</guid>
+			<title>AI에 해킹 의사결정까지 맡긴 공격자…“30달러로 금융기관 25곳 노렸다”</title>
+			<link>https://www.etnews.com/20261228000377</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000377</guid>
 			<author>강성전</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 12:19:41 +0900</pubDate>
-			<description><![CDATA[공공 소프트웨어(SW) 사업의 적정 대가 지급을 위한 제도 개선 요구가 이어지는 가운데 소프트웨어정책연구소(SPRi)에서도 인공지능(AI) 시대에 맞춰 공공SW 운영 대가 지급 방식을 바꿔야 한다는 제언이 나왔다. AI 확산으로 SW기업의 비용 구조와 수익모델이 달라지는 만큼 공공 계약제도도 이에 발맞춰야 한다는 취지다. 23일 SPRi는 최근 발간한 '사스포칼립스 이후, 에이전틱 AI 기반 SW산업의 성장전략과 시사점' 보고서를 통해 공공SW...]]></description>
+			<pubDate>Mon, 28 Dec 2026 15:52:35 +0900</pubDate>
+			<description><![CDATA[사이버 공격자가 인공지능(AI) 에이전트에 공격 작업과 의사결정까지 맡기고 있다. AI 모델 추론에 약 30달러를 들여 닷새간 전 세계 금융기관 서버 25곳을 공격 대상으로 삼은 사례도 확인됐다. 마이크로소프트(MS)는 공격자와 AI 에이전트 간 대화 기록을 분석한 결과를 28일 공개했다. MS 보안 리서치와 위협 인텔리전스는 공격자가 통제하는 서버 중 AI 기반 공격 도구인 '에이전틱 공격 프레임워크(AOF)'를 구동하면서 외부에 노출된 서버...]]></description>
+		</item>
+		<item>
+			<title>웅진, AWS AI 컴피턴시 인증 획득…기업 AX 컨설팅 강화</title>
+			<link>https://www.etnews.com/20261228000371</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000371</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 15:47:37 +0900</pubDate>
+			<description><![CDATA[웅진은 아마존웹서비스(AWS)의 인공지능(AI) 기술 인증 프로그램 'AI 컴피턴시'에서 생성형 AI와 에이전틱 AI 부문 인증을 취득했다고 28일 밝혔다. AWS AI 컴피턴시는 AI 도입 전략, 모델 선정·최적화, 보안·데이터 보호, 운영·관리 역량 등을 종합 평가한다. 생성형 AI와 에이전틱 AI 등 2개 분야 7개 카테고리로 구성된다. 웅진은 생성형 AI 컨설팅 서비스 부문에서 사업 수행 역량을 검증받았다. 에이전틱 AI 컨설팅 서비스...]]></description>
 		</item>
 	</channel>
 </rss>
