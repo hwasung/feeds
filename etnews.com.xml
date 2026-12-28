@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 28 Dec 2026 12:31:01 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 13:30:59 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>김동윤 에스엠티비전 대표, 제조업 인력난 해법으로 &apos;다크팩토리&apos; 제시</title>
+			<link>https://www.etnews.com/20261228000225</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000225</guid>
+			<author>권상희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 12:27:17 +0900</pubDate>
+			<description><![CDATA[국내 제조업이 생산인력 부족과 숙련인력의 고령화, 인건비 상승 등 복합적인 경영환경 변화에 직면한 가운데, 인공지능(AI)과 로봇을 기반으로 한 '다크팩토리(Dark Factory)'가 제조업의 새로운 경쟁력 확보 방안으로 주목받고 있다. 지난달 한국다크팩토리AI사업협동조합 초대 이사장으로 선출된 김동윤 에스엠티비전 대표는 국내 제조업의 지속 가능한 성장을 위해 기존 스마트공장을 넘어 AI 기반 제조자동화 체계로 전환이 필요하다고 강조했다. 조...]]></description>
+		</item>
+		<item>
+			<title>SPRi “공공SW 사업도 AI 사용량·성과 기반 대가 지급 필요”</title>
+			<link>https://www.etnews.com/20261228000222</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000222</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 12:19:41 +0900</pubDate>
+			<description><![CDATA[공공 소프트웨어(SW) 사업의 적정 대가 지급을 위한 제도 개선 요구가 이어지는 가운데 소프트웨어정책연구소(SPRi)에서도 인공지능(AI) 시대에 맞춰 공공SW 운영 대가 지급 방식을 바꿔야 한다는 제언이 나왔다. AI 확산으로 SW기업의 비용 구조와 수익모델이 달라지는 만큼 공공 계약제도도 이에 발맞춰야 한다는 취지다. 23일 SPRi는 최근 발간한 '사스포칼립스 이후, 에이전틱 AI 기반 SW산업의 성장전략과 시사점' 보고서를 통해 공공SW...]]></description>
+		</item>
+		<item>
+			<title>플리토, AI 통번역 &apos;보글 스테이지&apos; 3년간 1350건 도입</title>
+			<link>https://www.etnews.com/20261228000221</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000221</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 12:12:39 +0900</pubDate>
+			<description><![CDATA[플리토는 기업용 인공지능(AI) 통번역 솔루션 '보글 스테이지'의 3년간 누적 도입 건수가 약 1350건에달한다고 28일 밝혔다. 올해 도입 건수는 860건으로 집계됐다. 아시아·태평양 대법원장 회의와 용산·평택 미군기지 관련 행사에 보글 스테이지를 적용했다. 아마존웹서비스(AWS)의 연례 기술 콘퍼런스 '리인벤트' 기간 초청 행사에도 솔루션을 공급했다. AI 통번역 기능도 고도화했다. 발언 도중에 번역 초안을 제공하고 문장이 끝나면 최종 번역...]]></description>
+		</item>
 		<item>
 			<title>화이트스캔, 경찰청·경찰대학·한국데이터포렌식학회 공동 학술컨퍼런스 후원</title>
 			<link>https://www.etnews.com/20261228000205</link>
@@ -68,32 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 28 Dec 2026 10:35:46 +0900</pubDate>
 			<description><![CDATA[제논과 키페어가 양자내성암호(PQC)를 적용한 기업용 인공지능(AI) 플랫폼을 공동 개발한다. AI 에이전트의 인증부터 통신, 업무 실행까지 보안을 강화해 높은 수준의 정보보호가 요구되는 금융·공공·에너지·방산 시장을 공략한다. 제논은 키페어와 양자내성암호 기반 AI 플랫폼 개발과 사업화에 협력한다고 28일 밝혔다. 양사는 제논의 생성형 AI 플랫폼 '제노스'와 실행형 AI '원에이전트', AI 가드레일 솔루션 '젠가드'에 키페어의 양자보안 솔...]]></description>
-		</item>
-		<item>
-			<title>[기고] 꽃은 한 번만 피는 것이 아니다</title>
-			<link>https://www.etnews.com/20261228000130</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000130</guid>
-			<category>오피니언</category>
-			<pubDate>Mon, 28 Dec 2026 10:25:51 +0900</pubDate>
-			<description><![CDATA[마흔 살의 배구선수가 다시 코트에 섰다. 무릎과 손에 각각 네 차례씩, 총 여덟 차례 수술을 받은 선수다. 프로배구에서 22시즌을 뛰며 V리그 정규리그 통산 5868득점이라는 기록도 남겼다. 더 이상 자신을 증명하지 않아도 될 선수가 다시 유니폼을 입었다. '꽃사슴'이라는 애칭으로 불리는 황연주 선수다. 최근 MBC '신인감독 김연경2'를 보면서 배구 경기 이상의 감동을 느꼈다. 지난 5월 프로배구에서 은퇴한 황연주는 불과 5개월 만에 원더독스...]]></description>
-		</item>
-		<item>
-			<title>대한민국 인공지능 혁신대상 위원회, 제4회 시상식 확대 추진…AI 리더스 클럽 활동 본격화</title>
-			<link>https://www.etnews.com/20261228000126</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000126</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 10:23:28 +0900</pubDate>
-			<description><![CDATA[대한민국 인공지능 혁신대상 위원회가 제4회 대한민국 인공지능 혁신대상 확대 추진과 수상 기관·기업 간 협력 네트워크 강화에 나선다. 위원회는 지난 24일 전자신문 대표 초청으로 열린 크리스마스 디너 콘서트에 참석해 송년 모임을 겸한 간담회를 갖고, 제4회 대한민국 인공지능 혁신대상 추진 방향과 2027년 주요 사업계획을 논의했다. 안종배 국제미래학회장, 강병준 전자신문 대표, 이남식 재능대 총장, 손웅희 생산기술연구원장, 주영섭 서울대 특임교수...]]></description>
-		</item>
-		<item>
-			<title>아이티센엔텍, 공군전술C4I체계 성능개량 사업 착수…“차세대 KCCS 사업 선점”</title>
-			<link>https://www.etnews.com/20261228000125</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000125</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 10:22:47 +0900</pubDate>
-			<description><![CDATA[아이티센엔텍이 공군의 핵심 지휘통제체계(C4I) 성능개량 사업에 본격 착수하며 인공지능(AI) 기반 미래 국방 지휘통제체계 시장 공략에 속도를 낸다. 아이티센엔텍은 방위사업청과 약 380억원 규모의 '공군전술C4I체계(AFCCS) 경미한 성능개량 사업' 계약을 체결하고, 사업 착수회의를 개최했다고 28일 밝혔다. 지난 9월 우선협상대상자로 선정됐다. 〈본지 9월 16일자 9면 참고〉 공군전술C4I체계(AFCCS)는 공군의 작전 수행과 지휘관의...]]></description>
 		</item>
 	</channel>
 </rss>
