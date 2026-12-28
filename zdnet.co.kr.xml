@@ -4,8 +4,140 @@
 		<title>지디넷코리아</title>
 		<link>http://zdnet.co.kr/</link>
 		<description>지디넷코리아</description>
-		<lastBuildDate>Mon, 28 Dec 2026 17:32:55 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 18:40:16 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>DN솔루션즈, BNK경남은행과 200억원 규모 협력사 금융 지원</title>
+			<link>https://zdnet.co.kr/view/?no=20261228182629</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261228182629</guid>
+			<author>진운용 기자</author>
+			<category>DN솔루션즈</category>
+			<category>BNK경남은행</category>
+			<category>공작기계</category>
+			<category>협력사</category>
+			<category>금융지원</category>
+			<category>대출</category>
+			<category>금리</category>
+			<category>IT 일반</category>
+			<pubDate>Mon, 28 Dec 2026 18:28:43 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<p>DN솔루션즈가 BNK경남은행과 200억원 규모의 대출재원을 조성해 중소 협력기업의 금융비용 부담을 줄인다.</p>
+<p>DN솔루션즈는 28일 오후 경남 창원시 성산구 남산동 본사에서 BNK경남은행과 '협력기업 공동지원을 위한 동반성장협력 협약'을 체결했다고 밝혔다. 이번 협약은 협력기업의 안정적인 경영환경을 조성하고 기술 경쟁력을 높이기 위해 마련됐다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/28/fd76df59cd1b5c6512126b2c05487fa5.jpg" alt="DN솔루션즈 본사에서 열린 '협력기업 공동지원을 위한 동반성장협력 협약식'에서 김원종 DN솔루션즈 대표(오른쪽에서 세 번째)와 김태한 BNK경남은행장(왼쪽 네 번째)이 기념촬영을 하고 있다. (사진=DN솔루션즈)">
+<p><span style="letter-spacing: 0.8px;">대출재원은 예치금의 2배 규모로 조성된다. DN솔루션즈가 BNK경남은행에 협력자금 100억원을 예치하면, BNK경남은행이 200억원 규모의 자금을 조성해 시설자금과 운전자금으로 지원한다.</span></p>
+<p>지원 대상은 DN솔루션즈가 추천한 중소 협력기업이다. 기본 2.00%포인트(p)의 금리 감면 혜택이 적용되며, 신용등급과 거래실적에 따라 최대 1.50%p를 추가로 감면받는다. 기업당 대출 한도는 5000만원 이상이며 지원 기간은 1년이다.</p>
+<p>김원종 DN솔루션즈 대표는 "글로벌 제조 환경 변화 속에서 기업의 경쟁력은 협력사 생태계에서 나온다"며 "이번 협약이 협력기업의 금융 부담을 덜고 함께 성장하는 상생 모델로 자리 잡길 기대한다"고 밝혔다.</p>]]></description>
+		</item>
+		<item>
+			<title>카카오클라우드도 해킹 피해…관리자 계정 탈취·개인정보 유출</title>
+			<link>https://zdnet.co.kr/view/?no=20261228181612</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261228181612</guid>
+			<author>한정호 기자</author>
+			<category>카카오엔터프라이즈</category>
+			<category>카카오클라우드</category>
+			<category>클라우드</category>
+			<category>개인정보</category>
+			<category>서비스</category>
+			<category>유출</category>
+			<category>비밀번호</category>
+			<category>사고</category>
+			<category>계정</category>
+			<category>외부</category>
+			<category>인증정보</category>
+			<category>컴퓨팅</category>
+			<pubDate>Mon, 28 Dec 2026 18:18:07 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<p><span style="letter-spacing: 0.8px;">카카오엔터프라이즈가 운영하는 카카오클라우드에서 해킹으로 인한 개인정보 유출 사고가 발생했다. 외부 공격자가 관리자 계정을 탈취해 내부 시스템에 무단으로 접근했으며 일부 비밀번호와 클라우드 인증정보까지 유출된 정황이 확인됐다.</span></p>
+<p>28일 카카오엔터프라이즈에 따르면 지난 24일 오후 8시 16분께 외부에서 카카오클라우드에 비정상적으로 접근해 관리자 계정을 탈취한 정황이 포착됐다. 추가 분석 결과 비인가자가 내부 시스템에 접근한 사실도 확인됐다.</p>
+<p>유출된 개인정보는 이메일 주소(ID), 사용자명, 비밀번호 등이다. 특히 일방향 암호화 방식으로 저장된 비밀번호 일부가 해독된 정황이 확인돼 회사는 해당 비밀번호를 모두 초기화했다.</p>
+<img src="https://image.zdnet.co.kr/2024/01/24/a1ac5b55c45be9bf2f07dcf0f30c41f9.jpg" alt="(아마자=카카오클라우드)">
+<p><span style="letter-spacing: 0.8px;">클라우드 서비스 접근 권한을 인증하는 액세스키와 시크릿키 등 인증정보도 유출된 정황이 확인됐다. 해당 정보가 악용될 경우 클라우드 서버와 저장공간 등에 대한 무단 접근으로 이어질 우려가 있다.</span></p>
+<p>카카오엔터프라이즈는 사고 인지 직후 공격에 사용된 외부 인터넷주소(IP)를 차단하고 관련 계정의 비밀번호를 변경했다. 유출 가능성이 있는 인증정보에 대한 폐기·교체 작업도 진행 중이다.</p>
+<p>한국인터넷진흥원(KISA)에 침해사고와 개인정보 유출 신고를 마쳤으며 정확한 사고 원인과 피해 범위를 조사 중이다.</p>
+<p>고객들에게는 비밀번호 변경과 인증키 교체를 권고했다. 비정상적인 개인정보 조회·다운로드 기록과 인가되지 않은 계정 및 클라우드 자원 생성 여부도 점검하도록 안내했다.</p>
+<p>앞서 네이버클라우드에서도 지난 22일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상적인 접근이 확인됐다.</p>
+<p>NHN클라우드도 지난달 광주 데이터센터에서 침해사고를 겪었다. 이 사고로 계열사 NHN페이코의 개인회원 약 570만 명과 가맹점 회원 약 36만 명의 개인정보가 유출되는 등 국내 클라우드 업계에서 보안 사고가 잇따르고 있다.</p>
+<p>카카오엔터프라이즈 측은 "이번 사고를 엄중하게 인식하고 있으며 철저한 원인 분석을 통해 유사한 사고가 재발하지 않도록 인증정보 관리 및 접근통제 체계를 강화하고 보안 모니터링 체계를 전반적으로 개선하겠다"고 밝혔다.</p>]]></description>
+		</item>
+		<item>
+			<title>[ZD SW 투데이] 본에이아이, 자율 무인체계 부품 국산화 추진</title>
+			<link>https://zdnet.co.kr/view/?no=20261228173903</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261228173903</guid>
+			<author>남혁우 기자</author>
+			<category>ZD SW 투데이</category>
+			<category>본에이아이</category>
+			<category>사이트플랜</category>
+			<category>링크브릭스 호라이즌 에이아이</category>
+			<category>시그마인</category>
+			<category>나라지식정보</category>
+			<category>캠프하이브</category>
+			<category>유엔넷</category>
+			<category>인공지능</category>
+			<category>AI</category>
+			<category>컴퓨팅</category>
+			<pubDate>Mon, 28 Dec 2026 17:39:10 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]
+							<blockquote class="wp-block-quote is-style-large">
+								<p><b>지디넷코리아가 소프트웨어(SW) 업계의 다양한 소식을 한 눈에 볼 수 있는 'ZD SW 투데이'를 새롭게 마련했습니다. SW뿐 아니라 클라우드, 보안, 인공지능(AI) 등 여러 분야에서 활발히 활동하고 있는 기업들의 소식을 담은 만큼 좀 더 쉽고 편하게 이슈를 확인해 보시기 바랍니다. [편집자주]</b></p>
+
+							</blockquote>
+<p><b>◆본에이아이, 국내 7개사와 자율 무인체계 부품 국산화 추진</b></p>
+<p>본에이아이가 유니퀘스트, 아쎄따, 모터이엔지, 자인에너지, 사일런트스카이, 비이티, 썸띵바이피플 등 국내 7개사와 자율 무인체계 핵심 부품 국산화를 위한 업무협약을 체결했다.</p>
+<p>참여 기업들은 반도체와 비행제어장치, 모터, 배터리 등 드론 핵심 부품을 공동 개발하고 군 인증 요건에 맞춰 원산지 관리 체계를 구축한다. 이를 통해 해외 부품 의존도를 낮추고 한국을 인도태평양 지역의 자율 무인체계 제조·공급 거점으로 육성할 계획이다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/28/62546b2b750086b0f3d4bfcfb4c58d24.jpg" alt="(왼쪽부터) 김형준 아쎄따 대표, 이도경 본에이아이 대표, 김이박 유니퀘스트 부사장(이미지=본에이아이)">
+<p><b>◆사이트플랜, AI 바이브 코딩으로 개발한 무료 CAD 출시</b></p>
+<p>사이트플랜이 자체 엔진 기반 컴퓨터 지원 설계(CAD) 프로그램 '사이트플랜 스튜디오'를 무료로 출시했다. 인공지능(AI)이 코드를 작성하고 개발자가 검토·수정하는 '바이브 코딩' 방식으로 개발 비용을 줄여 사용료와 업그레이드 비용을 없앴다.</p>
+<p>기존 DWG·DXF 도면과 호환되며 연속지적도 등 공공 공간정보를 도면에 불러올 수 있다. 사이트플랜은 자연어로 도면을 작성·수정하는 기능을 개발 중이며 향후 설계 분야에 특화된 자체 AI 모델도 선보일 계획이다.</p>
+<p><b>◆링크브릭스 호라이즌 에이아이, '보라'로 AI서비스어워드 혁신대상 수상</b></p>
+<p>링크브릭스 호라이즌 에이아이의 협업형 인공지능(AI) 서비스 '보라(VORA)'가 한국인터넷전문가협회 주최 'AI서비스어워드 2026'에서 업무효율화 혁신대상을 수상했다.</p>
+<p>보라는 개인과 동료, 분야별 전문가 AI가 한 대화방에서 공동으로 조사하고 토론하는 서비스다. 최대 6개 AI가 의견을 교차 검증한 뒤 자체 오피스 소프트웨어 '보라 독스'로 보고서와 발표자료를 작성한다.</p>
+<p>이달 14일에는 사용자 컴퓨터를 직접 조작해 업무를 수행하는 AI 에이전트 '비비'도 출시했다.</p>
+<p><b>◆시그마인 등 한미 4개사, 전력 설비 관리 AI '데스몬드' 공동 사업화</b></p>
+<p>시그마인이 인커럽트, 에이피엔(APN), 미국 미스트랄 에너지 솔루션과 전력 설비 관리용 인공지능(AI) 에이전트 '데스몬드' 공동 개발·사업화를 위한 업무협약을 체결했다.</p>
+<p>데스몬드는 현장 서버에서 변압기 설치·보수·점검 기록을 통합 관리하고 작업자 질의응답과 보고서 작성, 이상 징후 경보를 지원한다. 지난달 2일부터 현장 실증을 진행 중이다.</p>
+<p>4개사는 데스몬드와 연계한 설비 이력 관리, 화재 감지, 서버 액침 냉각 기술 등을 개발해 한국과 미국 시장에 공급할 계획이다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/28/2173b3faaf0ae7381fcd81c9b60f6048.jpg" alt="(왼쪽부터) 인커럽트 변진우 CEO, 시그마인 안대철 CEO, 에이피엔 윤대운 CTO(이미지=시그마인)">
+<p><b>◆나라지식정보 컨소시엄, 피지컬 AI 학습용 데이터 63만 604건 구축</b></p>
+<p>나라지식정보가 에이치씨아이플러스, 오픈유아이와 정부의 AI허브 학습용 데이터 업사이클링 사업을 통해 피지컬 인공지능(AI) 학습용 데이터 15종 63만 604건을 구축했다.</p>
+<p>AI허브에서 선별한 주차장·보도·드론 영상 등 36만 4686건에 상황별 판단 근거와 행동 지시를 추가해 로봇과 자율주행차의 상황 판단을 학습할 수 있도록 가공했다.</p>
+<p>충북대학교 스마트카연구센터가 자율주행 휠체어용 이미지 616장으로 질의응답 성능을 평가한 결과 추가 학습 모델의 정답률은 77.7%로 기본 모델(44.6%)보다 높았다. 구축한 데이터는 향후 AI허브에 공개된다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/28/285be12fc63f18f05ff5535ed0ab421b.jpg" alt="실내 자율주차용 데이터 활용 예시(이미지=나라지식정보)">
+<p><b>◆캠프하이브, AI 비서 전화도 응대하는 '콜메이트' 출시</b></p>
+<p>캠프하이브가 고객을 대신해 전화를 거는 인공지능(AI) 비서까지 응대하는 전화 업무 자동화 서비스 '콜메이트' AI 버전을 출시했다.</p>
+<p>콜메이트는 영업시간과 주차, 가격 등을 안내하고 예약을 접수한다. 발신자가 AI 비서라고 밝히면 업체의 사전 설정에 따라 응대하거나 용건만 기록하거나 통화를 거절한다.</p>
+<p>업체는 스마트폰 앱에서 통화 내용을 실시간으로 확인하고 직접 이어받을 수 있다. 월 이용료는 AI 응대 시간 300분 기준 4만 9000원부터로 14일간 무료 체험을 지원한다.</p>
+<img src="https://image.zdnet.co.kr/2026/12/28/166a063bcce451404003c36b3ee7d972.jpg" alt="캠프하이브, AI 비서 전화도 응대하는 '콜메이트' (이미지=캠프하이브)">
+<p><b>◆유엔넷, AI 자산관리 서비스 '핀트'에 타란툴라DB 적용</b></p>
+<p>유엔넷이 디셈버앤컴퍼니의 인공지능(AI) 기반 자산관리 서비스 '핀트'에 자사 데이터베이스 관리시스템(DBMS) '타란툴라DB'를 적용했다.</p>
+<p>양사는 이용자 증가에 대응하기 위해 약 4개월간 핵심 데이터베이스 서버 교체와 운영체제 업그레이드를 진행했다. 기존 포스트그레SQL에서 이를 기반으로 개발한 기업용 타란툴라DB로 전환하는 작업도 마쳤다.</p>
+<p>유엔넷은 신규 시스템의 안정적인 운영을 위해 상시 모니터링과 기술 지원을 제공한다.</p>]]></description>
+		</item>
+		<item>
+			<title>애플, 애플워치 OLED에 저굴절 CPL 적용 검토</title>
+			<link>https://zdnet.co.kr/view/?no=20261228154338</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261228154338</guid>
+			<author>이기종 기자</author>
+			<category>애플</category>
+			<category>애플워치</category>
+			<category>CPL</category>
+			<category>저굴절</category>
+			<category>고굴절</category>
+			<category>LG디스플레이</category>
+			<category>삼성디스플레이</category>
+			<category>반도체ㆍ디스플레이</category>
+			<pubDate>Mon, 28 Dec 2026 17:35:41 +0900</pubDate>
+			<description><![CDATA[[지디넷코리아]<p><span style="letter-spacing: 0.8px;">애플이 애플워치 </span><span style="letter-spacing: 0.8px;">유기발광다이오드(OLED)에 </span><span style="letter-spacing: 0.8px;">저굴절 CPL(Capping Layer)을 적용하는 방안을 검토 중이다. 현재 애플워치 </span><span style="letter-spacing: 0.8px;">OLED는 일부 모델에 고굴절 CPL을 적용 중이다. </span><span style="letter-spacing: 0.8px;">고굴절 CPL에 저굴절 CPL을 함께 적용하면 광 효율을 높일 수 있다. </span></p>
+<p>CPL은 광학 특성을 보정해 <span style="letter-spacing: 0.8px;">광 효율을 높이는 보조층이다. OLED의 음극(Cathode) 위에 만든다. CPL은 OLED 발광층에서 나온 빛이 아래위 전극(음·양극)에서 반사되는 과정에서 나타나는 빛 손실을 줄이고, 빛이 디스플레이 쪽으로 향하도록 돕는다.</span></p>
+<p>28일 복수 업계 관계자에 따르면 애플은 LG디스플레이, 삼성디스플레이 등과 애플워치 OLED 적용을 겨냥해 저굴절 CPL을 개발 중이다. 현재 애플워치 OLED는 LG디스플레이가 주력 생산 중이다. 삼성디스플레이는 애플워치 OLED 개발과제에 참여하고 있다. </p>
+<img src="https://image.zdnet.co.kr/2026/12/28/9e5dee8b91f6fd4ed172cc5adcac09f6.png" alt="애플워치 시리즈12 (사진=애플)">
+<p><span style="letter-spacing: 0.8px;">업계 관계자 A는 "애플이 국내 패널 업체와 저굴절 CPL을 개발하고 있다"</span><span style="letter-spacing: 0.8px;">며 "이르면 2028년 애플워치 적용을 기대할 수 있다"고 밝혔다. </span></p>
+<p>고굴절 CPL에 저굴절 CPL을 추가해 굴절률이 서로 다른 박막을 교대로 적층하면, 고굴절 CPL만 사용할 때보다 빛이 여러 방향으로 산란하면서 발생하는 광 손실을 줄이고 정면 휘도와 전력 효율을 높일 수 있다.</p>
+<p>애플은 새해 하반기 출시할 아이폰20 시리즈는 물론, 향후 애플워치에도 베젤을 모두 없앤(이른바 '4면 벤딩') OLED를 적용하는 방안을 검토 중인 것으로 알려졌다.</p>
+<p>현재 애플워치는 <span style="letter-spacing: 0.8px;">디자인상 4면 벤딩 OLED를 적용한 것처럼 보이지만, 실제로는 커버유리가 헬멧처럼 OLED 상하좌우 가장자리를 감싸고 있다. 화면 가장자리에서 커버유리만 아래로 구부러져 있고, </span><span style="letter-spacing: 0.8px;">이 곡면 부분에는 OLED가 적용되지 않았다. </span><span style="letter-spacing: 0.8px;">저굴절 CPL을 개발해 애플워치 OLED에 적용하면 곡면 부분 OLED 광 효율 향상에 기여할 수 있다. 다만 4면 벤딩 OLED 구현에 저굴절 CPL이 반드시 필요한 것은 아니다. </span></p>
+<p><span style="letter-spacing: 0.8px;">애플은 </span><span style="letter-spacing: 0.8px;">새해 하반기 출시할 아이폰20(가칭) 시리즈 프로 라인업(프로·프로맥스) 일부 모델에 4면 벤딩 OLED를 적용할 예정이다. 업계 관계자 B는 "애플이 아이폰20 시리즈 일부 모델에 4면 벤딩 OLED를 적용하는 것은 확정적"이라면서도 "어떤 모델에 4면 벤딩 OLED를 적용할지는 결정되지 않았다"고 밝혔다. </span></p>
+<img src="https://image.zdnet.co.kr/2026/12/28/d26b0f826f0d7c3237d448e19b95dbcc.png" alt="애플워치 시리즈12 (사진=애플)">
+<p><span style="letter-spacing: 0.8px;">애플은 올해 </span><span style="letter-spacing: 0.8px;">하반기 출시한 아이폰18 시리즈 OLED에도 고굴절 CPL 외에 저굴절 CPL도 함께 </span><span style="letter-spacing: 0.8px;">적용하는 방안을 검토했지만 무산됐다. </span></p>
+<p><span style="letter-spacing: 0.8px;">업계 관계자 C는 "최근 2~3년간 삼성디스플레이와 LG디스플레이 등이 고굴절 CPL에 저굴절 CPL을 추가한 OLED를 제안했지만 애플은 아이폰18 시리즈 OLED에도 저굴절 CPL을 적용하지 않기로 했다"며 "저굴절 CPL을 추가하면 공정이 늘어나고, 제조원가 상승이 불가피하다"고 밝힌 바 있다. </span><span style="letter-spacing: 0.8px;">지난해 하반기부터 메모리 반도체 가격이 급등해 애플 등 스마트폰 업체는 제조원가를 낮추기 위해 노력 중이다. </span></p>
+<p><span style="letter-spacing: 0.8px;">현재 삼성전자 갤럭시S 시리즈 OLED도 고굴절 CPL만 사용하고, 저굴절 CPL은 적용하지 않고 있다. 애플 아이폰과 삼성전자 갤럭시 등에 사용하는 OLED 재료는 아래부터 양극(Anode)-정공주입층(HIL)-정공수송층(HTL)-발광층(EML)-전자수송층(ETL)-전자주입층(EIL)-음극(Cathode) 순으로 쌓는다. CPL은 음극 위에 만든다. 고굴절 CPL에 저굴절 CPL을 추가하려면 '저굴절 CPL-고굴절 CPL-저굴절 CPL' 순으로 쌓아야 </span><span style="letter-spacing: 0.8px;">한다. </span></p>]]></description>
+		</item>
 		<item>
 			<title>갤럭시Z폴드9, S펜 돌아오나…삼성 노트 앱에서 단서 포착</title>
 			<link>https://zdnet.co.kr/view/?no=20261228163115</link>
@@ -656,99 +788,6 @@
 <p>연대는 ▲직급만을 이유로 명부에서 빠진 3직급 차장의 조합원 명부 정정 ▲노동자 권익향상 ▲2027년 단체협약 개정 과정에서 3직급 차장 참여 보장을 주장했다. 연대는 명부 정정이 신규 가입이 아니라, 조합원 지위를 잃은 적이 없는 직원들의 명부를 바로잡는 일이라고 강조했다.</p>
 <p>김현종 연대 대표는 “법원은 직급만으로 조합원 자격을 빼앗을 수 없다고 판단했고, 그 판결은 이미 확정됐다”며 “우리가 바라는 것은 특별한 대우가 아니라 판결대로 해 달라는 것이며 3직급 차장이 빠진 채 2027년 단체협약이 정해지는 일은 없어야 한다”고 말했다.</p>
 <p>연대는 앞으로 한전뿐 아니라 같은 처지에 있는 전력그룹사 차장의 단결권 회복을 지원할 계획이다.</p>]]></description>
-		</item>
-		<item>
-			<title>NHN KCP, 토큰증권 시장 겨냥…블록체인 기술 특허 확보</title>
-			<link>https://zdnet.co.kr/view/?no=20261228143517</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261228143517</guid>
-			<author>홍하나 기자</author>
-			<category>NHN KCP</category>
-			<category>디지털자산</category>
-			<category>스테이블코인</category>
-			<category>토큰증권</category>
-			<category>ST</category>
-			<category>STO</category>
-			<category>금융</category>
-			<category>핀테크</category>
-			<category>빅테크</category>
-			<category>가상자산</category>
-			<category>IT 일반</category>
-			<pubDate>Mon, 28 Dec 2026 14:35:38 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<p>국내 결제기업 NHN KCP가 디지털자산 발행자와 소유자를 확인하는 블록체인 기술에 대한 특허를 냈다. </p>
-<p>NHN KCP는 ‘블록체인 기반 토큰화 쿠폰 처리 시스템’(제10-3017175호) 기술에 대한 특허 등록을 마쳤다고 28일 밝혔다.</p>
-<p>토큰증권은 주식이나 채권 같은 증권을 블록체인 장부에 기록해 발행하는 것을 말한다. 이를 제도화한 개정 전자증권법과 자본시장법 주요 규정이 내년 2월 4일 시행된다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/28/7f3080ab5fac8d20b23e17b2962e7425.png" alt="(이미지=NHN KCP)">
-<p>금융위원회가 지난 9월 발표한 ‘토큰증권 정책방향’에 따르면, 제도 시행에 맞춘 1단계에서 펀드와 채권은 기관투자자 전용 사모 머니마켓펀드(MMF)와 사모사채의 토큰화를 먼저 추진한다. </p>
-<p>증권이 디지털로 바뀌면 투자자가 확인해야 할 것도 기존과 달라진다. NHN KCP는 디지털자산을 거래할 때 자격을 갖춘 곳이 발행했는지, 지금 누구의 것인지, 이미 쓴 권리는 아닌지 확인해야 한다고 강조했다. </p>
-<p>이번 NHN KCP가 낸 특허는 쿠폰을 디지털자산으로 만들어 이 세 가지를 확인하는 방법이다. 등록된 발행자가 맞는지 확인한 뒤 토큰을 발행한다. 토큰 주인과 거래 내역은 블록체인에 기록한다. 소유자가 전자서명으로 동의해야 권리를 쓸 수 있고, 다 쓴 토큰은 소멸 처리해 두 번 쓰지 못하게 한다는 것이 회사 측 설명이다.</p>
-<p>NHN KCP는 이 기술이 STO 뿐만 아니라 부동산, 미술품 등 실물자산 권리를 토큰으로 바꾸는 실물연계자산(RWA) 분야에도 응용될 수 있다고 봤다.</p>
-<p>다만 토큰화된 쿠폰이 곧 토큰증권에 해당하는 것은 아니다. 실제 토큰증권 시장에 적용하려면 관련 법령과 금융당국이 정한 요건을 갖춰야 한다.</p>]]></description>
-		</item>
-		<item>
-			<title>새해 첫 해돋이 독도서 7시 26분…서울은 21분 늦은 47분</title>
-			<link>https://zdnet.co.kr/view/?no=20261228143515</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261228143515</guid>
-			<author>박희범 기자</author>
-			<category>해돋이</category>
-			<category>한국천문연구원</category>
-			<category>일출시각</category>
-			<category>해발고도</category>
-			<category>세종</category>
-			<category>서울</category>
-			<category>간절곶</category>
-			<category>천성산</category>
-			<category>과학</category>
-			<pubDate>Mon, 28 Dec 2026 14:35:15 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<p>새해 1월 1일 일출을 가장 먼저 볼 수 있는 곳은 아침 7시 26분 독도다. 내륙에서는 아침 7시 31분, 울산 간절곶과 방어진이다.</p>
-<p>한국천문연구원이 28일 발표한 연말 일몰 및 새해 일출 시각에 따르면 가장 늦게 해가 지는 지역과 시각은 31일 신안 가거도로로 17시 40분이다. 육지에서는 전남 진도 세방낙조에서 17시 35분까지 볼 수 있다.</p>
-<p>가장 빨리 해 뜨는 시각은 아침 7시 31분이다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/28/4e2b51f7b637813518cc71b41bd2b8a1.jpg" alt="해돋이 전경. 출처=클립아트코리아.">
-<p>서울은 1월 1일 아침 7시 47분에 해가 뜬다. 첫 해를 보는 시각보다 26분 늦다. 세종은 아침 7시 43분, 대전은 42분이다. 서울과 세종의 12월 31일 해지는 시각은 각각 17시 23분, 17시 25분이다.</p>
-<p>천문연에 따르면 발표한 일출시각은 해발고도 0m를 기준으로 계산한다. 고도가 높을수록 일출시각이 빨라져 해발고도 100m에서의 실제 일출시각은 발표시각에 비해 2분가량 빨라진다.</p>
-<p>일출은 해의 윗부분이 지평선(또는 수평선)에 나타나기 시작할 때를 의미한다. 일몰은 해의 윗부분이 지평선(또는 수평선) 아래로 사라지는 순간을 의미한다.</p>
-<p>다른 지역 일출·몰 시각은 천문우주지식정보 홈페이지 ‘KASI 코스모스 허브’에서 확인할 수 있다.</p>]]></description>
-		</item>
-		<item>
-			<title>한일네트웍스, 오렌지시스 AI 단말 관리 솔루션 국내 단독 총판</title>
-			<link>https://zdnet.co.kr/view/?no=20261228142951</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261228142951</guid>
-			<author>진운용 기자</author>
-			<category>한일네트웍스</category>
-			<category>오렌지시스</category>
-			<category>더클라이언트</category>
-			<category>AI</category>
-			<category>PC</category>
-			<category>키오스크</category>
-			<category>IT 일반</category>
-			<pubDate>Mon, 28 Dec 2026 14:30:38 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<p>한일네트웍스가 오렌지시스의 인공지능(AI) 기반 엔드포인트 성능·장애 관리 솔루션 '더클라이언트(The Client)'를 국내에 단독 공급한다.</p>
-<p>유베이스 그룹의 IT 인프라 기업 한일네트웍스는 오렌지시스와 더클라이언트 총판 계약을 체결했다고 28일 밝혔다. 한일네트웍스는 국내 단독 총판으로서 더클라이언트의 영업, 마케팅, 유통부터 기술 지원과 유지보수까지 담당한다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/28/148abca5c21676b19c16a7cf8cb28851.jpg" alt="한일네트웍스와 오렌지시스가 ‘더클라이언트’의 총판 계약을 체결했다.(사진=한일네트웍스)">
-<p><span style="letter-spacing: 0.8px;">더클라이언트는 PC와 키오스크 등 사용자 단말기의 성능 저하와 장애를 실시간으로 탐지하고 AI로 원인을 분석하는 솔루션이다. 운영체제(OS) 커널 레벨에서 데이터를 수집하는 저부하 구조를 적용해 PC 성능에 영향을 주지 않는다. 소프트웨어 간 충돌 연관성을 수치 데이터로 제공해 전산 관리자의 장애 원인 파악 시간도 줄인다.</span></p>
-<p>양사는 각자 역량을 살려 시장 확대와 기술 고도화를 병행한다. 한일네트웍스는 기존 보안 솔루션 사업으로 구축한 전국 파트너망을 활용해 판로를 넓힌다. 오렌지시스는 제품 개발과 기술 고도화에 집중한다.</p>
-<p>한일네트웍스는 한일시멘트와 서울랜드 등에 IT 시스템 운영·관리(SM) 서비스를 제공해 왔다. 이번 계약으로 하드웨어, 소프트웨어, 보안을 아우르는 통합 SM 사업 경쟁력을 확보할 계획이다.</p>
-<p>민기혁 한일네트웍스 DI사업부 상무는 "보안 프로그램 설치가 늘면서 단말기 장애 원인이 복잡해져 전산 관리자의 업무 부담이 크다"며 "더클라이언트의 실시간 탐지, AI 원인 분석 기술과 자사 유통망을 결합해 엔드포인트 관리 시장을 공략하겠다"고 말했다. </p>]]></description>
-		</item>
-		<item>
-			<title>제논, 키페어와 양자내성암호 AI 플랫폼 공동 개발</title>
-			<link>https://zdnet.co.kr/view/?no=20261228141631</link>
-			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20261228141631</guid>
-			<author>진운용 기자</author>
-			<category>제논</category>
-			<category>키페어</category>
-			<category>양자내성암호</category>
-			<category>에이전트 AI</category>
-			<category>피지컬 AI</category>
-			<category>컴퓨팅</category>
-			<pubDate>Mon, 28 Dec 2026 14:16:54 +0900</pubDate>
-			<description><![CDATA[[지디넷코리아]<p>제논이 키페어와 양자내성암호(PQC) 기반 차세대 인공지능(AI) 플랫폼을 공동 개발한다.</p>
-<p>생성형 AI 솔루션 기업 제논은 양자내성암호·하드웨어 보안 기업 키페어와 차세대 AI 플랫폼 개발·사업화 업무협약(MOU)을 체결했다고 28일 밝혔다. 지난 24일 코스닥 시장에 상장한 제논의 첫 대외 협력이다. 키페어는 국가정보원 암호모듈 검증(KCMVP) 보안칩과 PQC 기반 보안 반도체를 설계·생산하는 팹리스 기업이다.</p>
-<img src="https://image.zdnet.co.kr/2026/12/28/8adf26a3c9ad459f7984139b3077a8e7.jpg" alt="제논이 양자내성암호·하드웨어 보안 전문기업 키페어와 차세대 AI 플랫폼 공동 개발 및 사업화를 위한 업무협약(MOU)을 체결했다. (사진=제논)">
-<p><span style="letter-spacing: 0.8px;">양사는 제품 연계를 통해 AI 플랫폼의 통신과 인증 보안을 강화한다. 제논은 생성형 AI 플랫폼 '제노스(GenOS)', 실행형 AI '원에이전트(OneAgent)', AI 가드레일 '젠가드(GenGuard)'를 키페어의 양자보안 솔루션 'QORA'와 연동한다. 또한 사용자와 제노스, 추론 서버 간 통신에는 기존 암호체계와 PQC를 병행하는 하이브리드 TLS 적용을 검토한다.</span></p>
-<p>양사는 공동 기술검증(PoC)으로 호환성과 성능을 확인하고, AI 에이전트 자격증명 보호와 암호키 관리, 모델 배포 전자서명 검증 기술도 연계한다.</p>
-<p>사업 협력은 금융·공공·에너지·방산 등 고보안 시장을 중심으로 추진한다. 양사는 기술검증 결과를 바탕으로 제노스의 보안 특화 에디션과 보안 옵션 개발을 검토한다. 소프트웨어 라이선스, 구독형 서비스, 유지보수로 이어지는 신규 사업모델도 모색한다.</p>
-<p>중장기적으로는 로봇과 산업 자동화 등 피지컬 AI 분야의 기기 인증과 제어 명령 통신 보안으로 협력을 확대할 계획이다.</p>
-<p>고석태 제논 대표는 "키페어의 양자내성암호, 하드웨어 보안 기술을 제노스와 결합해 금융과 국방 등 보안 요구 수준이 높은 시장에서 새로운 제품 경쟁력과 사업 기회를 만들겠다"고 말했다.</p>]]></description>
 		</item>
 	</channel>
 </rss>
