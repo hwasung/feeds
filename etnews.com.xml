@@ -4,8 +4,16 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 28 Dec 2026 18:33:29 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 29 Dec 2026 06:30:55 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[테크차이나] 농지는 253㏊, 일한 면적은 1000㏊… 중국 농기계 큰손은 누구인가</title>
+			<link>https://www.etnews.com/20261217000038</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000038</guid>
+			<category>오피니언</category>
+			<pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate>
+			<description><![CDATA[맡은 농지는 약 253㏊, 작업을 마친 면적은 1000㏊다. 중국 산시성(&#38485;西省) 바오지시(&#23453;&#40481;市)의 한 농작업 서비스센터가 올가을 농번기에 거둔 실적이다. 두 숫자는 어째서 네 배 가까이 차이 날까. 밭 한 곳에서 땅을 갈고 씨를 뿌리고 수확까지 맡으면 농지는 한 필지여도 작업 면적은 여러 번 쌓인다. 바오지시 농업농촌국(&#23453;&#40481;市&#20892;&#19994;&#20892;村局)이 1...]]></description>
+		</item>
 		<item>
 			<title>변호사 없이 AI로 대형 보험사 이겼다…&apos;나홀로 소송&apos; 승소 확정</title>
 			<link>https://www.etnews.com/20261228000432</link>
@@ -86,15 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 28 Dec 2026 16:30:00 +0900</pubDate>
 			<description><![CDATA[미국 의회를 통과한 대(對)중국 반도체 통제법안인 '2026 수출통제 현대화법(S.6088)'이 대통령 서명 없이 발효 수순에 들어간 상황에, 한국이 반도체 불법 경유국으로 낙인찍힐 수 있는 심각한 사건이 터졌다. 최근 중국 선전 화창베이 전자상가에서 한국 내 공식 수입사의 정품 인증 스티커가 부착된 엔비디아의 최상위 그래픽카드 'RTX 5090' 완제품이 거래 중인 정황이 포착된 것이다. 물론, 화창베이 특성상 이들 제품이 이른바 '박스갈이'...]]></description>
-		</item>
-		<item>
-			<title>팀스톤, 통합 모니터링 솔루션 &apos;온튠 V5&apos; 공급 확대…제조·금융권 공략</title>
-			<link>https://www.etnews.com/20261228000395</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000395</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 16:24:11 +0900</pubDate>
-			<description><![CDATA[팀스톤이 국내 대기업과 금융사를 중심으로 정보기술(IT) 인프라 통합 모니터링 솔루션 '온튠(onTune) V5' 공급을 확대하고 있다. 팀스톤은 2008년 설립된 IT 인프라 성능 모니터링 전문기업이다. 자체 개발한 온튠을 국내 주요 금융·제조·통신사에 공급해 왔다. 온튠은 중앙처리장치(CPU)와 메모리, 디스크, 네트워크 등 주요 성능 지표를 실시간으로 수집·분석해 시스템 성능 저하와 이상 징후를 조기에 파악하는 솔루션이다. 최신 버전인 V...]]></description>
 		</item>
 	</channel>
 </rss>
