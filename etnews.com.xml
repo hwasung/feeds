@@ -4,8 +4,43 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Mon, 28 Dec 2026 13:30:59 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 14:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>개인정보위, AI 에이전트 개인정보 처리기준 마련…사업자 책임 명확화</title>
+			<link>https://www.etnews.com/20261228000266</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000266</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 14:02:18 +0900</pubDate>
+			<description><![CDATA[개인정보보호위원회가 인공지능(AI) 에이전트의 개인정보 처리에 따른 기업의 법적 불확실성을 해소하기 위해 가이드라인을 마련했다. AI 에이전트의 자율적인 개인정보 처리에 대한 사업자 책임을 명확히 하고 개인정보 수집·이용과 외부 제공에 관한 법적 판단기준을 구체화했다. 개인정보위는 28일 '에이전틱 AI 개인정보 처리 안내서'를 발간하고 'AI 프라이버시 리스크 관리 모델'을 에이전틱 AI 환경에 맞춰 개정했다. AI 에이전트가 사람을 대신해...]]></description>
+		</item>
+		<item>
+			<title>[ET톡]디스플레이, 달라진 셈법</title>
+			<link>https://www.etnews.com/20261228000264</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000264</guid>
+			<author>김영호</author>
+			<category>오피니언</category>
+			<pubDate>Mon, 28 Dec 2026 13:59:24 +0900</pubDate>
+			<description><![CDATA[“파인메탈마스크(FMM) 없이 유기발광다이오드(OLED)가 쉽게 나오겠어요?” 불과 몇 년 전까지만 해도 국내 디스플레이 업계에서 종종 들리던 반문이다. FMM은 디스플레이 증착 공정 핵심 부품이다. 스마트폰을 중심으로 OLED 활용이 확대되면서 FMM 중요성은 더욱 높아졌다. 문제는 FMM 수급을 전량 해외에 의존하고 있다는 점이다. 대체 기술인 비(非) FMM 기술은 번번이 '수율이 안 나오는 대안'으로 치부되곤 했다. 최근 공기가 확 바뀌...]]></description>
+		</item>
+		<item>
+			<title>[ET단상] OT 보안, 보이지 않는 위험</title>
+			<link>https://www.etnews.com/20261228000257</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000257</guid>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 13:50:19 +0900</pubDate>
+			<description><![CDATA[2026년 12월 6일, LG에너지솔루션이 사이버공격 피해 확산을 막으려 네트워크를 차단하자 6개국 15개 생산시설이 일제히 멈췄다. 이튿날 미국 내 7개 공장이 먼저 생산을 재개했고, 가동 중단 약 87시간 만에 중국 난징 2공장까지 다시 가동됐다. 당시 회사의 자체 조사에서 공장 제어권을 상실한 정황은 확인되지 않았다. 필자가 주목한 대목은 생산 재개에 앞서 사업장별로 보안 검증과 안전성 점검을 거쳤다는 점이다. 생산설비와 공정을 감시·제어...]]></description>
+		</item>
+		<item>
+			<title>생각하는 인간, 행동하는 AI…AI 시대 혁신의 본질을 다시 묻다</title>
+			<link>https://www.etnews.com/20261228000251</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000251</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Mon, 28 Dec 2026 13:36:57 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)이 단순히 답을 제시하는 도구를 넘어 스스로 판단하고 과업을 수행하는 에이전틱 AI 시대로 진화하고 있다. AI 실행능력이 인간 영역까지 확장되는 가운데 인간 고유 역할과 경쟁력을 새롭게 정의한 책이 출간됐다. 김태형 단국대 정보융합기술·창업대학원장은 신간 'AX 디자인씽킹:생각하는 인간, 행동하는 AI'를 통해 AI 시대에 필요한 인간 중심 혁신 철학과 실천 방법론을 제시했다. 이 책은 산업혁명부터 AI 혁명에 이르기까지 인간과...]]></description>
+		</item>
 		<item>
 			<title>김동윤 에스엠티비전 대표, 제조업 인력난 해법으로 &apos;다크팩토리&apos; 제시</title>
 			<link>https://www.etnews.com/20261228000225</link>
@@ -59,42 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Mon, 28 Dec 2026 11:10:34 +0900</pubDate>
 			<description><![CDATA[인공지능(AI)으로 관로 공사의 시공기록을 자동 생성하는 기술이 공공시설에서 실증된다. 경기 성남 판교창업존 입주기업 디지털프레소(대표 김주형)는 한국수자원공사가 총괄 운영하는 '2026년 하반기 국가 K-테스트베드' 실증기업으로 선정됐다고 28일 밝혔다. 국가 K-테스트베드는 중소·벤처기업에 공공·민간기관의 시설을 개방해 기술 검증과 판로 개척을 지원하는 사업이다. 올해 9월 하반기 공모 당시 82개 기관이 1627개 기반시설을 개방했다. 디...]]></description>
-		</item>
-		<item>
-			<title>오름에듀테크, &apos;2026 디지털새싹&apos; 운영 마쳐… 참여 학생 1,900명 넘어</title>
-			<link>https://www.etnews.com/20261228000171</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000171</guid>
-			<author>이원지</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 10:47:04 +0900</pubDate>
-			<description><![CDATA[에듀테크 전문기업 (주)오름에듀테크가 '2026년 디지털새싹' 수업을 성황리에 마무리했다고 28일 밝혔다. 당초 목표는 1,500명이었지만 최종 참여 학생이 1,900명을 넘어서며 목표의 126%를 웃도는 성과를 거뒀다. 디지털새싹은 교육부와 한국과학창의재단이 초·중·고 학생의 AI·디지털 역량을 키우고 교육격차를 줄이기 위해 추진하는 사업으로, 올해 전국 45개 기관이 운영을 맡았다. 2023~2024년 협력기관으로 경험을 쌓은 오름에듀테크는...]]></description>
-		</item>
-		<item>
-			<title>경기도의회 간부 24명, &apos;AI 실습&apos;…지방의회법 대응 과제 구체화</title>
-			<link>https://www.etnews.com/20261228000162</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000162</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 10:41:24 +0900</pubDate>
-			<description><![CDATA[경기도의회가 생성형 인공지능(AI)을 활용해 의정 업무 개선과 지방의회법 제정에 대비한다. 28일 경기도의회에 따르면 의회사무처는 지난 22~23일 이틀간 도의회 정담회실에서 사무처장과 의정국장, 부서장, 수석전문위원 등 24명을 대상으로 '디지털 의정역량 강화 교육'을 진행했다. 이번 교육은 간부 공무원이 생성형 AI를 직접 사용해 부서별 업무에 적용할 방안을 찾고, 의정활동 지원 역량을 높이기 위해 마련했다. 참석자들은 개인별 노트북을 활용...]]></description>
-		</item>
-		<item>
-			<title>월드버텍 AI기반 영상 개인정보 비식별화 솔루션, GS 인증 획득</title>
-			<link>https://www.etnews.com/20261228000157</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000157</guid>
-			<author>권상희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 10:38:43 +0900</pubDate>
-			<description><![CDATA[월드버텍(대표 김태종)은 인공지능(AI) 기반 영상 개인정보 비식별화 솔루션 'OFF2ON xPrivacy Masking v1.0'과 'OFF2ON xPrivacy Premium v1.0'이 한국정보통신기술협회(TTA) GS(Good Software)인증 1등급을 획득했다고 28일 밝혔다. OFF2ON xPrivacy는 영상과 이미지 속 얼굴, 자동차 번호판 등의 개인정보를 AI가 자동으로 탐지·추적해 비식별 처리하는 솔루션이다. 사용자는 PC...]]></description>
-		</item>
-		<item>
-			<title>제논-키페어, 양자내성암호 기반 AI 플랫폼 개발 협력…금융·방산 공략</title>
-			<link>https://www.etnews.com/20261228000152</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000152</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 10:35:46 +0900</pubDate>
-			<description><![CDATA[제논과 키페어가 양자내성암호(PQC)를 적용한 기업용 인공지능(AI) 플랫폼을 공동 개발한다. AI 에이전트의 인증부터 통신, 업무 실행까지 보안을 강화해 높은 수준의 정보보호가 요구되는 금융·공공·에너지·방산 시장을 공략한다. 제논은 키페어와 양자내성암호 기반 AI 플랫폼 개발과 사업화에 협력한다고 28일 밝혔다. 양사는 제논의 생성형 AI 플랫폼 '제노스'와 실행형 AI '원에이전트', AI 가드레일 솔루션 '젠가드'에 키페어의 양자보안 솔...]]></description>
 		</item>
 	</channel>
 </rss>
