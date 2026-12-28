@@ -4,8 +4,27 @@
 		<title>전자신문 컨퍼런스/웨비나</title>
 		<link>https://conference.etnews.com/</link>
 		<description>전자신문 컨퍼런스/웨비나</description>
-		<lastBuildDate>Wed, 23 Dec 2026 18:31:04 +0900</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 18:31:07 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>AI + DATA 2027 예측 트렌드 우리 회사의 업무를 이해하는 AI, 제조 현장의 답을 찾다</title>
+			<link>https://www.allshowtv.com/detail.html?idx=1786</link>
+			<guid isPermaLink="true">https://www.allshowtv.com/detail.html?idx=1786</guid>
+			<category>allshowTV</category>
+			<pubDate>Mon, 28 Dec 2026 18:31:05 +0900</pubDate>
+			<description><![CDATA[<li>
+              <figure>
+                <a href="https://www.allshowtv.com/detail.html?idx=1786" target="_blank">
+                  <img src="https://img.etnews.com/photo_main/conference/2026/12/28/cms_conference_list_28170432450413.jpg">
+                </a>
+              </figure>
+              <div class="text">
+                <span class="date">2027-01-21(목)</span>
+                <strong><a href="https://www.allshowtv.com/detail.html?idx=1786">AI + DATA 2027 예측 트렌드 우리 회사의 업무를 이해하는 AI, 제조 현장의 답을 찾다</a></strong>
+                <span class="category">allshowTV</span>
+              </div>
+            </li>]]></description>
+		</item>
 		<item>
 			<title>바이브 코딩에서 멀티 에이전트 오케스트레이션까지</title>
 			<link>https://www.allshowtv.com/detail.html?idx=1783</link>
@@ -178,26 +197,6 @@
                 <span class="date">2026-12-16(수)</span>
                 <strong><a href="https://www.sek.co.kr/2026/thefuture">대한민국 미래의료 혁신대상 &amp; 컨퍼런스</a></strong>
                 <span class="category">Conference</span>
-              </div>
-            </li>]]></description>
-		</item>
-		<item>
-			<title>Optic으로 확장하는 AI 데이터센터</title>
-			<link>https://www.allshowtv.com/detail.html?idx=1778</link>
-			<guid isPermaLink="true">https://www.allshowtv.com/detail.html?idx=1778</guid>
-			<category>allshowTV</category>
-			<pubDate>Wed, 16 Dec 2026 07:00:50 +0900</pubDate>
-			<description><![CDATA[<li>
-              <figure>
-				<span class="label_day">D-6</span>
-                <a href="https://www.allshowtv.com/detail.html?idx=1778" target="_blank">
-                  <img src="https://img.etnews.com/photo_main/conference/2026/12/03/cms_conference_list_03174420067209.jpg">
-                </a>
-              </figure>
-              <div class="text">
-                <span class="date">2026-12-22(화)</span>
-                <strong><a href="https://www.allshowtv.com/detail.html?idx=1778">Optic으로 확장하는 AI 데이터센터</a></strong>
-                <span class="category">allshowTV</span>
               </div>
             </li>]]></description>
 		</item>
