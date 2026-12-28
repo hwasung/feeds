@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 29 Dec 2026 06:30:55 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 29 Dec 2026 07:31:00 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[도산아카데미] 송인혁 유니크굿컴퍼니 대표, 내달 8일 AI 시대 조직 혁신 전략 강연</title>
+			<link>https://www.etnews.com/20261228000439</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000439</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+			<description><![CDATA[도산아카데미는 전자신문과 공동으로 새해 1월 8일 오후 6시30분 서울 강서구 시스원 마곡 사옥 세미나실에서 '제349회 스마트포럼'을 개최한다고 28일 밝혔다. 이번 스마트포럼에서는 송인혁 유니크굿컴퍼니 대표가 '나노벤처-AI 시대의 일하는 새로운 방식'을 주제로 강연한다. 송 대표는 삼성전자에서 소프트웨어(SW) 기획·개발을 담당한 뒤 인공지능(AI) 기반 경험 플랫폼 '리얼월드'를 선보인 기업가로, '나노 벤처'의 저자다. 송 대표는 강연...]]></description>
+		</item>
 		<item>
 			<title>[테크차이나] 농지는 253㏊, 일한 면적은 1000㏊… 중국 농기계 큰손은 누구인가</title>
 			<link>https://www.etnews.com/20261217000038</link>
@@ -85,15 +94,6 @@
 			<category>오피니언</category>
 			<pubDate>Mon, 28 Dec 2026 16:34:51 +0900</pubDate>
 			<description><![CDATA[천 원짜리 작은 물건 하나로 시작된 대학생들의 도전이 1000만 원의 국제 나눔으로 이어졌다. 중앙대학교는 교양과목 '생명과 긍정마인드'에서 진행한 '천원 챌린지'를 통해 마련한 기부금 1000만 원을 네팔 홍수 피해 주민 지원을 위해 전달했다고 28일 밝혔다. 기부금 전달식은 지난 11일 주한 네팔 대사관에서 열렸다. 수업을 담당한 중앙대 식물생명공학과 이상현 교수와 성악과 2학년 김나현, 고건 학생이 참석했다. '천원 챌린지'는 약 1000...]]></description>
-		</item>
-		<item>
-			<title>[사설] 고성능 GPU 中 유출 엄단해야</title>
-			<link>https://www.etnews.com/20261228000373</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261228000373</guid>
-			<author>논설위원실</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Mon, 28 Dec 2026 16:30:00 +0900</pubDate>
-			<description><![CDATA[미국 의회를 통과한 대(對)중국 반도체 통제법안인 '2026 수출통제 현대화법(S.6088)'이 대통령 서명 없이 발효 수순에 들어간 상황에, 한국이 반도체 불법 경유국으로 낙인찍힐 수 있는 심각한 사건이 터졌다. 최근 중국 선전 화창베이 전자상가에서 한국 내 공식 수입사의 정품 인증 스티커가 부착된 엔비디아의 최상위 그래픽카드 'RTX 5090' 완제품이 거래 중인 정황이 포착된 것이다. 물론, 화창베이 특성상 이들 제품이 이른바 '박스갈이'...]]></description>
 		</item>
 	</channel>
 </rss>
