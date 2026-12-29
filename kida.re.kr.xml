@@ -4,7 +4,7 @@
 		<title>한국국방연구원 발간물</title>
 		<link>https://www.kida.re.kr/</link>
 		<description>한국국방연구원 발간물</description>
-		<lastBuildDate>Tue, 29 Dec 2026 13:46:52 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 29 Dec 2026 14:19:17 +0900</lastBuildDate>
 		<ttl>240</ttl>
 		<item>
 			<title>임무 지속성 관점에서 방공관제 레이더 기지 생존성 확보 방향 미군과 NATO의 회복탄력성 접근을 중심으로</title>
@@ -33,7 +33,7 @@
 			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=170&amp;depth=2&amp;lang=kr</guid>
 			<author>연담린</author>
 			<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul><ul><li>저자: 연담린</li><li>발행일자: 2026-12-24</li></ul></ul>]]></description>
+			<description><![CDATA[<ul><li>저자: 연담린</li><li>발행일자: 2026-12-24</li></ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
@@ -42,7 +42,7 @@
 			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=169&amp;depth=2&amp;lang=kr</guid>
 			<author>노인규</author>
 			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul><ul><li>저자: 노인규</li><li>발행일자: 2026-12-22</li></ul></ul>]]></description>
+			<description><![CDATA[<ul><li>저자: 노인규</li><li>발행일자: 2026-12-22</li></ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
@@ -51,7 +51,7 @@
 			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=168&amp;depth=2&amp;lang=kr</guid>
 			<author>노인규</author>
 			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul><ul><li>저자: 노인규</li><li>발행일자: 2026-12-22</li></ul></ul>]]></description>
+			<description><![CDATA[<ul><li>저자: 노인규</li><li>발행일자: 2026-12-22</li></ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
@@ -60,7 +60,7 @@
 			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=382&amp;idx=2187&amp;depth=3&amp;lang=kr</guid>
 			<author>선미선</author>
 			<pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul><ul><li>저자: 선미선</li><li>발행일자: 2026-12-21</li></ul></ul>]]></description>
+			<description><![CDATA[<ul><li>저자: 선미선</li><li>발행일자: 2026-12-21</li></ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
