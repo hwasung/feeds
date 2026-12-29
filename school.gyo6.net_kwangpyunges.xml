@@ -4,8 +4,48 @@
 		<title>광평초등학교</title>
 		<link>https://school.gyo6.net/kwangpyunges/</link>
 		<description>광평초등학교</description>
-		<lastBuildDate>Mon, 21 Dec 2026 18:38:20 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 29 Dec 2026 18:37:56 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>2027학년도 초등 돌봄ㆍ교육 프로그램 개인 위탁 외부 강사 모집 공고(배드민턴)</title>
+			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17067219&amp;mi=152224</link>
+			<guid isPermaLink="true">https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17067219&amp;mi=152224</guid>
+			<author>광평초등학교</author>
+			<pubDate>Tue, 29 Dec 2026 13:18:00 +0900</pubDate>
+			<description><![CDATA[<div><strong>2027학년도 초등 돌봄ㆍ교육 프로그램을 담당할 성실하고 유능한 강사를 다음과 같이 모집합니다.</strong></div>
+<div>1. 모집 기간: 2026년 12월 30일(수) ~ 2027년 1월 5일(화)</div>
+<div>2. 계약 기간: 2027. 3. 8.(월) ∼ 2028. 2. 29(화) * 학기 중 운영</div>
+<div>3. 모집 내용</div>
+<table>
+	<tbody>
+		<tr>
+			<td><div>프로그램명</div></td>
+			<td><div>인원</div></td>
+			<td><div>세부 내용</div></td>
+		</tr>
+		<tr>
+			<td><div>구분</div></td>
+			<td><div>학년</div></td>
+			<td><div>요일</div></td>
+			<td><div>시간</div></td>
+			<td><div>강사료</div></td>
+			<td><div>비고</div></td>
+		</tr>
+		<tr>
+			<td><div>배드민턴</div></td>
+			<td><div>1</div></td>
+			<td><div>선택형 교육 프로그램</div></td>
+			<td><div>1~6학년</div></td>
+			<td><div>화</div></td>
+			<td><div>13:50~15:20(2차시, 80분지도)</div></td>
+			<td><div>인당 23,000</div></td>
+			<td><div>※ 방학 중 미운영</div></td>
+		</tr>
+	</tbody>
+</table>
+<div>※ 예산 및 학교 교육과정 운영 계획에 따라 일정 및 계약 기간 등이 변경될 수 있음.</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>2027학년도 초등 돌봄·교육 프로그램 개인 위탁 외부 강사 모집 공고</title>
 			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17061361&amp;mi=152224</link>
@@ -123,23 +163,6 @@
 			<pubDate>Wed, 02 Dec 2026 16:23:47 +0900</pubDate>
 			<description><![CDATA[<p>광평초등학교 외부인 출입 관리 가이드라인입니다.</p>
 <p>※ 자세한 내용은 아래 첨부파일을 참고하시기 바랍니다.</p>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>[안내] 제1회 양산청소년꿈키움대회(브롤 챔피언십) 참가팀 모집 안내</title>
-			<link>https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17035896&amp;mi=152224</link>
-			<guid isPermaLink="true">https://school.gyo6.net/kwangpyunges/na/ntt/selectNttInfo.do?nttSn=17035896&amp;mi=152224</guid>
-			<author>광평초등학교</author>
-			<pubDate>Tue, 24 Nov 2026 14:17:43 +0900</pubDate>
-			<description><![CDATA[<p>양산시에서 e스포츠의 건전한 활성화와 청소년 문화교류를 위해 개최하는 「제1회 양산청소년꿈키움대회(브롤 챔피언십)」 참가자를 모집하니, 관심 있는 학생들이 참여할 수 있도록 안내하여 주시기 바랍니다.</p>
-<p> 가. 대회명: 제1회 양산청소년꿈키움대회(브롤 챔피언십)<br/>
-	나. 일시: 2026. 12. 12.(토) 14:00<br/>
-	다. 모집기간: 2026. 12. 9.(수)까지(선착순 모집)</p>
-<p> 라. 장소: 양산시청소년회관 다목적실(경남 양산시 양주3길 36)<br/>
-	마. 모집대상: 전국 초4~고3학년 학생</p>
-<p> ※ 2008~2016년생의 청소년으로 구성<br/>
-	바. 참가방법: 3인 1팀 구성 후 네이버 폼 신청(<a href="https://naver.me/Gi08G2eb">https://naver.me/Gi08G2eb</a>), 총 16팀 선착순 모집</p>
-<p> 사. 주최/주관: 양산시/양산시청소년회관</p>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
