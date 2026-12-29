@@ -4,8 +4,68 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 29 Dec 2026 15:31:00 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 29 Dec 2026 16:31:08 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[보안칼럼] AI로 빨라진 해킹, 침투 이후를 준비해야</title>
+			<link>https://www.etnews.com/20261229000178</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000178</guid>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[최근 국내 금융권을 겨냥한 사이버 공격은 레거시 보안 아키텍처의 구조적 한계를 드러냈다. 클라우드와 인공지능(AI) 도입으로 디지털 인프라가 복잡해지면서 전통적인 경계 기반 보안만으로는 진화하는 공격 벡터를 감당하기 어렵게 됐다. 기업은 사후 대응에서 벗어나 △지속적 접근 통제를 위한 제로 트러스트 △측면 이동을 차단하는 마이크로세그멘테이션 △확장된 디지털 접점을 보호하는 API 보안이라는 세 가지 핵심 축을 결합한 통합 전략으로 전환해야 한다...]]></description>
+		</item>
+		<item>
+			<title>[ET단상] 국방 AI 운용 승인에도 &apos;성능 유통기한&apos;이 필요하다</title>
+			<link>https://www.etnews.com/20261229000092</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000092</guid>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[#장면 1. 2023년 미국 스탠퍼드대와 UC버클리 연구진은 같은 대화형 인공지능(AI) 모델의 3월 버전과 6월 버전을 비교했다. 어떤 수가 소수인지 맞추는 문항에서, 3월에 84%였던 정확도가 6월에는 51%로 내려갔다. 연구진은 같은 이름의 모델도 짧은 기간에 성능이 크게 달라질 수 있어 지속 감시가 필요하다고 결론 내렸다. 한 번 시험해 얻은 결과가 석 달 뒤에도 유효하다는 보장은 없는 셈이다. #장면 2. 올해 1월 한 운영체제 업체가...]]></description>
+		</item>
+		<item>
+			<title>국어 교사가 만든 AI 오피스, 16만 다운로드 돌파…국산 AI도 품었다</title>
+			<link>https://www.etnews.com/20261229000332</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000332</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[개발 지식 없이 생성형 인공지능(AI)을 활용해 앱을 만드는 '바이브 코딩'이 확산하는 가운데, 현직 고등학교 국어 교사가 AI를 활용해 개발한 무료 오피스 소프트웨어(SW) '이음오피스'가 공개 두 달 만에 누적 다운로드 16만건을 돌파했다. 개발자 커뮤니티에서 주목받으면서 개발자들의 자발적인 기술 기여가 이어지고, 국내 AI 기업도 독자 AI 모델을 지원하며 개발에 동참했다. 이음오피스에 따르면 29일 기준 누적 다운로드 건수는 16만270...]]></description>
+		</item>
+		<item>
+			<title>日 전자 업계, AI 홈 사업 강화…가전 경쟁력 회복 안간힘</title>
+			<link>https://www.etnews.com/20261229000330</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000330</guid>
+			<author>이호길</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[일본 전자 업계가 인공지능(AI)을 기반으로 생활 가전과 TV 간 연결성을 높이는 스마트 홈 사업을 강화하고 있다. 한국과 중국 기업에 내준 글로벌 가전 시장 주도권을 되찾기 위한 포석이다. 일본 샤프는 새해 1월 1일자로 생활 가전 사업본부와 TV 시스템 사업본부를 통합, 스마트라이프 솔루션 사업본부를 신설한다. 경영 효율을 개선하고 통합 AI를 활용한 성장 전략을 가속화하기 위한 목적이다. 앞서 샤프는 9월 통합 AI 서비스 '니아'를 출시...]]></description>
+		</item>
+		<item>
+			<title>보안 패치 배포와 현장 적용 간 시차…“공공 보안 패치 기준 개선해야”</title>
+			<link>https://www.etnews.com/20261229000321</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000321</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[보안 패치가 배포된 뒤 공공기관 장비에 실제로 적용되기까지의 시차를 줄여야 한다는 지적이 나온다. 제조사가 취약점을 고쳐 새 버전을 내놓아도 현장 담당자가 공문이나 새 버전의 보안기능확인서를 요구하는 사례가 있어서다. 인공지능(AI) 확산으로 취약점이 빠르게 드러나는 상황에서 패치 적용이 늦어지면 공공 장비가 위협에 노출되는 시간도 길어진다. 업계는 공공기관이 민간보다 패치 적용에 기민하게 대응하기 어려운 만큼 현장에서 바로 적용할 수 있는 구...]]></description>
+		</item>
+		<item>
+			<title>[ET톡] 떠나는 일본차, 밀려오는 중국차</title>
+			<link>https://www.etnews.com/20261229000181</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000181</guid>
+			<author>김지웅</author>
+			<category>오피니언</category>
+			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[혼다가 한국 진출 20년 만에 철수한다. 닛산에 이어 일본 자동차 브랜드의 두 번째 퇴장이다. 혼다는 2004년 국내에 진출했다. 2008년에는 수입차 브랜드 최초 판매량 1만대를 돌파하기도 했지만 전기차 부재와 가격 인하 압박을 극복하지 못했다. '엔진의 혼다' '기술의 닛산'으로 불리던 일본 브랜드가 철수하는 반면 BYD와 지커 등 중국 전기차와 테슬라 등 새로운 브랜드가 시장을 파고들고 있다. 중국 브랜드의 공세는 갈수록 거세지고 있다....]]></description>
+		</item>
+		<item>
+			<title>[김경진의 AI전략노트]〈44〉인공지능발 복합 위기, 대책은 굳건한 의지와 적응 속도다</title>
+			<link>https://www.etnews.com/20261229000204</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000204</guid>
+			<category>오피니언</category>
+			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[2026년은 인공지능(AI) 위험이 가설에서 현실로 바뀐 해로 기록될 것이다. AI를 이용한 해킹, 개발 중인 모델의 통제 이탈, 암호 체계에 대한 불신이 불과 반년 사이에 연이어 발생했다. 서로 다른 사건으로 보이지만 출발점은 같다. AI의 능력이 향상되는 속도를 보안과 제도가 따라가지 못하고 있다는 점이다. 해킹이 도처에서 발생하고 있다. 전 세계 은행과 저축은행 등 금융회사들이 침해사고를 당해 개인정보가 유출되고 있다. 공격에는 보안 점검...]]></description>
+		</item>
 		<item>
 			<title>국내 클라우드 업체 잇단 침해사고…과기정통부, 보안 간담회 개최</title>
 			<link>https://www.etnews.com/20261229000363</link>
@@ -32,69 +92,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 29 Dec 2026 14:45:12 +0900</pubDate>
 			<description><![CDATA[인공지능(AI) 해킹 피해가 금융·제조 등 전 산업으로 확산하는 가운데 정부의 사이버보안 대응이 여전히 사후 조치에 머물고 있다는 질타가 국회에서 쏟아졌다. 부처별로 분산된 사이버보안 기능을 총괄할 국가안전보장회의(NSC)급 컨트롤타워를 조속히 구축해야 한다는 목소리도 나왔다. 국회 과학기술정보방송통신위원회는 29일 전체회의를 열고 과학기술정보통신부로부터 대규모 사이버 침해사고 대응 현황을 보고받았다. 이주희 더불어민주당 의원은 “국가정보원과...]]></description>
-		</item>
-		<item>
-			<title>휴머노이드 기술 개발 “마라톤 42㎞ 중 5㎞ 왔다”</title>
-			<link>https://www.etnews.com/20261229000310</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000310</guid>
-			<author>김명희</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 14:04:29 +0900</pubDate>
-			<description><![CDATA[휴머노이드 로봇 기술 개발이 마라톤 42㎞ 중 5㎞를 달린 수준이라는 로봇공학계 석학의 진단이 나왔다. 보행 기술은 상당한 수준에 도달했지만 정밀조작 등 기술적 난제를 해결하려면 기존 로봇공학 지식과 인공지능(AI)을 결합하는 새로운 접근법이 필요하다는 지적이다. 박종우 서울대 기계공학부 교수는 29일 서울대 해동첨단공학관에서 열린 '서울대학교 휴머노이드 심포지엄' 기조강연에서 이같이 밝혔다. 심포지엄은 국내 휴머노이드 연구의 선구자로 지난 6...]]></description>
-		</item>
-		<item>
-			<title>성남시, &apos;지속가능 교통도시&apos; 4년 연속 대상…친환경·환승체계 호평</title>
-			<link>https://www.etnews.com/20261229000306</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000306</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 13:58:50 +0900</pubDate>
-			<description><![CDATA[경기 성남시가 국토교통부의 지속가능 교통도시 평가에서 4년 연속 대상을 받았다. 29일 성남시에 따르면 올해 평가는 전국 인구 10만명 이상 69개 도시를 대상으로 진행했으며, 시는 인구 30만명 이상 단일도시 10곳이 속한 '나 그룹'에서 2023년부터 4년 연속 최고 평가를 받았다. 친환경 사업용 차량 보급 확대와 대중교통 중심의 환승체계 구축이 연속 수상의 주요 배경으로 꼽힌다. 성남시는 버스·화물차·택시 등 사업용 차량의 친환경차 전환을...]]></description>
-		</item>
-		<item>
-			<title>학습용부터 RAG·에이전틱 데이터까지…과기정통부, 구축·활용 가이드 발간</title>
-			<link>https://www.etnews.com/20261229000295</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000295</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 13:45:14 +0900</pubDate>
-			<description><![CDATA[정부가 공공기관과 민간기업의 인공지능 전환(AX)을 지원하기 위해 데이터 구축·활용 전반에 걸친 실무 가이드를 마련했다. 새로운 데이터를 구축하는 것은 물론 기존 보유 데이터를 AI에 활용할 수 있도록 전환하는 데 초점을 맞췄다. 과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 공공·민간의 인공지능(AI) 모델·서비스 개발 및 도입 등을 지원하기 위한 'AI 데이터 구축·활용 가이드'를 발간했다고 29일 밝혔다. 가이드는 총 7개 장과 부록...]]></description>
-		</item>
-		<item>
-			<title>강서구, 전국 최초 &apos;인공지능 제설 로봇&apos; 시범 투입</title>
-			<link>https://www.etnews.com/20261229000294</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000294</guid>
-			<author>정현정</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 13:44:39 +0900</pubDate>
-			<description><![CDATA[강서구는 지난 27일 대설주의보 발효에 맞춰 마곡역 인근 보도에 제설 로봇 2대를 투입하며 전국 최초로 '인공지능(AI) 제설 로봇' 시범 운영에 나섰다고 29일 밝혔다. 이번 사업은 차도에 비해 인력과 시간이 많이 들어가는 보도 제설의 한계를 보완하고 제설 취약 구간의 작업 효율성을 높이기 위해 추진됐다. 동시에 물리적 환경에서 작동하는 피지컬 AI 기반의 현장 데이터를 축적해 기술력을 끌어올리는 것이 목표다. 이번에 투입된 제설 로봇은 높이...]]></description>
-		</item>
-		<item>
-			<title>김태형 위원장 “팹리스 성장 위해 1000억원 규모 실증펀드 필요”</title>
-			<link>https://www.etnews.com/20261229000233</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000233</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 13:00:00 +0900</pubDate>
-			<description><![CDATA[경기도는 반도체를 비롯해 AI, 양자, 바이오, 자율주행 등 핵심 산업의 기반을 갖추고 있다. 앞으로 기업의 기술 실증과 투자, 판로 확보를 지원하는 데 집중해야 한다. 공공이 마중물 역할을 해 민간투자를 유도하고 대학·연구기관·기업 간 협력을 통해 산업 현장에 필요한 전문인력을 양성해야 한다. 재정난 속에서는 예산의 일률적인 축소보다 선택과 집중이 필요하다. 성장 가능성과 사업화 성과 등을 기준으로 우선순위를 정하고 국비·민간투자를 연계해야...]]></description>
-		</item>
-		<item>
-			<title>2만달러 수출계약에 창업자금 2억원…경과원, &apos;기업SOS&apos; 지원 성과</title>
-			<link>https://www.etnews.com/20261229000272</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000272</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 12:44:41 +0900</pubDate>
-			<description><![CDATA[경기도경제과학진흥원(원장 김현곤)의 현장 밀착형 기업 지원이 중소기업의 수출계약 체결과 정책자금 확보로 이어졌다. 경과원은 올해 도내 중소기업 318개사가 겪는 경영애로 363건에 대해 총 1045회 현장 방문 컨설팅을 지원했다고 29일 밝혔다. 수출 경험과 전문인력이 부족했던 화장품 제조기업 A사는 수출신고부터 계약서 작성, 수출대금 회수까지 무역 실무 전반에 대한 전문가 자문을 받아 약 2만달러(2671만원) 규모 수출계약을 체결했다. 창업...]]></description>
-		</item>
-		<item>
-			<title>국정원 “새해 자율해킹 AI 확산…생활가전까지 공격 대상”</title>
-			<link>https://www.etnews.com/20261229000262</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000262</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 12:00:51 +0900</pubDate>
-			<description><![CDATA[국가정보원이 새해 자율해킹 인공지능(AI)이 확산하면서 생활가전까지 사이버공격 대상이 될 것으로 전망했다. AI 자체가 해킹 통로로 악용되면서 대규모 연쇄 피해가 발생할 가능성도 경고했다. 국정원은 29일 '2026년 사이버위협 평가 및 내년 5대 위협 전망'을 발표했다. 국정원은 올해 '해킹하는 AI'가 본격적으로 등장하고 각국의 안보·경제적 이익 확보를 위한 사이버 첩보전이 심화하면서 사이버위협이 '구조적 변곡점'에 진입했다고 평가했다. 국...]]></description>
 		</item>
 	</channel>
 </rss>
