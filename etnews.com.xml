@@ -4,41 +4,88 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Tue, 29 Dec 2026 16:31:08 +0900</lastBuildDate>
+		<lastBuildDate>Tue, 29 Dec 2026 17:31:03 +0900</lastBuildDate>
 		<ttl>60</ttl>
 		<item>
-			<title>[보안칼럼] AI로 빨라진 해킹, 침투 이후를 준비해야</title>
-			<link>https://www.etnews.com/20261229000178</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000178</guid>
+			<title>[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적</title>
+			<link>https://www.etnews.com/20261228000383</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000383</guid>
+			<author>김시소</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[최근 국내 금융권을 겨냥한 사이버 공격은 레거시 보안 아키텍처의 구조적 한계를 드러냈다. 클라우드와 인공지능(AI) 도입으로 디지털 인프라가 복잡해지면서 전통적인 경계 기반 보안만으로는 진화하는 공격 벡터를 감당하기 어렵게 됐다. 기업은 사후 대응에서 벗어나 △지속적 접근 통제를 위한 제로 트러스트 △측면 이동을 차단하는 마이크로세그멘테이션 △확장된 디지털 접점을 보호하는 API 보안이라는 세 가지 핵심 축을 결합한 통합 전략으로 전환해야 한다...]]></description>
+			<pubDate>Tue, 29 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[2026년 국내 산업계에서 가장 주목받은 건 반도체 초호황이었다. 글로벌 인공지능(AI) 인프라 투자 경쟁으로 메모리 시장이 전례 없던 슈퍼사이클에 진입했다. 고대역폭메모리(HBM)에 이어 범용 D램과 낸드플래시 가격까지 치솟았다. 옴디아는 올해 세계 메모리 시장 규모가 전년보다 330% 늘어날 것으로 전망했다. 메모리 제조 양대 산맥인 삼성전자와 SK하이닉스 실적은 이 흐름을 그대로 반영했다. 삼성전자는 3분기 글로벌 기술기업 중 처음으로 분...]]></description>
 		</item>
 		<item>
-			<title>[ET단상] 국방 AI 운용 승인에도 &apos;성능 유통기한&apos;이 필요하다</title>
-			<link>https://www.etnews.com/20261229000092</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000092</guid>
+			<title>[솔루션 리뷰] 관리자 PC 빼앗은 해커, 다음 표적은 서버…피앤피시큐어, 침해 확산 차단</title>
+			<link>https://www.etnews.com/20261228000419</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000419</guid>
+			<author>권상희</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[#장면 1. 2023년 미국 스탠퍼드대와 UC버클리 연구진은 같은 대화형 인공지능(AI) 모델의 3월 버전과 6월 버전을 비교했다. 어떤 수가 소수인지 맞추는 문항에서, 3월에 84%였던 정확도가 6월에는 51%로 내려갔다. 연구진은 같은 이름의 모델도 짧은 기간에 성능이 크게 달라질 수 있어 지속 감시가 필요하다고 결론 내렸다. 한 번 시험해 얻은 결과가 석 달 뒤에도 유효하다는 보장은 없는 셈이다. #장면 2. 올해 1월 한 운영체제 업체가...]]></description>
+			<pubDate>Tue, 29 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[기업 내부망에 침투한 공격자가 정상 계정을 이용해 중요 서버와 데이터베이스(DB)를 장악하는 공격이 보안 위협으로 떠오르고 있다. 악성 프로그램에 감염된 업무용 PC가 내부 시스템에 접근할 수 있는 권한을 갖고 있다면 공격자는 이를 활용해 다른 시스템으로 침투할 수 있기 때문이다. 특히 서버 관리자의 PC가 해킹되면 상황은 더욱 복잡해진다. 공격자는 관리자가 평소 사용하던 계정과 접속 경로를 그대로 이용할 수 있다. 보안 시스템 입장에서는 정상...]]></description>
 		</item>
 		<item>
-			<title>국어 교사가 만든 AI 오피스, 16만 다운로드 돌파…국산 AI도 품었다</title>
-			<link>https://www.etnews.com/20261229000332</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000332</guid>
-			<author>조벼리</author>
+			<title>[2026년 해외 10대뉴스]젠슨 황에 울고 웃다..롤러코스터 탄 엔비디아</title>
+			<link>https://www.etnews.com/20261228000319</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261228000319</guid>
+			<author>안영국</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[개발 지식 없이 생성형 인공지능(AI)을 활용해 앱을 만드는 '바이브 코딩'이 확산하는 가운데, 현직 고등학교 국어 교사가 AI를 활용해 개발한 무료 오피스 소프트웨어(SW) '이음오피스'가 공개 두 달 만에 누적 다운로드 16만건을 돌파했다. 개발자 커뮤니티에서 주목받으면서 개발자들의 자발적인 기술 기여가 이어지고, 국내 AI 기업도 독자 AI 모델을 지원하며 개발에 동참했다. 이음오피스에 따르면 29일 기준 누적 다운로드 건수는 16만270...]]></description>
+			<pubDate>Tue, 29 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[젠슨 황 엔비디아 최고경영자(CEO)의 사임과 복귀 사태는 올해 글로벌 인공지능(AI) 반도체 시장의 최대 변수로 작용했다. 10월 말 황 CEO가 중국 정보당국 연루 의혹이 제기된 여성 기업인 등과의 혼외 관계 논란에 휩싸이면서 사안이 불거졌다. 사생활 논란이 첨단 AI 반도체의 중국 우회 반출 및 국가안보 이슈로 번지자, 황 CEO는 11월 12일(현지시간) 창업 33년 만에 CEO와 이사직에서 사임했다. 경영 공백 우려로 엔비디아 주가는...]]></description>
 		</item>
 		<item>
-			<title>日 전자 업계, AI 홈 사업 강화…가전 경쟁력 회복 안간힘</title>
-			<link>https://www.etnews.com/20261229000330</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000330</guid>
-			<author>이호길</author>
+			<title>[사설] GX정책 별동대 역할 기대한다</title>
+			<link>https://www.etnews.com/20261229000375</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000375</guid>
+			<author>논설위원실</author>
+			<category>오피니언</category>
+			<pubDate>Tue, 29 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[정부가 기후위기 대응과 에너지 대전환, 첨단산업 인프라 지원을 위해 기후에너지환경부 직제를 대대적으로 개편했다. 새해를 하루 앞둔 31일부터 시행되는 이번 개편으로 1실·2국·4과가 신설되고 총 56명이 증원된다. 실장급 '순환경제정책실'을 비롯해 국장급 '태양광보급추진단'과 '첨단산업전력공급과', 그리고 '국립기후과학원'이 새롭게 출범한다. 가장 주목되는 대목은 순환경제정책실 신설이다. 선진국을 포함해 전 세계적으로도 중앙정부 직제 명칭에 '...]]></description>
+		</item>
+		<item>
+			<title>소방 민원 18종 정부24서 해결…소방서 방문 부담 던다</title>
+			<link>https://www.etnews.com/20261229000429</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000429</guid>
+			<author>강성전</author>
 			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[일본 전자 업계가 인공지능(AI)을 기반으로 생활 가전과 TV 간 연결성을 높이는 스마트 홈 사업을 강화하고 있다. 한국과 중국 기업에 내준 글로벌 가전 시장 주도권을 되찾기 위한 포석이다. 일본 샤프는 새해 1월 1일자로 생활 가전 사업본부와 TV 시스템 사업본부를 통합, 스마트라이프 솔루션 사업본부를 신설한다. 경영 효율을 개선하고 통합 AI를 활용한 성장 전략을 가속화하기 위한 목적이다. 앞서 샤프는 9월 통합 AI 서비스 '니아'를 출시...]]></description>
+			<pubDate>Tue, 29 Dec 2026 16:58:53 +0900</pubDate>
+			<description><![CDATA[행정안전부와 소방청은 '정부2'를 통해 소방 민원 서비스 18종을 연계하여 제공한다고 29일 밝혔다. 이번 서비스 연계는 국민과 건설·소방업계 종사자들이 소방 관련 민원을 처리하기 위해 별도 누리집을 찾거나 몰라서 소방서를 직접 방문해야 했던 불편을 해소하기 위함이다. 그동안 소방안전관리자 선임 신고나 소방시설 자체점검 결과 보고 등은 '소방민원센터'를 통해 2024년부터 온라인으로 신청할 수 있었다. 하지만 별도 누리집을 찾아 접속하고 인증하...]]></description>
+		</item>
+		<item>
+			<title>AI 해킹 불안에 靑 직접 진화…내달 보안 특화 AI 조기 투입</title>
+			<link>https://www.etnews.com/20261229000424</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000424</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:47:12 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)을 악용한 해킹이 금융·통신·제조 등 전 산업으로 확산하면서 국민 불안이 고조되자 청와대가 직접 진화에 나섰다. 금융·통신·공공 부문 핵심 시스템 3000여개의 보안 점검을 마치고 연말연시 사이버보안 대응 태세를 강화했다. 내년 1월 독자 개발한 보안 특화 AI 모델을 조기 투입하고 양자내성암호 전환도 앞당길 방침이다. 송기호 국가안보실 3차장은 29일 춘추관 브리핑에서 이같은 내용의 사이버보안 대응 현황과 계획을 발표했다. 송...]]></description>
+		</item>
+		<item>
+			<title>화이트스캔, 서울시 협력 결실…&apos;WhiteOS&apos; CES 혁신상</title>
+			<link>https://www.etnews.com/20261229000417</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000417</guid>
+			<author>이원지</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:28:24 +0900</pubDate>
+			<description><![CDATA[공간인공지능(GeoAI) 전문기업 ㈜화이트스캔(대표 안은희)은 Urban AI 플랫폼 'WhiteOS'가 'CES 2027 혁신상(CES 2027 Innovation Awards)' 스마트 커뮤니티(Smart Communities) 부문 수상작(Honoree)으로 선정됐다고 29일 밝혔다. 화이트스캔은 2021년부터 서울시와 협력해 실시간 도시데이터의 수집·융합·분석 및 예측 기술을 지속적으로 고도화해 왔다. 서울시는 '서울 실시간 도시데이터'...]]></description>
+		</item>
+		<item>
+			<title>&apos;선택과 집중&apos; 에스넷그룹, 2027년 조직개편 단행…저수익 사업 정리</title>
+			<link>https://www.etnews.com/20261229000406</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000406</guid>
+			<author>강성전</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:11:57 +0900</pubDate>
+			<description><![CDATA[에스넷그룹은 미래 가치 확보를 골자로 한 2027년 정기 조직개편을 단행했다고 29일 밝혔다. 새 조직은 2027년 1월 1일부터 시행된다. 에스넷그룹은 수익성이 낮은 사업은 정리하고 이미 실적을 내고 있는 인공지능(AI) 사업에 인력과 자원을 모은다. 그래픽처리장치(GPU) 인프라 구축에서 출발한 AI 사업을 소프트웨어와 운영 서비스까지 넓혀 고객의 AI 도입을 처음부터 끝까지 맡는다는 구상이다. 에스넷시스템은 기술 조직을 둘로 나눴다. 기존...]]></description>
+		</item>
+		<item>
+			<title>[인터뷰] 김태형 단국대 정보융합기술·창업대학원장 “AX 시대, AI 도입 넘어 인간 중심으로 일하는 방식 바꿔야</title>
+			<link>https://www.etnews.com/20261229000401</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000401</guid>
+			<author>김현민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Tue, 29 Dec 2026 16:02:59 +0900</pubDate>
+			<description><![CDATA[인공지능(AI)이 산업과 사회 전반의 변화를 이끄는 가운데 기업과 공공기관 관심이 디지털 전환(DX)에서 AI 전환(AX)으로 이동하고 있다. 단순히 AI 기술을 도입하는 수준을 넘어 업무와 조직, 의사결정 구조를 근본적으로 바꿔야 한다는 요구가 커지고 있다. 김태형 단국대 정보융합기술·창업대학원장은 최근 출간한 'AX 디자인씽킹:생각하는 인간, 행동하는 AI'를 통해 AI 시대에 필요한 새로운 혁신 방법론을 제시했다. 인간 중심의 디자인씽킹에...]]></description>
 		</item>
 		<item>
 			<title>보안 패치 배포와 현장 적용 간 시차…“공공 보안 패치 기준 개선해야”</title>
@@ -48,50 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
 			<description><![CDATA[보안 패치가 배포된 뒤 공공기관 장비에 실제로 적용되기까지의 시차를 줄여야 한다는 지적이 나온다. 제조사가 취약점을 고쳐 새 버전을 내놓아도 현장 담당자가 공문이나 새 버전의 보안기능확인서를 요구하는 사례가 있어서다. 인공지능(AI) 확산으로 취약점이 빠르게 드러나는 상황에서 패치 적용이 늦어지면 공공 장비가 위협에 노출되는 시간도 길어진다. 업계는 공공기관이 민간보다 패치 적용에 기민하게 대응하기 어려운 만큼 현장에서 바로 적용할 수 있는 구...]]></description>
-		</item>
-		<item>
-			<title>[ET톡] 떠나는 일본차, 밀려오는 중국차</title>
-			<link>https://www.etnews.com/20261229000181</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000181</guid>
-			<author>김지웅</author>
-			<category>오피니언</category>
-			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[혼다가 한국 진출 20년 만에 철수한다. 닛산에 이어 일본 자동차 브랜드의 두 번째 퇴장이다. 혼다는 2004년 국내에 진출했다. 2008년에는 수입차 브랜드 최초 판매량 1만대를 돌파하기도 했지만 전기차 부재와 가격 인하 압박을 극복하지 못했다. '엔진의 혼다' '기술의 닛산'으로 불리던 일본 브랜드가 철수하는 반면 BYD와 지커 등 중국 전기차와 테슬라 등 새로운 브랜드가 시장을 파고들고 있다. 중국 브랜드의 공세는 갈수록 거세지고 있다....]]></description>
-		</item>
-		<item>
-			<title>[김경진의 AI전략노트]〈44〉인공지능발 복합 위기, 대책은 굳건한 의지와 적응 속도다</title>
-			<link>https://www.etnews.com/20261229000204</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000204</guid>
-			<category>오피니언</category>
-			<pubDate>Tue, 29 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[2026년은 인공지능(AI) 위험이 가설에서 현실로 바뀐 해로 기록될 것이다. AI를 이용한 해킹, 개발 중인 모델의 통제 이탈, 암호 체계에 대한 불신이 불과 반년 사이에 연이어 발생했다. 서로 다른 사건으로 보이지만 출발점은 같다. AI의 능력이 향상되는 속도를 보안과 제도가 따라가지 못하고 있다는 점이다. 해킹이 도처에서 발생하고 있다. 전 세계 은행과 저축은행 등 금융회사들이 침해사고를 당해 개인정보가 유출되고 있다. 공격에는 보안 점검...]]></description>
-		</item>
-		<item>
-			<title>국내 클라우드 업체 잇단 침해사고…과기정통부, 보안 간담회 개최</title>
-			<link>https://www.etnews.com/20261229000363</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000363</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 15:00:00 +0900</pubDate>
-			<description><![CDATA[NHN클라우드와 네이버클라우드에 이어 카카오클라우드에서도 침해사고가 발생했다. 국내 주요 클라우드 서비스 제공기업(CSP)이 잇따라 해킹 공격을 받으면서 업계 전반의 우려가 커지고 있다. 정부도 긴급 간담회를 열고 클라우드 보안점검 계획과 침해사고 재발 방지 방안을 논의했다. 29일 카카오클라우드를 운영하는 카카오엔터프라이즈에 따르면 지난 24일 오후 8시께 외부 공격자가 관리자 계정을 탈취한 정황이 포착됐다. 추가 조사 과정에서 권한이 없는...]]></description>
-		</item>
-		<item>
-			<title>삼성전자 DX, 업무용 AI 에이전트 &apos;스피카&apos; 도입</title>
-			<link>https://www.etnews.com/20261229000361</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000361</guid>
-			<author>이호길</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 14:53:40 +0900</pubDate>
-			<description><![CDATA[삼성전자 디바이스경험(DX)부문이 업무용 인공지능(AI) 에이전트를 도입했다. 임직원 반복 업무를 자동화해 생산성을 높이고 AI 전환(AX)을 가속화하기 위한 행보다. 삼성전자는 최근 DX부문 임직원을 대상으로 업무용 AI 에이전트 '스피카'를 배포했다. 기존 코딩 지원용 AI와 달리 일반 사무 업무를 수행하는 AI 에이전트를 도입한 건 이번이 처음이다. 스피카는 PC 내 파일 관련 업무를 처리하는 데스크톱 애플리케이션과 웹 기반 업무를 지원하...]]></description>
-		</item>
-		<item>
-			<title>與 “AI 해킹에 정부 대응 안일…NSC급 사이버보안 컨트롤타워 구축해야”</title>
-			<link>https://www.etnews.com/20261229000351</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000351</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 14:45:12 +0900</pubDate>
-			<description><![CDATA[인공지능(AI) 해킹 피해가 금융·제조 등 전 산업으로 확산하는 가운데 정부의 사이버보안 대응이 여전히 사후 조치에 머물고 있다는 질타가 국회에서 쏟아졌다. 부처별로 분산된 사이버보안 기능을 총괄할 국가안전보장회의(NSC)급 컨트롤타워를 조속히 구축해야 한다는 목소리도 나왔다. 국회 과학기술정보방송통신위원회는 29일 전체회의를 열고 과학기술정보통신부로부터 대규모 사이버 침해사고 대응 현황을 보고받았다. 이주희 더불어민주당 의원은 “국가정보원과...]]></description>
 		</item>
 	</channel>
 </rss>
