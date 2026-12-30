@@ -4,8 +4,26 @@
 		<title>방위사업청 업무게시판</title>
 		<link>https://www.dapa.go.kr/dapa/doc/selectDocList.do?menuSeq=3042&amp;bbsSeq=462</link>
 		<description>방위사업청 업무게시판</description>
-		<lastBuildDate>Mon, 30 Nov 2026 18:32:03 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 18:33:20 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>체계지원분석시스템 PSA개발체계 v.1.0.37버전 소프트웨어 배포</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59746&amp;menuSeq=3042&amp;bbsSeq=462</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59746&amp;menuSeq=3042&amp;bbsSeq=462</guid>
+			<author>최민정</author>
+			<category>통합체계지원</category>
+			<category>업무게시판</category>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>체계지원분석시스템 PSA개발체계 v.1.0.37버전 소프트웨어 배포합니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59746&amp;fileNum=1">PSA_v1.0.37.zip (224.66 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>체계지원분석시스템 PSA개발체계 v.1.0.36버전 소프트웨어 배포</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59554&amp;menuSeq=3042&amp;bbsSeq=462</link>
@@ -108,16 +126,6 @@
 			<category>업무게시판</category>
 			<pubDate>Tue, 03 Mar 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<p>체계지원분석시스템 PSA개발체계 v.1.0.28버전 소프트웨어 배포합니다.</p>]]></description>
-		</item>
-		<item>
-			<title>국방통합원가시스템 사용자 교육자료</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=58238&amp;menuSeq=3042&amp;bbsSeq=462</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=58238&amp;menuSeq=3042&amp;bbsSeq=462</guid>
-			<author>장대훈</author>
-			<category>방산업체지원</category>
-			<category>업무게시판</category>
-			<pubDate>Thu, 26 Feb 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>국방통합원가시스템 사용자 교육자료</p>]]></description>
 		</item>
 	</channel>
 </rss>
