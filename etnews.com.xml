@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 30 Dec 2026 07:30:56 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 09:31:07 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>이노테나, &apos;2027년 청년일자리 강소기업&apos; 선정</title>
+			<link>https://www.etnews.com/20261230000046</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000046</guid>
+			<author>권상희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능 전환(AX) 전문기업 이노테나가 고용노동부와 중소벤처기업부가 공동 선정하는 '2027년도 청년일자리 강소기업'에 이름을 올렸다. 이노테나(대표 김인수·윤영호)는 청년 친화적 근로환경과 기업 경쟁력을 인정받아 청년일자리 강소기업으로 선정됐다고 30일 밝혔다. 청년일자리 강소기업은 청년이 선호하는 근로여건과 기업 경쟁력을 갖춘 중소기업을 발굴해 양질의 일자리 정보를 제공하는 제도다. 올해는 전국 185개 기업이 선정됐으며 인증 유효기간은...]]></description>
+		</item>
+		<item>
+			<title>인터엑스, KETI와 제조 AI 첫 관문 &apos;데이터 전처리&apos; 문턱 낮춘다…누구나 쓰는 플랫폼 무료 공개</title>
+			<link>https://www.etnews.com/20261230000053</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000053</guid>
+			<author>이경민</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 08:41:01 +0900</pubDate>
+			<description><![CDATA[공장이 스스로 판단하려면 인공지능(AI)이 먼저 공장의 데이터를 읽을 수 있어야 한다. 풀스택 AI 기반 자율제조 전문기업 인터엑스(INTERX·대표 박정윤)는 한국전자기술연구원(KETI)과 함께 개발한 '산업AI 데이터 전처리 플랫폼'을 지난 28일 1차 공개했다고 30일 밝혔다. 제조 데이터를 AI 학습·분석용으로 가공하는 플랫폼으로, 전용 누리집에서 누구나 무료로 이용할 수 있다. 데이터 전처리는 현장에서 모은 데이터를 AI가 학습하고 분...]]></description>
+		</item>
+		<item>
+			<title>피앤피시큐어, 서울 강서구에 이웃돕기 성금 1000만원 기탁</title>
+			<link>https://www.etnews.com/20261230000052</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000052</guid>
+			<author>권상희</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 08:40:58 +0900</pubDate>
+			<description><![CDATA[정보보안 전문기업 피앤피시큐어가 서울 강서구 취약계층을 지원하기 위해 이웃돕기 성금 1000만원을 기탁했다. 피앤피시큐어(대표 박천오)는 서울 강서구청에 '2027 희망온돌 따뜻한 겨울나기' 사업을 위한 성금 1000만원을 전달했다. 희망온돌 따뜻한 겨울나기는 서울사회복지공동모금회와 지방자치단체가 공동으로 추진하는 민관 협력 모금사업이다. 지역 내 어려운 이웃을 지원하기 위해 매년 진행되며 이번 모금은 내년 2월 14일까지 이어진다. 서울 강서...]]></description>
+		</item>
 		<item>
 			<title>구글도 뚫렸다…해킹에 &apos;제미나이 4&apos; 2종 코드 털려</title>
 			<link>https://www.etnews.com/20261230000041</link>
@@ -67,33 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Tue, 29 Dec 2026 18:06:24 +0900</pubDate>
 			<description><![CDATA[노타는 국제표현학습학회(ICLR)에 인공지능(AI) 모델 구동에 필요한 그래픽처리장치(GPU) 메모리 절감 기술과 AI 모델 경량화 기술을 다룬 논문이 채택됐다고 29일 밝혔다. 채택된 논문은 AI가 문서를 읽는 데 필요한 GPU 메모리를 줄이는 기술 '리캡-KV'와 AI 모델의 용량을 줄이는 기술 'ASQ'다. 동일한 인프라에서 더 많은 AI 연산을 처리할 수 있도록 했다. 리캡-KV는 AI가 문서를 읽고 기억하는 과정에서 중요한 정보를 선별...]]></description>
-		</item>
-		<item>
-			<title>센스톤, OT 보안 국제표준 2종 인증 획득…글로벌 시장 공략</title>
-			<link>https://www.etnews.com/20261229000453</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000453</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 18:02:02 +0900</pubDate>
-			<description><![CDATA[센스톤이 운영기술(OT) 보안 솔루션의 개발 체계와 제품 보안 기능에 대한 국제표준 인증을 획득했다. 국내 기반시설에서 검증한 기술력을 바탕으로 글로벌 OT 보안 시장 공략에 나선다. 센스톤은 글로벌 인증기관 DNV로부터 산업제어시스템 보안 국제표준인 'IEC 62443-4-1'과 'IEC 62443-4-2' 인증을 국내 보안 솔루션 기업 최초로 획득했다고 29일 밝혔다. IEC 62443은 국제전기기술위원회(IEC)가 제정한 산업자동화·제어시...]]></description>
-		</item>
-		<item>
-			<title>지오소프트, 2027년 AI 주차솔루션 현장 적용 · 공공 진출 본격화</title>
-			<link>https://www.etnews.com/20261229000452</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000452</guid>
-			<author>서희원</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 18:01:00 +0900</pubDate>
-			<description><![CDATA[지오소프트(대표이사 하인현)는 AI 주차솔루션 'GPark Safety'의 2027년 사업 계획을 29일 밝혔다. 2026년에 산업통상부 과제 주관기관으로 선정되고 '국민안전 LBS(위치기반서비스) 솔루션 대상'에서 대상을 받은 데 이어, 2027년에는 공공 · 민간 현장에 솔루션을 적용하고 공공 분야로 사업을 넓힌다는 내용이다. ◇ 2026년 … 산업통상부 과제 선정, '국민안전 LBS 솔루션 대상' 대상 수상 지오소프트는 2026년 5월 산...]]></description>
-		</item>
-		<item>
-			<title>법인 설립 25주년 피씨엔, &apos;토탈 AX 서비스 컴퍼니&apos; 비전 선포</title>
-			<link>https://www.etnews.com/20261229000335</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261229000335</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Tue, 29 Dec 2026 18:00:00 +0900</pubDate>
-			<description><![CDATA[피씨엔(PCN)이 법인 설립 25주년을 맞아 인공지능 전환(AX)을 지원하는 종합 서비스 기업으로 도약을 선언했다. 29일 피씨엔은 서울 서초구 더 리버사이드 호텔 콘서트홀에서 'PCN 25주년 비전선포식'을 개최했다. 이날 피씨엔은 새로운 기업 비전인 '토탈 AX 서비스 컴퍼니'를 공식 선포했다. 1999년 설립 이후 2001년 법인으로 전환한 피씨엔은 올해 법인 설립 25주년을 맞았다. 이번 행사는 지난 25년간의 성장 과정과 주요 성과를...]]></description>
 		</item>
 	</channel>
 </rss>
