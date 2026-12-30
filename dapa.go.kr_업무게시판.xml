@@ -4,8 +4,27 @@
 		<title>방위사업청 업무게시판</title>
 		<link>https://www.dapa.go.kr/dapa/doc/selectDocList.do?menuSeq=3042&amp;bbsSeq=462</link>
 		<description>방위사업청 업무게시판</description>
-		<lastBuildDate>Wed, 30 Dec 2026 18:33:20 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 07:02:02 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>전자식기술교범 소프트웨어(지상, 해상) 패치파일(&apos;26.12.) 배포</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59762&amp;menuSeq=3042&amp;bbsSeq=462</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59762&amp;menuSeq=3042&amp;bbsSeq=462</guid>
+			<author>최민정</author>
+			<category>통합체계지원</category>
+			<category>업무게시판</category>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>전자식기술교범 소프트웨어(지상, 해상) 패치파일('26.12.) 배포합니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59762&amp;fileNum=1">지상 KAIS.zip (10.62 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59762&amp;fileNum=2">해상 KAIS.zip (9.97 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>체계지원분석시스템 PSA개발체계 v.1.0.37버전 소프트웨어 배포</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59746&amp;menuSeq=3042&amp;bbsSeq=462</link>
@@ -20,6 +39,25 @@
 	<strong>첨부파일</strong>
 	<ul>
 		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59746&amp;fileNum=1">PSA_v1.0.37.zip (224.66 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>전자식기술교범 소프트웨어(지상, 해상) 설치파일(&apos;26.12.) 배포</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59763&amp;menuSeq=3042&amp;bbsSeq=462</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59763&amp;menuSeq=3042&amp;bbsSeq=462</guid>
+			<author>최민정</author>
+			<category>통합체계지원</category>
+			<category>업무게시판</category>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>전자식기술교범 소프트웨어(지상, 해상) 설치파일('26.12.) 배포합니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59763&amp;fileNum=1">지상 KAIS.zip (125.64 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59763&amp;fileNum=2">해상 KAIS.zip (177.07 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
@@ -106,26 +144,6 @@
 			<category>업무게시판</category>
 			<pubDate>Fri, 08 May 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<p>체계지원분석시스템 PSA개발체계 v.1.0.30버전 소프트웨어 배포합니다.</p>]]></description>
-		</item>
-		<item>
-			<title>체계지원분석시스템 PSA개발체계 v.1.0.29버전 소프트웨어 배포</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=58387&amp;menuSeq=3042&amp;bbsSeq=462</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=58387&amp;menuSeq=3042&amp;bbsSeq=462</guid>
-			<author>박귀태</author>
-			<category>통합체계지원</category>
-			<category>업무게시판</category>
-			<pubDate>Fri, 03 Apr 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<div>체계지원분석시스템 PSA개발체계 v.1.0.29버전 소프트웨어 배포합니다.</div>]]></description>
-		</item>
-		<item>
-			<title>체계지원분석시스템 PSA개발체계 v.1.0.28버전 소프트웨어 배포</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=58251&amp;menuSeq=3042&amp;bbsSeq=462</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=58251&amp;menuSeq=3042&amp;bbsSeq=462</guid>
-			<author>박귀태</author>
-			<category>통합체계지원</category>
-			<category>업무게시판</category>
-			<pubDate>Tue, 03 Mar 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>체계지원분석시스템 PSA개발체계 v.1.0.28버전 소프트웨어 배포합니다.</p>]]></description>
 		</item>
 	</channel>
 </rss>
