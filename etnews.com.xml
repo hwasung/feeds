@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 30 Dec 2026 18:34:58 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 19:31:28 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>방미통위, 유진이엔티 &apos;YTN 최대주주&apos; 자격 직권 취소</title>
+			<link>https://www.etnews.com/20261230000461</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000461</guid>
+			<author>정용철</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 18:50:13 +0900</pubDate>
+			<description><![CDATA[방송미디어통신위원회가 유진이엔티의 YTN 최다액출자자 변경승인을 직권으로 취소했다. 방미통위는 30일 경기도 정부과천청사에서 제62차 회의를 열고 유진이엔티의 YTN 최다액출자자 변경승인처분을 취소하기로 의결했다고 밝혔다. 이번 결정은 옛 방송통신위원회가 2024년 2월 7일 유진이엔티의 YTN 최다액출자자 변경을 승인한 처분의 적법성을 다시 검토한 데 따른 것이다. 앞서 서울행정법원은 지난해 11월 YTN 우리사주조합이 제기한 승인 취소 소송...]]></description>
+		</item>
 		<item>
 			<title>새움소프트, 매장 전용 AI 비서 &apos;콜피&apos; 출시…전화 응대부터 매장 운영까지 자동화</title>
 			<link>https://www.etnews.com/20261230000459</link>
@@ -85,14 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 30 Dec 2026 16:00:00 +0900</pubDate>
 			<description><![CDATA[AI 경쟁이 모델 개발을 넘어 추론·에이전트 등으로 확장되면서, 연구·산업 현장의 AI 컴퓨팅 수요는 빠르게 증가하고 있다. 이에 정부는 확보한 대규모 컴퓨팅 자원을 국가 AI 전략과 현장 수요에 맞게 배분하고, 현장의 편의와 활용성을 보다 높인다는 전략이다. 과학기술정보통신부(이하 과기정통부)는 제17회 과학기술관계장관회의에서 '국가 AI 혁신 가속화를 위한 정부 GPU 배분계획'을 심의·의결했다고 30일 밝혔다. 이번 계획에 따르면 과기정통...]]></description>
-		</item>
-		<item>
-			<title>[ET단상] 중국발 전기차·로봇 공세, 정부 지원책 시급</title>
-			<link>https://www.etnews.com/20261230000096</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000096</guid>
-			<category>오피니언</category>
-			<pubDate>Wed, 30 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[중국산 첨단 제품의 글로벌 공세가 전기차를 넘어 배터리와 로봇 등 미래 산업 전반으로 확산하고 있다. 미국은 트럼프 행정부의 고관세를 통해 중국산 완성품은 물론 부품 수입까지 제한하고 있다. 유럽도 중국산 전기차의 공세가 거세지면서 관세 인상과 각종 제도적 장벽을 강화하고 있다. 탄소국경조정제도(CBAM)와 산업가속화법(IAA) 등을 활용해 탄소배출과 자국 내 생산을 기준으로 수입을 제한하는 방식이다. 이 과정에서 우리나라와 일본 등 주변국도...]]></description>
 		</item>
 	</channel>
 </rss>
