@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Fri, 25 Dec 2026 15:31:16 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 17:32:18 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다 - 데일리시큐</title>
+			<link>https://www.dailysecu.com/news/articleView.html?idxno=210592</link>
+			<guid isPermaLink="true">https://www.dailysecu.com/news/articleView.html?idxno=210592</guid>
+			<category>김승주 교수</category>
+			<pubDate>Wed, 30 Dec 2026 13:37:48 +0900</pubDate>
+			<description><![CDATA[전자는 AI 자체의 능력에 관한 문제인 반면, 후자는 정보시스템의 구조와 공격 및 방어 기술, 물리적 접근의 제약, 침해사고 대응 및 복구체계 등 사이버<b>보안</b>&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>Full-Scale Effort to Build Security Risk Management Systems... Industry Facing Complicated Calcul...</title>
 			<link>https://www.youtube.com/watch?v=HUVtqOmLjaE</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Tue, 08 Dec 2026 00:11:50 +0900</pubDate>
 			<description><![CDATA[[서울=뉴시스] <b>김승주</b> 고려대학교 정보보호대학원 교수가 비트코인 등 암호화폐의 <b>보안</b> 위협과 암호체계 전환 필요성을 설명하고 있다. (사진출처: 유튜브 채널&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>신간 &apos;뚫려도 털리지 않는 회사&apos;, &quot;이제 보안 실패는 경영 실패다&quot; - 비즈니스포스트</title>
-			<link>https://www.businesspost.co.kr/BP?command=article_view&amp;num=453841</link>
-			<guid isPermaLink="true">https://www.businesspost.co.kr/BP?command=article_view&amp;num=453841</guid>
-			<category>김승주 교수</category>
-			<pubDate>Mon, 07 Dec 2026 23:37:04 +0900</pubDate>
-			<description><![CDATA[<b>김승주</b> 고려대학교 정보보호대학원 교수는 추천사에서 &quot;<b>보안</b> 제품과 인증을 갖추고도 왜 사고가 반복되는지에 정면으로 답한다&quot;라고 평가했다. 저자 김홍선은&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
