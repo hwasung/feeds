@@ -4,8 +4,16 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 30 Dec 2026 20:31:23 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 06:31:26 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[테크차이나] 중국 대학의 전공 재편…신설만큼 중요한 모집 중단</title>
+			<link>https://www.etnews.com/20261217000068</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261217000068</guid>
+			<category>오피니언</category>
+			<pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate>
+			<description><![CDATA[12월 15일 충칭과기대(重&#24198;科技大&#23398;)가 공개한 대학 운영 개선 보고서에는 숫자 2가 나란히 등장한다. 올해 들어 학부 전공 두 개의 신입생 모집을 중단하고 새 전공 두 개의 신설을 신청했다. 학과를 묶어 신입생을 뽑던 모집 단위도 하나 없앴다. 그 사이 몇 과목을 묶어 특정 분야를 짧게 공부하는 소규모 전공은 11개를 열었다. 두 개를 줄이고 두 개를 채웠으니 달라진 게 없을까. 새 전공은 아직 신청 단계에 있고, 신...]]></description>
+		</item>
 		<item>
 			<title>포티투마루, 병무청 등 6개 공공기관 AX 지원…구독형 반복 매출 확대</title>
 			<link>https://www.etnews.com/20261230000464</link>
@@ -85,15 +93,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Wed, 30 Dec 2026 16:30:00 +0900</pubDate>
 			<description><![CDATA[정부와 민간이 2030년까지 9조원 이상의 재원을 확보해 글로벌 최상위 수준 인공지능(AI) 모델 개발에 나선다. 내년 민간 주도 '프런티어 AI 기업'을 출범시켜 대규모 컴퓨팅 자원과 데이터, 인재를 결집하고 미국·중국과의 AI 기술 격차를 좁힌다. 과학기술정보통신부는 30일 정부서울청사에서 배경훈 부총리 겸 과기정통부 장관 주재로 제17회 과학기술관계장관회의를 열고 이 같은 내용의 '프론티어AI 사업 추진계획(안)'을 심의·의결했다. 코딩·...]]></description>
-		</item>
-		<item>
-			<title>한국방송·미디어공학회 제24대 회장에 김재곤 한국항공대 교수</title>
-			<link>https://www.etnews.com/20261230000403</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000403</guid>
-			<author>김현민</author>
-			<category>오피니언</category>
-			<pubDate>Wed, 30 Dec 2026 16:22:39 +0900</pubDate>
-			<description><![CDATA[김재곤 한국항공대 교수가 한국방송·미디어공학회 를 제24대 회장으로 선출됐다. 2027년 1월 1일 취임하며 임기는 1년이다. 김 교수는 KAIST에서 공학박사 학위를 받았으며, 현재 한국항공대 AI융합대학 교수로 재직 중이다. MPEG 국제표준화 전문가로 활동하고 있으며, 한국항공대 항공전자연구소장을 맡고 있다. 차기 수석부회장으로는 김흥묵 한국전자통신연구원(ETRI) 책임연구원을, 부회장으로는 김상균 명지대 교수, 정병희 KBS 수석, 심동...]]></description>
 		</item>
 	</channel>
 </rss>
