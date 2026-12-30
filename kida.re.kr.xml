@@ -4,8 +4,36 @@
 		<title>한국국방연구원 발간물</title>
 		<link>https://www.kida.re.kr/</link>
 		<description>한국국방연구원 발간물</description>
-		<lastBuildDate>Tue, 29 Dec 2026 18:35:12 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 18:37:35 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>미국 서반구 중시 전략의 국내정치적 동인과 쿠바 (제26-79호)</title>
+			<link>https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=171&amp;depth=2&amp;lang=kr</link>
+			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=3244&amp;idx=171&amp;depth=2&amp;lang=kr</guid>
+			<author>권보람</author>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>◎ 서반구 중시 전략은 중국을 정면으로 압박하기 어려워진 미국이 자기 주변부부터 통제하려는 ‘정지 작업’</p>
+<p>  - 베네수엘라 유전, 파나마 항만, 그린란드 투자에 대한 중국의 접근을 차단</p>
+<p>◎ 이란 전쟁이 서반구 전략의 초점을 흐렸지만, 12월 28일 쿠바 공격은 이것이 여전히 유효한 지침임을 시사</p>
+<p>  - 명분은 드론, 미사일 위협 제거이나, 그 의도는 외교정책결정집단 수준에서 추론할 필요</p>
+<p>  - 트럼프 행정부 내 수위론자, 우선순위론자, 자제론자는 서로 다른 동기로 서반구 중시에 수렴. 다만, 군사력을 어디까지 사용할 것인가에 대한 이견 표출</p>
+<p>◎ 쿠바 공격은 플로리다주 지지층을 결집시켰으나 전국 여론은 반대가 우세</p>
+<p>  - 이란 전쟁에 지친 공화당 지지층이 이를 성공으로 평가할지는 종결 방식이 결정</p>
+<p>◎ 2028년 대통령 선거의 분수령은 쿠바 공격 자체가 아니라 그 이후</p>
+<p>  - 쿠바사태가 확전되거나 장기화될 경우 MAGA 연합의 균열이 JD 밴스, 루비오 경쟁과 함께 확대</p>
+<p>◎ 정책적 함의: 단기적으로는 의회에 막힌 대통령의 외교적 ‘출구’와 정상 간 약속의 이행 리스크, 중장기적으로는 역외 동맹에 대한 요구의 강도와 이슈</p>
+<p>  연계에 대비</p>
+<p>  - 연내 국방수권법 부결이 보여주듯 한미 현안은 행정부와 의회에서 동시에 관리할 필요</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.kida.re.kr/cmm/viewBoardImageFile.do?idx=49318">[FOCUS 26-79] 미국 서반구 중시 전략의 국내정치적 동인과 쿠바.pdf (0.63 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
 		<item>
 			<title>임무 지속성 관점에서 방공관제 레이더 기지 생존성 확보 방향 미군과 NATO의 회복탄력성 접근을 중심으로</title>
 			<link>https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=382&amp;idx=2188&amp;depth=3&amp;lang=kr</link>
@@ -41,15 +69,6 @@
 			<author>노인규</author>
 			<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
 			<description><![CDATA[<ul><li>저자: 노인규</li><li>발행일자: 2026-12-22</li></ul>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>미군 공급자 성과위험관리시스템(SPRS)과 한국군에 주는 시사점</title>
-			<link>https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=382&amp;idx=2187&amp;depth=3&amp;lang=kr</link>
-			<guid isPermaLink="true">https://www.kida.re.kr/frt/board/frtNormalBoardDetail.do?sidx=382&amp;idx=2187&amp;depth=3&amp;lang=kr</guid>
-			<author>선미선</author>
-			<pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<ul><li>저자: 선미선</li><li>발행일자: 2026-12-21</li></ul>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
