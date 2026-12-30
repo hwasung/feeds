@@ -4,8 +4,60 @@
 		<title>방위사업청 공지사항</title>
 		<link>https://www.dapa.go.kr/dapa/doc/selectDocList.do?menuSeq=3031&amp;bbsSeq=443</link>
 		<description>방위사업청 공지사항</description>
-		<lastBuildDate>Thu, 24 Dec 2026 09:30:26 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 09:30:22 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>전문교수(사업 분야, 기간제근로자, 1명) 채용 공고</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59714&amp;menuSeq=3031&amp;bbsSeq=443</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59714&amp;menuSeq=3031&amp;bbsSeq=443</guid>
+			<author>엄경익</author>
+			<category>인사</category>
+			<category>채용</category>
+			<category>공지사항</category>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>ㅇ 채용직위 : 방위사업교육원 사업 분야 전문교수(기간제근로자)</p>
+<p>ㅇ 응시자격요건 : 학위 + 경력</p>
+<p>ㅇ 공고기간 : 2026.12.30.(수) - 2027.01.15.(금)</p>
+<p>ㅇ 원서접수기간 : 2027.01.13.(수) - 2027.01.15.(금)</p>
+<p>ㅇ 원서접수방법 : 우편(등기)접수 * 접수 마감일 소인분까지 유효</p>
+<p>자세한 사항은 '붙임'을 참고하시기 바랍니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59714&amp;fileNum=1">[제2026-155호] 2026년 방위사업청 전문교수(기간제근로자) 채용시험 공고.hwpx (0.15 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59714&amp;fileNum=2">[제2026-155호] 2026년 방위사업청 전문교수(기간제근로자) 채용시험 공고.pdf (0.9 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>제9차 방위사업청 임기제공무원(전문임기제 다급, 군수지원 및 함정, 각 1명) 채용 공고</title>
+			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59710&amp;menuSeq=3031&amp;bbsSeq=443</link>
+			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59710&amp;menuSeq=3031&amp;bbsSeq=443</guid>
+			<author>엄경익</author>
+			<category>인사</category>
+			<category>채용</category>
+			<category>공지사항</category>
+			<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<p>ㅇ 채용직위 : 2개</p>
+<p>  - (방위A) 한국형전투기사업관리(군수지원분석) / 전문임기제 다급 / 1명</p>
+<p>  - (방위B) 함정사업(울산급Batch-Ⅲ) / 전문임기제 다급 / 1명</p>
+<p>ㅇ 응시자격요건 : 경력 및 학위</p>
+<p>ㅇ 공고기간 : 2026.12.30.(수) - 2027.01.15.(금)</p>
+<p>ㅇ 원서접수기간 : 2027.01.13.(수) - 2027.01.15.(금)</p>
+<p>ㅇ 원서접수방법 : 우편(등기)접수 * 접수 마감일 소인분까지 유효</p>
+<p>자세한 사항은 '붙임'을 참고하시기 바랍니다.</p>
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59710&amp;fileNum=3">[제2026-154호] 2026년 제9차 방위사업청 임기제공무원(전문임기제 다, 군수지원 및 함정, 2) 채용 공고.pdf (0.81 MB)</a></li>
+		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59710&amp;fileNum=4">[제2026-154호] 2026년 제9차 방위사업청 임기제공무원(전문임기제 다, 군수지원 및 함정, 2) 채용 공고.hwpx (0.35 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
 		<item>
 			<title>전북·전주 방산혁신클러스터사업 수행기관 공모 안내문(재공고)(방산혁신클러스터 연계 국내·외 방산협력체계 구축사업)</title>
 			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59687&amp;menuSeq=3031&amp;bbsSeq=443</link>
@@ -226,87 +278,6 @@
 	<ul>
 		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59600&amp;fileNum=1">[제2026-148호] 2026년 제8차 방위사업청 임기제공무원 서류전형 합격자 및 면접시험 일정 공고.pdf (0.24 MB)</a></li>
 		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59600&amp;fileNum=2">[제2026-148호] 2026년 제8차 방위사업청 임기제공무원 서류전형 합격자 및 면접시험 일정 공고.hwpx (0.07 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>사업설명회 사전 신원조사 및 보안측정 안내 [소형공격드론 국내구매사업]</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59595&amp;menuSeq=3031&amp;bbsSeq=443</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59595&amp;menuSeq=3031&amp;bbsSeq=443</guid>
-			<author>관리자</author>
-			<category>사업설명회</category>
-			<category>공지사항</category>
-			<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p><strong>사업설명회 사전 신원조사 및 보안측정 안내 [소형공격드론 국내구매사업]</strong></p>
-<p>방위사업청 첨단기술사업단 공격드론사업팀에서는 ’27년 2월 중 “소형공격드론” 국내구매 사업의 입찰 공고와 사업설명회를 개최할 예정입니다. 설명회 진행 간에 사업 관련 비밀 제공/설명을 위하여 사전 신원조사 및 보안측정을 진행합니다.</p>
-<p>소형공격드론 국내구매 사업설명회(’27년 2월 중 입찰 공고 예정) 참여를 희망하는 업체는 안내드리는 서류를 제출하여 주시기 바랍니다.</p>
-<p>※ 예비사업설명회 참여 여부 무관</p>
-<p>신원조사는 방위사업청 보안업무규정에 의거 업체 신청서류 및 전산신청(국방부 홈페이지)을 근거로 진행할 예정이니, 사업 참여 희망업체는 ①별지1과 별지2의 자료를 작성하여 담당자 E-mail로 제출하고, ②국방부 홈페이지에서 신원조사(별지3 참고) 및 보안측정을 의뢰해 주시기 바랍니다.</p>
-<p>※ ① 담당자 E-mail 제출 및 ② 국방부 홈페이지 신청/의뢰 모두 조치해야 함</p>
-<p>또한, 사업설명회 참석 예정자와 업체 중 국방부 및 방위사업청에서 비밀취급인가를 발급받았거나(만료 이전), 2027년 2월 28일 기준으로 5년 이내(2022.3.1.~2027.2.28.)에 방위사업청에서 신원조사 “적격” 및 2027년 2월 28일 기준으로 3년 이내(2024.3.1.~2027.2.28.)에 보안측정 “적격”을 받은 경우에는 관련자료(신원조사 연번, 보안측정결과 문서, 비밀취급인가 관련 문서 등)를 제출하여 주시기 바라며, 이 경우 신원조사 생략이 가능합니다.</p>
-<p>※ 보안측정 “적격” 이후 대표자 변경, 업체명 변경, 업체 주소지 이전, 관련부서(인원, 장비 등 포함)가 양도ㆍ양수된 경우될 경우 재측정 必</p>
-<p>사업설명회 참석인원은 업체별 2명 이내로 제한하며, 신원조사 결과 “적격”이 아닐 경우 사업설명회 참여가 불가하니 반드시 기간 내 신청하시기 바랍니다.</p>
-<p>※ 기한내 미신청시 사업설명회 참석 불가(추가신청 없음)</p>
-<p>금번 사업설명회는 ’27년 2월 중 입찰 공고 예정인 “소형공격드론” 국내구매사업에 관한 제안요청서 관련 사항, 입찰에 필요한 사항 등에 대한 사항을 안내합니다. 입찰 희망 업체는 사업설명회(’27년 2월 중 예상) 이후 40~60여일간 제안서 준비와 시험평가에 필요한 장비를 마무리해야 하는 촉박한 일정으로, 이를 고려하여 사업설명회 참여 여부를 신중하게 판단하여 주시기 바랍니다.</p>
-<p>○ 제출/신청기간 : ’26.12.14.(월) ~ ’26.12.28.(월) 12:00 까지</p>
-<p>○ 신청양식 : 별지1(신원조사 대상자 명부), 별지2(보안측정 신청목록),</p>
-<p>- 신원조사 적격자의 경우, 신원조사 현황(신원조사 연번, 회보 번호, 비밀취급인가 관련 문서, 방위사업청 주관 사업설명회 참여(참여 신청 당사자) 이력 등)을 별지1에 포함하여 제출</p>
-<p>○ 전산신청 방법 : 국방부 홈페이지에서 신청</p>
-<p>○ 담당자 연락처/E-mail</p>
-<p>- 소형공격드론 : 02-2079-4147 / rhi601@korea.kr</p>
-<p>○ 국방부(국방보안지원단 신원조사과) 문의 연락처 : 02-6424-8524</p>
-<p><u>※ 자세한 사항은 첨부문서를 참고하시기 바랍니다.</u></p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59595&amp;fileNum=1">(붙임1) 사업설명회 사전 신원조사 및 보안측정 안내(공고문) .hwpx (0.01 MB)</a></li>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59595&amp;fileNum=2">(붙임2) 별지1 신원조사 대상자 명부(양식).hwpx (0.02 MB)</a></li>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59595&amp;fileNum=3">(붙임3) 별지2 보안측정 신청서(양식).hwpx (0.02 MB)</a></li>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59595&amp;fileNum=4">(붙임4) 별지3 신원조사 전산신청 경로(국방부 홈페이지).pdf (0.19 MB)</a></li>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59595&amp;fileNum=5">(붙임5) 별지4 사업개요.hwpx (0.2 MB)</a></li>
-	</ul>
-</div>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>무기체계 연구개발사업 업체선정 입찰공고(해양정보함-Ⅲ 저주파예인선배열음탐기 체계개발)</title>
-			<link>https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59591&amp;menuSeq=3031&amp;bbsSeq=443</link>
-			<guid isPermaLink="true">https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59591&amp;menuSeq=3031&amp;bbsSeq=443</guid>
-			<author>관리자</author>
-			<category>일반공지</category>
-			<category>공지사항</category>
-			<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-			<description><![CDATA[<p>방위사업청 공고번호 제2026-EM70005-1차</p>
-<p><strong>무기체계 연구개발사업 업체선정 입찰공고</strong></p>
-<p>「국가를 당사자로 하는 계약에 관한 법률」(이하 「국가계약법」이라 한다) 제8조(입찰 공고 등) 및</p>
-<p>「방위사업관리규정」(방위사업청 훈령) 제27조(제안요청서 작성 및 입찰·사업 공고)에 의거</p>
-<p>무기체계 연구개발사업 업체선정 계획을 다음과 같이 공고합니다.</p>
-<p>2026년 12월 8일</p>
-<p>방 위 사 업 청 장</p>
-<p>1. 입찰에 부치는 사항</p>
-<p>  가. 사 업 명 : <strong>해양정보함-Ⅲ 저주파예인선배열음탐기 체계개발</strong></p>
-<p>  나. 사업목적 및 내용 : 해양정보함-III에 탑재되어 음향정보를 수집하는 저주파예인선배열음탐기를 체계개발하는 사업</p>
-<p>  다. 사업기간 : 계약일 ~ 2033. 11. 30.</p>
-<p>  라. 사업예산 : <strong>965억원(부가가치세 포함)</strong></p>
-<p>  마. 사업형태 : 정부투자, 업체주관, 국내 연구개발</p>
-<p>  바. 계약방법(낙찰자 결정방법) : 일반경쟁계약(협상에 의한 계약)</p>
-<p>  ※ 본 사업은 공동계약을 허용하지 않습니다.</p>
-<p>2. 기타 안내 및 문의처</p>
-<p>  가. 주소 : 경기도 과천시 관문로 47, 정부과천청사 방위사업청 합동전력함정사업팀 (우편번호 13809)</p>
-<p>  나. 연락처 / 문의처</p>
-<p>  1) 제안요청서, 사업내용 안내 : 합동전력함정사업팀〔☎ 02-2079-5485〕</p>
-<p>  2) 계약사항 안내 : 함정총괄계약팀〔☎ 02-2079-4607〕</p>
-<p>  3) 신규업체 입찰참가자격 신청안내/전자입찰 방법문의/입찰보증금 제출: 방위사업청 고객지원팀〔☎1577-1118(ARS 1번)〕</p>
-<p>  다. 입찰공고 조회 : 국방전자조달시스템(www.d2b.go.kr) → 용역 → 입찰→ 입찰공고 → 해당공고 호수 클릭</p>
-<p>  → 첨부파일(입찰공고문)</p>
-<p><strong>* 자세한 사항은 첨부 파일을 확인하시기 바랍니다.</strong></p>
-<hr/>
-<div class="feed-attachments">
-	<strong>첨부파일</strong>
-	<ul>
-		<li><a href="https://www.dapa.go.kr/jfile/board/readDownloadFile.do?fileType=WT_CMS_DOC&amp;fileTypeSeq=59591&amp;fileNum=1">해양정보함-Ⅲ 저주파예인선배열음탐기 체계개발사업 입찰공고문.hwpx (0.09 MB)</a></li>
 	</ul>
 </div>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
