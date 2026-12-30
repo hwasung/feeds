@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 30 Dec 2026 17:31:35 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 18:34:58 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>새움소프트, 매장 전용 AI 비서 &apos;콜피&apos; 출시…전화 응대부터 매장 운영까지 자동화</title>
+			<link>https://www.etnews.com/20261230000459</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000459</guid>
+			<author>정동수</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 18:30:53 +0900</pubDate>
+			<description><![CDATA[새움소프트(대표 최병진)가 식당과 카페 등 소상공인 매장의 전화 응대와 운영 업무를 지원하는 인공지능(AI) 비서 '콜피(callPea)'를 출시했다고 30일 밝혔다. 콜피는 고객의 전화 문의와 예약·주문 접수는 물론 직원 근무 일정 관리, 거래처 연락 등 매장 운영에 필요한 다양한 업무를 AI가 대신 수행하는 서비스다. 특히 고객을 대신해 AI 비서가 걸어온 전화에도 대응하고, 여러 통화를 동시에 처리할 수 있는 것이 특징이다. 최근 피클(P...]]></description>
+		</item>
 		<item>
 			<title>[사설] &apos;사이버안보처&apos; 신설 논의 신중해야</title>
 			<link>https://www.etnews.com/20261230000384</link>
@@ -84,15 +93,6 @@
 			<category>오피니언</category>
 			<pubDate>Wed, 30 Dec 2026 16:00:00 +0900</pubDate>
 			<description><![CDATA[중국산 첨단 제품의 글로벌 공세가 전기차를 넘어 배터리와 로봇 등 미래 산업 전반으로 확산하고 있다. 미국은 트럼프 행정부의 고관세를 통해 중국산 완성품은 물론 부품 수입까지 제한하고 있다. 유럽도 중국산 전기차의 공세가 거세지면서 관세 인상과 각종 제도적 장벽을 강화하고 있다. 탄소국경조정제도(CBAM)와 산업가속화법(IAA) 등을 활용해 탄소배출과 자국 내 생산을 기준으로 수입을 제한하는 방식이다. 이 과정에서 우리나라와 일본 등 주변국도...]]></description>
-		</item>
-		<item>
-			<title>[人사이트] 엄지용 KAIST 녹색성장지속가능대학원장 “AI 주권 확보하려면 전력 주권 뒷받침돼야”</title>
-			<link>https://www.etnews.com/20261230000199</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000199</guid>
-			<author>이준희</author>
-			<category>오피니언</category>
-			<pubDate>Wed, 30 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[“인공지능(AI) 주권을 확보하려면 그에 걸맞은 전력 주권이 필요합니다. AI 산업 성장에 필요한 청정전력을 안정적이고 경제적으로 확보하는 것은 AI 대전환(AX)과 녹색대전환(GX)이 공유하는 국가적 과제입니다.” 엄지용 KAIST 녹색성장지속가능대학원장은 데이터와 AI를 기반으로 에너지·산업·금융·공급망 전반을 최적화하는 '지능형 녹색대전환(K-IGX)'을 국가 발전전략으로 제시했다. 탄소중립 실현 가능성과 국가 산업경쟁력을 동시에 높이기...]]></description>
 		</item>
 	</channel>
 </rss>
