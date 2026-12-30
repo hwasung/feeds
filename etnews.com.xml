@@ -4,8 +4,70 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Wed, 30 Dec 2026 16:31:47 +0900</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 17:31:35 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[사설] &apos;사이버안보처&apos; 신설 논의 신중해야</title>
+			<link>https://www.etnews.com/20261230000384</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000384</guid>
+			<author>논설위원실</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[전방위적이고 고수위의 사이버 공격이 일상화된 상황에서 범정부 차원의 국가 보안 컨트롤타워가 필요하다는 점에는 이견이 없다. 공공은 국가정보원, 민간은 과학기술정보통신부, 군은 국방부, 금융은 금융당국 등으로 파편화된 대응 체계를 하나로 묶어야 한다는 공감대는 이미 충분하다. 정부가 이재명 대통령이 주문한 '사이버보안 차르'의 실무 역할을 맡을 '사이버안보처(가칭)' 신설을 추진하는 것 역시 이러한 위기의식의 발로일 것이다. 그러나 최근 정부가...]]></description>
+		</item>
+		<item>
+			<title>[테크차이나] 중국 AI, 대학은 쓴 만큼 내고 빅테크는 미리 산다</title>
+			<link>https://www.etnews.com/20261229000114</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000114</guid>
+			<category>오피니언</category>
+			<pubDate>Wed, 30 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[12월 11일 중국 우한(武&#27721;)의 화중사범대(&#21326;中&#24072;范大&#23398;)가 인공지능(AI) 모델 여섯 종을 지정해 구매 공고를 냈다. 14일 딥시크(深度求索)는 이 가운데 한 모델을 자사 서비스에서 새 버전으로 교체했다. 대학이 낙찰자를 발표한 것은 그 이튿날이다. 공급사를 정하는 나흘 사이에 개발사가 같은 이름으로 새 AI를 내놓았다. 지난 10월 16일 제140회 차이나 세미나에서 필자는 중국 AI 생태계...]]></description>
+		</item>
+		<item>
+			<title>아이에이클라우드, GPU·NPU 통합 운영 실증…AI 추론 성능·전력효율 개선</title>
+			<link>https://www.etnews.com/20261230000420</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000420</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 16:50:00 +0900</pubDate>
+			<description><![CDATA[아이에이클라우드는 그래픽처리장치(GPU)와 국산 신경망처리장치(NPU)를 함께 활용하는 하이브리드 AI 데이터센터 환경에서 전력효율과 AI 추론 성능을 개선하고 국산 NPU 기반 분산 추론 기술까지 실증했다고 30일 밝혔다. 아이에이클라우드는 포항테크노파크 AI 데이터센터 테스트베드에서 자체 개발한 xPU 오케스트레이션 기술로 GPU와 리벨리온·퓨리오사AI의 국산 NPU를 통합 운영했다. 실증 결과 AI 서비스 특성에 따라 연산 작업을 배분해...]]></description>
+		</item>
+		<item>
+			<title>[뉴스줌인] &apos;프론티어AI&apos; 원팀으로 美·中 추격…수요 창출·ROI 확보 관건</title>
+			<link>https://www.etnews.com/20261230000312</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000312</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 16:30:00 +0900</pubDate>
+			<description><![CDATA[정부가 글로벌 최상위 인공지능(AI) 모델 개발을 위한 '프론티어AI 사업'의 추진계획을 구체화한 가운데 민간 컨소시엄 구성과 기업 간 기술·인력·자본 결합 방식이 주목된다. AI 업계는 실질적인 수요 창출과 민간 참여를 이끌 투자수익률(ROI) 확보가 사업 성패를 좌우할 것으로 전망했다. 프론티어AI 사업은 '미토스 쇼크' 이후 AI 기술 경쟁이 가속화하는 가운데 국내에 분산된 AI 개발 역량을 결집하고 지속적인 모델 개발 체계를 구축한다는...]]></description>
+		</item>
+		<item>
+			<title>美·中 추격할 &apos;한국형 프런티어 AI 기업&apos; 내년 7월 출범</title>
+			<link>https://www.etnews.com/20261230000299</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000299</guid>
+			<author>정현정</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 16:30:00 +0900</pubDate>
+			<description><![CDATA[정부와 민간이 2030년까지 9조원 이상의 재원을 확보해 글로벌 최상위 수준 인공지능(AI) 모델 개발에 나선다. 내년 민간 주도 '프런티어 AI 기업'을 출범시켜 대규모 컴퓨팅 자원과 데이터, 인재를 결집하고 미국·중국과의 AI 기술 격차를 좁힌다. 과학기술정보통신부는 30일 정부서울청사에서 배경훈 부총리 겸 과기정통부 장관 주재로 제17회 과학기술관계장관회의를 열고 이 같은 내용의 '프론티어AI 사업 추진계획(안)'을 심의·의결했다. 코딩·...]]></description>
+		</item>
+		<item>
+			<title>한국방송·미디어공학회 제24대 회장에 김재곤 한국항공대 교수</title>
+			<link>https://www.etnews.com/20261230000403</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000403</guid>
+			<author>김현민</author>
+			<category>오피니언</category>
+			<pubDate>Wed, 30 Dec 2026 16:22:39 +0900</pubDate>
+			<description><![CDATA[김재곤 한국항공대 교수가 한국방송·미디어공학회 를 제24대 회장으로 선출됐다. 2027년 1월 1일 취임하며 임기는 1년이다. 김 교수는 KAIST에서 공학박사 학위를 받았으며, 현재 한국항공대 AI융합대학 교수로 재직 중이다. MPEG 국제표준화 전문가로 활동하고 있으며, 한국항공대 항공전자연구소장을 맡고 있다. 차기 수석부회장으로는 김흥묵 한국전자통신연구원(ETRI) 책임연구원을, 부회장으로는 김상균 명지대 교수, 정병희 KBS 수석, 심동...]]></description>
+		</item>
+		<item>
+			<title>크라우드아카데미 “기업 AI 활용, 협업·조직화 역량 취약”</title>
+			<link>https://www.etnews.com/20261230000393</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000393</guid>
+			<author>조벼리</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Wed, 30 Dec 2026 16:12:09 +0900</pubDate>
+			<description><![CDATA[크라우드웍스의 AI 교육 전문 자회사 크라우드아카데미는 직장인 300명을 대상으로 인공지능(AI) 역량을 자가 진단한 결과 조직 내 AI 협업·조직화 역량이 상대적으로 낮았다고 29일 밝혔다. 임직원의 AI 활용 수준을 파악하기 위해 8개 세부 역량을 5점 척도로 측정한 결과 AI 개념 이해 역량이 3.38점으로 가장 높았다. 팀 단위로 AI를 활용하는 협업·조직화 역량은 2.28점으로 8개 역량 가운데 가장 낮았고, 연동·자동화 역량도 2.4...]]></description>
+		</item>
 		<item>
 			<title>정부, 내년 GPU 3.3만장 배분…프론티어AI 개발에 8000장 투입</title>
 			<link>https://www.etnews.com/20261230000369</link>
@@ -31,68 +93,6 @@
 			<category>오피니언</category>
 			<pubDate>Wed, 30 Dec 2026 16:00:00 +0900</pubDate>
 			<description><![CDATA[“인공지능(AI) 주권을 확보하려면 그에 걸맞은 전력 주권이 필요합니다. AI 산업 성장에 필요한 청정전력을 안정적이고 경제적으로 확보하는 것은 AI 대전환(AX)과 녹색대전환(GX)이 공유하는 국가적 과제입니다.” 엄지용 KAIST 녹색성장지속가능대학원장은 데이터와 AI를 기반으로 에너지·산업·금융·공급망 전반을 최적화하는 '지능형 녹색대전환(K-IGX)'을 국가 발전전략으로 제시했다. 탄소중립 실현 가능성과 국가 산업경쟁력을 동시에 높이기...]]></description>
-		</item>
-		<item>
-			<title>[임성은의 정책과 혁신] 〈56〉공공기관 이전을 넘어 지방의 역량을 키우자</title>
-			<link>https://www.etnews.com/20261230000075</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000075</guid>
-			<category>오피니언</category>
-			<pubDate>Wed, 30 Dec 2026 16:00:00 +0900</pubDate>
-			<description><![CDATA[지역균형발전은 오랜 기간 우리 사회의 중요한 정책 과제였다. 박정희 정부 시절부터 노무현 정부의 행정수도 이전과 공공기관 지방 이전에 이르기까지 다양한 정책이 추진됐다. 그러나 이러한 노력에도 수도권과 지방의 격차는 좀처럼 좁혀지지 않고 있다. 이제는 공공기관을 추가로 이전하는 것만으로 실질적인 균형발전이 되지 않는 원인과 대안을 고민할 때다. 지방의 도로와 주택, 녹지공간 등 물리적 인프라는 오히려 수도권보다 우수한 경우도 많다. 반면 교육과...]]></description>
-		</item>
-		<item>
-			<title>아이티센엔텍, 에듀파인 2순위 협상 중단 가처분…“소명 기회 불충분”</title>
-			<link>https://www.etnews.com/20261230000382</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000382</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 30 Dec 2026 15:56:08 +0900</pubDate>
-			<description><![CDATA[아이티센엔텍이 K-에듀파인 고도화 사업의 우선협상대상자로서 진행하던 기술협상이 불성립되고 발주처가 2순위 사업자와 협상에 들어가자 법적 대응에 나섰다. 발주처가 주요 규격에 미충족 사항이 있다고 판단하자 아이티센엔텍은 소명 기간이 이례적으로 짧았고, 지적된 사항도 소명이나 협의를 통해 보완할 수 있다고 맞섰다. 아이티센엔텍은 서울중앙지법에 'K-에듀파인 운영환경 고도화 및 재해복구 체계 구축 사업'의 2순위 사업자에 대한 기술협상 중단 가처분...]]></description>
-		</item>
-		<item>
-			<title>래블업, 프롬 스크래치 방식 독자 AI 언어모델 &apos;미르&apos; 공개</title>
-			<link>https://www.etnews.com/20261230000366</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000366</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 30 Dec 2026 15:23:29 +0900</pubDate>
-			<description><![CDATA[래블업은 '프롬 스크래치' 방식으로 개발한 디퓨전 언어모델(dLLM) '미르'를 개발했다고 30일 밝혔다. 프롬 스크래치는 기존 인공지능(AI) 모델의 가중치를 활용하지 않고 초기화한 상태에서 처음부터 학습하는 방식이다. 래블업은 사전학습 모델과 지시사항을 따르도록 추가 학습한 모델 등 연구용 초기 버전 2종을 추론 코드와 함께 허깅페이스에 공개했다. 미르는 약 119억 매개변수(파라미터)로 구성됐다. 엔비디아 B200 그래픽처리장치(GPU)...]]></description>
-		</item>
-		<item>
-			<title>힉스필드-아르투, 국내 AI 콘텐츠 제작 지원 파트너십 체결</title>
-			<link>https://www.etnews.com/20261230000365</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000365</guid>
-			<author>조벼리</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 30 Dec 2026 15:23:03 +0900</pubDate>
-			<description><![CDATA[힉스필드는 아비투스 어소시에이트(아르투)와 한국 콘텐츠 산업의 생성형 인공지능(AI) 활용 확대와 글로벌 시장 진출을 지원하기 위한 전략적 파트너십을 체결했다고 30일 밝혔다. 협력 프로젝트에서 아르투는 힉스필드의 국내 독점 파트너로서 힉스필드 AI 플랫폼과 국내 산업을 연결한다. 프로젝트 참여는 창작자 자율에 맡기고 구체적인 협력 조건은 프로젝트별로 합의한다. 힉스필드는 미국 샌프란시스코에 본사를 둔 AI 기업이다. 국내 시장은 세계에서 두...]]></description>
-		</item>
-		<item>
-			<title>[AI 신뢰성 혁신 사업] 〈1〉신뢰할 수 있는 AI 기반 기본사회 열자</title>
-			<link>https://www.etnews.com/20261230000363</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000363</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 30 Dec 2026 15:21:53 +0900</pubDate>
-			<description><![CDATA[〈편집자주〉 인공지능(AI)이 단순히 이용자의 질문에 답하는 단계를 넘어 스스로 계획을 세우고 다양한 도구를 활용해 업무를 수행하는 '에이전틱 AI'로 진화하고 있다. AI에 위임하는 권한과 자율성이 커질수록 안전성과 신뢰성 확보도 중요해지고 있다. 한국정보통신기술협회(TTA)와 전주정보문화산업진흥원(JICA)은 올해 'AI 신뢰성 혁신실증 사업'을 통해 지역 기업의 AI 검증을 지원했다. 전자신문은 사업의 주요 성과와 실제 지원 기업의 경험을...]]></description>
-		</item>
-		<item>
-			<title>조윈·써니바이오, AI 암 예방 솔루션 라이선싱 계약</title>
-			<link>https://www.etnews.com/20261230000348</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000348</guid>
-			<author>김현민</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 30 Dec 2026 15:07:29 +0900</pubDate>
-			<description><![CDATA[헬스케어 플랫폼 기업 조윈(대표 유석호)이 인공지능(AI) 기반 질병 예방 솔루션을 앞세워 건강관리와 보험을 결합한 신규 사업 확대에 나섰다. 조윈은 건강관리 전문기업 써니바이오(대표 조근희)와 AI 예방 성분 조합 솔루션 'MulTi-X' 기반 포뮬러 및 헬스인슈 특허 사용권에 대해 20억원 규모 라이선싱 계약을 체결했다고 밝혔다. 이번 계약은 암 예방 관련 건강제품 분야에서 체결한 조윈의 첫 AIP(AI Prevention) 라이선싱 계약이...]]></description>
-		</item>
-		<item>
-			<title>KISA, 중소기업 개인정보 유출 예방 사업 지원</title>
-			<link>https://www.etnews.com/20261230000216</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261230000216</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Wed, 30 Dec 2026 15:00:00 +0900</pubDate>
-			<description><![CDATA[한국인터넷진흥원(KISA)이 기술보증기금, 한국개인정보보호책임자협의회와 손잡고 중소기업의 개인정보 유출 예방을 지원한다. KISA는 기술보증기금 서울사무소에서 두 기관과 '중소기업 개인정보 보호 강화를 위한 업무협약'을 체결했다고 30일 밝혔다. 중소기업은 대기업에 비해 보안 전문인력과 투자 여력이 부족해 개인정보 유출 사고에 상대적으로 취약하다. 사이버 위협이 지능화·고도화하면서 자체적으로 개인정보 보호 체계를 구축하고 관리하는 데도 어려움을...]]></description>
 		</item>
 	</channel>
 </rss>
