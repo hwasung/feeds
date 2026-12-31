@@ -4,8 +4,16 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 31 Dec 2026 16:31:31 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 17:31:43 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[테크차이나] 중국 &apos;신신삼양&apos;, 계약서에 적힌 기술의 값</title>
+			<link>https://www.etnews.com/20261229000116</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261229000116</guid>
+			<category>오피니언</category>
+			<pubDate>Thu, 31 Dec 2026 17:00:00 +0900</pubDate>
+			<description><![CDATA[영국 제약사 아스트라제네카가 중국 스야오그룹(石&#33647;集&#22242;·CSPC)에 선급금 12억달러를 보냈다. 보낸 쪽은 이 중 11억달러를 무형자산으로 잡았다. 받은 쪽이 상반기 매출로 인식한 돈은 8억4000만달러였다. 같은 거래를 두 회사는 왜 이렇게 다르게 기록했을까. 올해 중국 테크 기업들이 무엇을 팔았는지 돌아보며 필자는 이 거래를 눈여겨봤다. 전기차·리튬전지·태양광을 일컫는 신삼양(新三&#26679;)에 이어 중국 언론은...]]></description>
+		</item>
 		<item>
 			<title>[GEF 스타트업 이야기] 〈111〉1000원으로도 낮추지 못한 기부의 문턱</title>
 			<link>https://www.etnews.com/20261230000462</link>
@@ -85,15 +93,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 31 Dec 2026 10:06:32 +0900</pubDate>
 			<description><![CDATA[스마트시티 분야 협약형 특성화고인 서울 노원구 인덕과학기술고등학교(교장 이명섭)는 지난 23일 협약형 특성화고 첫해의 성과를 공유하는 발표회를 열고, 캡스톤디자인 작품전시관 '인덕 이노베이션 아트리움'을 개관했다. 행사에는 서준오 노원구청장과 박춘란 인덕대학교 총장이 참석해 축사를 전하고 학생들의 작품을 관람했다. 발표회에서 공개한 작품은 5개 학과 3학년 학생들이 지역과 기업의 실제 문제를 과제로 정하고, 노원구청·협약기업 등과 협력해 완성한...]]></description>
-		</item>
-		<item>
-			<title>새해 화두는 &apos;신뢰할 수 있는 AI&apos;...NIA, 12대 AI·디지털 트렌드 발표</title>
-			<link>https://www.etnews.com/20261231000024</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261231000024</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 31 Dec 2026 09:49:22 +0900</pubDate>
-			<description><![CDATA[한국지능정보사회진흥원(NIA)은 '2027년 12대 AI·디지털 트렌드' 보고서를 발간했다고 31일 밝혔다. 올해는 지난해 발표한 트렌드가 실제로 어떻게 전개되고 있는지 살펴보는 진단 과정을 새롭게 도입했다. 2026년 12대 트렌드의 당초 전망과 실제 변화를 비교해 '발전 단계'와 '변화 흐름'의 두 가지 기준으로 구분했다. NIA는 2026년을 AI 경쟁력 확보를 위한 기술·인프라 투자가 확대되고, 산업과 일상에서 AI가 직접 수행하는 일의...]]></description>
 		</item>
 	</channel>
 </rss>
