@@ -4,7 +4,7 @@
 		<title>연합뉴스</title>
 		<link>https://www.yna.co.kr/</link>
 		<description>연합뉴스</description>
-		<lastBuildDate>Thu, 31 Dec 2026 15:00:06 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 15:33:34 +0900</lastBuildDate>
 		<ttl>30</ttl>
 		<item>
 			<title>KAI, 공군에 KF-21 올해 8대 인도…첫해 목표 100% 달성</title>
@@ -43,6 +43,34 @@
 	</figure>
 </div>
 <p>sh@yna.co.kr</p>]]></description>
+			<x-step-done>fetch_detail</x-step-done>
+		</item>
+		<item>
+			<title>양주시, 드론·AI 산업 발전 상생 협약</title>
+			<link>https://www.yna.co.kr/view/AKR20261231105600060</link>
+			<guid isPermaLink="true">https://www.yna.co.kr/view/AKR20261231105600060</guid>
+			<author>노승혁</author>
+			<category>지상작전사령부</category>
+			<category>양주시</category>
+			<category>협약</category>
+			<category>테크협회</category>
+			<pubDate>Thu, 31 Dec 2026 14:49:35 +0900</pubDate>
+			<description><![CDATA[<p>(양주=연합뉴스) 노승혁 기자 = 경기 양주시는 드론·인공지능(AI) 산업 발전과 방위산업 클러스터 구축을 위해 육군, 기업 등과 협력하기로 했다고 31일 밝혔다.</p>
+<p>이를 위해 양주시는 30일 육군 지상작전사령부, 사단법인 밀리테크협회 등과 민·관·군 상생발전을 위한 상호 교류 협력 협약을 체결했다.</p>
+<div>
+	<figure>
+		<div>   <em>이미지 확대</em> <img src="https://img0.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231105600060_01_i_P4.jpg" alt="양주시, 지상작전사령부·밀리테크협회와 협약"/></div>
+		<figcaption>
+			<strong>양주시, 지상작전사령부·밀리테크협회와 협약</strong>
+			<p>[양주시 제공. 재판매 및 DB 금지]</p>
+		</figcaption>
+	</figure>
+</div>
+<p>협약에 따라 세 기관은 드론·AI 등 첨단기술 분야 교류 확대, 관련 기업·인재 유치 등 지역 상생 기반 마련에 협력하기로 했다.</p>
+<p>실제 성과로 이어지도록 실무협의체도 구성하기로 했다.</p>
+<p>양주시는 첨단 과학기술의 발전에 따른 미래 전장과 산업 지형 변화에 공동 대응하고 군 전투력 발전과 경기 북부 방위산업 클러스터 구축, 지역경제 활성화를 위해 이번 협약을 추진했다.</p>
+<p>정덕영 시장은 "긴밀한 협력을 통해 미래 산업 육성과 상생의 성과를 만들어 갈 것"이라고 말했다.</p>
+<p>nsh@yna.co.kr</p>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 		<item>
@@ -354,35 +382,6 @@
 <p>이외에 'RISE AI플랫폼'(31.23%), 'KODEX 미국AI에이전트액티브'(24.04%), 'ACE 미국AI TOP6 PLUS'(21.58%) 등 인공지능(AI) 관련 상품이 20%가 넘는 상승률을 기록한 가운데 안정성에 대한 우려가 커지면서 국내 유일 사이버보안 테마 ETF인 'TIGER 글로벌AI사이버보안'도 27.43% 뛰었다.</p>
 <p>대신증권 이경민 연구원은 "메모리 업황 우려에 반도체 약세를 전개하는 가운데 순환매가 강화되며 업종별 차별화 장세가 뚜렷하게 나타났다"고 분석했다.</p>
 <p>eun@yna.co.kr</p>]]></description>
-			<x-step-done>fetch_detail</x-step-done>
-		</item>
-		<item>
-			<title>LIG D&amp;A, 1천163억원 장거리공대공유도탄 체계완성품 계약</title>
-			<link>https://www.yna.co.kr/view/AKR20261230120200003</link>
-			<guid isPermaLink="true">https://www.yna.co.kr/view/AKR20261230120200003</guid>
-			<author>임성호</author>
-			<category>LIG</category>
-			<category>계약</category>
-			<category>국방과학연구소</category>
-			<category>체계완성품</category>
-			<category>장거리공대공유도탄</category>
-			<pubDate>Wed, 30 Dec 2026 14:57:31 +0900</pubDate>
-			<description><![CDATA[<div>
-	<figure>
-		<div>   <em>이미지 확대</em> <img src="https://img4.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072205530001300_P4.jpg" alt="LIG D&amp;A 판교하우스"/></div>
-		<figcaption>
-			<strong>LIG D&amp;A 판교하우스</strong>
-			<p>[LIG디펜스&amp;에어로스페이스 제공. 재판매 및 DB 금지]</p>
-		</figcaption>
-	</figure>
-</div>
-<p>(서울=연합뉴스) 임성호 기자 = LIG 디펜스&amp;에어로스페이스(이하 LIG D&amp;A)는 국방과학연구소(ADD)와 장거리공대공유도탄(이하 장공공) 체계완성품 계약을 체결했다고 30일 공시했다.</p>
-<p>계약 금액은 1천163억원이며 계약 기간은 2033년 11월까지다.</p>
-<p>장공공은 적이 아군 전투기를 발견하기 전 수백㎞ 밖에서 적기를 격추할 수 있는 유도탄으로 아군 전투기의 생존 가능성을 획기적으로 향상하는 무기 체계다. KF-21 보라매의 진정한 완성이자 '현대 공중전의 필승 카드'로 불린다.</p>
-<p>LIG D&amp;A가 개발하는 체계완성품은 탐색기와 유도조종장치, 관성항법장치, 데이터링크 등 첨단 장비를 종합한 유도탄의 최종 조립체다.</p>
-<p>LIG D&amp;A는 지대공 유도무기 체계종합 역량을 바탕으로 한국형 위치정보시스템(GPS) 유도폭탄인 KGGB 개발과 장거리 공대지 미사일 '천룡'의 성공적인 시험평가, 국방과학연구소 주관 '단거리공대공유도탄-Ⅱ' 체계개발 참여 등을 통해 항공 유도무기의 설계·통합·시험·양산 전 과정을 직접 수행해 온 바 있다.</p>
-<p>LIG D&amp;A는 "시험평가에 많은 시간이 소요되는 항공 유도무기 특성상 실제 개발에 주어진 시간이 길지 않다"며 "성공적인 사업 완수를 위해 전사적 역량을 결집해 대한민국 영공 수호에 기여할 수 있도록 최선의 노력을 다할 것"이라고 밝혔다.</p>
-<p>sh@yna.co.kr</p>]]></description>
 			<x-step-done>fetch_detail</x-step-done>
 		</item>
 	</channel>
