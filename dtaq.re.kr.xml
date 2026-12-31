@@ -4,8 +4,23 @@
 		<title>국방기술품질원 발간물</title>
 		<link>https://www.dtaq.re.kr/ko/contents/doc2-2.do</link>
 		<description>국방기술품질원 발간물</description>
-		<lastBuildDate>Thu, 24 Dec 2026 09:22:55 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 18:36:25 +0900</lastBuildDate>
 		<ttl>240</ttl>
+		<item>
+			<title>2026 국방기술통제목록</title>
+			<link>https://www.dtaq.re.kr/afile/fileDownload/pEQnn</link>
+			<guid isPermaLink="true">https://www.dtaq.re.kr/afile/fileDownload/pEQnn</guid>
+			<pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+			<description><![CDATA[<img src="https://www.dtaq.re.kr/comm/download.do?f=R5Me0kTtEykRFzpKbuNaZ6r2jMbZKnzpV4HKZd5PArueIWogCWMnYPeRbWUZ2LaJ" alt="2026 국방기술통제목록" data-fallback="/ncmsrsc/common/img/noimage.gif" onerror="publicationThumbnailFallback(this);">
+<hr/>
+<div class="feed-attachments">
+	<strong>첨부파일</strong>
+	<ul>
+		<li><a href="https://www.dtaq.re.kr/afile/fileDownload/pEQnn">2026 국방기술통제목록.pdf (3.36 MB)</a></li>
+	</ul>
+</div>]]></description>
+			<x-step-done>fetch_attachment_head</x-step-done>
+		</item>
 		<item>
 			<title>획득사업 RAM 업무 수행 매뉴얼(2025)</title>
 			<link>https://www.dtaq.re.kr/afile/fileDownload/kkpmn</link>
@@ -123,17 +138,6 @@
 		<li><a href="https://www.dtaq.re.kr/afile/fileDownload/4qpmn">2025년 국방기술품질원 통계연감.pdf (8.26 MB)</a></li>
 	</ul>
 </div>]]></description>
-			<x-step-done>fetch_attachment_head</x-step-done>
-		</item>
-		<item>
-			<title>2025년 국방기술품질원 통계연감</title>
-			<link>https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=202001</link>
-			<guid isPermaLink="true">https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=202001</guid>
-			<pubDate>Mon, 18 Aug 2025 00:00:00 +0900</pubDate>
-			<description><![CDATA[<img src="https://www.dtaq.re.kr/_attach/image/ko/2025/08/b34705ba44ec37452bc7300c0c9ce44f.jpg" style="max-height: 300px"/><br/>발간일자: 2025-08-18
-<hr/><div class="feed-attachments"><strong>첨부파일</strong><ul>
-<li><a href="https://www.dtaq.re.kr/_custom/dtaq/_common/board/download.jsp?attach_no=202001">2025년 국방기술품질원 통계연감.pdf (8.26 MB)</a></li>
-</ul></div>]]></description>
 			<x-step-done>fetch_attachment_head</x-step-done>
 		</item>
 	</channel>
