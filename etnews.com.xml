@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 31 Dec 2026 13:31:24 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 14:31:26 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>美, AI 위협에 기존 암호 교체 시한 최대 8년 단축</title>
+			<link>https://www.etnews.com/20261231000096</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261231000096</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 31 Dec 2026 13:26:03 +0900</pubDate>
+			<description><![CDATA[미국 정부가 인공지능(AI) 발전으로 안전성이 위협받는 암호 기술을 발표하고 양자내성암호(PQC) 전환 일정을 앞당겼다. 인터넷 통신과 금융거래 등에 널리 쓰이는 일부 암호 기술의 단독 사용 종료 시한을 기존 계획보다 8년 빠른 내년 말로 정했다. 30일(현지시간) 미국 국가정보국장실(ODNI), 국가사이버국장실(ONCD), 국가안보국(NSA), 사이버보안·인프라보안국(CISA), 국립표준기술연구소(NIST) 등 5개 기관은 이 같은 내용의 공...]]></description>
+		</item>
 		<item>
 			<title>구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라</title>
 			<link>https://www.etnews.com/20261231000094</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 31 Dec 2026 09:34:45 +0900</pubDate>
 			<description><![CDATA[한국인공지능·소프트웨어산업협회(KOSA)는 '2026년 소프트웨어(SW)기술자 임금실태조사' 결과를 바탕으로 SW기술자 평균임금을 공표하고, 일평균임금이 43만5345원으로 전년(41만4762원) 대비 4.96% 상승했다고 31일 밝혔다. SW기술자 임금실태조사는 SW기술 인력의 임금 동향을 파악하고 SW사업의 인건비 기준을 제공하기 위해 '통계법'과 'SW 진흥법' 제46조, 같은 법 시행령 제38조에 따라 실시하는 국가승인 통계다. 이번에...]]></description>
-		</item>
-		<item>
-			<title>골목길 사각지대까지 살피는 AI…양주시, &apos;충돌예측 기술&apos; 현장 실증</title>
-			<link>https://www.etnews.com/20261231000007</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261231000007</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 31 Dec 2026 09:07:41 +0900</pubDate>
-			<description><![CDATA[경기 양주시가 생활도로 2곳에 인공지능(AI)을 활용한 교통사고 예방 시스템을 구축했다. 31일 양주시에 따르면 덕정초등학교 통학로와 덕계동 생활도로에 설치한 '자율판단형 AI 기반 충돌예측 시스템'의 현장 실증을 마치고 최근 국토교통부에 최종 결과를 보고했다. 이 시스템은 AI 영상 분석 기술을 활용해 차량과 보행자, 전동킥보드 등 개인형 이동장치(PM)의 이동 경로와 속도를 실시간으로 파악하고 충돌 위험을 스스로 예측한다. 특히 운전자와 보...]]></description>
 		</item>
 	</channel>
 </rss>
