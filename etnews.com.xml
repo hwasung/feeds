@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 31 Dec 2026 14:31:26 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 15:31:36 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>한국공학대, 반월시화산단 기업 100곳에 &apos;1사-1교수&apos; 시범 도입</title>
+			<link>https://www.etnews.com/20261231000125</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261231000125</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 31 Dec 2026 14:40:57 +0900</pubDate>
+			<description><![CDATA[한국공학대학교가 내년부터 반월·시화산업단지 입주기업 100개사 인공지능(AI) 전환을 지원한다. 31일 한국공학대에 따르면 산업통상부가 지난 30일 시흥시 TU리서치파크에서 개최한 '제2차 산업단지 AX 분과회의'에서 교수 1명이 기업 1개사를 전담하는 '1사-1교수 제조 AI 전환(M.AX) 전담제' 운영계획을 발표했다. 이 제도는 대학 교수진의 전문성을 활용해 제조기업의 AI 기술 현장 적용부터 사후관리까지 지원하는 방식이다. 3개월마다 A...]]></description>
+		</item>
 		<item>
 			<title>美, AI 위협에 기존 암호 교체 시한 최대 8년 단축</title>
 			<link>https://www.etnews.com/20261231000096</link>
@@ -86,15 +95,6 @@
 			<category>오피니언</category>
 			<pubDate>Thu, 31 Dec 2026 09:47:24 +0900</pubDate>
 			<description><![CDATA[한국승강기안전공단은 감사단 소속 이신희 부장과 성해원 차장이 각각 반부패활동과 자체내부감사 유공으로 행정안전부 장관표창을 수상했다고 31일 밝혔다. 이신희 부장은 산하기관 반부패 활동 업무를 적극적으로 수행하며 청렴한 조직문화 조성과 공공기관 사회적 책임 실현에 기여한 공로를 인정받았다. 성해원 차장은 윤리경영 활성화와 자체감사 업무 발전을 위해 추진하고 차질 없는 감사 지원을 통해 감사의 실효성을 높인 점을 인정받았다. 박천일 상임감사는“공정...]]></description>
-		</item>
-		<item>
-			<title>올해 SW기술자 일 평균임금 43만5345원…전년 比 4.9% 상승</title>
-			<link>https://www.etnews.com/20261231000016</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261231000016</guid>
-			<author>강성전</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 31 Dec 2026 09:34:45 +0900</pubDate>
-			<description><![CDATA[한국인공지능·소프트웨어산업협회(KOSA)는 '2026년 소프트웨어(SW)기술자 임금실태조사' 결과를 바탕으로 SW기술자 평균임금을 공표하고, 일평균임금이 43만5345원으로 전년(41만4762원) 대비 4.96% 상승했다고 31일 밝혔다. SW기술자 임금실태조사는 SW기술 인력의 임금 동향을 파악하고 SW사업의 인건비 기준을 제공하기 위해 '통계법'과 'SW 진흥법' 제46조, 같은 법 시행령 제38조에 따라 실시하는 국가승인 통계다. 이번에...]]></description>
 		</item>
 	</channel>
 </rss>
