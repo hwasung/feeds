@@ -4,8 +4,16 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 31 Dec 2026 15:31:36 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 16:31:31 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[GEF 스타트업 이야기] 〈111〉1000원으로도 낮추지 못한 기부의 문턱</title>
+			<link>https://www.etnews.com/20261230000462</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000462</guid>
+			<category>오피니언</category>
+			<pubDate>Thu, 31 Dec 2026 16:00:00 +0900</pubDate>
+			<description><![CDATA[기부금액을 1000원으로 낮추면 더 많은 시민이 기부에 참여할 것이라고 생각했다. 결제 과정도 간소화하고 시민의 후원에 재단의 매칭지원금을 더했다. 경제적 부담을 낮추고 참여의 효과를 높인다면 기부가 조금 더 일상적인 일이 될 수 있으리라 기대했다. 글로벌청년창업가재단(GEF)이 지난 6월 시민참여형 소액후원 플랫폼 '모두의기부'를 시작한 배경이다. 첫 번째 임팩트 챌린지에는 124개 비영리팀과 시민 1279명이 참여했다. 4019회의 후원을...]]></description>
+		</item>
 		<item>
 			<title>한국공학대, 반월시화산단 기업 100곳에 &apos;1사-1교수&apos; 시범 도입</title>
 			<link>https://www.etnews.com/20261231000125</link>
@@ -86,15 +94,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 31 Dec 2026 09:49:22 +0900</pubDate>
 			<description><![CDATA[한국지능정보사회진흥원(NIA)은 '2027년 12대 AI·디지털 트렌드' 보고서를 발간했다고 31일 밝혔다. 올해는 지난해 발표한 트렌드가 실제로 어떻게 전개되고 있는지 살펴보는 진단 과정을 새롭게 도입했다. 2026년 12대 트렌드의 당초 전망과 실제 변화를 비교해 '발전 단계'와 '변화 흐름'의 두 가지 기준으로 구분했다. NIA는 2026년을 AI 경쟁력 확보를 위한 기술·인프라 투자가 확대되고, 산업과 일상에서 AI가 직접 수행하는 일의...]]></description>
-		</item>
-		<item>
-			<title>한국승강기안전공단, 반부패활동 유공 행안부 장관표창</title>
-			<link>https://www.etnews.com/20261231000021</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261231000021</guid>
-			<author>김현민</author>
-			<category>오피니언</category>
-			<pubDate>Thu, 31 Dec 2026 09:47:24 +0900</pubDate>
-			<description><![CDATA[한국승강기안전공단은 감사단 소속 이신희 부장과 성해원 차장이 각각 반부패활동과 자체내부감사 유공으로 행정안전부 장관표창을 수상했다고 31일 밝혔다. 이신희 부장은 산하기관 반부패 활동 업무를 적극적으로 수행하며 청렴한 조직문화 조성과 공공기관 사회적 책임 실현에 기여한 공로를 인정받았다. 성해원 차장은 윤리경영 활성화와 자체감사 업무 발전을 위해 추진하고 차질 없는 감사 지원을 통해 감사의 실효성을 높인 점을 인정받았다. 박천일 상임감사는“공정...]]></description>
 		</item>
 	</channel>
 </rss>
