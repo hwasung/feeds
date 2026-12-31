@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Thu, 31 Dec 2026 12:31:30 +0900</lastBuildDate>
+		<lastBuildDate>Thu, 31 Dec 2026 13:31:24 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라</title>
+			<link>https://www.etnews.com/20261231000094</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261231000094</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Thu, 31 Dec 2026 13:00:51 +0900</pubDate>
+			<description><![CDATA[글로벌 인공지능(AI) 기업의 핵심 기술을 노린 사이버 공격이 잇따르고 있다. 구글이 최신 AI 모델 코드 일부를 탈취당한 가운데 경쟁사 앤트로픽도 유사한 해킹 시도를 탐지해 차단했다. AI 업계에서는 기술 개발 속도를 늦추더라도 보안 투자를 확대해야 한다는 목소리가 나온다. 30일(현지시간) 로이터통신은 복수의 해킹 시도가 구글 침해사고와 비슷한 시기에 앤트로픽에서도 발생했다고 소식통을 인용해 보도했다. 앤트로픽은 현재까지 정보가 유출된 정황...]]></description>
+		</item>
 		<item>
 			<title>정부24 &apos;내 지갑&apos;서 공공서비스 60종 한눈에…상훈 이력도 조회</title>
 			<link>https://www.etnews.com/20261231000044</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Thu, 31 Dec 2026 09:07:41 +0900</pubDate>
 			<description><![CDATA[경기 양주시가 생활도로 2곳에 인공지능(AI)을 활용한 교통사고 예방 시스템을 구축했다. 31일 양주시에 따르면 덕정초등학교 통학로와 덕계동 생활도로에 설치한 '자율판단형 AI 기반 충돌예측 시스템'의 현장 실증을 마치고 최근 국토교통부에 최종 결과를 보고했다. 이 시스템은 AI 영상 분석 기술을 활용해 차량과 보행자, 전동킥보드 등 개인형 이동장치(PM)의 이동 경로와 속도를 실시간으로 파악하고 충돌 위험을 스스로 예측한다. 특히 운전자와 보...]]></description>
-		</item>
-		<item>
-			<title>양주시, &apos;AI 행정 시스템 2종&apos; 구축…당직·재난·법규 업무 지원</title>
-			<link>https://www.etnews.com/20261231000005</link>
-			<guid isPermaLink="true">https://www.etnews.com/20261231000005</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Thu, 31 Dec 2026 09:03:59 +0900</pubDate>
-			<description><![CDATA[경기 양주시가 당직·재난 대응부터 조례·규칙 정비까지 인공지능(AI)을 활용한다. 양주시는 직원들의 반복 업무를 줄이고 행정업무 효율성을 높이기 위해 '양주형 AI 스마트행정 플랫폼'과 'AI 기반 자치법규 정비지원 시스템' 구축을 완료했다고 31일 밝혔다. 양주형 AI 스마트행정 플랫폼은 행정안전부의 범정부 AI 공통기반에서 제공하는 생성형 AI와 지식저장소 등을 활용해 시 행정환경에 맞게 개발했다. 별도의 대규모 AI 인프라 구축에 따른 중...]]></description>
 		</item>
 	</channel>
 </rss>
