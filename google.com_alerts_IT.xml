@@ -4,8 +4,16 @@
 		<title>Google 알리미 - IT</title>
 		<link>https://www.google.com/alerts/</link>
 		<description>Google 알리미 - IT</description>
-		<lastBuildDate>Fri, 01 Jan 2027 17:32:07 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 02 Jan 2027 08:32:07 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[2027 보안리더] 이원태 &quot;보안 부채 민낯...대한민국 사이버보안 리셋해야&quot; - 지디넷코리아</title>
+			<link>https://zdnet.co.kr/view/?no=20270101215023</link>
+			<guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270101215023</guid>
+			<category>김승주 교수</category>
+			<pubDate>Sat, 02 Jan 2027 07:51:19 +0900</pubDate>
+			<description><![CDATA[... <b>보안</b>정책을 논의해 왔다. 지난해 3월 25일 조직개편을 통해 <b>보안</b>특별위원회 신설을 발표했고, 4월 16일 첫 정례회의를 개최했다. 내가 위원장이고 <b>김승주</b>&nbsp;...]]></description>
+		</item>
 		<item>
 			<title>제미나이 유출 하루 뒤 클로드도 노렸다…AI 보안 비상등 [자막뉴스] / 채널A - YouTube</title>
 			<link>https://www.youtube.com/watch?v=Y7eh3FhG85o</link>
@@ -237,14 +245,6 @@
 			<category>김승주 교수</category>
 			<pubDate>Wed, 09 Dec 2026 19:05:27 +0900</pubDate>
 			<description><![CDATA[<b>김승주</b> 고려대 교수는 비트코인의 암호체계 전환과 안정화를 위해 구성원 ... 그동안 <b>보안</b> 업계는 기존 암호체계를 위협할 가장 큰 변수로 &#39;양자컴퓨터&nbsp;...]]></description>
-		</item>
-		<item>
-			<title>&quot;남의 지갑 코인도 빼간다&quot;…전문가가 본 &apos;최악 시나리오&apos; - 마켓인</title>
-			<link>https://marketin.edaily.co.kr/News/ReadE?newsId=02417366645676552</link>
-			<guid isPermaLink="true">https://marketin.edaily.co.kr/News/ReadE?newsId=02417366645676552</guid>
-			<category>김승주 교수</category>
-			<pubDate>Tue, 08 Dec 2026 10:54:56 +0900</pubDate>
-			<description><![CDATA[2035년 양자컴퓨터 상용화 시점에 맞춰 대비하던 <b>보안</b> 교체 시간을 AI가 ... <b>김승주</b> 고려대 정보보호대학원 교수는 8일 MBC 라디오 &#39;김종배의 시선집중&nbsp;...]]></description>
 		</item>
 	</channel>
 </rss>
