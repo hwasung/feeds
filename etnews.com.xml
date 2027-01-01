@@ -4,8 +4,26 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Fri, 01 Jan 2027 14:31:28 +0900</lastBuildDate>
+		<lastBuildDate>Fri, 01 Jan 2027 15:31:26 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상</title>
+			<link>https://www.etnews.com/20270101000088</link>
+			<guid isPermaLink="true">https://www.etnews.com/20270101000088</guid>
+			<author>최호</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 01 Jan 2027 14:38:34 +0900</pubDate>
+			<description><![CDATA[서울대학교 학내 구성원이 사용하는 구글 이메일 서비스에서 개인정보 유출 사고가 발생했다. 지난해 중앙도서관 홈페이지 해킹으로 개인정보가 유출된 데 이어 한 달여 만에 또다시 침해 사고가 이어졌다. 연세대와 경희대에서도 잇따라 해킹 피해가 확인되는 등 대학을 대상으로 한 사이버 공격이 확산하고 있다. 서울대는 이메일 서비스 유지보수 업체인 에쓰비씨테크놀러지가 침해 사고를 당해 일부 이용자의 개인정보가 유출됐다고 1일 밝혔다. 사고는 지난달 30일...]]></description>
+		</item>
+		<item>
+			<title>[신년사]김보라 안성시장 “도시 성장을 시민 일자리와 소득으로 연결”</title>
+			<link>https://www.etnews.com/20270101000084</link>
+			<guid isPermaLink="true">https://www.etnews.com/20270101000084</guid>
+			<author>김동성</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Fri, 01 Jan 2027 14:06:29 +0900</pubDate>
+			<description><![CDATA[경기 안성시가 2027년 첨단산업 육성과 지역순환경제 구축, 인공지능(AI) 기반 행정 혁신을 통해 도시 성장의 결실을 시민의 일자리와 소득으로 연결하는 데 시정 역량을 집중한다. 김보라 시장은 1일 신년사에서 “안성에 투자할 이유가 많아지는 만큼, 안성에 계속 살고 싶은 이유도 많아져야 한다”며 “안성의 성장을 시민의 삶으로 이어가겠다”고 밝혔다. 지난해 주요 성과로는 반도체 소재·부품·장비(소부장) 안성캠퍼스 조성 기반 마련과 안성테크노밸리...]]></description>
+		</item>
 		<item>
 			<title>[신년사]방성환 경기도의회 국힘 대표 “예산 어렵다고 미래 포기할 순 없어”</title>
 			<link>https://www.etnews.com/20270101000080</link>
@@ -77,24 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 01 Jan 2027 09:22:08 +0900</pubDate>
 			<description><![CDATA[미국 클라우드 모니터링·보안 기업 데이터독이 해킹을 당해 협력사의 애플리케이션 프로그래밍 인터페이스(API) 인증키와 사용자 개인정보 등이 노출된 것으로 나타났다. 데이터독은 지난해 12월 31일(현지시간) 직원 인증정보 유출로 협력사 네트워크 일부 계정에서 보안 사고가 발생했으며 관련 조치를 마쳤다고 밝혔다. 미국 정보기술(IT) 전문매체 디인포메이션은 데이터독이 지난해 12월 30일 협력사에 발송한 보안 사고 통지문을 입수해 해커가 데이터독...]]></description>
-		</item>
-		<item>
-			<title>AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포</title>
-			<link>https://www.etnews.com/20270101000033</link>
-			<guid isPermaLink="true">https://www.etnews.com/20270101000033</guid>
-			<author>박진형</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 01 Jan 2027 09:17:25 +0900</pubDate>
-			<description><![CDATA[인공지능(AI)을 악용한 사이버공격이 미국 공공기관을 강타하면서 지난해 12월 한 달간 사이버 비상사태를 선포한 주가 5곳으로 늘었다. 실업급여와 복지 등 주민 생활과 직결된 행정시스템까지 공격을 받자 주정부들이 긴급 조달을 허용하고 주방위군 소속 사이버보안 전문인력까지 투입하며 대응에 나섰다. 1일 로이터통신 등에 따르면 애비게일 스팬버거 미국 버지니아주지사는 지난해 12월 31일(현지시간) 사이버 위협 고조와 잇단 해킹 피해에 대응해 45일...]]></description>
-		</item>
-		<item>
-			<title>[신년사]한대희 군포시장, &apos;혁고정신&apos;…도시 대전환 실행에 역점</title>
-			<link>https://www.etnews.com/20270101000020</link>
-			<guid isPermaLink="true">https://www.etnews.com/20270101000020</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
-			<description><![CDATA[한대희 경기 군포시장이 2027년을 '대전환 실행의 해'로 규정하고 노후 주거환경 정비와 광역교통망 확충, 인공지능(AI) 기반 행정 혁신에 시정 역량을 집중한다. 한 시장은 1일 신년사에서 낡은 것을 혁신하고 새로운 것을 세운다는 뜻의 '혁고정신(革故鼎新)'을 새해 화두로 제시하며 시민이 일상에서 빠르고 확실한 변화를 체감할 수 있도록 하겠다고 밝혔다. 지난해 주요 성과로는 종합청렴도 3단계 상승(2등급), 희망에코마을 대한민국 도시대상 수상...]]></description>
 		</item>
 	</channel>
 </rss>
