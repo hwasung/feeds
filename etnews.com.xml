@@ -4,8 +4,35 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 02 Jan 2027 08:31:26 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 02 Jan 2027 11:31:27 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>“AI로 취약점 발견 쉬워져…보안시장 승부처는 &apos;조치·복구&apos;”</title>
+			<link>https://www.etnews.com/20270102000010</link>
+			<guid isPermaLink="true">https://www.etnews.com/20270102000010</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 02 Jan 2027 08:50:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 발전으로 소프트웨어(SW) 취약점 발견이 쉬워지면서 기업의 보안 투자 중심축이 취약점 조치와 시스템 복원력 확보로 이동할 것이라는 전망이 나왔다. 보안 패치 적용 전까지 발생하는 보안 공백을 해소하고 침해사고 이후 업무 정상화 시간을 단축하는 기술을 보유한 기업이 수혜를 입을 것으로 관측됐다. 2일 글로벌 증권 플랫폼 아이타이거(iTiger) 등에 따르면 미국 투자은행(IB) 씨티는 최근 발간한 사이버보안 산업 전망 보고서에서...]]></description>
+		</item>
+		<item>
+			<title>中, AI 자율 해킹 통제 의무화 추진…위반 시 AI 폐기까지</title>
+			<link>https://www.etnews.com/20270102000009</link>
+			<guid isPermaLink="true">https://www.etnews.com/20270102000009</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 02 Jan 2027 08:38:05 +0900</pubDate>
+			<description><![CDATA[중국이 인공지능(AI)의 자율 사이버공격을 '극단적 위험'으로 규정하고 개발사와 서비스 제공사에 예방·통제 의무를 부과하는 종합법 제정을 추진한다. 안전 의무 위반 정도가 특히 심각하면 정부가 AI 시스템 가동 중단은 물론 폐기까지 명령할 수 있도록 했다. 1일(현지시간) 영국 파이낸셜타임스(FT)에 따르면 중국은 AI 개발과 활용 전반을 규율하는 첫 종합법 초안을 공개했다. 중국 전국인민대표대회(전인대) 상무위원회는 지난해 12월 28일 첫...]]></description>
+		</item>
+		<item>
+			<title>美 뉴욕·일리노이주 AI 안전법 시행…중대 사고 72시간 내 신고 의무화</title>
+			<link>https://www.etnews.com/20270102000007</link>
+			<guid isPermaLink="true">https://www.etnews.com/20270102000007</guid>
+			<author>박진형</author>
+			<category>AI·SW·보안</category>
+			<pubDate>Sat, 02 Jan 2027 08:24:48 +0900</pubDate>
+			<description><![CDATA[미국 뉴욕주와 일리노이주가 최첨단 인공지능(AI) 모델 개발사에 중대 안전사고를 72시간 이내에 신고하도록 의무화했다. 사망이나 중상 위험이 임박한 경우에는 24시간 안에 관할 수사기관이나 공공안전기관 등에 알려야 한다. 1일(현지시간) 로이터통신에 따르면 뉴욕주는 이날부터 '책임 있는 AI 안전·교육법(RAISE법)'을, 일리노이주는 'AI 안전조치법'을 각각 시행했다. 두 주는 학습에 사용한 연산량이 10의 26제곱회를 초과하는 AI 기반...]]></description>
+		</item>
 		<item>
 			<title>[ET톡] 기술 발전 따라가지 못하는 규제</title>
 			<link>https://www.etnews.com/20261230000330</link>
@@ -68,33 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 01 Jan 2027 17:14:15 +0900</pubDate>
 			<description><![CDATA[경기 안산시가 2027년을 미래산업 육성과 도시공간 혁신의 성과를 시민 일상의 변화로 연결하는 해로 삼고 첨단기업 유치와 제조산업 경쟁력 강화에 역량을 집중한다. 이민근 시장은 1일 신년사에서 “이제 중요한 것은 그동안 준비해 온 과제들을 시민이 일상에서 체감하는 변화로 이어가는 일”이라며 “새해에는 계획된 사업들을 현장에서 책임 있게 실행하겠다”고 밝혔다. 지난해 시 승격 40주년을 맞은 안산의 주요 성과와 추진 현안으로는 안산사이언스밸리(A...]]></description>
-		</item>
-		<item>
-			<title>서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상</title>
-			<link>https://www.etnews.com/20270101000088</link>
-			<guid isPermaLink="true">https://www.etnews.com/20270101000088</guid>
-			<author>최호</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 01 Jan 2027 14:38:34 +0900</pubDate>
-			<description><![CDATA[서울대학교 학내 구성원이 사용하는 구글 이메일 서비스에서 개인정보 유출 사고가 발생했다. 지난해 중앙도서관 홈페이지 해킹으로 개인정보가 유출된 데 이어 한 달여 만에 또다시 침해 사고가 이어졌다. 연세대와 경희대에서도 잇따라 해킹 피해가 확인되는 등 대학을 대상으로 한 사이버 공격이 확산하고 있다. 서울대는 이메일 서비스 유지보수 업체인 에쓰비씨테크놀러지가 침해 사고를 당해 일부 이용자의 개인정보가 유출됐다고 1일 밝혔다. 사고는 지난달 30일...]]></description>
-		</item>
-		<item>
-			<title>[신년사]김보라 안성시장 “도시 성장을 시민 일자리와 소득으로 연결”</title>
-			<link>https://www.etnews.com/20270101000084</link>
-			<guid isPermaLink="true">https://www.etnews.com/20270101000084</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 01 Jan 2027 14:06:29 +0900</pubDate>
-			<description><![CDATA[경기 안성시가 2027년 첨단산업 육성과 지역순환경제 구축, 인공지능(AI) 기반 행정 혁신을 통해 도시 성장의 결실을 시민의 일자리와 소득으로 연결하는 데 시정 역량을 집중한다. 김보라 시장은 1일 신년사에서 “안성에 투자할 이유가 많아지는 만큼, 안성에 계속 살고 싶은 이유도 많아져야 한다”며 “안성의 성장을 시민의 삶으로 이어가겠다”고 밝혔다. 지난해 주요 성과로는 반도체 소재·부품·장비(소부장) 안성캠퍼스 조성 기반 마련과 안성테크노밸리...]]></description>
-		</item>
-		<item>
-			<title>[신년사]방성환 경기도의회 국힘 대표 “예산 어렵다고 미래 포기할 순 없어”</title>
-			<link>https://www.etnews.com/20270101000080</link>
-			<guid isPermaLink="true">https://www.etnews.com/20270101000080</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 01 Jan 2027 13:25:42 +0900</pubDate>
-			<description><![CDATA[경기도의회 국민의힘이 2027년 민생 회복과 재정 정상화를 핵심 의정 과제로 삼고, 인공지능(AI)·반도체 등 미래산업 투자 기반 확보와 집행부 견제에 역량을 집중한다. 방성환 경기도의회 국민의힘 대표의원(성남5)은 1일 신년사에서 위기 속에서 공동의 운명을 함께한다는 뜻의 '풍우동주(風雨同舟)'를 새해 화두로 제시하며 여야와 집행부 간 협력의 필요성을 강조했다. 방 대표의원은 지난해 제12대 경기도의회 출범 이후 제1야당으로서 '작지만 강한...]]></description>
 		</item>
 	</channel>
 </rss>
