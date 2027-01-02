@@ -4,8 +4,17 @@
 		<title>전자신문</title>
 		<link>https://www.etnews.com/</link>
 		<description>전자신문</description>
-		<lastBuildDate>Sat, 02 Jan 2027 14:31:42 +0900</lastBuildDate>
+		<lastBuildDate>Sat, 02 Jan 2027 17:31:24 +0900</lastBuildDate>
 		<ttl>60</ttl>
+		<item>
+			<title>[ET시선]반도체 공급망 재정비의 시간</title>
+			<link>https://www.etnews.com/20261230000332</link>
+			<guid isPermaLink="true">https://www.etnews.com/20261230000332</guid>
+			<author>권동준</author>
+			<category>오피니언</category>
+			<pubDate>Sat, 02 Jan 2027 15:00:00 +0900</pubDate>
+			<description><![CDATA[인공지능(AI) 인프라 투자 확대로 반도체 수요가 급증했다. 내로라하는 반도체 기업들은 수요에 대응해 경쟁적으로 제조 공장(팹)을 건설하고 있다. 팹 투자 비용의 80~90%를 차지하는 반도체 장비 주문도 대거 몰렸다. 이 때문에 장비를 발주하고 반입하는 데 걸리는 시간(리드타임)이 계속 길어지고 있다. 일부 장비는 3년 뒤에야 받을 수 있다. 구매주문이 급증해서만은 아니다. 장비에 필요한 부품 회사들이 수요 폭증에 대비하지 못했다. 부품을 만...]]></description>
+		</item>
 		<item>
 			<title>엔키화이트햇, 사이버방산·AI 보안관제 전담 조직 신설…日 법인도 설립</title>
 			<link>https://www.etnews.com/20270102000026</link>
@@ -86,15 +95,6 @@
 			<category>AI·SW·보안</category>
 			<pubDate>Fri, 01 Jan 2027 18:14:05 +0900</pubDate>
 			<description><![CDATA[조용익 경기 부천시장이 1일 2027년 미래산업 육성과 광역철도망 확충, 노후도시 재정비를 축으로 부천의 도약과 대전환에 시정 역량을 집중하겠다고 밝혔다. 조 시장은 이날 신년사에서 “시민의 오늘을 세심하게 살피면서, 부천의 내일을 바꿀 성장·교통·공간의 혁신을 흔들림 없이 추진하겠다”며 “그 변화가 시민의 더 나은 일상으로 이어질 수 있도록 부천의 도약과 대전환에 역량을 집중하겠다”고 말했다. 지난해 주요 성과로는 대장~홍대선 광역철도 착공과...]]></description>
-		</item>
-		<item>
-			<title>[신년사]차준택 부평구청장 “성장의 판을 키우는 미래도시 부평”</title>
-			<link>https://www.etnews.com/20270101000095</link>
-			<guid isPermaLink="true">https://www.etnews.com/20270101000095</guid>
-			<author>김동성</author>
-			<category>AI·SW·보안</category>
-			<pubDate>Fri, 01 Jan 2027 17:31:39 +0900</pubDate>
-			<description><![CDATA[인천 부평구가 2027년 지역 제조업 경쟁력 강화와 골목상권 활성화, 원도심 재생을 통한 수도권 중심도시 도약에 구정 역량을 집중한다. 차준택 구청장은 1일자 신년사에서 “그동안 준비해 온 변화의 기반 위에서 더 큰 도약을 준비하고, 구정의 성과를 구민 일상에서 실질적인 변화로 이어가야 하는 해”라고 밝혔다. 지난해 주요 성과로는 국민권익위원회 종합청렴도 평가 1등급 달성, 적극행정 종합평가 6년 연속 우수기관 선정, 행정안전부 소하천 정비사업...]]></description>
 		</item>
 	</channel>
 </rss>
